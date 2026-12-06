@@ -480,6 +480,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "sdq2j_v1",
+   "base_id": "sdq2j",
+   "version": 1,
+   "title": "PENDIDIKAN INKLUSIF DAN KESETARAAN AKSES PENDIDIKAN PADA MASYARAKAT MULTIETNIS DI INDONESIA: SEBUAH KAJIAN LITERATUR",
+   "authors": [
+    "Zaneta Zaskiamelia Sofyan"
+   ],
+   "published": "2026-12-04T23:20:38.415506",
+   "url": "https://osf.io/preprints/edarxiv/sdq2j_v1/",
+   "checked": "2026-12-06T17:56:36+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
