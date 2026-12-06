@@ -15,6 +15,7 @@
   "cgyf6_v1",
   "cvj2k_v1",
   "dpb6x_v1",
+  "ek6mq_v1",
   "fs7em_v1",
   "hb9u8_v1",
   "jqaxz_v6",
@@ -39,6 +40,97 @@
   "y3vka_v1"
  ],
  "papers": [
+  {
+   "id": "ek6mq_v1",
+   "title": "Artificial intelligence (AI) and information seeking: A comparative exploration of AI chatbots, search engines, and library resources as information sources among university students",
+   "url": "https://osf.io/preprints/edarxiv/ek6mq_v1/",
+   "published": "2026-12-06T23:19:17.935706",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 16 imprecise *p* values out of 17 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Journal use varies based on age, X2 = 45.14, p < .01, with younger students using journals more than older students.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Men utilize personal communications more, X2 = 67.22, p < .01.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Men also show a much stronger bimodal usage of AI as an information source, where X2 = 98.03, p < .01 and men have significantly larger percentages of never users (13.2% of men versus 2.2% of women) and daily users (11.4% versus 3.3% of women).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "There are significant differences in preference for starting searches based on age, X2 = 38.87, p < .01.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For library use, this difference is quantifiable by an ANOVA, F = 13.48, p < .01.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For AI use, F = 28.09, p < .01.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For the use of generative AI only, a difference between domestic students who never use generative AI only (58%) versus international students (8%) is significant at F = 95.33, p < .01.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For the use of databases/search engines and then AI, F = 84.92, p < .01, with 51% of domestic students never using this approach compared to only 5% of international students.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Finally, for AI first and then database/search engine, F = 72.08, p < .01, with 56% of domestic students never using this approach compared to 10% of international students.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The correlation between AI usage and satisfaction is r = .41 (p < .01) for job-related information, r = .56 (p < .01) for coursework-related information, r = .54 (p < .01) for information used to study for exams, r = .31 ( p < .01) for weather information, r = .38 (p < .01) for general news information, r = .46 (p < .01) for storytelling information, and r = .57 (p < .01) for task/instruction-related information.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The correlation between AI usage and satisfaction is r = .41 (p < .01) for job-related information, r = .56 (p < .01) for coursework-related information, r = .54 (p < .01) for information used to study for exams, r = .31 ( p < .01) for weather information, r = .38 (p < .01) for general news information, r = .46 (p < .01) for storytelling information, and r = .57 (p < .01) for task/instruction-related information.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The correlation between AI usage and satisfaction is r = .41 (p < .01) for job-related information, r = .56 (p < .01) for coursework-related information, r = .54 (p < .01) for information used to study for exams, r = .31 ( p < .01) for weather information, r = .38 (p < .01) for general news information, r = .46 (p < .01) for storytelling information, and r = .57 (p < .01) for task/instruction-related information.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The correlation between AI usage and satisfaction is r = .41 (p < .01) for job-related information, r = .56 (p < .01) for coursework-related information, r = .54 (p < .01) for information used to study for exams, r = .31 ( p < .01) for weather information, r = .38 (p < .01) for general news information, r = .46 (p < .01) for storytelling information, and r = .57 (p < .01) for task/instruction-related information.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The correlation between AI usage and satisfaction is r = .41 (p < .01) for job-related information, r = .56 (p < .01) for coursework-related information, r = .54 (p < .01) for information used to study for exams, r = .31 ( p < .01) for weather information, r = .38 (p < .01) for general news information, r = .46 (p < .01) for storytelling information, and r = .57 (p < .01) for task/instruction-related information.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The correlation between AI usage and satisfaction is r = .41 (p < .01) for job-related information, r = .56 (p < .01) for coursework-related information, r = .54 (p < .01) for information used to study for exams, r = .31 ( p < .01) for weather information, r = .38 (p < .01) for general news information, r = .46 (p < .01) for storytelling information, and r = .57 (p < .01) for task/instruction-related information.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The correlation between AI usage and satisfaction is r = .41 (p < .01) for job-related information, r = .56 (p < .01) for coursework-related information, r = .54 (p < .01) for information used to study for exams, r = .31 ( p < .01) for weather information, r = .38 (p < .01) for general news information, r = .46 (p < .01) for storytelling information, and r = .57 (p < .01) for task/instruction-related information.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "3utak_v1",
    "title": "Item Interpretation Theory: Constructing and Validating Text Summaries of Student Performance",
