@@ -3,6 +3,7 @@
  "module": "ethics_check",
  "looked_at": [
   "5cfha_v2",
+  "6p8a2_v1",
   "8ju4k_v3",
   "8vdme_v1",
   "jqaxz_v6",
@@ -15,6 +16,16 @@
    "title": "AUTHOR DECLARATIONS AND GENERATIVE AI A scoping paper on AI Declarations in education",
    "url": "https://osf.io/preprints/edarxiv/stpr9_v1/",
    "published": "2026-12-05T03:32:56.503799",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "6p8a2_v1",
+   "title": "Foundations for Capability Expansion with AI",
+   "url": "https://osf.io/preprints/edarxiv/6p8a2_v1/",
+   "published": "2026-12-05T02:18:52.171758",
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
