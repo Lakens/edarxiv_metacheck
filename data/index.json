@@ -32,6 +32,37 @@
    }
   },
   {
+   "id": "396sf_v1",
+   "base_id": "396sf",
+   "version": 1,
+   "title": "Andragogy in the EFL Classroom: Teachers' Experiences in Turkish Private Language Schools",
+   "authors": [
+    "Elif Tuğba Serin"
+   ],
+   "published": "2026-12-06T23:23:36.571934",
+   "url": "https://osf.io/preprints/edarxiv/396sf_v1/",
+   "checked": "2026-12-06T23:28:15+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "5gwbh_v1",
    "base_id": "5gwbh",
    "version": 1,
