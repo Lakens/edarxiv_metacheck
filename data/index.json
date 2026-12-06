@@ -1,6 +1,37 @@
 {
  "papers": [
   {
+   "id": "dw6nm_v1",
+   "base_id": "dw6nm",
+   "version": 1,
+   "title": "Database education tools in the generative AI era: integration and interactivity",
+   "authors": [
+    "Pavlo Zahorodko"
+   ],
+   "published": "2026-12-06T23:24:14.656558",
+   "url": "https://osf.io/preprints/edarxiv/dw6nm_v1/",
+   "checked": "2026-12-06T23:26:35+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "5gwbh_v1",
    "base_id": "5gwbh",
    "version": 1,

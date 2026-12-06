@@ -16,6 +16,7 @@
   "cgyf6_v1",
   "cvj2k_v1",
   "dpb6x_v1",
+  "dw6nm_v1",
   "ek6mq_v1",
   "fs7em_v1",
   "hb9u8_v1",
@@ -41,6 +42,16 @@
   "y3vka_v1"
  ],
  "papers": [
+  {
+   "id": "dw6nm_v1",
+   "title": "Database education tools in the generative AI era: integration and interactivity",
+   "url": "https://osf.io/preprints/edarxiv/dw6nm_v1/",
+   "published": "2026-12-06T23:24:14.656558",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
   {
    "id": "stpr9_v1",
    "title": "AUTHOR DECLARATIONS AND GENERATIVE AI A scoping paper on AI Declarations in education",
