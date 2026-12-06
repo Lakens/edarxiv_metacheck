@@ -1,6 +1,37 @@
 {
  "papers": [
   {
+   "id": "cvj2k_v1",
+   "base_id": "cvj2k",
+   "version": 1,
+   "title": "Continuous Learners, Reconfigurable Institutions: An Architecture Whitepaper for Persistent Learner Context and Iterable AI-Era Education",
+   "authors": [
+    "Xiaoming Hou"
+   ],
+   "published": "2026-12-06T23:09:15.562402",
+   "url": "https://osf.io/preprints/edarxiv/cvj2k_v1/",
+   "checked": "2026-12-06T23:12:21+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "pmbwu_v1",
    "base_id": "pmbwu",
    "version": 1,
