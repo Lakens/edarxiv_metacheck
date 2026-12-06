@@ -10,7 +10,30 @@
   "hb9u8_v1",
   "jqaxz_v6",
   "stpr9_v1",
+  "xhf9w_v2",
   "xqf8r_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "xhf9w_v2",
+   "title": "An Ethical Framework for Mathematics Instructors' Use of AI in Assessment",
+   "url": "https://osf.io/preprints/edarxiv/xhf9w_v2/",
+   "published": "2026-12-05T01:41:00.059760",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Elkhatat, A.M., Elsaid, K., Almeer, S. (2023). Evaluating the efficacy of ai content detection tools in differentiating between human and ai-generated text. Inter- national Journal for Educational Integrity, 19 (1), 17, https://doi.org/10.1007/s40979-023-00140-5",
+     "link": "https://pubpeer.com/publications/758840EA9ECE81099FC9AB32BEF055",
+     "note": "3 comments on PubPeer (by Rapala caerulea, Ahmed M. Elkhatat)"
+    },
+    {
+     "reference": "Kaliisa, R., Misiejuk, K., López-Pernas, S., Saqr, M. (2026). How does artificial intel- ligence compare to human feedback? a meta-analysis of performance, feedback perception, and learning dispositions. Educational Psychology, 46 (1), 80-111, https://doi.org/10.1080/01443410.2025.2553639",
+     "link": "https://pubpeer.com/publications/4A2B174DF8232A8BC2CA25B0B6A4C9",
+     "note": "1 comment on PubPeer (by Carex juniperorum)"
+    }
+   ]
+  }
+ ]
 }
