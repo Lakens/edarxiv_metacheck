@@ -1,0 +1,1811 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Project FATHOM: A School Prevention Model for
+the Youth Online Exploitation-Extremism Interface, With a Law
+Enforcement Co-Delivery Architecture and Pilot Evaluation
+Protocol</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Project FATHOM: A School Prevention Model for the Youth Online
+Exploitation-Extremism Interface, With a Law Enforcement Co-Delivery
+Architecture and Pilot Evaluation Protocol
+</p>
+<p class="meta">
+2026-12-06 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>14</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>We found 1 replication for 1 original you cited.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>All papers that appeared to report data about people or animals that
+need an ethics statement contained one.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(14)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper appears to report data that the authors collected from
+people or animals, and it has an ethics statement.</p>
+<p>We based this on: a Participants or Procedure heading.</p>
+<p>Ethics statement:</p>
+<blockquote>
+<p>The district research office, school board counsel, and the
+institutional review board of record approve the protocol before
+recruitment.</p>
+</blockquote>
+<blockquote>
+<p>All instruments are approved by the institutional review board of
+record and preregistered before baseline.</p>
+</blockquote>
+<blockquote>
+<p>The institutional review board of record approves the protocol and
+all instruments.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 79 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 79 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 79 references with DOIs. We found 1 replication for 1
+original you cited.</p>
+<p>Check if you are aware of the replication studies, and cite them
+where appropriate.</p>
+<table class="dt-static">
+<colgroup>
+<col style="width:50%" />
+<col style="width:50%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align:left;">
+Reference
+</th>
+<th style="text-align:left;">
+Replication
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Roozenbeek, J., &amp; van der Linden, S. (2019). Fake news game confers
+psychological resistance against online misinformation. Palgrave
+Communications, 5, Article 65. <a href="https://doi.org/10.1057/s41599-019-0279-9" class="uri">https://doi.org/10.1057/s41599-019-0279-9</a>
+</td>
+<td style="text-align:left;">
+Basol, M., Roozenbeek, J., &amp; Van der Linden, S. (2020). Good News
+about Bad News: Gamified Inoculation Boosts Confidence and Cognitive
+Immunity Against Fake News. Journal of Cognition, 3(1), 2.
+<a href="https://doi.org/10.5334/joc.91" target="_blank">doi:10.5334/joc.91</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Coercive online networks that target minors now combine sexual extortion, coerced self-harm, and violent extremist content in the same spaces, yet school prevention remains split between internet safety curricula built around enticement and privacy and countering violent extremism programs built around ideology. This article presents Project FATHOM, a school-based prevention model designed for that hybrid harm, and a protocol for its first controlled pilot. The model rests on two published frameworks: the Youth Online Exploitation-Extremism Interface, which specifies what co-occurs in youth-facing coercive networks, and the Aesthetic-to-Risk Framework of Nihilistic Violence Aesthetics, which specifies how aesthetic packaging and irony do persuasive work. Eight student-level steps are organized as a Core Four taught in every grade band (Notice, Guard, Act, Tell) and an Analytic Four introduced as guided reasoning in Grades 6 to 8 (Assess, Validate, Identify, Evaluate). Four design commitments distinguish the model from existing approaches: technique-based inoculation that teaches manipulation markers without exposing students to real content; a non-amplification standard that excludes names, symbols, and imagery; a counselor-first disclosure pathway engineered from research on why young people do not tell; and a scoped school resource officer role limited to legal literacy and evidence preservation, with exclusionary discipline monitored as a safety outcome. A delayed-start cluster pilot in Grades 6 to 8 is specified with five preregistered propositions, implementation and fidelity measures, and harm monitoring. The model is positioned within threat assessment practice as the universal prevention tier that feeds, rather than replaces, school threat assessment teams.</p>
+<h3>Public Significance Statement</h3>
+<p>This article describes a school prevention program built for a new kind of online harm, in which the same networks sexually extort minors and pull them toward violent nihilistic subcultures.</p>
+<p>The program teaches students to recognize manipulation techniques without exposing them to harmful content, tells them exactly what happens after they report, and limits the police role to what officers are uniquely positioned to teach. The accompanying pilot protocol lets schools and their law enforcement partners test the program before scaling it.</p>
+<h3>Project FATHOM: A School Prevention Model for the Youth Online Exploitation-Extremism Interface, With a Law Enforcement Co-Delivery Architecture and Pilot Evaluation Protocol</h3>
+<p>Over the past several years, investigators, researchers, and journalists have documented online networks that target minors and combine sexual extortion, coercion into self-harm, and violent extremist content within the same servers and chats. Scholars have begun to define the category, offering a working definition of nihilistic violent extremism (Argentino &amp; Hart, 2026), mapping the actors and groupings that populate it (Zdjelar, 2026), and an account of radicalization within coercive online communities (Taylor et al., 2026). In an analysis of 174 publicly documented incidents in the PERIL Nihilistic Violent Extremism Tracker, sextortion and coercion or blackmail each appeared in roughly three-fifths of youth-facing incidents, and child sexual abuse material in nearly half, while none of these features appeared in the nonyouth-facing incidents (Landress, 2026a). The children in these records are at once victims of exploitation and participants, often coerced, in violent signaling. The categories that organize prevention practice, child protection on one side and violent extremism prevention on the other, cannot hold them. School prevention in this space is organized around two literatures that rarely cite one another. Internet safety and digital citizenship curricula grew out of child protection and center on enticement, privacy, cyberbullying, and sexting (Finkelhor, Walsh, et al., 2021; Jones &amp; Mitchell, 2016). Preventing violent extremism education grew out of counterterrorism and centers on ideology, grievance, and identity (Jugl et al., 2021; Stephens et al., 2021). A child first contacted in a gaming lobby, coerced into producing images, and then pressured to perform acts for a violent group encounter neither curriculum in a form that matches the experience (Koehler et al., 2023; Landress, 2026a). Poly-victimization research warned two decades ago that assessment organized around single victimization types misses children whose victimizations cluster (Finkelhor et al., 2007). The same caution applies to prevention organized around single harm types.</p>
+<p>A second gap concerns presentation. Both literatures underemphasize how content is packaged. The relevant networks communicate through stylized imagery, memes, and ironic humor that blur the line between joke and threat and give participants deniability (Askanius, 2021; Schwarzenegger &amp; Wagner, 2018), and humor itself lowers the scrutiny and counterarguing that a persuasive message would otherwise provoke (Nabi et al., 2007; Young, 2008). The Aesthetic-to-Risk Framework of Nihilistic Violence Aesthetics (ART-NVA; Landress, 2026b) provides an interpretive vocabulary for this presentation layer. It is a framework for interpreting communication, and its author states that it is neither diagnostic nor predictive of individuals. That constraint shapes how the framework can be used in a school, and this article takes it seriously.</p>
+<p>A third gap concerns delivery. Schools already have an officer-led prevention channel: the school resource officers (SROs) assigned to thousands of campuses. The evaluation record for officer-delivered curricula is sobering (Ennett et al., 1994; West &amp; O&#x27;Neal, 2004), and the record on SRO presence raises consistent concerns about exclusionary discipline (Fisher &amp; Hennessy, 2016; Gottfredson et al., 2020). Officers nonetheless possess knowledge that counselors cannot provide on legal exposure, evidence preservation, and what happens once a report leaves the building. The design question is not whether officers participate but what, precisely, they do. This article presents Project FATHOM, a school prevention model designed for hybrid harm and built to be tested. The name is the nautical unit of depth and the verb for coming to understand something that is not obvious at first; the program&#x27;s central skill is seeing beneath the surface of how an online message is presented. Its eight student-level steps are Notice, Assess, Validate, Identify, Guard, Act, Tell, and Evaluate. I (a) ground the model in the empirical and</p>
+<h3>Background</h3>
+<h3>The Hybrid Harm</h3>
+<p>The Youth Online Exploitation-Extremism Interface (YOEEI; Landress, 2026a) is a seven-domain practice framework for cases where youth online exploitation intersects with violent online subcultures. It is grounded in a manifest content analysis of the PERIL tracker incidents described above, in which most youth-facing incidents were attributed to a single network and coercive features clustered with extremist content. The framework&#x27;s practical argument is that child protection workers, school staff, and investigators need a shared vocabulary for cases that do not sort cleanly into trafficking, sextortion, or extremism. Related conceptual work describes the same spaces as coercive online communities where radicalization and exploitation operate together (Taylor et al., 2026), and a working definition of nihilistic violent extremism now exists to anchor classification (Argentino &amp; Hart, 2026).</p>
+<p>The base rates of victimization within these networks are not small. In a national sample of young adults asked about childhood experiences, about one in six reported some form of online child sexual abuse, and 3.5% reported sextortion (Finkelhor et al., 2022). Adding online offenses to conventional measures raises prevalence estimates of child sexual abuse (Finkelhor et al., 2024). Among 12-to 17-year-olds surveyed nationally, 5% reported being the target of sextortion, and the perpetrators were frequently known to the victim (Patchin &amp; Hinduja, 2020).</p>
+<p>In a large sample of sextortion victims, most knew the perpetrator, many were pressured for additional images after the first, and many never told anyone (Wolak et al., 2018). A metaanalysis of perpetrator identity in online crimes against children found that a substantial share of offenders was known to the child, including peers, rather than adult strangers (Sutton &amp; Finkelhor, 2024). A typology of cyber sextortion offenders shows that the crime is committed by distinct perpetrator groups with different goals (O&#x27;Malley &amp; Holt, 2022).</p>
+<p>Grooming research describes a staged process of rapport, vulnerability assessment, isolation, desensitization, and escalation (Kloess et al., 2019; Whittle et al., 2013). The coercive networks of interest use the same staging, and gaming platforms have been documented as entry points through which extreme-right actors indoctrinated and mobilized children (Koehler et al., 2023). Two implications follow for prevention design. First, the mechanics of the approach (staged intimacy, pressure, secrecy, escalation) are shared across exploitation and recruitment and are more teachable than the sender&#x27;s identity or ideology, which students cannot verify and which may be a peer. Second, prevention content built around adult strangers or named ideologies will miss the modal case.</p>
+<h3>Presentation Does Persuasive Work</h3>
+<p>Studies of extreme-right digital culture describe humor and memes as carriers that allow hatred and laughter to coexist, provide producers with deniability, and enable audiences to treat violent content as a joke until it is not (Askanius, 2021; Schwarzenegger &amp; Wagner, 2018).</p>
+<p>Memes also build collective identity and function as propaganda for groups that would be rejected if their claims were stated plainly (DeCook, 2018). Experimental persuasion research provides a mechanism: funny messages are discounted as not serious at first exposure, which lowers message scrutiny and counterarguing (Nabi et al., 2007), and humor disrupts argument scrutiny even for audiences who would otherwise resist (Young, 2008).</p>
+<p>ART-NVA organizes this presentation layer for the specific case of nihilistic violence (Landress, 2026b). It defines its object by three criteria (violence relevance, devaluative framing, and aesthetic mediation), specifies five interpretive dimensions, including aesthetic packaging and the irony shield, and distinguishes three ideal types of communication. Two of its features govern its educational translation here. The framework interprets content in context and is explicitly non-predictive, so no component of FATHOM asks a student, counselor, or officer to classify a peer. And it treats aesthetic registers as recurring forms, so the teaching target can be the form, not the artifact: a student can learn that irony is being used as cover or that a dark aesthetic is packaging an instruction, without seeing the content in which that occurred.</p>
+<p>Adolescence raises the stakes of this layer. Reward sensitivity and peer presence increase risk-taking in adolescence (Steinberg, 2008), and the period is marked by heightened sensitivity to social evaluation and sociocultural cues (Blakemore &amp; Mills, 2014). Edgy humor carries social currency in the very settings where these networks operate. I treat the resulting vulnerability as a design rationale rather than an established finding; the pilot measures described later test whether technique recognition can be taught and whether it transfers.</p>
+<h3>What Prevention Education Can and Cannot Do</h3>
+<p>A review of youth internet safety education concluded that the multi-topic programs then in use lacked outcome evidence, that several of their messages did not align with research on the dynamics of online harm, and that online safety content would be better integrated into established, evidence-based programs addressing related offline harms (Finkelhor, Walsh, et al., 2021). The same group argued that a privacy-centered strategy is a poor foundation for children&#x27;s online safety and that sexual exploitation and peer harassment should be the priorities (Finkelhor, Jones, &amp; Mitchell, 2021). A cluster-randomized evaluation of a widely used digital citizenship curriculum showed that rigorous evaluation of such programs is feasible and found positive effects on some, though not all, targeted outcomes (Jones et al., 2024).</p>
+<p>The adjacent evidence is more encouraging. A Cochrane review of school-based child sexual abuse prevention programs found gains in protective knowledge and skills and some evidence of increased disclosure, with no evidence of increased anxiety (Walsh et al., 2015).</p>
+<p>Meta-analyses of school bullying and cyberbullying prevention programs show modest reductions in perpetration and victimization (Gaffney, Farrington, et al., 2019; Gaffney, Ttofi, &amp; Farrington, 2019). Prevention science has also specified what effective programs share: a comprehensive and varied approach, sufficient dosage, a theory of change, positive relationships, appropriate timing, sociocultural relevance, well-trained staff, and outcome evaluation (Nation et al., 2003). Implementation quality is not a detail; mean effects are substantially larger when programs are implemented well (Durlak &amp; DuPre, 2008). Standards of evidence for efficacy, effectiveness, and scale-up research set the bar that any new program must eventually meet (Gottfredson et al., 2015).</p>
+<p>The record also documents how prevention can harm. Confrontational awareness programs, such as Scared Straight, increased delinquency relative to doing nothing (Petrosino et al., 2013). Aggregating high-risk youth in intervention groups produced deviancy training (Dishion et al., 1999). Fear appeals do change behavior, but they work best when paired with messages about what the audience can do (Tannenbaum et al., 2015). Each of these findings constrains the officer-delivered legal module described below.</p>
+<p>The literature on preventing violent extremism points in the same direction. A metaanalysis of psychosocial prevention programs against radicalization found positive overall effects but few rigorous evaluations (Jugl et al., 2021). A review of the preventing violent extremism literature organized the field around resilient individuals, identity, dialogue, and engaged communities rather than threat detection (Stephens et al., 2021). Exposure to extremist online content is associated with radicalization outcomes, although the evidence base does not establish how much exposure matters relative to other factors (Hassan et al., 2018). Reviews of protective and risk factors identify school bonding, self-control, and law-abiding peers as protective factors (Lösel et al., 2018; Wolfowicz et al., 2021), supporting universal, school-based delivery.</p>
+<p>One strand of this literature provides the mechanism FATHOM uses for its Notice step.</p>
+<p>Inoculation theory holds that exposing people to a weakened form of a persuasive attack, together with a refutation, confers resistance to later attacks (McGuire, 1964). Contemporary work has shifted inoculation from specific claims to techniques of manipulation, so people learn to recognize emotional manipulation, false dichotomies, scapegoating, and similar devices regardless of topic (Lewandowsky &amp; van der Linden, 2021). A game-based intervention improved resistance to misinformation (Roozenbeek &amp; van der Linden, 2019); short videos improved recognition of manipulation techniques in a field test on a video platform (Roozenbeek et al., 2022); inoculation reduced the persuasiveness of extremist propaganda in an experiment (Braddock, 2022); and an active inoculation game-built resistance to extremist persuasion techniques (Saleh et al., 2024). Technique-based inoculation is attractive for a school program because it does not require showing students the content being inoculated against. That property allows FATHOM to teach the ART-NVA presentation layer under a strict non-amplification standard.</p>
+<h3>The Officer-in-School Problem</h3>
+<p>The best-known officer-delivered school curriculum offers two lessons. A meta-analysis of evaluations of the original D.A.R.E. curriculum found small effects on drug use (Ennett et al., 1994), while a later meta-analysis found none (West &amp; O&#x27;Neal, 2004). The program then adopted keepin&#x27; it REAL, a curriculum with randomized trial evidence of reduced substance use among middle school students (Hecht et al., 2003). Reviewers have since asked whether that evidence supports the curriculum&#x27;s nationwide adaptation and its extension to younger students (Caputi &amp; McLellan, 2017). The first lesson is that officer delivery does not make a curriculum effective; content and fidelity do. The second is that borrowing an evidence base requires showing that the conditions of the original evidence still hold.</p>
+<p>The literature on SRO presence is a separate caution. Schools that added police recorded more offenses and referred more non-serious offenses to law enforcement (Na &amp; Gottfredson, 2013), and increases in SRO staffing were followed by increases in exclusionary disciplinary responses and in recorded weapon and drug offenses, rather than by reductions in violence (Gottfredson et al., 2020). A meta-analysis found SRO presence associated with higher rates of exclusionary discipline in high schools (Fisher &amp; Hennessy, 2016), and arrests for disorderly conduct rose where officers were present (Theriot, 2009). An empirical review of school policing found limited evidence of safety benefits alongside consistent evidence of these disciplinary effects (Javdani, 2019). Two findings temper the picture. Students&#x27; sense of safety depended on their attitudes toward the officers and the nature of their contact with them (Theriot &amp; Orme, 2016), and whether officers became involved in discipline depended on school context, staff expectations, and how the role was defined (Curran et al., 2019). The design implication is that an SRO role can be specified, bounded, and monitored.</p>
+<p>School threat assessment shows what a bounded, multidisciplinary safety practice looks like. Threat assessment teams resolve most threats without exclusion or arrest (Cornell et al., 2018), and the approach is defensible as a school violence prevention strategy on both safety and equity grounds (Cornell, 2020). Students in middle schools using threat assessment reported greater willingness to seek help for threats and bullying (Nekvasil &amp; Cornell, 2015), and they are more likely to tell an adult about a peer&#x27;s dangerous plan when they perceive the school climate as supportive (Syvertsen et al., 2009). Leakage, the communication of intent to a third party, is a recognized warning behavior (Meloy et al., 2012; Meloy &amp; O&#x27;Toole, 2011), and it was common before the deadliest mass shootings in the United States, with some of it reaching law enforcement (Lankford et al., 2019). Online coercion generates its own leakage: screenshots, threats, and recruitment messages that a student can preserve and bring to an adult. A prevention program that increases the share of such material reaching a threat assessment team, with context attached, contributes to threat management.</p>
+<h3>Disclosure as the Binding Constraint</h3>
+<p>None of the above matters if students do not disclose. Systematic reviews of child sexual abuse disclosure identify shame, fear of consequences, fear of not being believed, and lack of opportunity as barriers, and being asked directly and having a trusted relationship as facilitators (Alaggia et al., 2019; Lemaigre et al., 2017). Young people who have unwanted online experiences often tell no adult, and those who do tell tend to choose friends or parents rather than authorities (Priebe et al., 2013). In help-seeking generally, stigma, confidentiality concerns, and a preference for self-reliance deter adolescents (Gulliver et al., 2010). Sextortion victims described embarrassment and fear of getting into trouble as reasons for silence (Wolak et al., 2018). A prevention model that treats reporting as a step at the end of a checklist will not overcome these barriers. FATHOM treats the disclosure pathway as an engineered component.</p>
+<h3>The FATHOM Model</h3>
+<h3>Design Commitments</h3>
+<p>Six commitments govern every component. First, mechanism over identity: the program teaches the staged mechanics shared across exploitation and recruitment, and it applies them whoever the sender is, because the sender is often a peer (Patchin &amp; Hinduja, 2020; Sutton &amp; Finkelhor, 2024). Second, technique over content: students learn to recognize how manipulation is presented through inoculation with constructed and weakened examples, and never through real artifacts (Lewandowsky &amp; van der Linden, 2021). Third, reassurance before instruction: the disclosure pathway is designed from the disclosure literature, states what happens after a student tells, and places the sentence &quot;you are not in trouble&quot; before any action step (Alaggia et al., 2019; Priebe et al., 2013). Fourth, scoped co-delivery: counselors&#x27; own disclosure and well-being, officers&#x27; own legal literacy and evidence preservation, and exclusionary discipline is measured as a safety outcome (Curran et al., 2019; Gottfredson et al., 2020). Fifth, developmental staging: skills a 10-year-old can enact are taught first and everywhere; analytic reasoning that depends on adolescent cognitive and social development is introduced later and scaffolded (Blakemore &amp; Mills, 2014; Steinberg, 2008). Sixth, evaluate before scaling, against published standards of evidence (Gottfredson et al., 2015).</p>
+<h3>Scope and Non-Goals</h3>
+<p>The model is a universal prevention curriculum with a defined reporting pathway. It is not a threat assessment instrument, a risk screening tool, a surveillance program, or a content classification system, and nothing in it is designed to identify students who may become offenders. Those boundaries follow from the frameworks on which it rests: one is a practice vocabulary for case recognition and referral (Landress, 2026a), and the other is an explicitly nonpredictive framework for interpreting communication (Landress, 2026b). The model&#x27;s outputs are student skills, a functioning reporting pathway, and improved intake for the school&#x27;s existing threat assessment and child protection procedures. When a disclosure warrants assessment, the school&#x27;s threat assessment team acts under its own protocol (Cornell, 2020); the program supplies the report, preserved material, and context, then stops there.</p>
+<h3>The Eight Steps</h3>
+<p>The model specifies eight student-level steps. I organize them into a Core Four that every grade band learns and practices to fluency, and an Analytic Four that is introduced as guided reasoning in Grades 6 to 8 and extended in Grades 9 to 12 (Figure 1; Table 1). This split responds to the finding that effective prevention messages are short, clear, and tied to behaviors a young person can readily enact (Finkelhor, Walsh, et al., 2021). The Core Four are applicable at any age. The Analytic Four require judgment under uncertainty and are taught as habits of reasoning rather than as decision rules. The FATHOM Model: Core Four, Analytic Four, and Theoretical Foundations Note. The Core Four (Notice, Guard, Act, Tell) are taught in every grade band and practiced to fluency. The Analytic Four (Assess, Validate, Identify, Evaluate) are introduced as guided reasoning in Grades 6 to 8 and extended in Grades 9 to 12. Lead roles are indicated in the header band. Theoretical foundations are the Youth Online Exploitation-Extremism Interface framework (Landress, 2026a), the Aesthetic-to-Risk Framework of Nihilistic Violence Aesthetics (Landress, 2026b), and the disclosure and prevention-education evidence reviewed in the text.</p>
+<h3>Notice</h3>
+<p>Students learn to recognize manipulation markers in how a message is presented: irony used as a cover for an instruction, dark or stylized aesthetics that package a request as culture, flattery and urgency, and the shift from public banter to private pressure. The teaching method is technique-based inoculation (Lewandowsky &amp; van der Linden, 2021; Roozenbeek et al., 2022): students see weakened, constructed examples of each technique in neutral content, identify the technique, and rehearse a refutation.</p>
+<p>The ART-NVA dimensions of aesthetic packaging and the irony shield provide the technique set (Landress, 2026b). No real artifact, symbol, name, or image from any network appears in student materials.</p>
+<h3>Guard</h3>
+<p>Students protect personal visual media and boundaries: privacy settings, who can message them, what never moves off a device, refusal and exit scripts, and the rule that a request to keep a contact secret from adults is itself a marker. This step draws on evidence that imagebased pressure and non-consensual sharing are common features of technology-facilitated sexual harm (Henry &amp; Powell, 2018) and that sextortion typically escalates from an initial image to demands for more (Wolak et al., 2018).</p>
+<h3>Act</h3>
+<p>Students learn a fixed defensive sequence when pressure begins: stop replying, block, screenshot and preserve, report in-platform, and tell a designated adult. The companion rules are never comply, never pay, and never delete. The sequence is short enough to rehearse and recall under stress, and the preservation element turns a frightening private experience into leakage that a threat assessment team can use (Meloy &amp; O&#x27;Toole, 2011). Officers lead the legal and evidence components of this step within the bounds described below.</p>
+<h3>Tell</h3>
+<p>Students learn their designated reporting network: named adults at school, the counselorfirst pathway, what the counselor will do, what the counselor must do by law, and when and how law enforcement becomes involved. This step is taught using the reassurance-first sequence described above and rehearsed as a conversation, because being asked and having a trusted relationship facilitate disclosure (Lemaigre et al., 2017) and because students report to adults they believe will respond supportively (Syvertsen et al., 2009).</p>
+<h3>Assess</h3>
+<p>Students learn to read intent signals in an interaction: what is being asked, how quickly, under what pressure, and with what escalation. The sender&#x27;s claimed identity is deliberately not the pivot because grooming and recruitment follow the same staged process (Kloess et al., 2019; Whittle et al., 2013) and because peers are frequent perpetrators (Patchin &amp; Hinduja, 2020). This step is introduced in Grades 6 to 8 through guided analysis of constructed scenarios.</p>
+<h3>Validate</h3>
+<p>Students build verification habits: cross-checking a profile against other sources, reverseimage checks, and attention to inconsistencies in claims. Validation is taught as a habit that reduces exposure, not as a test that can be passed. The program states plainly that skilled deceivers defeat validation, which is why Guard, Act, and Tell do not depend on it.</p>
+<h3>Identify</h3>
+<p>Students learn that sextortion, coercion into self-harm, and recruitment into violent groups share a pipeline structure, and they learn the handful of transition points at which the pipeline is visible: the move to a private channel, the first request for an image or an act, the first threat, and the introduction of a group identity. This is the YOEEI insight, translated for students (Landress, 2026a). It is taught at the structural level, without network names or ideological content.</p>
+<h3>Evaluate</h3>
+<p>Students learn to reassess the digital spaces they occupy over time: a server&#x27;s norms, its moderation, who can message them, and how to leave. In Grades 9 to 12, this extends to encrypted and ephemeral platforms and to the student&#x27;s responsibility for the spaces they administer.</p>
+<h3>Developmental Staging</h3>
+<p>Table 2 summarizes the staging. In Grades 4 to 5, the program teaches digital foundations: how recommendation systems engineer attention and emotion, the difference between public and private information, and the construction of a personal network of trusted adults, together with the Guard and Tell steps in their simplest form. Child sexual abuse prevention education at this age improves protective knowledge and skills without increasing anxiety (Walsh et al., 2015), which supports teaching Guard and Tell early. In Grades 6 to 8, the Core Four are taught to fluency, and the Analytic Four are introduced as guided reasoning. The middle school band also uses peer influence deliberately. Seeding anti-conflict norms through influential students reduced reported conflict across 56 schools (Paluck et al., 2016), and bullying prevention programs increased bystander intervention (Polanin et al., 2012).</p>
+<p>Accordingly, the Grades 6 to 8 unit includes peer-led practice in de-escalating group chats and in walking a friend to a counselor. Delivery is universal and classroom-based; the program does not aggregate students considered high risk, because such aggregation has produced harm (Dishion et al., 1999). In Grades 9 to 12, the program addresses digital autonomy, the legal realities of online conduct, and peer referral to care. Protective knowledge and skills can be taught without increasing anxiety (Walsh et al., 2015) Peer presence and social evaluation shape adolescent decisions (Blakemore &amp; Mills, 2014; Steinberg, 2008); peer norms can be seeded (Paluck et al., 2016) Legal exposure and autonomy increase; sexting prevalence rises with age (Madigan et al., 2018) Note. Only the Grades 6 to 8 band is piloted in the protocol described in this article.</p>
+<p>Dosage follows prevention principles (Nation et al., 2003). The Grades 6 to 8 pilot module comprises six 45-minute sessions over three weeks, plus two booster sessions at six and twelve weeks. Shorter one-time assemblies are excluded by design; the implementation literature associates dosage and quality of delivery with outcomes (Durlak &amp; DuPre, 2008).</p>
+<h3>Co-Delivery Architecture and Guardrails</h3>
+<p>Table 3 outlines the role partition. School counselors lead Notice, Guard, Tell, and Evaluate and own all disclosures. SROs lead the legal literacy and evidence preservation components of Act. Validate and Identify are co-taught. The partition is written into a memorandum of understanding among the law enforcement agency, the district, and the research entity because role definitions and school context determine whether officers drift into discipline (Curran et al., 2019). Note. The partition responds to evidence that role definition and school context shape whether officers engage in discipline (Curran et al., 2019) and that SRO presence is associated with exclusionary discipline (Fisher &amp; Hennessy, 2016; Gottfredson et al., 2020). where warranted, follows the school&#x27;s existing threat assessment procedure (Cornell, 2020).</p>
+<p>Officers do not use scare tactics; the legal module pairs every statement of consequence with a statement of what the student can do, consistent with the fear-appeal evidence (Tannenbaum et al., 2015) and the Scared Straight record (Petrosino et al., 2013).</p>
+<p>Three safety indicators are monitored at the school level throughout the pilot and reported alongside the outcomes: office discipline referrals, exclusionary discipline, and referrals to law enforcement. The purpose is to detect the pattern documented in the SRO literature (Fisher &amp; Hennessy, 2016; Gottfredson et al., 2020) if the program produces it, and to stop or redesign if it does. The memorandum also specifies the legal basis for any information that moves between the school and the agency. Education records are protected by the Family Educational Rights and Privacy Act (1974), and student surveys addressing sexual behavior or illegal conduct trigger notice and consent requirements under the Protection of Pupil Rights Amendment (1978).</p>
+<p>District counsel reviews both before any session is delivered.</p>
+<h3>The Non-Amplification Standard</h3>
+<p>Student-facing materials never contain the names of networks or perpetrators, their symbols, memes or imagery, slogans, or lists of terms or aliases. The standard extends the pragmatic proposal to deny mass killers the attention they seek by not naming or showing them (Lankford &amp; Madfis, 2018) and parallels safe-messaging practice developed after evidence of media contagion in youth suicide (Gould et al., 2003). It is also a direct consequence of the inoculation method, which operates at the level of technique and does not require the attack content itself (Lewandowsky &amp; van der Linden, 2021). Staff reference materials that describe indicators in more detail are restricted to trained adults and are not distributed to students. Every student-facing artifact is reviewed against the standard before use, and the review is recorded as a fidelity item.</p>
+<h3>The Disclosure Pathway and the Legal Module</h3>
+<p>The Tell step is built on four findings: students do not tell because of shame and fear of consequences (Lemaigre et al., 2017); they tell peers and parents before authorities (Priebe et al., 2013); confidentiality concerns deter help-seeking (Gulliver et al., 2010); and sextortion victims fear getting into trouble (Wolak et al., 2018). The pathway therefore begins with reassurance, states in plain language what the counselor will and must do, including the limits mandated reporting places on confidentiality, and describes the sequence that follows. Counselors apply four triage lanes: context only, in which the counselor documents and supports; consult, in which the counselor confers with the threat assessment team or a child protection contact without naming the student where permissible; refer, in which the matter goes to the threat assessment team or to child protection under the school&#x27;s existing procedure; and emergency, in which imminent danger triggers an immediate response. Students are told these lanes exist. The program does not promise confidentiality it cannot keep.</p>
+<p>The officer-led legal module addresses what adolescents most fear and least understand.</p>
+<p>Sexting is common among youth, with roughly one in seven reporting having sent and one in four having received sexual images, and non-consensual forwarding is also reported (Madigan et al., 2018). However, prevalence estimates decline when images are defined strictly (Mitchell et al., 2012). State law governing minors&#x27; creation and distribution of such images varies widely, and in some jurisdictions, minors remain exposed to serious charges (Strasburger et al., 2019).</p>
+<p>The module therefore uses state-specific content vetted by counsel, distinguishes victims from offenders in plain terms, teaches evidence preservation and in-platform reporting, and explains image-removal options. It pairs each consequence with an action and is delivered after, never before, the Tell step.</p>
+<h3>Theory of Change</h3>
+<p>Figure 2 presents the logic model. The inputs include the two published frameworks, trained counselors and scoped officers, the memorandum and legal review, the non-amplification standard, and a family module built from the finding that youth disclose to parents before authorities (Priebe et al., 2013). Logic Model for Project FATHOM Note. Inputs, activities, and outcomes are read left to right. Assumptions and moderators are stated in the lower panel; each assumption is tied to a pilot measure in</p>
+<p>Table 5. Harm monitoring (exclusionary discipline, law enforcement referrals, student distress) runs in parallel at every stage.</p>
+<h3>What the Model Adds Beyond Existing Approaches</h3>
+<p>Table 4 positions FATHOM against five existing approaches. Internet safety and digital citizenship curricula address enticement, privacy, cyberbullying, and respectful conduct, and their evidence base is thin and their messages sometimes misaligned with the dynamics of harm (Finkelhor, Walsh, et al., 2021; Jones &amp; Mitchell, 2016). They do not address presentation or the exploitation-extremism interface. Officer-delivered curricula modeled on D.A.R.E. provide a delivery channel and a legal voice but carry a weak evaluation record and no bounded role definition (Caputi &amp; McLellan, 2017; Ennett et al., 1994). Preventing violent extremism education addresses ideology, identity, and resilience but seldom reaches schools in the United States as curriculum, and it does not address exploitation (Jugl et al., 2021; Stephens et al., 2021). School threat assessment manages identified concerns well (Cornell et al., 2018) but depends on concerns being reported; it is a selective and indicated practice, not a universal one.</p>
+<p>Sextortion awareness campaigns deliver action steps but often lead with instruction rather than reassurance and are not integrated with school reporting structures. FATHOM adds four things. To my knowledge, it is the first school prevention model specified for the hybrid harm documented in the YOEEI and NVE literatures (Argentino &amp; Hart, 2026; Landress, 2026a; Taylor et al., 2026). It teaches the presentation layer through techniquebased inoculation under a non-amplification standard; a feature no existing curriculum provides.</p>
+<p>It engineers the disclosure pathway from the disclosure literature and tells students what happens after they tell. It also specifies, bounds, and monitors the officer role so the program&#x27;s own safety can be evaluated. Each of these is a testable design claim, and the protocol below tests them.</p>
+<h3>Pilot Evaluation Protocol Design</h3>
+<p>The pilot uses a delayed-start cluster design for Grades 6 to 8, a two-step variant of the stepped wedge in which all participating schools receive the program and the order of start is randomized where the district permits (Hemming et al., 2015). Schools starting in the second step serve as the comparison during the first. The design ensures that no school is excluded from receiving a prevention program, which matters to districts, and it generates a between-school contrast that a single-group pre-post design cannot. The pilot is a feasibility and pilot study in the sense of the CONSORT extension for such trials (Eldridge et al., 2016); its primary objectives are feasibility, acceptability, fidelity, and the performance of the outcome measures, with effect estimates reported with confidence intervals rather than tested for significance. Four schools and roughly 400 to 600 students are targeted, which permits estimation of intraclass correlations for the later efficacy trial.</p>
+<h3>Participants and Setting</h3>
+<p>Participants are students in Grades 6 to 8 at public middle schools within a single law enforcement jurisdiction that has endorsed the program and assigned SROs to the participating schools. Counselors and SROs who deliver the program are also participants for implementation outcomes. Districts are recruited after the law enforcement agency&#x27;s endorsement, consistent with the program&#x27;s launch sequence. The district research office, school board counsel, and the institutional review board of record approve the protocol before recruitment.</p>
+<h3>Measures</h3>
+<p>Table 5 lists the measures and schedule. Primary student outcomes include technique recognition, assessed with novel constructed stimuli modeled on the manipulation-technique recognition items used in inoculation research (Roozenbeek et al., 2022); reporting intentions and perceived safety of reporting, modeled on the help-seeking and willingness-to-report items used in school climate and threat assessment research (Nekvasil &amp; Cornell, 2015; Syvertsen et al., 2009); and knowledge of the post-disclosure pathway, assessed with program-specific items.</p>
+<p>Secondary outcomes are self-reported protective behaviors drawn from the Guard and Act steps and transfer, assessed by presenting recruitment-framed and exploitation-framed constructed scenarios and scoring recognition across both. Implementation outcomes follow the taxonomy of acceptability, appropriateness, feasibility, fidelity, adoption, and sustainability (Proctor et al., 2011), and fidelity is measured as adherence, dose, quality of delivery, and participant responsiveness (Carroll et al., 2007), using session checklists and observed sessions. Harm indicators are school-level office discipline referrals, exclusionary discipline, and law enforcement referrals from district records, as well as student-reported distress after sessions.</p>
+<p>Attitudinal endorsement of the content being inoculated against is measured to ensure the inoculation does not inadvertently increase it. Yurek et al., 2008). All instruments are approved by the institutional review board of record and preregistered before baseline.</p>
+<h3>Procedures</h3>
+<p>Surveys are administered at baseline, immediately after the module, and at the twelveweek booster. Because the surveys address sensitive topics, they are anonymous, and pre-post linkage uses self-generated identification codes, a method with acceptable matching rates in adolescent research (Yurek et al., 2008). Parental notice and consent follow the Protection of Pupil Rights Amendment (1978) and the review board&#x27;s determination. No student-facing survey asks a student to name a peer or report a peer&#x27;s conduct. Distress protocols and counselor availability are specified for each session.</p>
+<h3>Analysis</h3>
+<p>Analyses use multilevel models with students nested within schools and school-by-period effects, consistent with stepped-wedge analysis (Hemming et al., 2015). Effect sizes are reported with 95% confidence intervals, and intraclass correlations are reported for each outcome. The analysis plan, hypotheses, and measures are preregistered before baseline data collection.</p>
+<p>Implementation and harm indicators are reported alongside outcomes in every report, including interim reports to the district and the agency.</p>
+<h3>Ethics and Governance</h3>
+<p>The institutional review board of record approves the protocol and all instruments. The memorandum of understanding specifies data ownership, the firewall between program data and law enforcement records, and the legal basis for any information that moves between the school and the agency. Counselors remain mandated reporters, and the program informs students of this.</p>
+<p>The program&#x27;s originator declares that interest in every report, and an evaluator who did not develop the program conducts the fidelity observations and analyzes the outcome data.</p>
+<h3>Testable Propositions</h3>
+<p>Five propositions are preregistered. P1 (presentation): students who complete the Notice unit identify technique-level manipulation in novel constructed stimuli more accurately than comparison students, without increased endorsement of the attitudes the stimuli carry. P2</p>
+<h3>Discussion</h3>
+<h3>Implications for Threat Assessment and Management Practice</h3>
+<p>Threat assessment teams act on what reaches them. The model&#x27;s contribution to threat management is upstream: it aims to increase the share of coercion and recruitment attempts that reach a counselor early, with preserved evidence and with context, and to do so without turning officers or teachers into classifiers of students. The counselor-first pathway and the triage lanes provide teams with a defined intake that is compatible with existing threat assessment procedures (Cornell, 2020). The preservation element of the Act step converts private coercion into material a team can evaluate, and the non-amplification standard protects the student population from exposure, while staff reference materials give trained adults what they need to recognize indicators. Agencies considering the program should expect its value to show first in intake quality and timing, not in incident counts.</p>
+<h3>Limitations</h3>
+<p>The model is conceptual and reports no outcome data. The frameworks on which it rests were developed by the same author, and the program&#x27;s originator has an interest in its success; the protocol responds with independent fidelity observation and analysis, but the limitation remains until others replicate.</p>
+<p>The inoculation evidence was generated largely with adult and older adolescent samples (Roozenbeek et al., 2022; Saleh et al., 2024), and its extension to Grades 6 to 8 and to the presentation layer described by ART-NVA is a hypothesis the pilot tests, not a finding. The claim that exploitation and recruitment share teachable mechanics rests on grooming research and incident records (Kloess et al., 2019; Landress, 2026a), and the incident records are selected into public reporting; the transfer proposition exists because the claim could be wrong. The SRO literature is largely correlational, and the program&#x27;s safety monitoring can detect but not fully explain disciplinary effects. The model is specified for the United States, whose legal and school policing context differs from that of other countries. Finally, the pilot is a feasibility design and will not establish efficacy; a cluster-randomized efficacy trial is the appropriate next step if the propositions hold.</p>
+<h3>Future Directions</h3>
+<p>Beyond the pilot, three lines of work follow. The first is instrument development for technique recognition in the presentation layer, which does not yet exist for adolescents. The second is a study of what counselors and threat assessment teams receive before and after implementation, including the proportion of reports with preserved evidence. The third is the adaptation of the Grades 4 to 5 and Grades 9 to 12 bands, which are specified here but not piloted.</p>
+<h3>Conclusion</h3>
+<p>The children documented in nihilistic violent extremism incident records are exploited and recruited by the same actors in the same spaces, and the prevention systems built to protect them were not designed for that. Project FATHOM is a school-based prevention model designed for hybrid harm. It teaches the mechanics shared across exploitation and recruitment rather than the identity of the sender, teaches the presentation layer through inoculation rather than exposure, engineers&#x27; disclosure rather than appending it, and bounds the officer role so that the program&#x27;s own safety can be measured. These are design claims. The protocol specified here is how they will be tested.</p>
+<h3>References</h3>
+<p>Alaggia, R., Collin-Vézina, D., &amp; Lateef, R. (2019). Facilitators and barriers to child sexual abuse (CSA) disclosures: A research update (2000-2016). Trauma, Violence, &amp; Abuse, 20(2), 260-283. https://doi.org/10.1177/1524838017697312</p>
+<p>Argentino, M.-A., &amp; Hart, M. B. (2026). A working definition of nihilistic violent extremism (NVE). Behavioral Sciences of Terrorism and Political Aggression, 18(4), 391-397. https://doi.org/10.1080/19434472.2026.2730302</p>
+<p>Askanius, T. (2021). On frogs, monkeys, and execution memes: Exploring the humor-hate nexus at the intersection of neo-Nazi and alt-right movements in Sweden. Television &amp; New Media, 22(2), 147-165. https://doi.org/10.1177/1527476420982234</p>
+<p>Blakemore, S.-J., &amp; Mills, K. L. (2014). Is adolescence a sensitive period for sociocultural processing? Annual Review of Psychology, 65, 187-207. https://doi.org/10.1146/annurev-psych-010213-115202</p>
+<p>Braddock, K. (2022). Vaccinating against hate: Using attitudinal inoculation to confer resistance to persuasion by extremist propaganda. Terrorism and Political Violence, 34(2), 240- 262. https://doi.org/10.1080/09546553.2019.1693370</p>
+<p>Caputi, T. L., &amp; McLellan, A. T. (2017). Truth and D.A.R.E.: Is D.A.R.E.&#x27;s new Keepin&#x27; it REAL curriculum suitable for American nationwide implementation? Drugs: Education, Prevention and Policy, 24(1), 49-57. https://doi.org/10.1080/09687637.2016.1208731</p>
+<p>Carroll, C., Patterson, M., Wood, S., Booth, A., Rick, J., &amp; Balain, S. (2007). A conceptual framework for implementation fidelity. Implementation Science, 2, Article 40. https://doi.org/10.1186/1748-5908-2-40</p>
+<p>Cornell, D. G. (2020). Threat assessment as a school violence prevention strategy. Criminology &amp; Public Policy, 19(1), 235-252. https://doi.org/10.1111/1745-9133.12471</p>
+<p>Cornell, D., Maeng, J. L., Burnette, A. G., Jia, Y., Huang, F., Konold, T., Datta, P., Malone, M., &amp; Meyer, P. (2018). Student threat assessment as a standard school safety practice: Results from a statewide implementation study. School Psychology Quarterly, 33(2), 213-222. https://doi.org/10.1037/spq0000220</p>
+<p>Curran, F. C., Fisher, B. W., Viano, S., &amp; Kupchik, A. (2019). Why and when do school resource officers engage in school discipline? The role of context in shaping disciplinary involvement. American Journal of Education, 126(1), 33-63. https://doi.org/10.1086/705499</p>
+<p>DeCook, J. R. (2018). Memes and symbolic violence: #proudboys and the use of memes for propaganda and the construction of collective identity. Learning, Media and Technology, 43(4), 485-504. https://doi.org/10.1080/17439884.2018.1544149</p>
+<p>Dishion, T. J., McCord, J., &amp; Poulin, F. (1999). When interventions harm: Peer groups and problem behavior. American Psychologist, 54(9), 755-764. https://doi.org/10.1037/0003-066X.54.9.755</p>
+<p>Durlak, J. A., &amp; DuPre, E. P. (2008). Implementation matters: A review of research on the influence of implementation on program outcomes and the factors affecting implementation. American Journal of Community Psychology, 41(3-4), 327-350. https://doi.org/10.1007/s10464-008-9165-0</p>
+<p>Eldridge, S. M., Chan, C. L., Campbell, M. J., Bond, C. M., Hopewell, S., Thabane, L., &amp; Lancaster, G. A. (2016). CONSORT 2010 statement: Extension to randomised pilot and feasibility trials. BMJ, 355, Article i5239. https://doi.org/10.1136/bmj.i5239</p>
+<p>Ennett, S. T., Tobler, N. S., Ringwalt, C. L., &amp; Flewelling, R. L. (1994). How effective is drug abuse resistance education? A meta-analysis of Project DARE outcome evaluations. American Journal of Public Health, 84(9), 1394-1401. https://doi.org/10.2105/AJPH.84.9.1394</p>
+<p>Family Educational Rights and Privacy Act, 20 U.S.C. § 1232g (1974).</p>
+<p>Finkelhor, D., Jones, L., &amp; Mitchell, K. (2021). Teaching privacy: A flawed strategy for children&#x27;s online safety. Child Abuse &amp; Neglect, 117, Article 105064. https://doi.org/10.1016/j.chiabu.2021.105064</p>
+<p>Finkelhor, D., Ormrod, R. K., &amp; Turner, H. A. (2007). Poly-victimization: A neglected component in child victimization. Child Abuse &amp; Neglect, 31(1), 7-26. https://doi.org/10.1016/j.chiabu.2006.06.008</p>
+<p>Finkelhor, D., Turner, H., &amp; Colburn, D. (2022). Prevalence of online sexual offenses against children in the US. JAMA Network Open, 5(10), Article e2234471. https://doi.org/10.1001/jamanetworkopen.2022.34471</p>
+<p>Finkelhor, D., Turner, H., &amp; Colburn, D. (2024). The prevalence of child sexual abuse with online sexual abuse added. Child Abuse &amp; Neglect, 149, Article 106634. https://doi.org/10.1016/j.chiabu.2024.106634</p>
+<p>Finkelhor, D., Walsh, K., Jones, L., Mitchell, K., &amp; Collier, A. (2021). Youth internet safety education: Aligning programs with the evidence base. Trauma, Violence, &amp; Abuse, 22(5), 1233-1247. https://doi.org/10.1177/1524838020916257</p>
+<p>Fisher, B. W., &amp; Hennessy, E. A. (2016). School resource officers and exclusionary discipline in U.S. high schools: A systematic review and meta-analysis. Adolescent Research Review, 1(3), 217-233. https://doi.org/10.1007/s40894-015-0006-8</p>
+<p>Gaffney, H., Farrington, D. P., Espelage, D. L., &amp; Ttofi, M. M. (2019). Are cyberbullying intervention and prevention programs effective? A systematic and meta-analytical review. Aggression and Violent Behavior, 45, 134-153. https://doi.org/10.1016/j.avb.2018.07.002</p>
+<p>Gaffney, H., Ttofi, M. M., &amp; Farrington, D. P. (2019). Evaluating the effectiveness of school- bullying prevention programs: An updated meta-analytical review. Aggression and Violent Behavior, 45, 111-133. https://doi.org/10.1016/j.avb.2018.07.001</p>
+<p>Gottfredson, D. C., Cook, T. D., Gardner, F. E. M., Gorman-Smith, D., Howe, G. W., Sandler, I. N., &amp; Zafft, K. M. (2015). Standards of evidence for efficacy, effectiveness, and scale-up research in prevention science: Next generation. Prevention Science, 16(7), 893-926. https://doi.org/10.1007/s11121-015-0555-x</p>
+<p>Gottfredson, D. C., Crosse, S., Tang, Z., Bauer, E. L., Harmon, M. A., Hagen, C. A., &amp; Greene, A. D. (2020). Effects of school resource officers on school crime and responses to school crime. Criminology &amp; Public Policy, 19(3), 905-940. https://doi.org/10.1111/1745-9133.12512</p>
+<p>Gould, M., Jamieson, P., &amp; Romer, D. (2003). Media contagion and suicide among the young. American Behavioral Scientist, 46(9), 1269-1284. https://doi.org/10.1177/0002764202250670</p>
+<p>Gulliver, A., Griffiths, K. M., &amp; Christensen, H. (2010). Perceived barriers and facilitators to mental health help-seeking in young people: A systematic review. BMC Psychiatry, 10, Article 113. https://doi.org/10.1186/1471-244X-10-113</p>
+<p>Hassan, G., Brouillette-Alarie, S., Alava, S., Frau-Meigs, D., Lavoie, L., Fetiu, A., Varela, W., Borokhovski, E., Venkatesh, V., Rousseau, C., &amp; Sieckelinck, S. (2018). Exposure to extremist online content could lead to violent radicalization: A systematic review of empirical evidence. International Journal of Developmental Science, 12(1-2), 71-88. https://doi.org/10.3233/DEV-170233</p>
+<p>Hecht, M. L., Marsiglia, F. F., Elek, E., Wagstaff, D. A., Kulis, S., Dustman, P., &amp; Miller-Day, M. (2003). Culturally grounded substance use prevention: An evaluation of the keepin&#x27; it R.E.A.L. curriculum. Prevention Science, 4(4), 233-248. https://doi.org/10.1023/A:1026016131401</p>
+<p>Hemming, K., Haines, T. P., Chilton, P. J., Girling, A. J., &amp; Lilford, R. J. (2015). The stepped wedge cluster randomised trial: Rationale, design, analysis, and reporting. BMJ, 350, Article h391. https://doi.org/10.1136/bmj.h391</p>
+<p>Henry, N., &amp; Powell, A. (2018). Technology-facilitated sexual violence: A literature review of empirical research. Trauma, Violence, &amp; Abuse, 19(2), 195-208. https://doi.org/10.1177/1524838016650189</p>
+<p>Javdani, S. (2019). Policing education: An empirical review of the challenges and impact of the work of school police officers. American Journal of Community Psychology, 63(3-4), 253-269. https://doi.org/10.1002/ajcp.12306</p>
+<p>Jones, L. M., &amp; Mitchell, K. J. (2016). Defining and measuring youth digital citizenship. New Media &amp; Society, 18(9), 2063-2079. https://doi.org/10.1177/1461444815577797</p>
+<p>Jones, L. M., Mitchell, K. J., &amp; Beseler, C. L. (2024). The impact of youth digital citizenship education: Insights from a cluster randomized controlled trial outcome evaluation of the Be Internet Awesome (BIA) curriculum. Contemporary School Psychology, 28(4), 509- 523. https://doi.org/10.1007/s40688-023-00465-5</p>
+<p>Jugl, I., Lösel, F., Bender, D., &amp; King, S. (2021). Psychosocial prevention programs against radicalization and extremism: A meta-analysis of outcome evaluations. European Journal of Psychology Applied to Legal Context, 13(1), 37-46. https://doi.org/10.5093/ejpalc2021a6</p>
+<p>Kloess, J. A., Hamilton-Giachritsis, C. E., &amp; Beech, A. R. (2019). Offense processes of online sexual grooming and abuse of children via internet communication platforms. Sexual Abuse, 31(1), 73-96. https://doi.org/10.1177/1079063217720927</p>
+<p>Koehler, D., Fiebig, V., &amp; Jugl, I. (2023). From gaming to hating: Extreme-right ideological indoctrination and mobilization for violence of children on online gaming platforms. Political Psychology, 44(2), 419-434. https://doi.org/10.1111/pops.12855</p>
+<p>Landress, H. N. (2026a). The youth online exploitation-extremism interface: A conceptual framework for anti-trafficking identification and digital child protection. Journal of Human Trafficking. Advance online publication. https://doi.org/10.1080/23322705.2026.2725237</p>
+<p>Landress, H. N. (2026b). Nihilistic violence aesthetics in public online communication: A non- predictive theoretical framework for interpreting hybridized violent signaling. Behavioral Sciences of Terrorism and Political Aggression. Advance online publication. https://doi.org/10.1080/19434472.2026.2757032</p>
+<p>Lankford, A., Adkins, K. G., &amp; Madfis, E. (2019). Are the deadliest mass shootings preventable? An assessment of leakage, information reported to law enforcement, and firearms acquisition prior to attacks in the United States. Journal of Contemporary Criminal Justice, 35(3), 315-341. https://doi.org/10.1177/1043986219840231</p>
+<p>Lankford, A., &amp; Madfis, E. (2018). Don&#x27;t name them, don&#x27;t show them, but report everything else: A pragmatic proposal for denying mass killers the attention they seek and deterring future offenders. American Behavioral Scientist, 62(2), 260-279. https://doi.org/10.1177/0002764217730854</p>
+<p>Lemaigre, C., Taylor, E. P., &amp; Gittoes, C. (2017). Barriers and facilitators to disclosing sexual abuse in childhood and adolescence: A systematic review. Child Abuse &amp; Neglect, 70, 39-52. https://doi.org/10.1016/j.chiabu.2017.05.009</p>
+<p>Lewandowsky, S., &amp; van der Linden, S. (2021). Countering misinformation and fake news through inoculation and prebunking. European Review of Social Psychology, 32(2), 348- 384. https://doi.org/10.1080/10463283.2021.1876983</p>
+<p>Lösel, F., King, S., Bender, D., &amp; Jugl, I. (2018). Protective factors against extremism and violent radicalization: A systematic review of research. International Journal of Developmental Science, 12(1-2), 89-102. https://doi.org/10.3233/DEV-170241</p>
+<p>Madigan, S., Ly, A., Rash, C. L., Van Ouytsel, J., &amp; Temple, J. R. (2018). Prevalence of multiple forms of sexting behavior among youth: A systematic review and meta-analysis. JAMA Pediatrics, 172(4), 327-335. https://doi.org/10.1001/jamapediatrics.2017.5314</p>
+<p>McGuire, W. J. (1964). Inducing resistance to persuasion: Some contemporary approaches. In L. Berkowitz (Ed.), Advances in experimental social psychology (Vol. 1, pp. 191-229). Academic Press. https://doi.org/10.1016/S0065-2601(08)60052-0</p>
+<p>Meloy, J. R., Hoffmann, J., Guldimann, A., &amp; James, D. (2012). The role of warning behaviors in threat assessment: An exploration and suggested typology. Behavioral Sciences &amp; the Law, 30(3), 256-279. https://doi.org/10.1002/bsl.999</p>
+<p>Meloy, J. R., &amp; O&#x27;Toole, M. E. (2011). The concept of leakage in threat assessment. Behavioral Sciences &amp; the Law, 29(4), 513-527. https://doi.org/10.1002/bsl.986</p>
+<p>Mitchell, K. J., Finkelhor, D., Jones, L. M., &amp; Wolak, J. (2012). Prevalence and characteristics of youth sexting: A national study. Pediatrics, 129(1), 13-20. https://doi.org/10.1542/peds.2011-1730</p>
+<p>Na, C., &amp; Gottfredson, D. C. (2013). Police officers in schools: Effects on school crime and the processing of offending behaviors. Justice Quarterly, 30(4), 619-650. https://doi.org/10.1080/07418825.2011.615754</p>
+<p>Nabi, R. L., Moyer-Gusé, E., &amp; Byrne, S. (2007). All joking aside: A serious investigation into the persuasive effect of funny social issue messages. Communication Monographs, 74(1), 29-54. https://doi.org/10.1080/03637750701196896</p>
+<p>Nation, M., Crusto, C., Wandersman, A., Kumpfer, K. L., Seybolt, D., Morrissey-Kane, E., &amp; Davino, K. (2003). What works in prevention: Principles of effective prevention programs. American Psychologist, 58(6-7), 449-456. https://doi.org/10.1037/0003-066X.58.6-7.449</p>
+<p>Nekvasil, E. K., &amp; Cornell, D. G. (2015). Student threat assessment associated with safety in middle schools. Journal of Threat Assessment and Management, 2(2), 98-113. https://doi.org/10.1037/tam0000038</p>
+<p>O&#x27;Malley, R. L., &amp; Holt, K. M. (2022). Cyber sextortion: An exploratory analysis of different perpetrators engaging in a similar crime. Journal of Interpersonal Violence, 37(1-2), 258-283. https://doi.org/10.1177/0886260520909186</p>
+<p>Paluck, E. L., Shepherd, H., &amp; Aronow, P. M. (2016). Changing climates of conflict: A social network experiment in 56 schools. Proceedings of the National Academy of Sciences, 113(3), 566-571. https://doi.org/10.1073/pnas.1514483113</p>
+<p>Patchin, J. W., &amp; Hinduja, S. (2020). Sextortion among adolescents: Results from a national survey of U.S. youth. Sexual Abuse, 32(1), 30-54. https://doi.org/10.1177/1079063218800469</p>
+<p>Petrosino, A., Turpin-Petrosino, C., Hollis-Peel, M. E., &amp; Lavenberg, J. G. (2013). &#x27;Scared Straight&#x27; and other juvenile awareness programs for preventing juvenile delinquency. Cochrane Database of Systematic Reviews, 2013(4), Article CD002796. https://doi.org/10.1002/14651858.CD002796.pub2</p>
+<p>Polanin, J. R., Espelage, D. L., &amp; Pigott, T. D. (2012). A meta-analysis of school-based bullying prevention programs&#x27; effects on bystander intervention behavior. School Psychology Review, 41(1), 47-65. https://doi.org/10.1080/02796015.2012.12087375</p>
+<p>Priebe, G., Mitchell, K. J., &amp; Finkelhor, D. (2013). To tell or not to tell? Youth&#x27;s responses to unwanted Internet experiences. Cyberpsychology: Journal of Psychosocial Research on Cyberspace, 7(1), Article 6. https://doi.org/10.5817/CP2013-1-6</p>
+<p>Proctor, E., Silmere, H., Raghavan, R., Hovmand, P., Aarons, G., Bunger, A., Griffey, R., &amp; Hensley, M. (2011). Outcomes for implementation research: Conceptual distinctions, measurement challenges, and research agenda. Administration and Policy in Mental Health and Mental Health Services Research, 38(2), 65-76. https://doi.org/10.1007/s10488-010-0319-7</p>
+<p>Protection of Pupil Rights Amendment, 20 U.S.C. § 1232h (1978).</p>
+<p>Roozenbeek, J., &amp; van der Linden, S. (2019). Fake news game confers psychological resistance against online misinformation. Palgrave Communications, 5, Article 65. https://doi.org/10.1057/s41599-019-0279-9</p>
+<p>Roozenbeek, J., van der Linden, S., Goldberg, B., Rathje, S., &amp; Lewandowsky, S. (2022). Psychological inoculation improves resilience against misinformation on social media. Science Advances, 8(34), Article eabo6254. https://doi.org/10.1126/sciadv.abo6254</p>
+<p>Saleh, N. F., Roozenbeek, J., Makki, F. A., McClanahan, W. P., &amp; van der Linden, S. (2024). Active inoculation boosts attitudinal resistance against extremist persuasion techniques: A novel approach towards the prevention of violent extremism. Behavioural Public Policy, 8(3), 548-571. https://doi.org/10.1017/bpp.2020.60</p>
+<p>Schwarzenegger, C., &amp; Wagner, A. (2018). Can it be hate if it is fun? Discursive ensembles of hatred and laughter in extreme right satire on Facebook. Studies in Communication | Media, 7(4), 473-498. https://doi.org/10.5771/2192-4007-2018-4-473</p>
+<p>Steinberg, L. (2008). A social neuroscience perspective on adolescent risk-taking. Developmental Review, 28(1), 78-106. https://doi.org/10.1016/j.dr.2007.08.002</p>
+<p>Stephens, W., Sieckelinck, S., &amp; Boutellier, H. (2021). Preventing violent extremism: A review of the literature. Studies in Conflict &amp; Terrorism, 44(4), 346-361. https://doi.org/10.1080/1057610X.2018.1543144</p>
+<p>Strasburger, V. C., Zimmerman, H., Temple, J. R., &amp; Madigan, S. (2019). Teenagers, sexting, and the law. Pediatrics, 143(5), Article e20183183. https://doi.org/10.1542/peds.2018- Sutton, S., &amp; Finkelhor, D. (2024). Perpetrators&#x27; identity in online crimes against children: A meta-analysis. Trauma, Violence, &amp; Abuse, 25(3), 1756-1768. https://doi.org/10.1177/15248380231194072</p>
+<p>Syvertsen, A. K., Flanagan, C. A., &amp; Stout, M. D. (2009). Code of silence: Students&#x27; perceptions of school climate and willingness to intervene in a peer&#x27;s dangerous plan. Journal of Educational Psychology, 101(1), 219-232. https://doi.org/10.1037/a0013246</p>
+<p>Tannenbaum, M. B., Hepler, J., Zimmerman, R. S., Saul, L., Jacobs, S., Wilson, K., &amp; Albarracín, D. (2015). Appealing to fear: A meta-analysis of fear appeal effectiveness and theories. Psychological Bulletin, 141(6), 1178-1204. https://doi.org/10.1037/a0039729</p>
+<p>Taylor, M., Quayle, E., &amp; Horgan, J. (2026). Radicalisation in coercive online communities: A research note. Perspectives on Terrorism, 20(1). https://doi.org/10.19165/vwzy7274</p>
+<p>Theriot, M. T. (2009). School resource officers and the criminalization of student behavior. Journal of Criminal Justice, 37(3), 280-287. https://doi.org/10.1016/j.jcrimjus.2009.04.008</p>
+<p>Theriot, M. T., &amp; Orme, J. G. (2016). School resource officers and students&#x27; feelings of safety at school. Youth Violence and Juvenile Justice, 14(2), 130-146. https://doi.org/10.1177/1541204014564472</p>
+<p>Walsh, K., Zwi, K., Woolfenden, S., &amp; Shlonsky, A. (2015). School-based education programmes for the prevention of child sexual abuse. Cochrane Database of Systematic Reviews, 2015(4), Article CD004380. https://doi.org/10.1002/14651858.CD004380.pub3</p>
+<p>West, S. L., &amp; O&#x27;Neal, K. K. (2004). Project D.A.R.E. outcome effectiveness revisited. American Journal of Public Health, 94(6), 1027-1029. https://doi.org/10.2105/AJPH.94.6.1027</p>
+<p>Whittle, H., Hamilton-Giachritsis, C., Beech, A., &amp; Collings, G. (2013). A review of online grooming: Characteristics and concerns. Aggression and Violent Behavior, 18(1), 62-70. https://doi.org/10.1016/j.avb.2012.09.003</p>
+<p>Wolak, J., Finkelhor, D., Walsh, W., &amp; Treitman, L. (2018). Sextortion of minors: Characteristics and dynamics. Journal of Adolescent Health, 62(1), 72-79. https://doi.org/10.1016/j.jadohealth.2017.08.014</p>
+<p>Wolfowicz, M., Litmanovitz, Y., Weisburd, D., &amp; Hasisi, B. (2021). Cognitive and behavioral radicalization: A systematic review of the putative risk and protective factors. Campbell Systematic Reviews, 17(3), Article e1174. https://doi.org/10.1002/cl2.1174</p>
+<p>Young, D. G. (2008). The privileged role of the late-night joke: Exploring humor&#x27;s role in disrupting argument scrutiny. Media Psychology, 11(1), 119-142. https://doi.org/10.1080/15213260701837073</p>
+<p>Zdjelar, V. (2026). The who&#x27;s who of nihilistic violent extremism. Behavioral Sciences of Terrorism and Political Aggression, 18(4), 398-417. https://doi.org/10.1080/19434472.2026.2730284</p>
+<p>theoretical literatures above, (b) specify its eight student-level steps, developmental staging, codelivery architecture, non-amplification standard, and disclosure pathway, (c) state what the model adds beyond existing approaches, and (d) specify a delayed-start cluster pilot with five preregistered propositions, implementation measures, and harm monitoring. The model is conceptual at this stage. The claims made for it are about design logic and testability, not about effectiveness. I write for threat assessment and management professionals because the model is designed to sit upstream of school threat assessment teams and to improve the timing and quality of what reaches them.</p>
+<p>Figure1</p>
+<p>Five SRO practices are prohibited within the program. Officers do not interview students about disclosures during or after instruction; disclosures are directed to counselors, who apply the triage lanes described below. Officers do not search devices as part of program activities. Officers do not use program time or materials to open or advance investigations. Officers do not classify or flag individual students on the basis of program content; the frameworks on which the program rests are explicitly non-predictive (Landress, 2026b), and student threat assessment,</p>
+<p>figure, and each is tied to a pilot measure.</p>
+<p>Figure2</p>
+<p>( disclosure): students who complete the Tell unit report greater intention to tell a designated adult, greater perceived safety of reporting, and greater knowledge of the post-disclosure pathway than comparison students. P3 (program safety): participating schools show no increase in exclusionary discipline or law enforcement referrals relative to their own pre-program periods and to comparison periods. P4 (transfer): technique recognition generalizes across exploitationframed and recruitment-framed scenarios. P5 (implementation): sessions are delivered with at least 80% adherence, and counselors, officers, and students rate the program acceptable and appropriate at the prespecified thresholds. Failure of P1 or P2 would indicate that the model&#x27;s mechanisms do not operate as designed. Failure of P3 would stop the program.</p>
+<p>Table 1 The Eight FATHOM Steps: Definition, Student Behavior, Entry Band, Lead Role, and Evidence</p>
+<p>Table 2 Developmental Staging by Grade Band</p>
+<p>Table 3 Co-Delivery Role Partition and Guardrails</p>
+<p>Table 4 Positioning FATHOM Against Existing ApproachesCharacterizations describe each approach&#x27;s typical design focus, not the quality of any specific program.</p>
+<p>Table 5 Pilot Measures, Sources, and Schedule</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

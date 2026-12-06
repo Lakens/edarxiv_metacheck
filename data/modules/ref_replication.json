@@ -16,6 +16,7 @@
   "p9g2m_v1",
   "sdq2j_v1",
   "stpr9_v1",
+  "t4xeb_v1",
   "xhf9w_v2",
   "xqf8r_v1"
  ],
@@ -33,6 +34,22 @@
      "reference": "Archer, L., Dawson, E., DeWitt, J., Seakins, A., & Wong, B. (2015). \"Science capital\": A conceptual, methodological, and empirical argument for extending bourdieusian notions of capital beyond the arts. Journal of Research in Science Teaching, 52(7), 922-948.",
      "link": "https://doi.org/10.1080/02671522.2019.1678062",
      "note": "Replication, outcome: successful. Moote, J., Archer, L., DeWitt, J., & MacLeod, E. (2019). Who has high science capital? An exploration of emerging patterns of science capital among students aged 17/18 in England. Research Papers in Education, 36(4), 402–422."
+    }
+   ]
+  },
+  {
+   "id": "t4xeb_v1",
+   "title": "Project FATHOM: A School Prevention Model for the Youth Online Exploitation- Extremism Interface, With a Law Enforcement Co-Delivery Architecture and Pilot Evaluation Protocol",
+   "url": "https://osf.io/preprints/edarxiv/t4xeb_v1/",
+   "published": "2026-12-04T23:12:42.708007",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Roozenbeek, J., & van der Linden, S. (2019). Fake news game confers psychological resistance against online misinformation. Palgrave Communications, 5, Article 65. https://doi.org/10.1057/s41599-019-0279-9",
+     "link": "https://doi.org/10.5334/joc.91",
+     "note": "Replication, outcome: successful. Basol, M., Roozenbeek, J., & Van der Linden, S. (2020). Good News about Bad News: Gamified Inoculation Boosts Confidence and Cognitive Immunity Against Fake News. Journal of Cognition, 3(1), 2."
     }
    ]
   }
