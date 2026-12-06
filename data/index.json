@@ -1,6 +1,37 @@
 {
  "papers": [
   {
+   "id": "yzkg9_v1",
+   "base_id": "yzkg9",
+   "version": 1,
+   "title": "DA IATROGÊNESE PEDAGÓGICA ALGORÍTMICA À FRICÇÃO EPISTÊMICA ORQUESTRADA: ASSIMETRIA DE PRONTIDÃO DOCENTE, TUTORES DE IA E GOVERNANÇA EDUCACIONAL NO BRASIL",
+   "authors": [
+    "Lucas Kemuel Scherrer de Souza Oliveira"
+   ],
+   "published": "2026-12-06T23:56:58.748339",
+   "url": "https://osf.io/preprints/edarxiv/yzkg9_v1/",
+   "checked": "2026-12-06T23:59:03+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "349rc_v1",
    "base_id": "349rc",
    "version": 1,

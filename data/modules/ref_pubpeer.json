@@ -45,9 +45,26 @@
   "xhf9w_v2",
   "xqf8r_v1",
   "xt5dm_v1",
-  "y3vka_v1"
+  "y3vka_v1",
+  "yzkg9_v1"
  ],
  "papers": [
+  {
+   "id": "yzkg9_v1",
+   "title": "DA IATROGÊNESE PEDAGÓGICA ALGORÍTMICA À FRICÇÃO EPISTÊMICA ORQUESTRADA: ASSIMETRIA DE PRONTIDÃO DOCENTE, TUTORES DE IA E GOVERNANÇA EDUCACIONAL NO BRASIL",
+   "url": "https://osf.io/preprints/edarxiv/yzkg9_v1/",
+   "published": "2026-12-06T23:56:58.748339",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "GERLICH, M. AI tools in society: impacts on cognitive offloading and the future of critical thinking. Societies, Basel, v. 15, n. 1, 6, jan. 2025. Disponível em: https://doi.org/10.3390/soc15010006. Acesso em: 29 nov. 2026.",
+     "link": "https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098",
+     "note": "2 comments on PubPeer (by Diaporthe perseae, Sandra Grinschgl)"
+    }
+   ]
+  },
   {
    "id": "p37be_v1",
    "title": "The GenAI Perfectionism Loop: Knowing When to Stop Prompting and Start Thinking",
