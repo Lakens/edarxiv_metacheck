@@ -52,7 +52,7 @@
    "published": "2026-12-05T02:42:26.262577",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We could not check 1 repository: https://osf.io/7wvjk (API rate limit exhausted: The OSF key provided by metacheck has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "summary": "-  We found 52 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
    "findings": []
   },
   {

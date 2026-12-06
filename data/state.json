@@ -31,13 +31,7 @@
  "skipped": {},
  "failed": {},
  "rerun_failed": {},
- "again": {
-  "8ju4k_v3": {
-   "tries": 0,
-   "checked": "2026-12-06T17:29:01+00:00",
-   "why": "We found 1 OSF link, but no accessible registrations. 1 OSF link could not be checked, because the OSF did not answer."
-  }
- },
+ "again": {},
  "again_search": 2,
  "older_sent_at": "2026-12-06T22:55:19+00:00"
 }

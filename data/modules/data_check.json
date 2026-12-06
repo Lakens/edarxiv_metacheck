@@ -46,16 +46,6 @@
  ],
  "papers": [
   {
-   "id": "8ju4k_v3",
-   "title": "Comparing zero-imputation, reweighting, and drop the lowest grading strategies: A statistical simulation",
-   "url": "https://osf.io/preprints/edarxiv/8ju4k_v3/",
-   "published": "2026-12-05T02:42:26.262577",
-   "report_page": true,
-   "light": "yellow",
-   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/7wvjk (could not be listed: API rate limit exhausted: The OSF key provided by metacheck has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)).",
-   "findings": []
-  },
-  {
    "id": "cgyf6_v1",
    "title": "Superheroes Against Superbugs: Lessons from a Participatory School-Based Engagement Programme on Antibiotic Resistance in India",
    "url": "https://osf.io/preprints/edarxiv/cgyf6_v1/",
