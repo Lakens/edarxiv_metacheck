@@ -24,6 +24,7 @@
   "jqaxz_v6",
   "ngrh5_v1",
   "nj7qw_v1",
+  "p37be_v1",
   "p9g2m_v1",
   "pg2jc_v1",
   "pg8j4_v1",
@@ -44,6 +45,22 @@
   "y3vka_v1"
  ],
  "papers": [
+  {
+   "id": "p37be_v1",
+   "title": "The GenAI Perfectionism Loop: Knowing When to Stop Prompting and Start Thinking",
+   "url": "https://osf.io/preprints/edarxiv/p37be_v1/",
+   "published": "2026-12-06T23:40:33.066665",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Dwivedi YK, Kshetri N, Hughes L et al (2023) Opinion paper: \"So what if ChatGPT wrote it?\" Multidisciplinary perspectives on opportunities, challenges and implications of generative conversational AI for research, practice and policy. Int J Inf Manag 71:102642. https://doi.org/10.1016/j.ijinfomgt.2023.102642",
+     "link": "https://pubpeer.com/publications/F7EFC708A222B74E04369D7C7CA441",
+     "note": "4 comments on PubPeer (by Yogesh K. Dwivedi, Christophe Didier, Stachys aculeolata)"
+    }
+   ]
+  },
   {
    "id": "xhf9w_v2",
    "title": "An Ethical Framework for Mathematics Instructors' Use of AI in Assessment",
