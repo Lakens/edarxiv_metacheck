@@ -1,0 +1,1758 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Deduction or Discovery? Opportunities for
+Supervised Machine Learning in Enhancing Education Research</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Deduction or Discovery? Opportunities for Supervised Machine Learning in
+Enhancing Education Research
+</p>
+<p class="meta">
+2026-12-06 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>16</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="na">Not applicable <span class="n">(16)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a review or meta-analysis named in the title or
+abstract; a commentary; a statement that there are no data), so we do
+not expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>In this paper, we argue that supervised ML offers education
+researchers an opportunity to responsibly pursue inductive lines of
+inquiry that traditional statistical methods were not designed to
+support.</p>
+</blockquote>
+<blockquote>
+<p>Finally, we identify directions for future work in meta-analysis,
+causal inference, text analysis, and measurement.</p>
+</blockquote>
+<blockquote>
+<p>No new data were generated or analyzed in this study.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 74 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 74 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 74 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Machine learning (ML) methods are increasingly common in education research, but less attention has been given to the implications of these methods for building knowledge. In this paper, we argue that supervised ML offers education researchers an opportunity to responsibly pursue inductive lines of inquiry that traditional statistical methods were not designed to support. We first situate this argument in the contrast between rationalist and empiricist epistemologies. We then describe how model prespecification and null hypothesis significance testing orient quantitative education research toward deduction. Next, we introduce the Knowledge Discovery in Databases framework as a useful structure for guiding inductive quantitative work. We outline four features of ML that support it: the capacity to include many candidate predictors, reduced reliance on the general linear framework, a focus on prediction, and built-in model validation. Using a hypothetical classification tree and random forest, we illustrate how these methods learn patterns from data. We then describe applications in two common research contexts, large-scale secondary datasets and intervention studies, where ML may help researchers explore heterogeneous treatment effects. We also discuss cautions related to data quality, complex sampling designs, algorithmic bias, and interpretability. Finally, we identify directions for future work in meta-analysis, causal inference, text analysis, and measurement. We conclude that ML is best understood as a complement to deductive methods. Patterns identified through ML should be treated as hypothesis-generating and validated through subsequent research.</p>
+<h3>Introduction</h3>
+<p>The past 10 years have seen a substantial increase in the use of machine learning methods in educational research. Driven by innovations in computer science and educational technology, machine learning (ML) approaches once found only in a few educational subfields have now become more common in both substantive and methodological domains of education research (Broda et al., 2026). ML has been used as a tool for assessing traditional educational outcomes such as standardized test scores, student performance and grades, attitudes, and aspirations, as well as many other education-related outcomes (Chen and Cui, 2020; Gomes and Jelihovschi, 2020; Hew et al., 2020).</p>
+<p>At the same time, the growth of ML in education has been accompanied by considerable skepticism as researchers and practitioners alike begin to comprehend the potential of these tools to reshape established systems, processes, and hierarchies within the educational reseearch system. These concerns are not without merit, as numerous scholars have identified potential issues related to the increased reliance on artificial intelligence (AI) and ML in education (Gándara et al., 2024) and other disciplines (e.g., Obermeyer et al., 2019). Continued study of ML in education is necessary not only to harness its potential but also to validate and contextualize approaches within educational settings, given that these methods and related technologies are becoming increasingly widespread.</p>
+<p>In light of both the current skepticism and the likelihood that ML methods are here to stay, we offer a perspective on the use of ML that connects it to philosophical and epistemological principles inherent in educational research. Specifically, we argue that ML techniques afford the opportunity to pursue more inductive lines of scientific reasoning that were previously not possible, or at the very least discouraged. We contrast this approach with the traditional deductive approach most often employed in educational research and illustrate this perspective in two common education research contexts, large-scale secondary data analysis and intervention research. We also provide a list of software resources (see Appendix) to assist researchers interested in learning more about machine learning techniques.</p>
+<p>Approaches to ML Data Analysis Supervised and unsupervised machine learning are two distinct approaches to analyzing data (Hastie et al., 2009). Both approaches rely on algorithms to learn patterns from data and can incorporate numerous covariates when training models. However, there are substantial differences in how they work and the purposes they serve. The fundamental difference is whether the outcome variable is labeled. Supervised learning relies on a labeled outcome variable to train the model, whereas unsupervised learning does not require the outcome to be labeled.</p>
+<p>In supervised learning, algorithms are trained on labeled datasets, meaning each input is paired with an output, allowing the model to learn to predict outcomes based on patterns it identifies. This approach is commonly used for classification and regression tasks, where the goal is to predict a specific variable based on other features. For example, Chung and Lee (2019) used the random forest model to predict students at risk of dropping out in Korea. Their study demonstrated how large-scale administrative data can be used to identify at-risk students at an early stage. In another study, Lee et al. (2024) used classification machine learning algorithms (e.g., random forest, artificial neural network) to predict students&#x27; math performance based on ingame features. They found that students&#x27; first attempt at math problem-solving was the most influential predictor, providing teachers and practitioners with important recommendations for improving their teaching practices. These studies were able to incorporate numerous covariates in the models and accurately predict the outcome using supervised learning methods.</p>
+<p>In contrast, unsupervised learning works with unlabeled data to uncover hidden structures or groupings, often through techniques such as clustering. For example, Çebi and Güyer (2020) used cluster analysis to identify groups of students with distinct interaction patterns in an online learning environment, and Holopainen et al. (2017) identified profiles of reading and mathematics achievement among ninth graders in Finland.</p>
+<p>While both approaches offer valuable insights, we focus on supervised learning methods in this paper because these methods allow for a more in-depth exploration of how specific predictions are made. This makes them especially useful for applications where outcomes are known and measurable. Further, the supervised learning framework aligns more directly with the inductive epistemological argument we develop below, as it enables researchers to discover which features and relationships are most predictive without requiring those features to be specified in advance. Given the complexity and breadth of both of these topics, this paper focuses on supervised learning to provide a thorough examination without overwhelming the scope.</p>
+<p>Philosophical Background: Inductive Versus Deductive Reasoning The philosophical tradition of epistemology dates back thousands of years, but the modern articulation of inductive versus deductive reasoning can be found in the contrasting perspectives of John Locke and René Descartes. Descartes, a rationalist, believed that knowledge is derived from reason and innate ideas, famously asserting &quot;cogito, ergo sum&quot; (&quot;I think, therefore I am&quot;) in his landmark Discourse on the Method of Rightly Conducting the Reason, and Seeking Truth in the Sciences (1637/1850). In contrast, Locke, an empiricist, argued against the concept of innate ideas, maintaining that the mind begins as a &quot;tabula rasa&quot; (a blank slate), with knowledge arising from sensory experiences and reflection.</p>
+<p>Locke often critiqued Descartes&#x27;s ideas about innate knowledge, particularly the claim that certain principles are universally known. Locke&#x27;s famous Essay Concerning Human Understanding (1689/1847) directly challenges these Cartesian assumptions by advocating for an empirical approach to understanding the human mind and its development. In Locke&#x27;s perspective, individuals begin without preconceived notions or concepts and then proceed to make meaning of the world through their interaction with it. These interactions accrue over time, allowing the individual to build a schema or structure in their mind of how the world works.</p>
+<h3>Deductive Research Approaches</h3>
+<p>The comparison of these two philosophical perspectives is a useful heuristic for understanding epistemological orientations to educational research. Many of the same features of the contrast between Locke and Descartes can be found when comparing inductive and deductive approaches to research. A deductive approach begins with a theoretical and/or conceptual framework that situates the work in a scholarly or scientific tradition. The researcher then identifies key components of a given theory that will be tested and articulates specific research questions and hypotheses based on those components. Often in quantitative research, these questions are linked to specific data and analytic models; for example, one may identify a dependent variable (DV) along with several independent variables (IVs) and then posit a hypothesis about the relationship between the IVs and the DV. Data are then collected, and tools such as simple or multiple linear regression can be used to evaluate the hypothesis, with specific criteria given as to what rises to the level of statistical significance (see below for a more specific discussion of null hypothesis significance testing).</p>
+<h3>Inductive Research Approaches</h3>
+<p>In contrast, an inductive approach to research begins with the data, which are then iteratively analyzed to identify emergent themes or patterns. While a researcher may never truly enter into an investigation without preconceived notions or theories, in an inductive process they would be encouraged to avoid making any theoretical assumptions and instead let the patterns found in the data drive the findings. Eventually, with repeated application of this process, trends in results and common patterns found across multiple investigations can lead to generation of new theory or reappraisal of existing ones. An example of an inductive approach in quantitative research is cluster analysis, which identifies clusters of individuals that respond to data variables in similar ways. Instead of testing a hypothesis, this approach allows a researcher to explore the data and identify latent patterns.</p>
+<p>Connection to Quantitative Research Methods The use of p values and their interpretation within the null hypothesis significance testing (NHST) framework has been the topic of considerable debate and criticism (see, e.g., Altman, 2020; Mayo and Hand, 2022; Schneider, 2015; Wasserstein and Lazar, 2016). Nonetheless, NHST remains the dominant paradigm undergirding quantitative research in education today. The driving force behind this framework is to control the amount of systematic error arising from making incorrect inferences based on the results (i.e., controlling Type I error). However, due to a number of issues (e.g., the well-known connection between sample size, standard errors, and the likelihood of observing lower p values), concerns are still regularly raised about the role of p values in driving what counts as &quot;good&quot; or &quot;important&quot; quantitative research.</p>
+<p>Applications of inductive research approaches have been relatively rare in work using quantitative methods, although they have been much more thoroughly developed for qualitative and mixed methods designs (e.g., Glaser and Strauss, 1967/2017). As a result, there has been a paucity of conceptual frameworks for quantitative research that adopt an inductive perspective. One notable exception to this trend is the Knowledge Discovery in Databases (KDD) framework, first proposed by scholars in computer science and information technology more than 30 years ago (Fayyad et al., 1996; Frawley et al., 1992; Maimon and Rokach, 2006).</p>
+<h3>Knowledge Discovery in Databases (KDD) Framework</h3>
+<p>The KDD framework is a structured process for extracting useful knowledge and identifying patterns from large datasets (Frawley et al., 1992; Shu and Ye, 2023). The KDD process includes several key stages, starting with data selection and data integration, where relevant data are identified and retrieved from various sources. Next is data preprocessing, which involves cleaning the data to remove noise, handling missing or inconsistent values, splitting data into training and testing sets, and handling outcome imbalance if present. Following this, data transformation prepares the data for mining, often by reducing its dimensionality or transforming it into a format more suitable for analysis. The model is then trained on the training data and evaluated on the testing data. Once patterns are identified, the final steps involve interpreting the results and generating knowledge, ensuring they are both meaningful and actionable. We, as scholars in social science and educational research, highlight that the &quot;knowledge&quot; generated through this process is tentative rather than the &quot;capital-T&quot; truth. The patterns identified from the data-driven approach should be further examined and validated by follow-up research using different methods or approaches, such as statistical testing or qualitative study, given that the KDD process operates from an exploratory and inductive perspective. A revised KDD flowchart can be found in Figure 1. The heart of the KDD process is data mining and machine learning, where specific algorithms are applied to uncover patterns, correlations, or anomalies within the data. These algorithms can vary depending on the objective, ranging from classification and regression techniques to clustering and association rule discovery (Shu and Ye, 2023). Recently, machine learning approaches to discovery have been popularized in pharmaceutical research to enable the discovery of new drugs (Vamathevan et al., 2019; Dara et al., 2022) and in materials science to facilitate the discovery of new types of building materials (Juan et al., 2021). A similar approach has also been used in recent studies in education to analyze students&#x27; performance in an online learning environment (Aguagallo et al., 2023).</p>
+<h3>Limitations of Inferential/Statistical Quantitative Methods</h3>
+<p>The characteristics described in this section are not flaws in traditional statistical methods. Instead, they are features of a methodological paradigm that was designed primarily to serve deductive inquiry. In other words, they were designed for research in which theory precedes data collection, analysis, and inference. Traditional methods such as multiple regression, analysis of variance, and structural equation modeling operate within a framework that requires the investigator to prespecify a model (including the outcome, predictors, and the functional form of their relationships) before the data are examined. When prior theory provides a clear basis for articulating hypotheses and selecting variables, prespecification is a strength. However, when the goal of an investigation is inductive rather than deductive, such as when the researcher seeks to discover patterns in data rather than confirm theoretically derived hypotheses, this structure becomes a meaningful constraint. The requirement to commit to a model in advance necessarily limits the scope of what can be discovered, because only those relationships that the researcher anticipates and encodes in the model are eligible for detection.</p>
+<p>These constraints extend beyond model specification to the process of parameter estimation. In the general linear framework, the number of parameters that can be estimated is bounded by degrees of freedom, which are a function of sample size. As a result, the number of predictors a researcher can include in a regression model is limited relative to the number of observations. Exceeding this threshold is not possible, as the model becomes undefined. This restriction directly limits how much exploration is possible within a single analysis, a point we return to in the discussion of Advantage 1 below. Additionally, capturing nonlinear relationships and interactions between predictors using traditional methods requires that these effects be specified in advance, typically guided by prior theory or past empirical findings. The number of possible interaction and polynomial terms grows rapidly with the number of predictors, and there is no systematic way within the traditional framework to search for these effects without inflating the risk of detecting spurious findings.</p>
+<p>Finally, the predominant inferential framework of traditional quantitative research, null hypothesis significance testing, introduces additional challenges for inductive work. As discussed in the preceding section, the NHST framework was designed to help researchers choose between a prespecified null hypothesis and an alternative, making it well suited to confirmatory research in which the researcher has a clear expectation to test. In an exploratory or inductive context, however, the researcher typically does not begin with a specific null hypothesis and instead seeks to identify which among many possible relationships are most salient. Applying NHST in this setting raises well-documented concerns about multiple comparisons, the inflation of Type I error rates, and the conflation of statistical significance with substantive importance (Wasserstein and Lazar, 2016). Together, these features suggest that, while traditional tools remain indispensable for deductive inquiry, they are structurally misaligned with the goals of inductive research. It is this misalignment that motivates the consideration of machine learning as a complementary methodological approach.</p>
+<h3>Advances Beyond the Scope of Traditional Statistical Methods</h3>
+<p>Machine learning offers a set of capabilities that address these limitations via fundamentally different approaches to modeling relationships in data. Where traditional methods require the researcher to specify in advance which variables to include, what functional form their relationships take, and what interactions to test, machine learning algorithms are designed to learn these features directly from the data (Breiman, 2001a). Through processes such as recursive partitioning, ensemble averaging, and regularization, ML models can navigate highdimensional variable spaces. This includes settings where the number of candidate predictors exceeds the number of observations. In this sense, ML methods offer a form of data-driven feature selection that is structurally aligned with the goals of inductive research: rather than testing a small number of theoretically derived hypotheses, the researcher can allow patterns to surface from the data and then subject those patterns to subsequent analysis.</p>
+<p>The KDD framework introduced earlier provides the conceptual framework for this claim. Machine learning algorithms sit at the heart of this framework, serving as the primary engine through which patterns are extracted. Their nonparametric character, the fact that they do not assume a fixed functional form for the relationship between predictors and outcomes, means that they can accommodate nonlinear effects, high-order interactions, and complex conditional relationships without requiring the researcher to anticipate and encode them in advance. In this way, the pairing of KDD and ML represents a path toward more principled quantitative research under an inductive framework: knowledge is built upward from observation rather than downward from theory.</p>
+<h3>Purpose of the Current Paper</h3>
+<p>The purpose of this paper is to describe the ways in which machine learning offers the potential to explore more inductive research processes in ways that traditional statistical methods may not. We aim to outline the advantages of using machine learning approaches, as well as the limitations and potential pitfalls. In this paper, we do not offer guidance on implementing a specific ML method but rather provide an overview of how a number of different ML methods might be applied to answer new questions in the context of quantitative educational research.</p>
+<p>What Is Machine Learning, and What Can It Offer? Machine learning, sometimes called data mining, learning analytics, or predictive modeling in other fields (e.g., Kuhn and Johnson, 2013), is a relatively novel paradigm in educational research (Baker and Inventado, 2014; Krumm et al., 2018). Throughout this manuscript, we use the phrase &quot;machine learning&quot; to refer broadly to a set of nonparametric models that make fewer assumptions than parametric models, particularly about the form of f, the function that describes the relationship between the variables in the model. Through algorithmic fitting processes intended to optimize some feature of the models (e.g., minimize error, maximize R²), these approaches &quot;learn&quot; the best form of f given patterns in the data (James et al., 2013). It is important to note, however, that the flexibility of these types of models can make some of them prone to overfitting, a phenomenon in which the models over-adapt to idiosyncrasies, or &quot;noise,&quot; in the data that do not generalize to other samples. Researchers should therefore be careful to validate these models on independent data to detect potential overfitting (see Kuhn and Johnson, 2013, Chapter 4, for more on overfitting). Below, we outline the advantages these models may offer for examining complex phenomena in education research.</p>
+<h3>Advantage 1: Incorporation of More Variables</h3>
+<p>Whereas traditional quantitative approaches such as regression may be more conducive to a deductive research approach, several features of ML make it more conducive to an inductive process. First, ML can be applied when the number of variables (typically called features in ML) far exceeds the number of observations, a setting in which regression cannot be estimated. This allows researchers to include many candidate variables that could explain an outcome without tying each one to a theoretical or conceptual framework. In turn, this may surface relationships that were previously overlooked because of constraints on the number of variables traditional models can handle.</p>
+<h3>Advantage 2: Reduced Reliance on the General Linear Framework</h3>
+<p>A second advantage of ML approaches is that they do not require the satisfaction of a number of statistical assumptions that are typically required for models that operate in a general linear framework. Most importantly, ML models do not assume that the relationship between an outcome (either before or after transformation) and candidate predictors is linear in nature. This means that assumptions such as homoskedasticity, normality of residuals, or linearity are not required in order to fit ML models. However, ML models are not free of assumptions. Most applications assume that observations are independent, an assumption that is routinely violated in education data, where students are nested within classrooms, schools, and districts. Most models also assume that the data used for training and evaluation come from the same population to which the predictions are applied. When this does not hold (e.g., a model trained on data from one district and applied in another), predictive performance may be lower than cross-validation results suggest. Ignoring nesting can also produce overly optimistic estimates of accuracy when students from the same classroom or school appear in both the training and testing data. Thus, researchers working with nested data should consider splitting their data at the highest relevant level (e.g., schools rather than students) when validating models (Roberts et al., 2017).</p>
+<p>Here, we make a distinction between tree-based models, such as regression trees, random forests, and boosted models, and models such as ridge and LASSO regression, which do require many of the same assumptions found in the general linear model. Although there are numerous types of models that fit into our conceptualization of machine learning, including neural networks (Titterington, 2010), support vector machines (Drucker et al., 1997), and gradient boosting machines (Friedman, 2001), we focus here on two specific classes of models: regression trees and random forests (Breiman, 2001a; Strobl et al., 2009), as we believe they provide a useful entry point into engaging with ML models for those unfamiliar with the broader context. Further, most ML models such as the ones described here do not require prior specification of variable interactions and instead account for potential interactions between variables via the tree construction process (see below).</p>
+<h3>Advantage 3: Focus on Accurate Prediction Versus Precise Explanation</h3>
+<p>A third advantage of ML techniques is that they do not make use of p values or other related measures of statistical significance. As outlined in Breiman (2001a), the goal of ML is accurate prediction rather than explanation, which tends to be the primary focus of traditional statistical approaches. While it is still possible to assess the extent to which individual variables in a dataset contribute to the accurate prediction of an outcome (as we demonstrate in our pedagogical example below), the approach is not based on a priori specification of null and alternative hypotheses as we see with inference approaches that rely on NHST.</p>
+<h3>Advantage 4: Built-in Model Validation</h3>
+<p>A final advantage of ML approaches is that they typically include the use of some form of model cross-validation (CV). A simple CV approach involves splitting one&#x27;s data into two samples, a training sample and a testing sample. A model is then trained using only observations from the training sample, but the performance of the model is evaluated using data that the model has not previously encountered via the testing sample. Many other variations of this approach are possible (e.g., k-fold cross-validation), but all share the same benefit of reducing the chance of model overfitting, where a model becomes overly attuned to the unique properties of a given sample and then performs poorly when shown data that may not share similar patterns.</p>
+<h3>Who Uses Landline Phones? An Illustration of Machine Learning</h3>
+<p>Here, we begin with a hypothetical example. Suppose we have a dataset containing a number of variables related to individuals&#x27; access to traditional &quot;landline&quot; telephones, and our task is to build a model that can accurately predict which individuals still use a landline phone in their residence. In this scenario, our outcome variable is binary, equal to 1 if an individual still uses a landline phone in their home and equal to 0 if not. Since the outcome here is categorical, we will use a machine learning algorithm called a classification tree, which is well suited to the prediction of categorical outcomes (and is not limited to only two outcome levels, although we focus on the binary case). Our predictor variables, typically referred to as features in the ML literature, may include any number of characteristics associated with each individual responder, including basic demographics, income, and measures of geographic and social context.</p>
+<p>Unlike, for example, multiple linear regression, which requires that a model and hypothesis be specified beforehand, regression tree algorithms search for linear, nonlinear, and interactive effects associated with a given set of predictors and a given outcome (Loh, 2014). In doing so, these models can &quot;learn&quot; which effects to include to best predict the outcome. Thus, regression trees can often expose relationships that are unexplored by multiple linear regression. Furthermore, trees can partition data using binary, continuous, ordinal, and nominal variables (Strobl et al., 2009).</p>
+<p>To build a prediction model for landline use, the classification tree algorithm first considers a structured series of splits based on specific values of the predictors. Many, and sometimes all, potential predictors can be considered during the process, but some predictors are ultimately excluded from the final tree because they did not add sufficient predictive value or failed to meet criteria for splits (e.g., they did not reduce the impurity of the data sufficiently). Figure 2 visualizes the results of the final classification tree. At this point, the tree splits into two branches, with older participants funneling to the left and younger participants to the right. The process of testing potential splits across all variables is then repeated separately for both branches. The second split for participants over 60 examines their length of residence (&quot;Has the participant lived in their residence for less than 20 years?&quot;). For the right branch, participants aged 60 or younger, the split examines proximity to a metro area (&quot;Does the participant live within 100 miles of a metro area?&quot;). This variable might capture access to mobile networks or cultural factors affecting landline ownership.</p>
+<p>Moving down to the third level of the tree, we now arrive at what are called terminal nodes, which are the final &quot;buckets&quot; into which individuals are placed according to the pattern of their responses to the variables above. Each of these nodes is associated with a final prediction, which reflects the probabilities of having a landline (e.g., 86%, 5%, 28%, and 65%). These probabilities indicate how strongly the chosen predictors distinguish between groups.</p>
+<p>Moving From a Tree to the Forest While useful, regression trees have several limitations, including high sensitivity to the order in which variables are selected by the algorithm, mediocre predictive performance, and a tendency to overfit the model to the data (Kuhn and Johnson, 2013). In these models, slight changes in the data can affect the order of variable selection, which can result in large changes in a final regression tree solution. To counter some of the limitations of regression trees, researchers often turn to random forest models (Breiman, 2001a). Random forests are a type of &quot;ensemble learning&quot; approach in which numerous (e.g., hundreds or thousands of) regression trees are fit using randomly chosen subsets of the input variables and bootstrap sampling of observations (Breiman, 2001a; Kuhn and Johnson, 2013). The results of these trees are then averaged together to obtain final predictions of the outcome value. This algorithm greatly improves the accuracy of predictions (when compared to single-tree models) by minimizing correlations between trees and reducing the potential for overfitting (Breiman, 2001b; Strobl et al., 2009). Furthermore, this approach allows for variables to be introduced in many different combinations, resulting in models that are able to explain more variance in a given outcome, have greater predictive power in an external sample, and have greater flexibility for capturing nonlinearity and interactive effects (Ziegler and König, 2014). However, one drawback of the random forest approach is that, due to the randomness introduced in the estimation process, the models are difficult to interpret using traditional approaches. Interpretation therefore typically relies on variable importance measures, which summarize how much each predictor contributes to predictive accuracy across the forest (Breiman, 2001b; Strobl et al., 2009), and on partial dependence plots, which display how the predicted outcome changes across values of a given predictor while averaging over the others (Friedman, 2001). We return to these tools in the Cautions and Limitations section.</p>
+<p>Having briefly discussed inductive and deductive research approaches and then connected them to traditional statistical methods and machine learning methods, respectively, we now provide two substantive examples of education research contexts where machine learning may offer new opportunities.</p>
+<h3>Substantive Examples National and International Secondary Datasets</h3>
+<p>Large-scale national and international datasets are widely used in education research. The National Center for Education Statistics (NCES) has conducted national longitudinal surveys across educational levels for decades, beginning with the National Longitudinal Study of the High School Class of 1972 (Schneider et al., 2016). Private organizations also maintain survey panels, such as RAND&#x27;s American Teacher Panel and American School Leader Panel (RAND, n.d</p>
+<h3>.). Internationally, the International Association for the Evaluation of Educational Achievement (IEA) leads the Trends in International Mathematics and Science Study (TIMSS) and the Progress in International Reading Literacy Study (PIRLS), and the Organisation for Economic Co-operation and Development (OECD) leads the Programme for International Student Assessment (PISA).</h3>
+<p>Researchers have used these datasets to answer a wide range of questions with traditional statistical models (e.g., Xu et al., 2010; Carolan et al., 2015).</p>
+<h3>How ML Methods Can Extend This Work</h3>
+<p>Beyond the widespread use of traditional statistical methods with large-scale datasets, ML methods can extend this work from an inductive perspective. First, these datasets usually contain many variables spanning surveys, direct assessments, demographics, and family and school background. A deductive analysis limits the predictors in a model to those identified by the guiding theory, and the assumptions of traditional models further constrain how many predictors can be included. ML methods relax these constraints, allowing researchers to include many variables and explore potential relationships between the outcome and other measures (Strobl et al., 2009).</p>
+<p>Second, when the outcome is a multiclass categorical variable, a common method in the deductive approach is to perform a multinomial logistic regression. The interpretation of a multinomial logistic regression can be complicated by its nature of reporting several sets of coefficients depending on the number of classes. Researchers must interpret all the coefficients from the covariates of interest. In addition, when the covariates are categorical with more than two classes, the high dimensionality also complicates the interpretation. When using a decision tree, by contrast, the results become nodes for each class. Those covariates that were not important when predicting the outcome will not be included in the tree plot, which allows researchers to focus on the predictors that matter most.</p>
+<h3>Example Dataset</h3>
+<p>Examples of this type of data can be found in the NCES Online Codebook (NCES, n.d.), which provides several unrestricted, publicly available large-scale datasets. Here, we use the Early Childhood Longitudinal Study, Kindergarten Class of 2010-11 (ECLS-K:2011) as an example to depict the potential of using this dataset via the inductive approach, including scenarios with unrestricted and restricted data access.</p>
+<p>The ECLS-K:2011 is a longitudinal dataset that contains child-direct assessment, teacherreported assessment, and parent-reported assessment for nine waves of data. Child-direct assessments included reading, mathematics, and science measures that used item response theory procedures to measure a child&#x27;s development in each domain. The teacher-reported assessment included the child&#x27;s academic rating, social skills rating, learning approach, behavior observations, and student-teacher relationship rating. The parent-reported assessment included the child&#x27;s social skills and learning approach rating. The dataset also includes a child&#x27;s demographics such as sex, race/ethnicity, and parents&#x27; education level, among others. For more detailed information regarding the collected data, see Tourangeau et al. (2019).</p>
+<p>The breadth of measures in the ECLS-K:2011, as in other large-scale datasets, makes it well suited to inductive analysis. There are also practical considerations that apply when using ML with these types of data. First, NCES data rely on complex sampling designs (e.g., stratification, clustering, sample weighting), and most ML models do not incorporate these features by default. This limits the inferences that we can draw from predictions and variable importance measures to the analytic sample rather than the population the survey was designed to represent. Ignoring sampling weights may also inflate estimates of predictive accuracy, particularly in large samples (MacNell et al., 2023). Some recent work has begun to build weights into model training and evaluation, but this remains an area of active development. Second, substantively important subgroups within these larger datasets, such as children receiving special education services, those who are categorized as English learners, and other important populations, are comparatively small. The outcomes and other factors defined for these groups may require specific attention. Patterns that hold for the full sample may not hold within these groups, and models trained to maximize overall accuracy can perform poorly for small subgroups even when overall accuracy is high. Researchers should therefore report model performance separately for these groups rather than relying only on overall accuracy metrics.</p>
+<p>Some variables, such as teacher identifiers, are available only in the restricted-use ECLS-K:2011 files. Without them, researchers cannot link children to their teachers, which limits both multilevel modeling and the range of information available to an inductive analysis.</p>
+<h3>Intervention Studies</h3>
+<p>Intervention studies implement a program or policy and focus on causal inference about its impact. The Institute of Education Sciences (IES) has funded many such studies in school settings, and its What Works Clearinghouse systematically reviews them using rigorous evidence standards to determine whether they support causal claims about program effects on student or teacher outcomes.</p>
+<p>Most often, researchers randomly assign participants to treatment and control conditions and estimate the program&#x27;s impact with methods such as t tests, ANOVA, or regression.</p>
+<p>The nature of experimental design allows researchers to conduct a relatively straightforward statistical analysis to investigate the treatment effect. However, due to the randomized assignment procedure, the treatment effect that can be achieved via this method is mostly the average treatment effect (ATE; Rubin, 2005). ATE represents the overall treatment effect regardless of an individual&#x27;s demographics such as gender, race/ethnicity, or age. However, in education, whether a certain policy or program works for every subgroup in school settings is another important question that deserves further investigation, especially when taking social justice and educational equity into account. Hence, researchers have begun to work on &quot;treatment effect heterogeneity&quot; or &quot;heterogeneous treatment effects&quot; (HTE), sometimes referred to as &quot;conditional average treatment effects&quot; (CATE), which focus on understanding how interventions or treatments impact subgroups differently (Hu, 2023). This question is especially central in fields like special education, where tiered support frameworks are built on identifying students who do not respond adequately to generally effective instruction (Chow and Hampton, 2022; Fuchs and Fuchs, 2006). Yet, students with disabilities are often underrepresented in or aggregated into a single subgroup within larger efficacy trials.</p>
+<h3>How ML Methods Can Extend This Work</h3>
+<p>There are different methods that allow researchers to explore HTE, including both statistical and machine learning methods (Hu, 2023). Hu (2023) provided a detailed introduction to several machine learning-based methods that can be applied to investigate HTE or CATE, including LASSO regression, causal trees, causal forests (Athey et al., 2019), Bayesian additive regression trees (BART; Hill et al., 2020), and meta-learners (Jacob, 2021). Among these methods, LASSO regression still requires a priori models that recognize moderators when building the regression model. Hence, we focus more on other methods that can be seen as inductive approaches, allowing researchers to explore heterogeneous treatment effects in a more flexible way.</p>
+<p>Causal trees and causal forests are extensions of decision trees and random forests that focus on detecting treatment effects conditional on covariates (Hu, 2023). Whereas the landline classification tree described earlier partitions the sample into subgroups that predict a yes or no outcome, a causal tree partitions the sample into subgroups with different estimated treatment effects. BART is another tree-based method that can be applied to estimate HTE. The benefit of using BART compared to causal trees or causal forests is that it takes prior probability into account, which helps prevent the model from overfitting.</p>
+<p>Besides these tree-based models, meta-learners represent another kind of approach that has been called an &quot;algorithmically agnostic approach&quot; (Xu, 2023). Unlike the methods introduced earlier, meta-learners are not restricted to specific algorithms. Instead, meta-learners are usually built on basic algorithms such as random forests or neural networks to estimate heterogeneous treatment effects (Künzel et al., 2019).</p>
+<h3>Generalizability</h3>
+<p>By exploring HTE, the inductive approach using ML methods can benefit the generalizability discussion in intervention studies. Generalizability is often discussed in relation to research sampling design. Statistically, random sampling is the best approach to maximize generalizability (Hedges, 2018; Vogt et al., 2012). However, it is quite challenging for researchers in social science to employ random sampling, especially for intervention studies that focus on particular programs or experimental interventions (Hedges, 2018). In addition, Hedges (2018) argued that even with rigorous random sampling design, generalizability in intervention studies still faces another challenge regarding the question of &quot;generalizable to what population?&quot;</p>
+<p>Even with nonrandom samples, HTE estimates can provide a more nuanced account of treatment effects and inform future studies, for example by guiding sampling strategies that better represent the populations of interest.</p>
+<p>These analyses can also include implementation variables to help determine mechanisms underlying overall and tailored treatment efficacy (e.g., fidelity, dosage, setting/context, and implementer characteristics) as candidate moderators. This empirically links the approach to important implementation questions in education research, which include questions about the conditions under which interventions produce their intended effects in routine practice, which is often variable across contexts. Because such variables are frequently measured after random assignment, treatment heterogeneity along these dimensions should be interpreted descriptively rather than as causal. Here, ML-based approaches can complement formal statistical methods for generalizing from trial samples to policy-relevant populations where researchers draw inferences across populations (see Tipton and Olsen, 2018).</p>
+<h3>Examples</h3>
+<p>Intervention studies that apply inductive approaches are not common in educational research. We highlight Carroll et al.&#x27;s (2023) study, which examined the National Study of Learning Mindsets (NSLM), a randomized trial that included experimental components. Their research investigated CATE and several moderation effects on math expectations and progress among ninth graders in U.S. public schools. Bayesian causal forests served as their main analytic approach due to its capability to detect high-dimensional interactions among multiple covariates, allowing researchers to explore heterogeneous treatment effects.</p>
+<p>Although still relatively scarce, researchers have recently shown interest in applying this approach in educational intervention studies. For example, Jiang and Peng (2025) used deep learning, a neural network method, to examine the HTE of precision teaching interventions and found that the intervention was more beneficial to students with less foundational understanding or irregular participation behaviors, providing a practical implication for educators to consider the marginal effect of the intervention on different groups of students.</p>
+<h3>Cautions and Limitations ML Models Are Only as Good as the Data They Interpret</h3>
+<p>Because ML models are data-driven, data quality matters as much as it does for conventional statistics. Algorithms find the best prediction regardless of whether the connections among covariates are substantively meaningful, so it is the researcher&#x27;s responsibility to ensure the data can support trustworthy results. Missingness is a particular concern. Even though ML models offer options for handling missing data, it is not guaranteed that the models can produce meaningful results when large amounts of data are missing. Many widely used methods here do not accept missing values without prior imputation. This is an issue because missingness in education data is often not random. For example, students who change schools, are chronically absent, or receive testing accommodations may be more likely to be missing assessment data. In these cases, complete-case analysis or simple imputation may yield models that perform worst for the students researchers most want to understand.</p>
+<h3>Bias in ML Models</h3>
+<p>The inductive approach can be useful for finding hidden patterns, but it also faces potential risks of replicating social bias. In educational research, it is important to examine whether ML models contain bias when demographic variables are used as covariates for outcome prediction, in order to prevent deficit perspectives (Gándara et al., 2024). This concern is particularly salient for any application in the context of early screening and identification. Examples include screening for early language delays, behavior risk, or other predictors of potential special education eligibility. In these cases, the outcomes used to train models themselves reflect potential disproportionality in the data by race, language background, or SES. A model trained to predict these types of outcomes may accurately reproduce, and therefore further legitimize, biased decisions and processes rather than reflecting students&#x27; underlying support needs. This issue has been previously documented in the healthcare literature (Obermeyer et al., 2019). Researchers should be intentional and consider whether the outcomes they are using are a valid proxy for the construct they intend to study.</p>
+<h3>Interpretation of ML Models</h3>
+<p>Due to the complex nature of machine learning algorithms, it is sometimes difficult for researchers to interpret or explain the predicted results even if the model shows high predictive power (Breiman, 2001a; Xu et al., 2019). Research communities have been dedicated to finding solutions toward &quot;explainable AI&quot; that aim to make the processes underlying machine learning methods more transparent (Lipton, 2018; Xu et al., 2019). For example, SHapley Additive exPlanations (SHAP) values estimate how much each predictor contributes to an individual prediction (Lundberg and Lee, 2017), and partial dependence plots show how predicted outcomes change across values of a single predictor (Friedman, 2001). These tools and new contributions may help researchers move from asking whether a model predicts well to asking which features drive its predictions, and for whom.</p>
+<h3>The Importance of Context and Content Expertise</h3>
+<p>Content experts are essential for navigating the findings of inductive research in good faith. Content expertise matters at every stage of the KDD process, not just during interpretation. It informs which variables are reasonable and substantively appropriate to include. It also helps the team judge which variables may serve as proxies for sensitive characteristics, decide how outcomes should be defined and measured, and evaluate whether the patterns a model identifies are plausible and meaningful in practice rather than artifacts of how the data were collected.</p>
+<p>Other Unexplored Connections? Perhaps the most immediate opportunity for future work lies at the intersection of ML and meta-analysis. Traditional meta-analytic methods rely on pooling effect sizes across studies under the assumption of homogeneity in fixed-effect models or normally distributed heterogeneity (in random-effects models) with moderators typically modeled as linear effects. When researchers wish to examine moderators of effect sizes, for instance whether an intervention&#x27;s impact varies by grade level, student demographics, or implementation fidelity, they typically specify interaction terms in meta-regression models, which carry the same prespecification requirements and degrees-of-freedom constraints discussed earlier in this paper. Machine learning methods, particularly ensemble approaches such as random forests and gradient boosting, could be applied to meta-analytic datasets to identify complex, nonlinear moderating patterns across studies without requiring the analyst to specify in advance which interactions to test. This would allow researchers to detect, for example, that an intervention is effective primarily for a particular combination of grade band, school urbanicity, and dosage level, a conditional pattern that would be difficult to discover through conventional meta-regression (for one implementation using random forests, see Van Lissa, 2020). However, it is important to be cautious here. The number of independent studies, not the number of effect sizes, constrains what can be learned about moderators in meta-analysis. Most education meta-analyses also include multiple dependent effect sizes per study, which must be accounted for (e.g., through clustered resampling or robust variance estimation; Pustejovsky and Tipton, 2022). Because study features are not randomly assigned, moderator patterns identified across studies remain observational associations. Beyond typical moderator analysis, ML is increasingly used to support the labor-intensive stages of research synthesis, such as active-learning tools for title and abstract screening (van de Schoot et al., 2021). However, the results in terms of accuracy and reliability are mixed. As the number of education intervention studies continues to grow, MLaugmented meta-analysis may offer a useful tool for synthesizing evidence in ways that honor the complexity of educational contexts.</p>
+<p>A second direction involves integrating ML&#x27;s predictive strengths with causal inference frameworks. Beyond the randomized trials discussed above, ML-based heterogeneity detection could be embedded within designs such as regression discontinuity, instrumental variables, and difference-in-differences to identify for whom and under what conditions educational policies and programs are most effective. This may be particularly useful for equity-oriented research, where differential impacts across student populations are a substantive priority rather than a methodological refinement.</p>
+<p>Third, the rapid expansion of text-based data in educational settings presents new opportunities for ML methods grounded in text mining and natural language processing (NLP). Students and teachers increasingly generate large volumes of written text through discussion forums, open-ended survey responses, constructed-response assessment items, and reflective journals. Traditional approaches to analyzing such data, including hand coding, content analysis, or simple keyword frequency counts, are labor-intensive and difficult to scale (Yang et al., 2023). NLP techniques, including topic modeling, sentiment analysis, and supervised learning with transformer-based language models, offer the capacity to extract meaningful patterns from large text corpora in an inductive fashion, identifying themes and constructs that may not have been anticipated by the researcher. Classroom discourse is another promising application. Automated measures derived from classroom transcripts can capture features of teachers&#x27; instructional language, such as uptake of student ideas or agency within talk at a scale not feasible with human coding (Demszky et al., 2021). Similar methods could support analysis of children&#x27;s oral language samples, where hand transcription and coding remain a major bottleneck for both research and clinical practice. These applications align directly with the inductive epistemology advocated in this paper: rather than imposing a coding scheme derived from prior theory, researchers can use ML to let the structure of the language data inform the analysis.</p>
+<p>Finally, ML methods hold considerable promise for measurement and construct validation in educational and psychological research. Developing and validating measurement instruments, including surveys, assessments, and observational rubrics, has traditionally relied on confirmatory factor analysis and related techniques that require the researcher to specify a hypothesized factor structure before fitting a model to the data. While exploratory factor analysis offers a partially inductive alternative, it remains constrained by linearity assumptions and limited capacity to detect complex conditional relationships among items. ML approaches such as regularized regression, random forests, and neural network-based embeddings could complement existing psychometric tools by identifying item clusters, response patterns, and sources of differential item functioning that conventional methods might miss (e.g., Jacobucci and Grimm, 2020; Strobl et al., 2015). For example, a researcher developing a new measure of student self-regulated learning could use ML to examine whether item responses suggest latent groupings that differ from the theoretically proposed subscales, potentially revealing dimensions of the construct that warrant further theoretical development.</p>
+<p>Discussion This paper has argued that supervised machine learning methods offer education researchers a meaningful opportunity to pursue more inductive lines of scientific inquiry, lines that have been largely unavailable, or at the very least discouraged, within the dominant quantitative research paradigm. We began by situating this argument in a longstanding epistemological tradition, contrasting the rationalist, theory-first orientation associated with Descartes with the empiricist, observation-first orientation associated with Locke. Just as Locke maintained that knowledge is built upward from experience rather than downward from innate principles, machine learning methods allow quantitative researchers to let patterns emerge from data before committing to theoretical explanations. Machine learning, embedded within the Knowledge Discovery in Databases process, provides a complementary paradigm in which the structure of the data, rather than the structure of a theory, guides the initial stages of inquiry.</p>
+<p>At the same time, ML is not a replacement for careful research design. Its strengths for inductive work (incorporating many variables, detecting nonlinear and interactive effects without prior specification, evaluating models by predictive accuracy, and guarding against overfitting through cross-validation) come with important caveats. ML models are only as good as the data they receive, and a data-driven approach cannot substitute for attention to data quality, potential bias, and the risk of replicating existing inequities. The interpretability of complex models also remains an active area of development. Moreover, patterns identified by ML should be treated as tentative and hypothesis-generating; they require validation through replication, alternative methods, or deductive follow-up studies.</p>
+<p>Looking ahead, we believe the greatest potential of machine learning in education research lies not in replacing deductive methods but in restoring a productive balance between deduction and induction in quantitative work. By enabling researchers to explore complex datasets without the restrictive assumptions that characterize the general linear framework, ML methods create space for the kind of empirical discovery that can generate new theory rather than only testing existing theory. Just as Locke&#x27;s tabula rasa invited the learner to build understanding from sensory experience, ML invites the quantitative researcher to build understanding from patterns in data, patterns that may reveal relationships, subgroups, and mechanisms that no existing theory had predicted. We encourage education researchers to engage with these tools thoughtfully, collaboratively, and with appropriate humility about both their promise and their limitations. The goal is not to abandon the deductive tradition that has served the field well but to complement it with an inductive capacity that has, until now, been largely beyond the reach of quantitative methods in education.</p>
+<p>style requirements, and to provide suggestions on how to condense sections for length. The authors reviewed and edited all AI-assisted content and take full responsibility for the content of this article.</p>
+<h3>Funding</h3>
+<p>The authors declare that no financial support was received for the research and/or publication of this article.</p>
+<h3>Data availability statement</h3>
+<p>No new data were generated or analyzed in this study. The landline example is hypothetical.</p>
+<h3>Conflict of interest</h3>
+<p>The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.</p>
+<p>Generative AI statement The authors declare that generative AI was used in the preparation of this manuscript. Claude (Anthropic; model Claude Opus 5.5, accessed through the Claude desktop application) was used to check references and DOIs, copyedit the text for clarity and adherence to journal</p>
+<p>Author contributions [Initials]: Conceptualization, Writing -original draft, Writing -review and editing.</p>
+<p>[Initials]: ... (Please list each author using CRediT roles.)</p>
+<h3>Appendix</h3>
+<p>Software resources referenced in this article are provided in the Appendix.</p>
+<h3>General Tools for Machine Learning</h3>
+<p>The tidymodels suite of packages provides an intuitive and comprehensive framework for implementing machine learning models (Kuhn and Wickham, 2020), making it particularly valuable for educational researchers who may not have extensive experience with machine learning techniques. By leveraging the principles of &quot;tidy&quot; data and consistent syntax, tidymodels allows users to integrate machine learning workflows with other data analysis tasks commonly performed in R. This unified approach reduces the steep learning curve often associated with implementing machine learning methods, making it accessible for researchers familiar with more traditional statistical approaches. Moreover, tidymodels supports a wide range of machine learning engines such as xgboost for gradient boosting (Chen et al., 2024), randomForest and ranger for ensemble learning (Liaw and Wiener, 2002; Wright and Ziegler, 2017), glmnet for regularized regression (Friedman et al., 2010), and keras for deep learning (Allaire and Chollet, 2024), providing flexibility to apply the most appropriate algorithm for educational data problems. Whether analyzing large-scale assessment data or identifying predictors of student outcomes, these tools offer powerful options for modeling complex relationships.</p>
+<p>For educational researchers, the emphasis on reproducibility and transparency in tidymodels is particularly advantageous. The framework encourages clear and organized code, enabling researchers to document and share their machine learning workflows with colleagues or collaborators. In addition to core tools like rsample for resampling and partitioning data (Frick et al., 2024), parsnip provides a unified interface for specifying and fitting models (Kuhn and Vaughan, 2024), and recipes streamlines the often cumbersome process of preprocessing data (Kuhn, Wickham, and Hvitfeldt, 2024), such as handling missing values, encoding categorical variables, and scaling features. Other packages like workflows integrate model specifications, preprocessing, and performance metrics into a single pipeline (Vaughan and Couch, 2024), while yardstick offers robust options for evaluating model accuracy, precision, recall, and other critical metrics (Kuhn, Vaughan, and Hvitfeldt, 2024). By making advanced machine learning techniques more approachable and scalable, tidymodels enables educational researchers to investigate complex patterns in student data, evaluate interventions, and build predictive models that can inform policy and practice in education. While the authors prefer tools built in R for their data science and machine learning workflows, the scikit-learn (Pedregosa et al., 2011) suite of tools in Python offers a similar variety of machine learning algorithms and is also widely used in both private industry and academia.</p>
+<h3>Heterogeneous Treatment Effects</h3>
+<p>Along with the general tools listed above, additional packages are typically required to examine heterogeneous treatment effects using machine learning techniques. One widely used package for these approaches is the EconML library in Python (Battocchi et al., 2019). EconML is designed to estimate causal effects in observational data, combining econometric methods with machine learning. It provides a suite of tools for estimating heterogeneous treatment effects using state-of-the-art methods, including double machine learning, causal forests, policy learning, and orthogonalized learning. For R users, the best option we have found is the grf package (Athey et al., 2019), which includes tools to implement causal forests, instrumental variable forests, and survival forests.</p>
+<h3>References</h3>
+<p>Aguagallo, L., Salazar-Fierro, F., García-Santillán, J., Posso-Yépez, M., Landeta-López, P., and García-Santillán, I. (2023). Analysis of student performance applying data mining techniques in a virtual learning environment. Int. J. Emerg. Technol. Learn. 18, 175-195. doi: 10.3991/ijet.v18i11.37309</p>
+<p>Altman, M. (2020). &quot;A holistic approach to empirical analysis: the insignificance of p, hypothesis testing and statistical significance,&quot; in From Analysis to Visualization, eds. D. H. Bailey, N. S. Borwein, R. P. Brent, R. S. Burachik, J. H. Osborn, B. Sims, et al. (Cham: Springer), 233-253. doi: 10.1007/978-3-030-36568-4_16</p>
+<p>Athey, S., Tibshirani, J., and Wager, S. (2019). Generalized random forests. Ann. Stat. 47, 1148- 1178. doi: 10.1214/18-AOS1709</p>
+<p>Baker, R. S., and Inventado, P. S. (2014). &quot;Educational data mining and learning analytics,&quot; in Learning Analytics: From Research to Practice, eds. J. A. Larusson and B. White (New York, NY: Springer), 61-75. doi: 10.1007/978-1-4614-3305-7_4</p>
+<p>Breiman, L. (2001a). Statistical modeling: the two cultures (with comments and a rejoinder by the author). Stat. Sci. 16, 199-231. doi: 10.1214/ss/1009213726</p>
+<p>Breiman, L. (2001b). Random forests. Mach. Learn. 45, 5-32. doi: 10.1023/A:1010933404324</p>
+<p>Broda, M.D., Wang, T.-W., Joy, J., Parker, L., Chen, C.-C., Liu, X., Corning, A., Hui, J., Xia, Y., Greene, M., Boateng, O., &amp; Chang, C.-N. (2026). Rise of the Machines? A Scoping Review of Machine Learning Applications for Data Analysis in Mainstream Education Research and Implications for Teaching Research Methods. Teaching Educational Research Methods, 1(2). https://doi.org/10.5149/term.4635</p>
+<p>Carolan, B. V., Weiss, C. C., and Matthews, J. S. (2015). Which middle school model works best? Evidence from the Early Childhood Longitudinal Study. Youth Soc. 47, 591-614. doi: 10.1177/0044118X13478625</p>
+<p>Carroll, J. M., Yeager, D. S., Buontempo, J., Hecht, C., Cimpian, A., Mhatre, P., et al. (2023). Mindset × context: schools, classrooms, and the unequal translation of expectations into math achievement. Monogr. Soc. Res. Child Dev. 88, 7-109. doi: 10.1111/mono.12471</p>
+<p>Çebi, A., and Güyer, T. (2020). Students&#x27; interaction patterns in different online learning activities and their relationship with motivation, self-regulated learning strategy and learning performance. Educ. Inf. Technol. 25, 3975-3993. doi: 10.1007/s10639-020-10151-1</p>
+<p>Chen, F., and Cui, Y. (2020). Utilizing student time series behaviour in learning management systems for early prediction of course performance. J. Learn. Anal. 7, 1-17. doi: 10.18608/jla.2020.72.1</p>
+<p>Chow, J. C., and Hampton, L. H. (2022). A systematic review of sequential multiple-assignment randomized trials in educational research. Educ. Psychol. Rev. 34, 1343-1369. doi: 10.1007/s10648-022-09660-x</p>
+<p>Chung, J. Y., and Lee, S. (2019). Dropout early warning systems for high school students using machine learning. Child. Youth Serv. Rev. 96, 346-353. doi: 10.1016/j.childyouth.2018.11.030</p>
+<p>Dara, S., Dhamercherla, S., Jadav, S. S., Babu, C. M., and Ahsan, M. J. (2022). Machine learning in drug discovery: a review. Artif. Intell. Rev. 55, 1947-1999. doi: 10.1007/s10462-021-10058-4</p>
+<p>Demszky, D., Liu, J., Mancenido, Z., Cohen, J., Hill, H., Jurafsky, D., et al. (2021). &quot;Measuring conversational uptake: a case study on student-teacher interactions,&quot; in Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (Volume 1: Long Papers) (Stroudsburg, PA: Association for Computational Linguistics), 1638-1653. doi: 10.18653/v1/2021.acl-long.130</p>
+<p>Descartes, R. (1850). Discourse on the Method of Rightly Conducting the Reason, and Seeking Truth in the Sciences. Edinburgh: Sutherland and Knox. (Original work published 1637)</p>
+<p>Drucker, H., Burges, C. J. C., Kaufman, L., Smola, A., and Vapnik, V. (1997). &quot;Support vector regression machines,&quot; in Advances in Neural Information Processing Systems 9, eds. M. C. Mozer, M. I. Jordan, and T. Petsche (Cambridge, MA: MIT Press), 155-161.</p>
+<p>Fayyad, U., Piatetsky-Shapiro, G., and Smyth, P. (1996). From data mining to knowledge discovery in databases. AI Mag. 17, 37-54. doi: 10.1609/aimag.v17i3.1230</p>
+<p>Frawley, W. J., Piatetsky-Shapiro, G., and Matheus, C. J. (1992). Knowledge discovery in databases: an overview. AI Mag. 13, 57-70. doi: 10.1609/aimag.v13i3.1011</p>
+<p>Friedman, J. H. (2001). Greedy function approximation: a gradient boosting machine. Ann. Stat. 29, 1189-1232. doi: 10.1214/aos/1013203451</p>
+<p>Fuchs, D., and Fuchs, L. S. (2006). Introduction to response to intervention: what, why, and how valid is it?. Read. Res. Q. 41, 93-99. doi: 10.1598/RRQ.41.1.4</p>
+<p>Gándara, D., Anahideh, H., Ison, M. P., and Picchiarini, L. (2024). Inside the black box: detecting and mitigating algorithmic bias across racialized groups in college student- success prediction. AERA Open 10. doi: 10.1177/23328584241258741</p>
+<p>Glaser, B. G., and Strauss, A. L. (2017). The Discovery of Grounded Theory: Strategies for Qualitative Research. New York, NY: Routledge. doi: 10.4324/9780203793206 (Original work published 1967)</p>
+<p>Gomes, C. M. A., and Jelihovschi, E. (2020). Presenting the regression tree method and its application in a large-scale educational dataset. Int. J. Res. Method Educ. 43, 201-221. doi: 10.1080/1743727X.2019.1654992</p>
+<p>Hastie, T., Tibshirani, R., and Friedman, J. (2009). The Elements of Statistical Learning: Data Mining, Inference, and Prediction. New York, NY: Springer. doi: 10.1007/978-0-387-84858-7</p>
+<p>Hedges, L. V. (2018). Challenges in building usable knowledge in education. J. Res. Educ. Eff. 11, 1-21. doi: 10.1080/19345747.2017.1375583</p>
+<p>Hew, K. F., Hu, X., Qiao, C., and Tang, Y. (2020). What predicts student satisfaction with MOOCs: a gradient boosting trees supervised machine learning and sentiment analysis approach. Comput. Educ. 145:103724. doi: 10.1016/j.compedu.2019.103724</p>
+<p>Hill, J., Linero, A., and Murray, J. (2020). Bayesian additive regression trees: a review and look forward. Annu. Rev. Stat. Appl. 7, 251-278. doi: 10.1146/annurev-statistics-031219-041110</p>
+<p>Holopainen, L., Taipale, A., and Savolainen, H. (2017). Implications of overlapping difficulties in mathematics and reading on self-concept and academic achievement. Int. J. Disabil. Dev. Educ. 64, 88-103. doi: 10.1080/1034912X.2016.1181257</p>
+<p>Hu, A. (2023). Heterogeneous treatment effects analysis for social scientists: a review. Soc. Sci. Res. 109:102810. doi: 10.1016/j.ssresearch.2022.102810</p>
+<p>Jacob, D. (2021). CATE meets ML: conditional average treatment effect and machine learning. Digit. Finance 3, 99-148. doi: 10.1007/s42521-021-00033-7</p>
+<p>Jacobucci, R., and Grimm, K. J. (2020). Machine learning and psychological research: the unexplored effect of measurement. Perspect. Psychol. Sci. 15, 809-816. doi: 10.1177/1745691620902467</p>
+<p>James, G., Witten, D., Hastie, T., and Tibshirani, R. (2013). An Introduction to Statistical Learning: With Applications in R. New York, NY: Springer. doi: 10.1007/978-1-4614-7138-7</p>
+<p>Jiang, X., &amp; Peng, L. (2025, September). A Causal Uplift Prediction Framework for AI-Driven Precision Teaching Interventions Based on Deep Learning. In Proceedings of the 2025 8th International Conference on Computer Information Science and Artificial Intelligence (pp. 1357-1362). https://doi.org/10.1145/3773365.3773579</p>
+<p>Juan, Y., Dai, Y., Yang, Y., and Zhang, J. (2021). Accelerating materials discovery using machine learning. J. Mater. Sci. Technol. 79, 178-190. doi: 10.1016/j.jmst.2020.12.010</p>
+<p>Krumm, A., Means, B., and Bienkowski, M. (2018). Learning Analytics Goes to School: A Collaborative Approach to Improving Education. New York, NY: Routledge. doi: 10.4324/9781315650722</p>
+<p>Kuhn, M., and Johnson, K. (2013). Applied Predictive Modeling. New York, NY: Springer. doi: 10.1007/978-1-4614-6849-3</p>
+<p>Künzel, S. R., Sekhon, J. S., Bickel, P. J., and Yu, B. (2019). Metalearners for estimating heterogeneous treatment effects using machine learning. Proc. Natl. Acad. Sci. U.S.A. 116, 4156-4165. doi: 10.1073/pnas.1804597116</p>
+<p>Lee, J.-E., Jindal, A., Patki, S. N., Gurung, A., Norum, R., and Ottmar, E. (2024). A comparison of machine learning algorithms for predicting student performance in an online mathematics game. Interact. Learn. Environ. 32, 5302-5316. doi: 10.1080/10494820.2023.2212726</p>
+<p>Lipton, Z. C. (2018). The mythos of model interpretability: in machine learning, the concept of interpretability is both important and slippery. Queue 16, 31-57. doi: 10.1145/3236386.3241340</p>
+<p>Locke, J. (1847). An Essay Concerning Human Understanding. Philadelphia, PA: Kay and Troutman. (Original work published 1689)</p>
+<p>Loh, W.-Y. (2014). Fifty years of classification and regression trees. Int. Stat. Rev. 82, 329-348. doi: 10.1111/insr.12016</p>
+<p>Lundberg, S. M., and Lee, S.-I. (2017). &quot;A unified approach to interpreting model predictions,&quot; in Advances in Neural Information Processing Systems 30 (Red Hook, NY: Curran Associates), 4765-4774.</p>
+<p>MacNell, N., Feinstein, L., Wilkerson, J., Salo, P. M., Molsberry, S. A., Fessler, M. B., et al. (2023). Implementing machine learning methods with complex survey data: lessons learned on the impacts of accounting sampling weights in gradient boosting. PLoS ONE 18:e0280387. doi: 10.1371/journal.pone.0280387</p>
+<p>Maimon, O., and Rokach, L. (2006). &quot;Introduction to knowledge discovery in databases,&quot; in Data Mining and Knowledge Discovery Handbook, eds. O. Maimon and L. Rokach (Boston, MA: Springer), 1-17. doi: 10.1007/0-387-25465-x_1</p>
+<p>Mayo, D. G., and Hand, D. (2022). Statistical significance and its critics: practicing damaging science, or damaging scientific practice?. Synthese 200:220. doi: 10.1007/s11229-022-03692-0NCES (n.d.). NCES Online Codebook. https://nces.ed.gov/datalab/onlinecodebook [Accessed December 17, 2024].</p>
+<p>Obermeyer, Z., Powers, B., Vogeli, C., and Mullainathan, S. (2019). Dissecting racial bias in an algorithm used to manage the health of populations. Science 366, 447-453. doi: 10.1126/science.aax2342</p>
+<p>Pustejovsky, J. E., and Tipton, E. (2022). Meta-analysis with robust variance estimation: expanding the range of working models. Prev. Sci. 23, 425-438. doi: 10.1007/s11121-021-01246-3</p>
+<p>RAND (n.d.). RAND Survey Panels. https://www.rand.org/education-and-labor/survey- panels.html [Accessed December 3, 2024].</p>
+<p>Roberts, D. R., Bahn, V., Ciuti, S., Boyce, M. S., Elith, J., Guillera-Arroita, G., et al. (2017). Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography 40, 913-929. doi: 10.1111/ecog.02881</p>
+<p>Rubin, D. B. (2005). Causal inference using potential outcomes: design, modeling, decisions. J. Am. Stat. Assoc. 100, 322-331. doi: 10.1198/016214504000001880</p>
+<p>Schneider, B., Saw, G., and Broda, M. (2016). A future for the National Education Longitudinal Program. AERA Open 2. doi: 10.1177/2332858416634686</p>
+<p>Schneider, J. W. (2015). Null hypothesis significance tests. A mix-up of two different theories: the basis for widespread confusion and numerous misinterpretations. Scientometrics 102, 411-432. doi: 10.1007/s11192-014-1251-5</p>
+<p>Shu, X., and Ye, Y. (2023). Knowledge discovery: methods from data mining and machine learning. Soc. Sci. Res. 110:102817. doi: 10.1016/j.ssresearch.2022.102817</p>
+<p>Strobl, C., Kopf, J., and Zeileis, A. (2015). Rasch trees: a new method for detecting differential item functioning in the Rasch model. Psychometrika 80, 289-316. doi: 10.1007/s11336-013-9388-3</p>
+<p>Strobl, C., Malley, J., and Tutz, G. (2009). An introduction to recursive partitioning: rationale, application, and characteristics of classification and regression trees, bagging, and random forests. Psychol. Methods 14, 323-348. doi: 10.1037/a0016973</p>
+<p>Tipton, E., and Olsen, R. B. (2018). A review of statistical methods for generalizing from evaluations of educational interventions. Educ. Res. 47, 516-524. doi: 10.3102/0013189X18781522</p>
+<p>Titterington, M. (2010). Neural networks. Wiley Interdiscip. Rev. Comput. Stat. 2, 1-8. doi: 10.1002/wics.50</p>
+<p>Tourangeau, K., Nord, C., Le, T., Wallner-Allen, K., Vaden-Kiernan, N., Blaker, L., et al. (2019). Early Childhood Longitudinal Study, Kindergarten Class of 2010-11 (ECLS- K:2011) User&#x27;s Manual for the ECLS-K:2011 Kindergarten-Fifth Grade Data File and Electronic Codebook, Public Version. Washington, DC: U.S. Department of Education, National Center for Education Statistics.</p>
+<p>Vamathevan, J., Clark, D., Czodrowski, P., Dunham, I., Ferran, E., Lee, G., et al. (2019). Applications of machine learning in drug discovery and development. Nat. Rev. Drug Discov. 18, 463-477. doi: 10.1038/s41573-019-0024-5</p>
+<p>van de Schoot, R., de Bruin, J., Schram, R., Zahedi, P., de Boer, J., Weijdema, F., et al. (2021). An open source machine learning framework for efficient and transparent systematic reviews. Nat. Mach. Intell. 3, 125-133. doi: 10.1038/s42256-020-00287-7</p>
+<p>Van Lissa, C. J. (2020). &quot;Small sample meta-analyses: exploring heterogeneity using MetaForest,&quot; in Small Sample Size Solutions: A Guide for Applied Researchers and Practitioners, eds. R. van de Schoot and M. Miočević (London: Routledge), 186-202. doi: 10.4324/9780429273872-16</p>
+<p>Vogt, W. P., Gardner, D. C., and Haeffele, L. M. (2012). When to Use What Research Design. New York, NY: Guilford Press.</p>
+<p>Wasserstein, R. L., and Lazar, N. A. (2016). The ASA statement on p-values: context, process, and purpose. Am. Stat. 70, 129-133. doi: 10.1080/00031305.2016.1154108</p>
+<p>Xu, F., Uszkoreit, H., Du, Y., Fan, W., Zhao, D., and Zhu, J. (2019). &quot;Explainable AI: a brief survey on history, research areas, approaches and challenges,&quot; in Natural Language Processing and Chinese Computing, eds. J. Tang, M.-Y. Kan, D. Zhao, S. Li, and H. Zan (Cham: Springer), 563-574. doi: 10.1007/978-3-030-32236-6_51</p>
+<p>Xu, M., Kushner Benson, S. N., Mudrey-Camino, R., and Steiner, R. P. (2010). The relationship between parental involvement, self-regulated learning, and reading achievement of fifth graders: a path analysis using the ECLS-K database. Soc. Psychol. Educ. 13, 237-269. doi: 10.1007/s11218-009-9104-4</p>
+<p>Yang, J., Kinshuk, and An, Y. (2023). A survey of the literature: how scholars use text mining in educational studies?. Educ. Inf. Technol. 28, 2071-2090. doi: 10.1007/s10639-022-11193-3</p>
+<p>Ziegler, A., and König, I. R. (2014). Mining data with random forests: current options for real- world applications. Wiley Interdiscip. Rev. Data Min. Knowl. Discov. 4, 55-63. doi: 10.1002/widm.1114 Appendix References</p>
+<p>Allaire, J., and Chollet, F. (2024). keras: R Interface to &#x27;Keras&#x27;. R package version [version]. https://CRAN.R-project.org/package=keras</p>
+<p>Athey, S., Tibshirani, J., and Wager, S. (2019). Generalized random forests. Ann. Stat. 47, 1148- 1178. doi: 10.1214/18-AOS1709</p>
+<p>Battocchi, K., Dillon, E., Hei, M., Lewis, G., Oka, P., Oprescu, M., et al. (2019). EconML: A Python Package for ML-Based Heterogeneous Treatment Effects Estimation. Version [version]. https://github.com/py-why/EconML</p>
+<p>Chen, T., He, T., Benesty, M., Khotilovich, V., Tang, Y., Cho, H., et al. (2024). xgboost: Extreme Gradient Boosting. R package version [version]. https://CRAN.R-project.org/package=xgboost</p>
+<p>Frick, H., Chow, F., Kuhn, M., Mahoney, M., Silge, J., and Wickham, H. (2024). rsample: General Resampling Infrastructure. R package version [version]. https://CRAN.R- project.org/package=rsample</p>
+<p>Friedman, J. H., Hastie, T., and Tibshirani, R. (2010). Regularization paths for generalized linear models via coordinate descent. J. Stat. Softw. 33, 1-22. doi: 10.18637/jss.v033.i01</p>
+<p>Kuhn, M., and Vaughan, D. (2024). parsnip: A Common API to Modeling and Analysis Functions. R package version [version]. https://CRAN.R-project.org/package=parsnip</p>
+<p>Kuhn, M., and Wickham, H. (2020). Tidymodels: A Collection of Packages for Modeling and Machine Learning Using Tidyverse Principles. https://www.tidymodels.org</p>
+<p>Kuhn, M., Vaughan, D., and Hvitfeldt, E. (2024). yardstick: Tidy Characterizations of Model Performance. R package version [version]. https://CRAN.R-project.org/package=yardstick</p>
+<p>Kuhn, M., Wickham, H., and Hvitfeldt, E. (2024). recipes: Preprocessing and Feature Engineering Steps for Modeling. R package version [version]. https://CRAN.R- project.org/package=recipes</p>
+<p>Liaw, A., and Wiener, M. (2002). Classification and regression by randomForest. R News 2, 18- 22.</p>
+<p>Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., et al. (2011). Scikit-learn: machine learning in Python. J. Mach. Learn. Res. 12, 2825-2830.</p>
+<p>Vaughan, D., and Couch, S. (2024). workflows: Modeling Workflows. R package version [version]. https://CRAN.R-project.org/package=workflows</p>
+<p>Wright, M. N., and Ziegler, A. (2017). ranger: a fast implementation of random forests for high dimensional data in C++ and R. J. Stat. Softw. 77, 1-17. doi: 10.18637/jss.v077.i01</p>
+<p>Figure 1. Revised knowledge discovery in databases (KDD) process. Adapted from Aguagallo et al. (2023).</p>
+<p>Figure 2. Hypothetical classification tree predicting landline use. Each terminal node shows the predicted outcome and the percentage of participants in that node with that outcome.The initial split (or root node) at the top of the tree is based on the participant&#x27;s age (&quot;Is the participant&#x27;s age greater than 60?&quot;). Age is therefore a strong predictor of landline ownership, as older individuals are more likely to maintain traditional technology like landlines.At this point, the tree splits into two branches, with older participants funneling to the left and younger participants to the right. The process of testing potential splits across all variables is then repeated separately for both branches. The second split for participants over 60 examines their length of residence (&quot;Has the participant lived in their residence for less than 20 years?&quot;). For the right branch, participants aged 60 or younger, the split examines proximity to a metro area (&quot;Does the participant live within 100 miles of a metro area?&quot;). This variable might capture access to mobile networks or cultural factors affecting landline ownership.Moving down to the third level of the tree, we now arrive at what are called terminal nodes, which are the final &quot;buckets&quot; into which individuals are placed according to the pattern of their responses to the variables above. Each of these nodes is associated with a final prediction, which reflects the probabilities of having a landline (e.g., 86%, 5%, 28%, and 65%). These probabilities indicate how strongly the chosen predictors distinguish between groups.Moving From a Tree to the Forest While useful, regression trees have several limitations, including high sensitivity to the order in which variables are selected by the algorithm, mediocre predictive performance, and a tendency to overfit the model to the data(Kuhn and Johnson, 2013). In these models, slight changes in the data can affect the order of variable selection, which can result in large changes in a final regression tree solution. To counter some of the limitations of regression trees, researchers often turn to random forest models(Breiman, 2001a). Random forests are a type of &quot;ensemble</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
