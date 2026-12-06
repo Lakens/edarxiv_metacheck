@@ -1,14 +1,8 @@
 {
  "newest": "2026-12-05T06:23:12.457932",
  "backfill_day": "2026-12-04",
- "backfill_sent": 9,
- "queue": [
-  {
-   "id": "dpb6x_v1",
-   "published": "2026-12-05T01:40:14.995351",
-   "source": "older"
-  }
- ],
+ "backfill_sent": 10,
+ "queue": [],
  "tries": {},
  "skipped": {},
  "failed": {},
