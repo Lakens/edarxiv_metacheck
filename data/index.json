@@ -418,6 +418,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "p9g2m_v1",
+   "base_id": "p9g2m",
+   "version": 1,
+   "title": "The hand that rocks the cradle: revaluing academic labour and recognizing the centrality of care work",
+   "authors": [
+    "Sahana V Rajan"
+   ],
+   "published": "2026-12-04T23:24:07.614270",
+   "url": "https://osf.io/preprints/edarxiv/p9g2m_v1/",
+   "checked": "2026-12-06T17:52:38+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
