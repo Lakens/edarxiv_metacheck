@@ -1,6 +1,40 @@
 {
  "papers": [
   {
+   "id": "349rc_v1",
+   "base_id": "349rc",
+   "version": 1,
+   "title": "Stealth Assessments in Technology-Rich Learning Environments: A Systematic Review of Implementation, Modeling, and Psychometric Quality",
+   "authors": [
+    "Seyedahmad Rahimi",
+    "Esmaeiligoujar, Salah",
+    "Valerie Shute",
+    "Deniz Ercan"
+   ],
+   "published": "2026-12-06T23:53:47.697967",
+   "url": "https://osf.io/preprints/edarxiv/349rc_v1/",
+   "checked": "2026-12-06T23:55:24+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "u284d_v2",
    "base_id": "u284d",
    "version": 2,

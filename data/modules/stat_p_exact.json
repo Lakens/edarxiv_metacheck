@@ -3,6 +3,7 @@
  "module": "stat_p_exact",
  "looked_at": [
   "2tfp3_v1",
+  "349rc_v1",
   "396sf_v1",
   "3utak_v1",
   "4u5we_v1",
@@ -46,6 +47,22 @@
   "y3vka_v1"
  ],
  "papers": [
+  {
+   "id": "349rc_v1",
+   "title": "Stealth Assessments in Technology-Rich Learning Environments: A Systematic Review of Implementation, Modeling, and Psychometric Quality",
+   "url": "https://osf.io/preprints/edarxiv/349rc_v1/",
+   "published": "2026-12-06T23:53:47.697967",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 8 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "These studies also contributed content-related evidence: physics experts linked game outcomes to concepts in Shute, Rahimi modes of crea.tiles: convergent-thinking performance correlated with abstract reasoning (r = .14, p = .008), whereas divergent-thinking flexibility correlated with the semantic-distance score on the alternative-uses task (r = .17, p < .005).",
+     "mark": "p < .005",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "5gwbh_v1",
    "title": "From Academic Risk Identification to Intervention: A Systematic Review of Institutional Responses in Higher Education",
