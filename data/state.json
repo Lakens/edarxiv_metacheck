@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-05T06:23:12.457932",
  "backfill_day": "2026-12-03",
- "backfill_sent": 21,
+ "backfill_sent": 22,
  "queue": [
-  {
-   "id": "3utak_v1",
-   "published": "2026-12-04T22:52:43.694250",
-   "source": "older"
-  },
   {
    "id": "q9hvm_v1",
    "published": "2026-12-04T22:51:34.692200",
@@ -87,5 +82,6 @@
    "checked": "2026-12-06T17:29:01+00:00",
    "why": "We found 1 OSF link, but no accessible registrations. 1 OSF link could not be checked, because the OSF did not answer."
   }
- }
+ },
+ "again_search": 2
 }

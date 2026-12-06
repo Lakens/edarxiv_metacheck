@@ -3,6 +3,7 @@
  "module": "ethics_check",
  "looked_at": [
   "2tfp3_v1",
+  "3utak_v1",
   "5cfha_v2",
   "6p8a2_v1",
   "8ju4k_v3",
@@ -59,6 +60,16 @@
    "title": "A framework for critical AI literacy in higher education",
    "url": "https://osf.io/preprints/edarxiv/9j586_v1/",
    "published": "2026-12-04T22:59:05.659488",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "3utak_v1",
+   "title": "Item Interpretation Theory: Constructing and Validating Text Summaries of Student Performance",
+   "url": "https://osf.io/preprints/edarxiv/3utak_v1/",
+   "published": "2026-12-04T22:52:43.694250",
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",

@@ -640,6 +640,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "3utak_v1",
+   "base_id": "3utak",
+   "version": 1,
+   "title": "Item Interpretation Theory: Constructing and Validating Text Summaries of Student Performance",
+   "authors": [
+    "Hotaka Maeda",
+    "Yikai Lu"
+   ],
+   "published": "2026-12-04T22:52:43.694250",
+   "url": "https://osf.io/preprints/edarxiv/3utak_v1/",
+   "checked": "2026-12-06T19:36:03+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
