@@ -6,6 +6,7 @@
   "6p8a2_v1",
   "8ju4k_v3",
   "8vdme_v1",
+  "cgyf6_v1",
   "jqaxz_v6",
   "stpr9_v1",
   "xqf8r_v1"
@@ -19,6 +20,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://osf.io/7wvjk (API rate limit exhausted: The OSF key provided by metacheck has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "cgyf6_v1",
+   "title": "Superheroes Against Superbugs: Lessons from a Participatory School-Based Engagement Programme on Antibiotic Resistance in India",
+   "url": "https://osf.io/preprints/edarxiv/cgyf6_v1/",
+   "published": "2026-12-05T02:10:20.241594",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 7 files in 3 repositories. The paper cites https://doi.org/10.5281/zenodo.24520196, https://doi.org/10.5281/zenodo.24435435, https://doi.org/10.5281/zenodo.24549175 only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  We found 0 README files and 3 repositories without READMEs.\n-  We found 1 file naming problem to fix.",
    "findings": []
   }
  ]

@@ -6,9 +6,27 @@
   "6p8a2_v1",
   "8ju4k_v3",
   "8vdme_v1",
+  "cgyf6_v1",
   "jqaxz_v6",
   "stpr9_v1",
   "xqf8r_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "cgyf6_v1",
+   "title": "Superheroes Against Superbugs: Lessons from a Participatory School-Based Engagement Programme on Antibiotic Resistance in India",
+   "url": "https://osf.io/preprints/edarxiv/cgyf6_v1/",
+   "published": "2026-12-05T02:10:20.241594",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Archer, L., Dawson, E., DeWitt, J., Seakins, A., & Wong, B. (2015). \"Science capital\": A conceptual, methodological, and empirical argument for extending bourdieusian notions of capital beyond the arts. Journal of Research in Science Teaching, 52(7), 922-948.",
+     "link": "https://doi.org/10.1080/02671522.2019.1678062",
+     "note": "Replication, outcome: successful. Moote, J., Archer, L., DeWitt, J., & MacLeod, E. (2019). Who has high science capital? An exploration of emerging patterns of science capital among students aged 17/18 in England. Research Papers in Education, 36(4), 402–422."
+    }
+   ]
+  }
+ ]
 }

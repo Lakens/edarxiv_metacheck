@@ -216,6 +216,40 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "cgyf6_v1",
+   "base_id": "cgyf6",
+   "version": 1,
+   "title": "Superheroes Against Superbugs: Lessons from a Participatory School-Based Engagement Programme on Antibiotic Resistance in India",
+   "authors": [
+    "Sarah Iqbal",
+    "Ponnari Gottipati",
+    "Madhuri Dutta",
+    "Somdatta Karak"
+   ],
+   "published": "2026-12-05T02:10:20.241594",
+   "url": "https://osf.io/preprints/edarxiv/cgyf6_v1/",
+   "checked": "2026-12-06T17:33:50+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "yellow",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

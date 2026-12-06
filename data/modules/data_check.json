@@ -6,6 +6,7 @@
   "6p8a2_v1",
   "8ju4k_v3",
   "8vdme_v1",
+  "cgyf6_v1",
   "jqaxz_v6",
   "stpr9_v1",
   "xqf8r_v1"
@@ -20,6 +21,287 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/7wvjk (could not be listed: API rate limit exhausted: The OSF key provided by metacheck has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)).",
    "findings": []
+  },
+  {
+   "id": "cgyf6_v1",
+   "title": "Superheroes Against Superbugs: Lessons from a Participatory School-Based Engagement Programme on Antibiotic Resistance in India",
+   "url": "https://osf.io/preprints/edarxiv/cgyf6_v1/",
+   "published": "2026-12-05T02:10:20.241594",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 7 files: 2 data, 5 documentation.\n-  We found 2 tabular data files and extracted 44 columns from 2 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3). We ran automated data-quality checks on 44 columns; 5 columns have at least one potential issue (5 columns whose name contains file-illegal characters or is excessively long). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx [Cohort A - pre]",
+     "column": "SaS pilot | Anonymised questionnaire coding",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx [Cohort A - post]",
+     "column": "SaS pilot | Anonymised questionnaire coding",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx [Cohort B - pre]",
+     "column": "SaS pilot | Anonymised questionnaire coding",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx [Cohort B - post]",
+     "column": "SaS pilot | Anonymised questionnaire coding",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": "SaS pilot | Anonymised questionnaire coding",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort A - pre",
+     "detail": "30 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort A - pre",
+     "detail": "2 merged ranges (A1:J1, A2:J2) break the rectangular grid."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort A - pre",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort A - pre",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort A - post",
+     "detail": "27 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort A - post",
+     "detail": "2 merged ranges (A1:I1, A2:I2) break the rectangular grid."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort A - post",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort A - post",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort B - pre",
+     "detail": "30 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort B - pre",
+     "detail": "2 merged ranges (A1:J1, A2:J2) break the rectangular grid."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort B - pre",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort B - pre",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort B - post",
+     "detail": "27 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort B - post",
+     "detail": "2 merged ranges (A1:I1, A2:I2) break the rectangular grid."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort B - post",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Cohort B - post",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank baseline form",
+     "detail": "30 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank baseline form",
+     "detail": "2 merged ranges (A1:J1, A2:J2) break the rectangular grid."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank baseline form",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank baseline form",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank endline form",
+     "detail": "27 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank endline form",
+     "detail": "2 merged ranges (A1:I1, A2:I2) break the rectangular grid."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank endline form",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank endline form",
+     "detail": "8 columns are empty or have a blank header."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Read me",
+     "detail": "12 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Read me",
+     "detail": "1 merged range (A1:B1) breaks the rectangular grid."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Read me",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Read me",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Parent response codes",
+     "detail": "18 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Parent response codes",
+     "detail": "2 merged ranges (A1:F1, A2:F2) break the rectangular grid."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Parent response codes",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Parent response codes",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank coding template",
+     "detail": "18 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank coding template",
+     "detail": "2 merged ranges (A1:F1, A2:F2) break the rectangular grid."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank coding template",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Blank coding template",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Read me",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Read me",
+     "detail": "1 merged range (A1:B1) breaks the rectangular grid."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Read me",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Read me",
+     "detail": "1 column is empty or has a blank header."
+    }
+   ]
   }
  ]
 }
