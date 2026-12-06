@@ -6,6 +6,7 @@
   "3utak_v1",
   "4u5we_v1",
   "5cfha_v2",
+  "5gwbh_v1",
   "6p8a2_v1",
   "87cxr_v1",
   "8ju4k_v3",
@@ -40,6 +41,27 @@
   "y3vka_v1"
  ],
  "papers": [
+  {
+   "id": "5gwbh_v1",
+   "title": "From Academic Risk Identification to Intervention: A Systematic Review of Institutional Responses in Higher Education",
+   "url": "https://osf.io/preprints/edarxiv/5gwbh_v1/",
+   "published": "2026-12-06T23:20:24.512439",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 3 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "(2019) (Journal) US; U. South Carolina; economics; 640; local RD 228 Early performance <70% → Successcentre referral Sharp RD Final-examination score +5 to +8 pp near the cutoff; referral-offer comparison INT016 Brady (2017) (Thesis) US; selective private university; first probation; Cohort 1: 61; later: 300 Probation → Attuned vs standard warning RCT + later cohorts Academic standing improved in the initial cohort; not reproduced later INT017 Kay & Bostock (2023) (Journal) NZ; U. Canterbury; second-year courses; Intervention recipients 319; control/analysis N NR 7 days no LMS activity → Automated SMS/email nudge RCT LMS activity peak +39% (day 5); GPA: absolute between-group difference 0.35 on -1 to 9 scale (p ≈ .285); direction not reported INT018 Yang & Ogata (2023) (Journal) Accounting-information-systems course; country/site not reported; 45 intervention; 42 control Topic-level engagement and knowledge measures → Remedial recommendations Nonrandom classes Post-test 87.4 vs 76.7 INT019 Dwyer (2017) (Thesis) US; Virginia CC system; Model 118,945; flagged 13,747 Faculty academic alerts → Student email and staff notification Matched non-flagged controls + flag-count model College-level courses: persistence OR 1.22 per academic alert (95% CI 1.19-1.25); association from the alert-count model.",
+     "mark": "p ≈ .285",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "(2026) (Journal) DE; state university; Analysed 1,263 Predicted dropout ≥ 0.5 → Warning email RCT Dropout 72% vs 66% (+6.3 pp, SE 2.8; p < .05); no faster dropout timing; inactive subgroup no measurable response INT044 Figueroa-Cañas & Sancho-Vinuesa (2024) (Journal) ES; UOC; online statistics; 35 vs 36 Missed at least one of the first two quizzes → Email + deadline extension Historical Final-exam attendance 28.6% (10/35) vs 11.1% (4/36); no statistical comparison reported INT045 de Oliveira (2024) (Journal) US; public university; 17,861; alerted 1,153 Instructor risk flag → Alert + request to meet professor or retention specialist Matching/weighting Midterm-to-final grade-change ATT -0.135 to -0.08 points (0-4 scale), across specifications INT046 Espinoza & Genna (2021) (Journal) US; public HSI; intro courses; Y1 1,787; Y2 795 Assessment performance tiers → Tiered feedback Concurrent nonrandom sections Grades higher; withdrawals lower INT047 Dawson et al.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "ek6mq_v1",
    "title": "Artificial intelligence (AI) and information seeking: A comparative exploration of AI chatbots, search engines, and library resources as information sources among university students",

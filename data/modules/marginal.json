@@ -6,6 +6,7 @@
   "3utak_v1",
   "4u5we_v1",
   "5cfha_v2",
+  "5gwbh_v1",
   "6p8a2_v1",
   "87cxr_v1",
   "8ju4k_v3",
@@ -39,5 +40,20 @@
   "xt5dm_v1",
   "y3vka_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "5gwbh_v1",
+   "title": "From Academic Risk Identification to Intervention: A Systematic Review of Institutional Responses in Higher Education",
+   "url": "https://osf.io/preprints/edarxiv/5gwbh_v1/",
+   "published": "2026-12-06T23:20:24.512439",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 1 effect with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "The higher GPA may therefore reflect who remained rather than better performance. Casey et al. (2018) found that students placed on probation had higher GPAs, but third-term enrollment was about 5 percentage points lower (marginally significant)."
+    }
+   ]
+  }
+ ]
 }

@@ -6,6 +6,7 @@
   "3utak_v1",
   "4u5we_v1",
   "5cfha_v2",
+  "5gwbh_v1",
   "6p8a2_v1",
   "87cxr_v1",
   "8ju4k_v3",
@@ -40,6 +41,16 @@
   "y3vka_v1"
  ],
  "papers": [
+  {
+   "id": "5gwbh_v1",
+   "title": "From Academic Risk Identification to Intervention: A Systematic Review of Institutional Responses in Higher Education",
+   "url": "https://osf.io/preprints/edarxiv/5gwbh_v1/",
+   "published": "2026-12-06T23:20:24.512439",
+   "report_page": true,
+   "light": "info",
+   "summary": "No preregistration links were found.",
+   "findings": []
+  },
   {
    "id": "y3vka_v1",
    "title": "Perceived Personality Change and Big Five Scores During Teachers’ First Two Years in Gifted Education",

@@ -1,0 +1,2011 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: From Academic Risk Identification to
+Intervention: A Systematic Review of Institutional Responses in Higher
+Education</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+From Academic Risk Identification to Intervention: A Systematic Review
+of Institutional Responses in Higher Education
+</p>
+<p class="meta">
+2026-12-07 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<a class="count fix" href="#fix"><b>2</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>12</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="fix">To fix <span class="n">(2)</span></h2>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Marginal Significance</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>You described 1 effect with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>You described effects with terms related to ‘marginally significant’.
+If <em>p</em> values above 0.05 are interpreted as an effect, you
+inflate the alpha level, and increase the Type 1 error rate. If a
+<em>p</em> value is higher than the prespecified alpha level, it should
+be interpreted as a non-significant result.</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Text
+</th>
+<th style="text-align:left;">
+Section Header
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+The higher GPA may therefore reflect who remained rather than better
+performance. Casey et al. (2018) found that students placed on probation
+had higher GPAs, but third-term enrollment was about 5 percentage points
+lower (marginally significant).
+</td>
+<td style="text-align:left;">
+3.4.5 Academic standing and progression rules
+</td>
+</tr>
+</tbody>
+</table>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>For metascientific articles demonstrating the rate at which
+non-significant p-values are interpreted as marginally significant,
+see:</p>
+<p>Olsson-Collentine A, van Assen MALM, Hartgerink CHJ (2019). “The
+Prevalence of Marginally Significant Results in Psychology Over Time.”
+<em>Psychological Science</em>, <b>30</b>, 576–586.
+<a href="https://doi.org/10.1177/0956797619830326">doi:10.1177/0956797619830326</a>.</p>
+<p>For the list of terms used to identifify marginally significant
+results, see this <a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>.</p>
+</div>
+</div>
+</details>
+</div>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Exact
+P-Values</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 2 imprecise <em>p</em> values out of 3 detected <em>p</em>
+values.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Reporting <em>p</em> values imprecisely (e.g., <em>p</em> &lt; .05)
+reduces transparency, reproducibility, and re-use (e.g., in <em>p</em>
+value meta-analyses). Best practice is to report exact p-values with
+three decimal places (e.g., <em>p</em> = .032) unless <em>p</em> values
+are smaller than 0.001, in which case you can use <em>p</em> &lt;
+.001.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (e.g., “decreased at the <em>p</em>
+&lt; .05 significance threshold”).</p>
+<table class="dt-static">
+<colgroup>
+<col style="width:10%" />
+<col style="width:90%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align:left;">
+P-Value
+</th>
+<th style="text-align:left;">
+Text
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+p ≈ .285
+</td>
+<td style="text-align:left;">
+<ol start="2019" style="list-style-type: decimal">
+<li>(Journal) US; U. South Carolina; economics; 640; local RD 228 Early
+performance &lt;70% → Successcentre referral Sharp RD Final-examination
+score +5 to +8 pp near the cutoff; referral-offer comparison INT016
+Brady (2017) (Thesis) US; selective private university; first probation;
+Cohort 1: 61; l…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p &lt; .05
+</td>
+<td style="text-align:left;">
+<ol start="2026" style="list-style-type: decimal">
+<li>(Journal) DE; state university; Analysed 1,263 Predicted dropout ≥
+0.5 → Warning email RCT Dropout 72% vs 66% (+6.3 pp, SE 2.8; p &lt;
+.05); no faster dropout timing; inactive subgroup no measurable response
+INT044 Figueroa-Cañas &amp; Sancho-Vinuesa (2024) (Journal) ES; UOC;
+online statistics; 35 v…
+</td>
+</tr>
+</tbody>
+</table></li>
+</ol></li>
+</ol>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>The APA manual states: Report exact <em>p</em> values (e.g.,
+<em>p</em> = .031) to two or three decimal places. However, report
+<em>p</em> values less than .001 as <em>p</em> &lt; .001. However, 2
+decimals is too imprecise for many use-cases (e.g., a <em>p</em> value
+meta-analysis), so report <em>p</em> values with three digits.</p>
+<p>American Psychological Association (2020). <em>Publication manual of
+the American Psychological Association</em>, 7 edition. American
+Psychological Association.</p>
+</div>
+<p>:::</p>
+</details>
+<p>:::</p>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 2 non-significant p values that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<table class="dt-static">
+<colgroup>
+<col style="width:10%" />
+<col style="width:90%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align:left;">
+Text
+</th>
+<th style="text-align:left;">
+Sentence
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+p ≈ .285
+</td>
+<td style="text-align:left;">
+<ol start="2019" style="list-style-type: decimal">
+<li>(Journal) US; U. South Carolina; economics; 640; local RD 228 Early
+performance &lt;70% → Successcentre referral Sharp RD Final-examination
+score +5 to +8 pp near the cutoff; referral-offer comparison INT016
+Brady (2017) (Thesis) US; selective private university; first probation;
+Cohort 1: 61; l…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .634
+</td>
+<td style="text-align:left;">
+<ol start="2013" style="list-style-type: decimal">
+<li>(Conference) US; Western Michigan U.; engineering; 70 identified; 44
+attended a meeting Prior-term GPA 1.50-1.99 → Meeting + study plan
+Response comparison Within-group first-year GPA changes: +0.28 for
+meeting participants vs -0.41 for nonparticipants INT049 Velasco (2020)
+(Thesis) US; publi…
+</td>
+</tr>
+</tbody>
+</table></li>
+</ol></li>
+</ol>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</div>
+<p>:::</p>
+</details>
+<p>:::</p>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-3">Preregistration Check</a></p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(12)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a review or meta-analysis named in the title or
+abstract; a literature search; coding of published papers), so we do not
+expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>This systematic review examined what institutions did after
+identifying students as at risk, how these interventions were delivered,
+and what effects were reported.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-3">
+<summary>
+Preregistration Check
+</summary>
+<div class="fold">
+<p>No preregistration links were found.</p>
+<p>The article states that the study was not preregistered:</p>
+<blockquote>
+<p>Third, the protocol was not registered in advance, and some
+methodological decisions, including the prioritization of study designs,
+were refined during screening and data extraction.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 59 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 59 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 59 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+</div>
+<p>:::</p>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Higher education institutions identify students at academic risk through academic-standing rules, course-performance cutoffs, activity indicators, staff alerts, placement assessments, and predictive models, but identification can improve outcomes only if an effective response follows. This systematic review examined what institutions did after identifying students as at risk, how these interventions were delivered, and what effects were reported. We searched Scopus, Web of Science, ERIC, EconLit, IEEE Xplore, the ACM Digital Library, and ProQuest for English-language reports published between January 2010 and August 2026. Of 2,401 records screened, 64 reports met the eligibility criteria; 24 used randomized, student-ID, or cutoff-based designs, which were prioritized in a narrative synthesis. Students were identified more often through academic-standing rules and course performance than through predictive models. Most interventions were multicomponent and optional, and most relied on staff rather than automation. Favorable effects were reported for referral after poor early marks, attendance requirements, a structured probation program, coordinated outreach combining text, email, and phone contact, and an offer of intensive remediation. Warnings alone showed little benefit, and in one randomized trial a predicted-risk warning was followed by higher dropout. Outcomes often diverged: engagement rose without gains in grades, and some academic-standing rules raised grades while reducing enrollment. The findings suggest that the value of risk identification depends on when it occurs and whether it leads to accessible support. Evaluations should distinguish support offered from support received and report engagement, attainment, and progression separately.</p>
+<h3>1 Introduction</h3>
+<p>Academic failure and withdrawal have substantial consequences for both students and higher education institutions. Students who leave without completing a degree may incur educational costs and debt without obtaining the full labormarket benefits associated with graduation; across 18 European countries, university non-completers earned on average about 20% less than university graduates (Berlingieri &amp; Bolz, 2026). Institutions also bear financial consequences. Raisman (2013) estimated approximately $16.5 billion in foregone revenue associated with attrition across 1,669 U.S. four-year institutions in the 2010-2011 academic year. Academic difficulty and withdrawal often develop over time rather than occurring as a single event, creating opportunities to identify emerging problems before students fail or leave (Bean &amp; Metzner, 1985; Tinto, 1993). Institutions therefore use approaches such as GPA-based academic probation, courseperformance or activity thresholds, staff alerts, placement or diagnostic assessments, and statistical or machine-learning predictive models to identify students at academic risk. However, identification alone does not improve student outcomes; its value depends on what happens after students are identified as at risk.</p>
+<p>Once students are identified as academically at risk, institutions must decide what response should follow. This may involve a warning, referral, advising, tutoring, study-skills support, a required activity, or a change in academic requirements. These responses may differ in timing, intensity, participation requirements, delivery, tailoring, and follow-up. Offering support does not guarantee that students receive or use it, and greater engagement cannot be assumed to translate into better academic performance or continued enrollment. Understanding what happens after identification therefore requires distinguishing what was offered from what students received, and examining engagement, attainment, and progression as separate outcomes.</p>
+<h3>2.2 Eligibility criteria</h3>
+<p>All reports had to meet the report criteria (R1-R3; Table 1). We then assessed eligibility at two levels: reports were included if they described an implemented intervention meeting the intervention criteria (E1-E7) and contained at least one outcome analysis meeting the outcome criteria (O1-O6). For the report criteria, we included full texts written in English and published between 1 January 2010 and 27 August 2026. We chose 2010 as the start date because learning analytics and institutional early-alert systems developed mainly after that year, and we used the same date range for all identification methods so that the evidence for each method covers the same period. We checked the language of each report during screening rather than filtering by language in the database searches. We applied the same criteria to all publication types: journal articles, conference papers, dissertations, working papers, reports, and book chapters. The intervention criteria checked who the students were, how they were identified as at risk, and what response followed. The outcome criteria checked whether the report measured a student outcome after the intervention, against a control group or as change over time.</p>
+<p>Borderline cases were resolved using the following rules. Placement tests were eligible only when they identified an academic-readiness difficulty and the intervention occurred after enrollment. A diagnosis or general support need did not establish academic risk without evidence of academic difficulty. Staff alerts were eligible only when it followed a defined procedure. Targeted invitations and referrals counted as interventions even without student uptake, whereas staff-only risk scores or dashboards did not. A warning counted only when it communicated a next step, a source of support, or an academic consequence. Contact counts, replies, satisfaction, and prediction accuracy were not treated as student outcomes.</p>
+<h3>2.3 Information sources and search strategy</h3>
+<p>We searched Scopus, Web of Science, ERIC, EconLit, IEEE Xplore, ACM Digital Library, and selected ProQuest collections (Appendix A) on 27 August 2026. Search terms covered higher education, learning analytics, early alerts, prediction, academic probation, performance standards, and interventions, with syntax adapted to each database. Because evaluations of academic probation and grade cutoffs are often published in economics journals without learning-analytics terminology, we conducted an additional Scopus search targeting regression-discontinuity studies. Appendix A provides the complete search strategies, limits, and number of records retrieved from each source.</p>
+<h3>2.4 Record management and study selection</h3>
+<p>Following PRISMA 2020, we distinguish records (search results), reports (full-text publications), and investigations (the underlying empirical evaluations). We combined retrieved records and removed duplicates by DOI and title matching. Two reviewers independently screened titles and abstracts against the eligibility criteria; records that could not be excluded on the available information advanced to full-text assessment. The same two reviewers independently assessed full texts, first against the intervention criteria and then against the outcome criteria. Disagreements at both stages were resolved by consensus. Because several reports could describe the same investigation, the report served as the descriptive unit; Section 2.7 explains how related reports were handled.</p>
+<h3>2.5 Data extraction and intervention classification</h3>
+<p>Two reviewers extracted data using a predefined form covering identification method, intervention content, timing, intensity, participation, delivery, staff involvement, automation, tailoring, follow-up, and outcomes. We recorded planned intensity (contacts, sessions, duration) as reported, distinguished offers or assignments from documented receipt or participation, and coded features that a report did not describe as &quot;not reported&quot; rather than absent.</p>
+<p>We classified interventions by the function of the student-facing action rather than by program name or delivery technology, using six components: warnings or guidance, referral or outreach, advising or coaching, learning-skills instruction, subjectspecific support, and academic requirements. Identification methods and delivery features were coded separately, and a report could receive more than one code. Two rules shaped the delivery coding: electronic delivery was not treated as automation unless software was reported to perform an intervention task, and tailoring required student information to change the content or support pathway, not only eligibility.</p>
+<h3>2.6 Outcome evidence and interpretation</h3>
+<p>We grouped outcomes into three categories. Engagement covered what students did, such as attending class, submitting work, visiting an adviser, or using the learning platform. Attainment covered grades, such as exam marks, course grades, and GPA. Progression covered whether students continued their studies, such as credits earned, re-enrollment, withdrawal, dropout, and completion.</p>
+<p>Reports measured these outcomes in different ways, so we kept each report&#x27;s own definitions, time periods, and measures.</p>
+<p>We did not merge outcomes that differ in meaning, such as course withdrawal and leaving the university. Details for each report are given in Section 3.4 and Appendix Table B1.</p>
+<h3>2.7 Synthesis</h3>
+<p>The included studies differed in design, outcome measures, and follow-up periods, so their results could not be combined statistically. We therefore first summarized the reports descriptively by identification method, intervention function, and implementation characteristics, and then synthesized the outcome findings narratively. For the outcome synthesis, reports were grouped according to the academic problem that triggered the intervention: (1) poor early course performance, (2) academic probation, (3) low engagement or predicted future risk, (4) readiness gaps identified at entry, (5) other academicstanding or progression rules, and (6) staff alerts. Low engagement and predicted future risk were grouped together because, in many included studies, predictive models incorporated engagement-related indicators such as learning-platform activity, attendance, or submission behavior, making these two forms of risk closely related in practice.</p>
+<p>Among students identified as at risk, those who take up offered support may differ from those who do not, for example in motivation, so comparisons between participants and non-participants can be misleading. We therefore recorded each report&#x27;s evaluation design during data extraction and prioritized two types of design in which students did not choose whether to receive the intervention. In random or quasi-random assignment, chance decided which identified students received the intervention, either through a lottery or through an arbitrary rule such as odd versus even student ID numbers.</p>
+<p>In cutoff-based (regression-discontinuity) designs, students just below the institutional threshold that triggered the intervention, such as a GPA of 1.98 when the cutoff was 2.0, were compared with students just above it, who were similar but not identified. These designs were not assumed to be equally credible: each estimate was interpreted in light of its design&#x27;s assumptions, how it was implemented, and any limitations of the analysis. These prioritization criteria were developed during screening and data extraction, as the range of evaluation designs in the included reports became clear.</p>
+<p>For each report, we selected the primary outcome estimate designated by the authors as their main or preferred analysis. Examples included the principal assignment-based comparison in a randomized study and the estimate based on the authors&#x27; preferred bandwidth and functional form in a regression-discontinuity study. When the authors did not designate a primary estimate, we selected the adjusted estimate that they emphasized in their interpretation. If no single analysis was identified or emphasized, all eligible analytical specifications were retained. An unadjusted estimate was used only when no eligible adjusted estimate was available. These selection rules were applied irrespective of the direction or statistical significance of the findings, thereby avoiding the preferential selection of statistically significant results. Estimates comparing groups according to their original assignment were reported separately from estimates comparing students according to their actual participation in the intervention. Results were also kept separate when they concerned different outcomes, cohorts, or follow-up periods. Ranges of estimates obtained from different analytical specifications were distinguished from statistical confidence intervals.</p>
+<p>Because some reports described the same students or came from the same research program, we counted reports rather than independent studies. These counts show how much each type of intervention has been studied, not how many independent investigations exist or which interventions work best. Related reports were identified through overlaps in authors, institutions, cohorts, interventions, and study periods. To check whether they affected the descriptive findings, we repeated the counts after merging related reports. First, the three reports on the same Fall 2010 Chen cohort (INT014, INT059, INT061) were treated as one unit (62 units). Second, the four reports from the Moss, Yeaton, and Kelcey research program (INT002-INT004, INT007) were also treated as one unit (59 units), reflecting a shared research program rather than a shared cohort.</p>
+<h3>3 Results</h3>
+<p>Of the 2,401 records screened, 444 reports underwent full-text assessment. Of these, 157 met the intervention eligibility criteria, and 64 also met the outcome eligibility criteria and were included (Figure 1). The included reports comprised 39 journal articles, 15 dissertations or theses, 5 conference papers, 3 working papers, 1 research report, and 1 book chapter. Forty-two reports concerned the United States, 17 came from 13 other countries or regions (four from Australia, two from Thailand, and one each from Germany, Hong Kong, Italy, Jamaica, New Zealand, South Africa, Spain, Switzerland, Taiwan, the United Arab Emirates, and the United Kingdom), and the location of 5 could not be determined. Appendix Table B1 summarizes each report&#x27;s setting, sample, identification method, intervention, design, and findings</p>
+<h3>3.1 Identification methods (RQ1)</h3>
+<p>The included reports used seven approaches to identify students at academic risk (Table 2). The most common was an academic-standing rule (22 reports): students were placed on probation when their GPA fell below a set level, usually 2.0.</p>
+<p>Next came grade cutoffs in an ongoing course (13 reports), such as a midterm mark below 70% (Gordanier et al., 2019). Predictive models were used in 11 reports; these combined several variables, such as grades and learning-platform activity, to estimate a student&#x27;s chance of failing or dropping out (e.g., Grafe et al., 2025). Fewer reports used activity rules, such as poor attendance or missed submissions (9), placement or diagnostic tests (4), or a composite admission score (1). In eight reports, students were identified through staff alerts: instructors or advisers decided which students were at risk and reported them through a formal institutional alert procedure.</p>
+<p>Overall, simple rules based on grades or behavior were more common than predictive models. This pattern may partly reflect our search, which specifically targeted probation and cutoff studies. Grouping related reports did not change the order. The approaches also differed in when students were identified, and this affected what an intervention could still change: • At entry: placement tests and admission scores identified students before their studies began.</p>
+<p>• During a course: grade cutoffs, activity rules, staff alerts, and most predictive models identified students while the course was still running, so the current course outcome could still improve.</p>
+<p>• After a term: academic-standing rules identified students only once the term had ended. Their grades for that term were already fixed, so support could only aim to prevent problems in later terms.</p>
+<h3>3.2 Interventions following identification (RQ2)</h3>
+<p>Table 3 shows the intervention components reported in the included studies. Most interventions combined several components rather than relying on a single action: 45 of the 64 reports described multicomponent interventions. Warnings or guidance were the most common component (37 reports), followed by referral or outreach and academic requirements (25 reports each). Advising, coaching, or mentoring and learning-skills instruction were less frequent, and subject-specific support, such as tutoring or remedial teaching, appeared in only five reports.</p>
+<p>The type of intervention tended to vary with the identification method, although not strictly. Academic-standing rules usually led to warnings, advising, or a required success course (Bowman et al., 2020; McGrath &amp; Burd, 2012; Moss &amp; Yeaton, 2015). Grade cutoffs during a course more often led to referral to existing support or an attendance requirement (Dobkin et al., 2010; Gordanier et al., 2019). Predictive models and activity rules mostly prompted outreach by email, text message, or telephone (Herodotou et al., 2020; Kay &amp; Bostock, 2023; Rust &amp; Motz, 2026). Placement tests could lead to remedial instruction; the most intensive example was an offer of 160 hours of mathematics and language teaching (De Paola &amp; Scoppa, 2014). In short, institutions mostly communicated with students, referred them to support, or imposed requirements. Direct teaching of subject content was rare.</p>
+<h3>3.3 Delivery and implementation (RQ3)</h3>
+<p>Table 4 summarizes how the interventions were delivered. Most were offered rather than required: participation was optional in 39 reports, required in 18, and mixed or conditional in 7, for example when one component was required and another optional. Direct support from staff or peers was reported in 37 reports, so human involvement remained central.</p>
+<p>Electronic communication or materials were used in 45 reports, usually alongside staff support. Explicit automation, however, was uncommon: six reports described automated or system-batched messages, and three used software-generated recommendations or software-based tutoring. Software was thus used mainly to contact students, while advising, coaching, and teaching were delivered by people.</p>
+<p>Twenty-one reports tailored content or support to individual students, and 29 included planned follow-up or repeated cycles of identification and contact. Intensity varied widely, from a single warning email (Berens et al., 2026) to an offer of 160 hours of remedial teaching (De Paola &amp; Scoppa, 2014).</p>
+<p>Offering support did not mean that students used it. In Poole (2015), only 279 of the 672 referred students responded to outreach, and in De Paola and Scoppa (2014), students offered 160 hours of remedial teaching attended 81 hours on average.</p>
+<h3>3.4 Outcome evidence by academic difficulty (RQ4)</h3>
+<p>The 64 reports differed in how well their designs could show whether an intervention worked. In 24 reports, students did not choose whether to receive the intervention: 9 used random assignment, 1 assigned students by ID number, and 14 compared students just above and just below a cutoff. These stronger studies are summarized in Table 5. The other 40 reports used weaker comparisons, for example between students who took part and those who did not, between different years, or before and after the intervention. These are listed in Appendix Table B1.</p>
+<p>The findings are organized by the academic problem that triggered the intervention, following the six groups defined in Section 2.7 (Sections 3.4.1-3.4.6). Staff alerts and the composite admission score were the only identification methods never evaluated with a prioritized design; for these, the strongest available evidence is summarized with caution. Higher attendance and examination scores (Dobkin); higher examination scores (Chen and Okediji, 2014a, 2014b); higher attendance (Chen et al., 2015). Chen reports share a cohort and include a pre-policy discontinuity in the opposite direction. Cogliano et al. (2022) Predicted course difficulty Study-skills module Randomized study; as-treated comparison Higher grades in the as-treated comparison; noncompleters moved to the comparison group. Canaan et al. (2023) First-year probation Workshop, plan, follow-up, and hold Difference-indiscontinuities Third-quarter dropout approximately -7 to -9 pp; GPA approximately +0.15 SD. Moss &amp; Yeaton (2015) Probation Standard warning Cutoff Next-term GPA +0.02 points (mail cohort) and +0.03 points (email cohort). Brady (2017); Moss &amp; Kelcey (2022); Yeaton &amp; Moss (2020); Moss (2026) Probation Alternative warning formats Randomized trials; Brady also includes later cohorts No consistently superior format. Most trials came from one research program. Bowman et al. (2020) Probation Added improvement plan and adviser meeting Randomized trial GPA +0.25 points (SE 0.16); not statistically significant. Herodotou et al. (2020) Low predicted completion Text, telephone call, and email Randomized trial Module completion: 56.1% vs 45.9%. Berens et al. (2026) Predicted dropout Warning email Randomized trial Dropout: 72% vs 66%; adjusted difference +6.3 pp. Grafe et al. (2025) Predicted GPA below 2.5 Advising invitation Cutoff More adviser visits in some specifications; GPA estimates near zero. Kay &amp; Bostock (2023) Seven days inactive Automated prompt Randomized trial Higher short-term platform activity; GPA difference not statistically significant. Rust &amp; Motz (2026) Low platform activity Escalating advising emails Student-ID parity Higher GPA in a subgroup partly defined after assignment. De Paola &amp; Scoppa (2014) Low entryassessment score Remediation offer Cutoff Offer associated with +4.47 to +9.85 credits over two years across specifications. Ngo &amp; Melguizo (2025) Placement cutoffs Support-course recommendation Cutoff Completion findings differed across cutoffs. Recommendations did not clearly change support-course enrollment at the English cutoffs. Scott-Clayton &amp; Schudde (2016); Casey et al. (2018); Wright (2019); Tafreschi &amp; Thiemann (2015) Standing or progression rules Probation, aid rules, or repetition Cutoff; also DID for Scott-Clayton &amp; Schudde Mixed grade findings alongside lower progression in several evaluations; uncertainty and analysis populations differ. Note. Effects are not directly comparable across rows. The Cogliano and Rust results may be affected by selection, and the Chen reports share a cohort. GPA = grade point average; pp = percentage points; SD = standard deviation; SE = standard error; DID = difference-in-differences.</p>
+<h3>3.4.1 Poor early course performance</h3>
+<p>Four sets of studies examined interventions for students who did poorly early in a course. Three used cutoff designs and found that students just below the cutoff attended more or scored higher than students just above it. Each study, however, had a limitation. Gordanier et al. (2019) referred students with early marks below 70% to a student success center offering optional tutoring and study-skills support. Students just below the cutoff scored about 5-8 percentage points higher on the final exam. This shows the effect of being offered the referral; the study did not record whether students actually used the center. Dobkin et al. (2010) required students who scored below the class median on the midterm to attend class. Students just below the cutoff attended about 36 percentage points more often and scored about 0.4 standard deviations higher on the final exam.</p>
+<p>Three reports by Chen and colleagues (Chen &amp; Okediji, 2014a , 2014b; Chen et al., 2015) studied the same policy and the same students: economics students who scored below 70% on the first midterm were required or encouraged to attend class. They found higher attendance and exam scores below the cutoff. However, in the year before the policy started, students below the same cutoff had already scored differently from those above it. This makes it unclear how much of the later gain was caused by the policy. Cogliano et al. (2022) offered an online study-skills module to biology students predicted to struggle. Students who completed the module earned higher grades. However, students who did not complete it were moved into the comparison group after random assignment, so the difference may reflect who chose to finish the module rather than the module itself.</p>
+<p>In summary, referral and attendance requirements after poor early marks appear to help students near the cutoff, but each study has limitations that weaken this conclusion.</p>
+<h3>3.4.2 Academic probation</h3>
+<p>Studies of students on academic probation tested three kinds of response: a structured support program, an added advising requirement, and different versions of the probation warning. The structured program showed the most favorable shortterm results. Changing the wording or delivery of the warning made little consistent difference. Canaan et al. (2023) evaluated a program that combined a reflective workshop and action plan, a follow-up meeting with a coach or a visit to a campus service, and a hold that prevented students from registering for courses until they had completed these steps. Compared with students near the same cutoff before the program began, students in the program were about 7-9 percentage points less likely to drop out by the third quarter, had GPAs about 0.15 standard deviations higher, and earned about 1.2 more credits. Effects on graduation after four and six years were unclear. Because the program had several parts, the study could not show which part made the difference. Bowman et al. (2020) randomly assigned students either to the usual probation letter or to the same letter plus a required improvement plan, in which students identified their difficulties and set goals, and a meeting to discuss the plan with an adviser. GPA was 0.25 points higher in the plan group, but this difference was not statistically significant, and the two groups already differed in GPA before the study. The authors highlighted a larger gain (0.47 points) among students beyond their first year.</p>
+<p>A standard probation warning on its own made almost no difference: next-term GPA was only 0.02-0.03 points higher just below the cutoff (Moss &amp; Yeaton, 2015). Four sets of trials tested different versions of the warning. Moss and Kelcey (2022) found a 0.40-point GPA gain for an enhanced letter sent by certified mail, but not by regular mail. Yeaton and Moss (2020) found a 0.36-point gain for an enhanced letter and email, but final GPA was missing for more than a third of students. Moss (2026) found small, non-significant gains in re-enrollment and recovery from probation. Brady (2017) found better academic standing in the first cohort, but the result was not repeated in four later cohorts.</p>
+<p>In summary, no version of the probation warning consistently improved outcomes. A structured program combining planning, coaching, and a registration requirement produced better short-term results, but it is not clear which part was responsible, or whether the benefits lasted.</p>
+<h3>3.4.3 Low engagement or predicted future risk</h3>
+<p>Studies in this group identified students through low activity on the learning platform or a prediction that they would fail or drop out. Outreach often made students more active or more likely to contact an adviser, but it improved grades or persistence less consistently. One study found that a warning on its own was followed by more dropout. Herodotou et al. (2020) contacted distance learners who were predicted to be unlikely to complete a module. Students received a text message, an attempted phone call from staff, and, if the call failed, an email, in addition to usual support. Module completion rose from 45.9% to 56.1%. Because the three contacts were tested together, the study could not show which one made the difference.</p>
+<p>Two studies tested advising outreach. Grafe et al. (2025) invited students with a predicted GPA below 2.5 to meet an adviser. In some analyses, these students visited advisers more often, but their GPA did not change. Rust and Motz (2026) sent increasingly urgent advising emails to students with low platform activity, assigned by student ID number. They reported higher GPA, fewer D and F grades and withdrawals, and better persistence, but only for students who were flagged repeatedly. Because some of this repeated flagging happened after assignment, the result may reflect differences between students rather than the effect of the emails. Kay and Bostock (2023) sent automated text and email reminders to students who had been inactive on the platform for seven days. Platform activity rose in the short term, but GPA did not differ significantly. The study did not fully report the size of the comparison group, which makes both results harder to interpret. Berens et al. (2026) randomly assigned students predicted to drop out to receive a warning email or no email. Dropout was higher in the warning group (72% versus 66%; adjusted difference 6.3 percentage points, statistically significant). Further analyses suggested that the warning did not simply make students leave sooner. Among students who had not yet registered for any exams, the warning had no measurable effect.</p>
+<p>In summary, outreach that involved staff or advisers often increased engagement, and in one study improved module completion, but gains in grades or persistence were inconsistent. A warning that communicated risk without offering support showed no benefit and may have caused harm.</p>
+<h3>3.4.4 Readiness gaps identified at entry</h3>
+<p>Three studies examined support for students identified at entry as underprepared. Two used cutoff designs but tested very different responses: an offer of intensive remedial teaching and a recommendation to take a support course. The third compared students who chose to attend advising with those who did not. Only the remedial teaching offer showed a clear benefit.</p>
+<p>De Paola and Scoppa (2014) offered 160 hours of mathematics and language teaching at the start of the academic year to students who scored below a cutoff on an entry test. Students just below the cutoff earned about 4.5-9.9 more credits over two years than students just above it. Attendance was voluntary, and students attended 81 hours on average. The result therefore shows the effect of being offered the program, not of attending all 160 hours. Ngo and Melguizo (2025) studied course recommendations based on high-school GPA. Students below 2.6 were encouraged to take a support course alongside college-level English, and students below 1.9 were more strongly encouraged. However, students just below these cutoffs were not clearly more likely to take a support course, so the study mainly shows the effect of the recommendation itself. Completion of college-level English within one year was lower just below the 2.6 cutoff and higher just below the 1.9 cutoff, but these results varied between analyses and were not consistently significant. Results for mathematics were close to zero. Naidoo and Lemmens (2015) identified at-risk students with a combined admission score and offered them advising sessions. Students who attended more sessions were more often classified as academically successful in their first semester: 13% of those who attended none, 33% of those who attended one, and 39% of those who attended two or more. Because students chose whether to attend, these differences may reflect who attended rather than the effect of advising. In summary, an offer of intensive remedial teaching improved credit accumulation. A recommendation to take a support course had unclear effects, partly because students did not follow it, and the advising study could not separate the effect of advising from students&#x27; own choices.</p>
+<h3>3.4.5 Academic standing and progression rules</h3>
+<p>Four studies examined rules that changed students&#x27; academic status, such as probation, loss of financial aid, or having to repeat a year. A recurring pattern emerged: GPA sometimes rose, but fewer students stayed enrolled or moved on to the next stage. When weaker students leave, the average GPA of those who remain rises even if no one&#x27;s performance has improved. These GPA gains therefore need to be read alongside enrollment.</p>
+<p>Scott-Clayton and Schudde (2016) studied a rule that removed need-based financial aid from students who did not make satisfactory academic progress. GPA rose slightly in the short term, but the gain had disappeared by the third year. Reenrollment, however, fell by about 6 percentage points in the second year and 5 points in the third, and in a separate analysis the share of students still enrolled after three years was about 8 points lower. For students who left, the study kept their last recorded GPA, so the GPA results do not reflect what happened to them after leaving. Wright (2019) found that students who received a probation warning or were placed on probation were about 11 percentage points more likely to leave the university. Among students who stayed, GPA differences were small and not statistically significant. Tafreschi and Thiemann (2015) studied a rule requiring students who failed too many first-year courses to repeat the year. Students who went on to later study had higher GPAs, but 9-20 percentage points fewer students advanced to the next stage, and dropout tended to be higher. The higher GPA may therefore reflect who remained rather than better performance. Casey et al. (2018) found that students placed on probation had higher GPAs, but third-term enrollment was about 5 percentage points lower (marginally significant). Among non-minority students, part of the GPA gain came from choosing easier courses rather than from improved performance.</p>
+<p>In summary, higher GPA under these rules should not be read as a clear benefit. In several studies, it came with lower enrollment or progression, and it may partly reflect which students stayed and which courses they chose.</p>
+<h3>3.4.6 Staff alerts</h3>
+<p>In this group, instructors or advisers used their own judgment to flag students through a formal alert procedure. None of these studies used random assignment or a cutoff design, so their results are weaker evidence, and they were mixed. Three studies compared alerted students with other students. De Oliveira (2024) matched alerted students with similar non-alerted students and found that alerted students improved slightly less between the midterm and the final exam; on a standardized grade measure, the difference was not significant. Marcal (2019) found no significant difference in midterm grades compared with students from an earlier year. Dwyer (2017) found that each additional alert was linked to greater persistence in college-level courses. Because staff, not chance, decided which students to flag, alerted students may have differed from the comparison groups in ways these studies could not fully control.</p>
+<p>Five studies compared students according to what happened after the alert: whether staff reached them, whether they responded, or whether they used the support offered. Students who responded had higher GPAs or better academic standing in two studies (Poole, 2015; Tampke, 2013), and Faught (2023) found higher retention in one of several analyses. In contrast, Gammon (2017) found that students who used support were less often in good standing in one of two years, and John (2019) found no clear link between contact and grades. These comparisons cannot show the effect of the support, because students who respond to outreach may already be more motivated or less at risk than those who do not.</p>
+<p>In summary, the evidence does not show a consistent effect of staff alerts or of the support that followed them.</p>
+<h3>4 Discussion</h3>
+<h3>4.1 Principal findings</h3>
+<p>This review synthesized 64 evaluations of what higher education institutions did after identifying students as academically at risk. Four findings stand out. First, most identification relied on institutional rules applied to grades, such as probation and course cutoffs, rather than on predictive analytics, and the timing of identification determined what an intervention could still change. Second, interventions were mostly multicomponent, optional, and delivered by people; software was used mainly to send messages. Third, no intervention type was consistently effective. Referral after poor early marks, attendance requirements, a structured probation program, coordinated outreach, and an offer of intensive remediation produced favorable estimates in at least one prioritized study, whereas warnings alone, staff alerts, and support-course recommendations did not. Fourth, outcomes often moved in different directions: engagement rose without gains in grades, and grades rose while enrollment fell. The sections below discuss what these findings mean for research and practice.</p>
+<h3>4.2 The response, not the identification method, defines the intervention</h3>
+<p>Previous reviews have examined interventions mainly within learning analytics (Ifenthaler &amp; Yau, 2020; Larrabee Sønderlund et al., 2019; Schmidt et al., 2025; Wong &amp; Li, 2020). By including probation rules, course cutoffs, and placement tests, this review shows that predictive analytics is only one of several routes by which institutions identify students, and not the most common one in the evaluated literature. Of the 24 reports with prioritized designs, 18 used these established methods and only six used predictive models or platform activity. Much of the strongest causal evidence on responses to academic risk therefore comes from economics studies of probation and course cutoffs that learning-analytics reviews have not considered.</p>
+<p>Bringing these literatures together suggests that the identification method matters less than the response it triggers and the point at which it occurs. A probation letter and an analytics-generated email are functionally similar: both tell students they are at risk. Conversely, two predictive systems with similar accuracy may lead to very different responses, from an automated email to repeated staff calls. The learning analytics literature has long argued that prediction is valuable only if it closes the loop by leading to action (Clow, 2012). The present findings add that the timing of identification limits what that action can achieve. Probation identifies students after a term&#x27;s grades are fixed, so any response can aim only at later terms, whereas course cutoffs and activity rules leave time to change the current course outcome. More accurate prediction will not help students if the response comes too late or offers no usable support.</p>
+<p>The findings also qualify expectations about automation. Although many interventions were delivered electronically, software was used mainly to send messages; advising, coaching, and teaching were delivered by people. The one outreach package that clearly improved completion included attempted phone calls from staff (Herodotou et al., 2020). The current evidence therefore describes human-supported systems in which technology identifies and contacts students, rather than systems in which technology replaces support.</p>
+<h3>4.3 Risk warnings are interventions and can cause harm</h3>
+<p>Warnings were the most common intervention component, yet they had the weakest evidence. A standard probation warning changed next-term GPA by 0.02-0.03 points (Moss &amp; Yeaton, 2015), no version of the warning was consistently better than another, and a randomized warning about predicted dropout was followed by higher dropout (Berens et al., 2026). These findings are consistent with research beyond the included studies. In a meta-analysis of feedback interventions, more than one third reduced performance (Kluger &amp; DeNisi, 1996), and large trials of low-intensity nudges for college students found no effects on academic outcomes (Oreopoulos &amp; Petronijevic, 2019). Lindo et al. (2010) also found that academic probation discouraged some students from returning, particularly men.</p>
+<p>One explanation is that a warning changes students&#x27; beliefs about their chances of success. Students who learn that they are likely to fail may decide that continuing is not worthwhile, especially if the message offers no clear route to help. Brady (2017) found that probation letters can elicit shame and stigma, and that changing the framing reduced these reactions, although effects on academic standing were not sustained. Institutions should therefore treat risk communication as an intervention in its own right, evaluate it for possible harm as well as benefit, and pair it with a concrete next step and accessible support. An accurate prediction does not make its communication beneficial.</p>
+<h3>4.4 Engagement, attainment, and progression can diverge</h3>
+<p>Several studies showed that improvement in one outcome did not guarantee improvement in another. Adviser invitations and automated prompts increased adviser visits or platform activity, but not GPA (Grafe et al., 2025; Kay &amp; Bostock, 2023). Engagement outcomes are easy to measure and respond quickly, which makes them attractive for evaluation, but they show that students reacted to an intervention, not that it helped them.</p>
+<p>Grades and enrollment also moved in opposite directions. In evaluations of probation, financial-aid, and repetition rules, GPA rose while enrollment or progression fell (Casey et al., 2018; Scott-Clayton &amp; Schudde, 2016; Tafreschi &amp; Thiemann, 2015). When weaker students leave, the average GPA of those who remain rises even if no one improves, and Casey et al. (2018) showed that part of the gain came from students choosing easier courses. A policy that appears to raise GPA may therefore be pushing some students out. This pattern matches the finding of Lindo et al. (2010) that probation improved the performance of students who returned while discouraging others from returning. Evaluations should therefore follow the full identified cohort, including students who leave, and report engagement, attainment, and progression separately.</p>
+<h3>4.5 Offers, uptake, and institutional capacity</h3>
+<p>Most interventions were optional, and uptake was often incomplete: fewer than half of referred students responded to outreach in one study (Poole, 2015), and students offered 160 hours of remediation attended about half (De Paola &amp; Scoppa, 2014). Estimates based on assignment therefore show the effect of offering support under the uptake observed in that setting, not the effect of receiving it. Comparisons between participants and non-participants, which made up much of the weaker evidence, cannot solve this problem, because students who take up support may differ in motivation or need.</p>
+<p>The benefit of a referral also depends on the service it leads to. A referral to tutoring helps only if tutoring is available, accessible, and has capacity when students need it. Responses to academic risk are complex interventions whose effects depend on context and implementation (Skivington et al., 2021), so findings may not transfer between institutions with different staffing, financial-aid systems, or probation rules. This concern is sharpened by where the evidence comes from: two thirds of the reports came from the United States, and only one came from the Gulf region (Elmehdi et al., 2023).</p>
+<p>Institutions adopting these interventions should define the pathway from identification to support and monitor reach, uptake, service capacity, and staff and student workload alongside academic outcomes.</p>
+<h3>4.6 Implications for practice</h3>
+<p>The findings do not identify a single best intervention, but they point to five considerations for institutions that identify students at academic risk.</p>
+<h3>Timing of identification.</h3>
+<p>The timing of identification determined what an intervention could achieve. Probation identifies students only after a term&#x27;s grades are fixed, so support can aim only at later terms. Course cutoffs and activity rules identify students during a course, when the current outcome can still improve, and the clearest gains in course performance came from responses to early marks (Dobkin et al., 2010; Gordanier et al., 2019). Institutions that rely mainly on end-of-term probation may benefit from an earlier checkpoint, such as a midterm or early-assessment threshold, so that students receive support before failure becomes official.</p>
+<p>Warnings and support. Warnings were the most common response, yet they showed the weakest effects and, in one trial, were followed by higher dropout (Berens et al., 2026). This suggests that a warning is more likely to help when it tells students what to do next and connects them to a specific person or service, such as an adviser appointment or a tutoring session, rather than only informing them of their risk. Wording that avoids stigma or implied failure may also matter (Brady, 2017). Monitoring dropout among warned students would allow institutions to detect any harm.</p>
+<p>Technology and human contact. Electronic messages were widely used, but the outreach that clearly improved completion combined text messages and email with attempted phone calls from staff (Herodotou et al., 2020), whereas automated prompts alone increased platform activity without improving grades (Kay &amp; Bostock, 2023). Automation appears most useful for identifying students and making first contact at scale. The evidence does not yet support replacing advisers, tutors, or coaches with automated messages.</p>
+<h3>Service capacity.</h3>
+<p>A referral can help only if the service it leads to is able to respond. Uptake of optional support was often low, with fewer than half of referred students responding in one study (Poole, 2015), yet any increase in identification still adds demand on advisers and tutoring services. Introducing or expanding an early-alert or predictive system is therefore more likely to succeed when institutions have estimated how many students will be flagged, confirmed that services can absorb them, and planned how to follow up with students who do not respond.</p>
+<h3>Evaluation of outcomes.</h3>
+<p>Engagement and grades can rise without improving students&#x27; chances of continuing, and GPA can rise because weaker students leave (Casey et al., 2018; Scott-Clayton &amp; Schudde, 2016). Institutional evaluations are therefore more informative when they track re-enrollment and completion as well as grades, and include all identified students rather than only those who stay or take part. Where support cannot be offered to everyone at once, offering it first to a randomly chosen group, or comparing students just either side of an existing cutoff, provides a fair estimate of its effect at little extra cost.</p>
+<h3>4.7 Limitations</h3>
+<p>This review has several limitations. First, although the search covered seven databases and included a targeted search for regression-discontinuity studies, the main search strategies emphasized learning-analytics and early-alert terminology.</p>
+<p>Relevant studies described using different terminology may therefore have been missed, and the targeted search for probation and cutoff studies may have increased their representation in the final evidence base. Second, the review was limited to English-language reports, and most included reports came from the United States, which may limit the transfer of findings to other higher education systems. Third, the protocol was not registered in advance, and some methodological decisions, including the prioritization of study designs, were refined during screening and data extraction. Fourth, although design-specific limitations were considered when interpreting the prioritized studies, no formal risk-of-bias tool was applied. Fifth, the unit of analysis was the report rather than the underlying investigation. Sensitivity analyses that grouped related reports did not change the main descriptive patterns, but report frequencies should not be interpreted as counts of independent studies. Sixth, only reports containing an eligible outcome evaluation were included in the final synthesis.</p>
+<p>Accordingly, the descriptive frequencies characterize evaluated interventions rather than common institutional practice: 157 reports met the intervention criteria, but only 64 also met the outcome criteria. Finally, cutoff-based estimates apply mainly to students near the relevant threshold, and differences in outcomes, follow-up periods, populations, and study designs prevented direct comparison of effect sizes or a general ranking of interventions.</p>
+<h3>5 Conclusion</h3>
+<p>Identifying students as academically at risk is only the first step; what matters is what institutions do next, and when. Across 64 evaluations, institutions relied mostly on grade-based rules rather than predictive analytics, and responded mainly with warnings, referrals, and requirements delivered by people. No intervention type was consistently effective. Responses that combined early identification with concrete, human-supported help showed the most promise, whereas warnings alone showed little benefit and may cause harm. Because engagement, grades, and progression often moved in different directions, judging an intervention by one outcome can be misleading. Future research should test one design feature at a time, using designs that do not depend on students&#x27; choices, and report progression, cost, and workload alongside grades. For institutions, the evidence suggests that the value of identifying students depends less on how accurately they are flagged than on whether support follows in time to make a difference.</p>
+<p>Targeted Scopus RD TITLE-ABS-KEY; PUBYEAR &gt; 2009 108 Total before deduplication 3,869</p>
+<h3>Full search strategies</h3>
+<p>All searches were run on 27 August 2026 and limited to publications from 1 January 2010 to 27 August 2026. The strings below are the saved search strategies for each source. Each string was adapted to the platform&#x27;s field codes, operators, term limits, and coverage; for example, academic-probation terms were not used in IEEE Xplore, where the phrase appears in only two record titles. Records are counts before deduplication.</p>
+<h3>Scopus main</h3>
+<p>TITLE-ABS-KEY and TITLE; AND, OR, W/15. Records: 1,579.</p>
+<p>TITLE-ABS-KEY ( student* OR college* OR universit* OR undergraduate* OR &quot;higher education&quot; OR postsecondary ) AND ( TITLE-ABS-KEY ( ( &quot;learning analytic*&quot; OR &quot;learner analytic*&quot; OR &quot;educational data mining&quot; OR &quot;early warning system*&quot; ) W/15 ( intervention* OR alert* OR outreach OR feedback OR nudg* OR messag* OR email* OR notif* OR remind* OR referral OR advis* OR counsel* OR coach* OR recommend* OR prompt* ) ) OR TITLE-ABS-KEY ( &quot;early alert&quot; ) OR TITLE-ABS-KEY ( &quot;predictive learning analytics&quot; ) OR TITLE ( &quot;academic probation&quot; OR &quot;performance standard*&quot; ) ) AND PUBYEAR &gt; 2009 Web of Science Core Collection TS and TI; AND, OR, NEAR/15. Records: 808. TS=( student* OR college* OR universit* OR undergraduate* OR &quot;higher education&quot; OR postsecondary ) AND ( TS=( ( &quot;learning analytic*&quot; OR &quot;learner analytic*&quot; OR &quot;educational data mining&quot; OR &quot;early warning system*&quot; ) NEAR/15 ( intervention* OR alert* OR outreach OR feedback OR nudg* OR messag* OR email* OR notif* OR remind* OR referral OR advis* OR counsel* OR coach* OR recommend* OR prompt* ) ) OR TI=( &quot;early alert&quot; ) OR TI=( &quot;predictive learning analytics&quot; ) OR TI=( &quot;academic probation&quot; OR &quot;performance standard*&quot; ) ) AND PY=(2010-2026) ERIC (EBSCOhost) TI and AB; AND, OR, N15. Records: 474. S1 TI ( student* OR college* OR universit* OR undergraduate* OR &quot;higher education&quot; OR postsecondary ) OR AB ( student* OR college* OR universit* OR undergraduate* OR &quot;higher education&quot; OR postsecondary ) S2 TI ( ( &quot;learning analytic*&quot; OR &quot;learner analytic*&quot; OR &quot;educational data mining&quot; OR &quot;early warning system*&quot; ) N15 ( intervention* OR alert* OR outreach OR feedback OR nudg* OR messag* OR email* OR notif* OR remind* OR referral OR advis* OR counsel* OR coach* OR recommend* OR prompt* ) ) OR AB ( ( &quot;learning analytic*&quot; OR &quot;learner analytic*&quot; OR &quot;educational data mining&quot; OR &quot;early warning system*&quot; ) N15 ( intervention* OR alert* OR outreach OR feedback OR nudg* OR messag* OR email* OR notif* OR remind* OR referral OR advis* OR counsel* OR coach* OR recommend* OR prompt* ) ) S3 TI ( &quot;early alert&quot; ) OR AB ( &quot;early alert&quot; ) OR TI ( &quot;predictive learning analytics&quot; ) OR AB ( &quot;predictive learning analytics&quot; ) S4 TI ( &quot;academic probation&quot; OR &quot;performance standard*&quot; ) S5 S1 AND ( S2 OR S3 OR S4 ) Limiter: Published Date 2010-ProQuest Dissertations &amp; Theses Global, APA PsycArticles, Psychology Collection, and Education Database; TI,AB and ti; AND, OR, NEAR/15. Records: 529. TI,AB( student* OR college* OR universit* OR undergraduate* OR &quot;higher education&quot; OR postsecondary ) AND ( TI,AB( ( &quot;learning analytic*&quot; OR &quot;learner analytic*&quot; OR &quot;educational data mining&quot; OR &quot;early warning system*&quot; ) NEAR/15 ( intervention* OR alert* OR outreach OR feedback OR nudg* OR messag* OR email* OR notif* OR remind* OR referral OR advis* OR counsel* OR coach* OR recommend* OR prompt* ) ) OR TI,AB( &quot;early alert&quot; ) OR TI,AB( &quot;predictive learning analytics&quot; ) OR ti( &quot;academic probation&quot; OR &quot;performance standard*&quot; ) ) AND pd(20100101-20260827) EconLit (EBSCOhost) TI and AB; AND, OR. Records: 12. S1 TI ( student* OR college* OR universit* OR undergraduate* OR &quot;higher education&quot; OR postsecondary OR &quot;community college&quot; )</p>
+<p>OR AB ( student* OR college* OR universit* OR undergraduate* OR &quot;higher education&quot; OR postsecondary OR &quot;community college&quot; ) S2 TI ( &quot;academic probation&quot; OR &quot;performance standard*&quot; OR &quot;early warning system*&quot; OR &quot;early alert&quot; OR &quot;academic coaching&quot; OR &quot;success coaching&quot; ) S3 S1 AND S2 Limiter: Published Date 2010-</p>
+<h3>ACM Digital Library</h3>
+<p>Title and Abstract; AND, OR. Records: 335. Title:( &quot;learning analytics&quot; OR &quot;educational data mining&quot; OR &quot;early warning system&quot; OR &quot;early alert&quot; OR &quot;predictive learning analytics&quot; OR &quot;academic probation&quot;</p>
+<p>) AND Abstract:( intervention OR alert OR feedback OR outreach OR success OR support OR advising OR referral OR message OR email OR notification OR nudge OR prompt )</p>
+<h3>IEEE Xplore</h3>
+<p>Command Search; Document Title and Abstract; AND, OR, NEAR/15. Records: 24.</p>
+<p>( &quot;Document Title&quot;:&quot;learning analytics&quot; NEAR/15 &quot;Document Title&quot;:intervention OR &quot;Document Title&quot;:&quot;learning analytics&quot; NEAR/15 &quot;Document Title&quot;:alert OR &quot;Document Title&quot;:&quot;learning analytics&quot; NEAR/15 &quot;Document Title&quot;:feedback OR &quot;Document Title&quot;:&quot;early warning system&quot; NEAR/15 &quot;Document Title&quot;:intervention OR &quot;Document Title&quot;:&quot;early alert&quot; ) AND ( &quot;Abstract&quot;:student* OR &quot;Abstract&quot;:universit* OR &quot;Abstract&quot;:college* OR &quot;Abstract&quot;:undergraduate* OR &quot;Abstract&quot;:&quot;higher education&quot; )</p>
+<h3>Targeted Scopus (regression discontinuity)</h3>
+<p>TITLE-ABS-KEY; AND, OR. Records: 108.</p>
+<h3>TITLE-ABS-KEY ( &quot;regression discontinuity&quot; ) AND TITLE-ABS-KEY ( student* OR college* OR universit* OR &quot;higher education&quot; OR postsecondary OR undergraduate* ) AND TITLE-ABS-KEY ( probation OR &quot;grade point average&quot; OR GPA</h3>
+<p>OR &quot;performance standard*&quot; OR &quot;academic standing&quot; OR attendance OR absenteeism OR &quot;class attendance&quot; ) AND PUBYEAR &gt; 2009</p>
+<h3>ACKNOWLEDGEMENT</h3>
+<p>This work was made possible by grant number QUDSG-CENG-2026-1 from Qatar University. The statements made herein are solely the responsibility of the authors. Qatar University Open Access publishing facilitated by the Qatar National Library.</p>
+<h3>Appendix A. Search sources and strategies</h3>
+<p>Table A1. Search sources, fields, limits, and yields on 27 August 2026 Source or platform Fields and limits Records Scopus main TITLE-ABS-KEY; TITLE; PUBYEAR &gt; 2009 1,579 Web of Science TS; TI; PY=2010-2026 808 ERIC / EBSCOhost TI/AB; published date 2010-474 EconLit / EBSCOhost TI/AB (population); TI (risk terms); published date 2010-12 IEEE Xplore Document Title; Abstract; 2010-27 Aug 2026 24 ACM Digital Library Title; Abstract; date facet 2010-27 Aug 2026 335 ProQuest TI,AB; Dissertations &amp; Theses Global; APA PsycArticles; Psychology Collection; Education Database; pd(20100101-20260827) Appendix B. Included reports * Table B1. Characteristics and key findings of the 64 included reports Report and type Setting and sample Identification and response Design or comparison Key findings Table B1 (continued) Report and type Setting and sample Identification and response Design or comparison Key findings INT001 Rust &amp; Motz (2026) (Journal) US (Midwest); urban public research university; low-LMSactivity pre-major students; Assigned 3,935; analysed 458 LMS activity; bottom quartile → Escalating advising emails ID-parity; post-assignment subgroup GPA +0.304 points; number of D/F/withdrawal grades -0.395; higher next-term persistence in the reported subgroup INT002 Moss (2026) (Journal) US; community college; students; Rand. 3,109; adjusted complete-case 3,056 Term GPA &lt;2.0 → Enhanced vs standard probation email RCT Re-enrollment +3.24 pp (95% CI -0.03 to 6.52); recovery +2.75 pp (95% CI -0.19 to 5.68) INT003 Moss &amp; Kelcey (2022) (Journal) US; community college; probation; Rand. 500; analysed 439 Term GPA &lt;2.0 → Warning content × channel RCT, 5 arms Content contrasts, enhanced vs standard: GPA +0.25 points with regular mail (NS), +0.40 with certified mail. Channel contrasts, standard regular/certified mail vs email: +0.10/+0.08 points (both NS). INT004 Yeaton &amp; Moss (2020) (Journal) US; community college; probation; Rand. 200; analysed 127 Term GPA &lt;2.0 → Enhanced letter + email RCT GPA difference +0.357 points (SE 0.14); odds of winter-term GPA ≥ 2.0: OR 1.67 (95% CI 0.77-3.57; NS) INT005 Scott-Clayton &amp; Schudde (2016) (Working paper) US; &gt;20 community colleges; firsttime full-time entrants (incl. 52,141 students not receiving aid); Cohort 112,623; RD 13,506 Year-1 GPA &lt;2.0 → SAP warning → possible aid loss Donut RD + DID GPA +0.04 to +0.07; re-enrollment -6 pp (preferred DID, year 2), -5 pp (year 3); still enrolled -8 pp (RD, end of year 3) INT006 Dobkin et al. (2010) (Journal) US; university; economics; Cohort 352; RD 243 Midterm below class median → Mandatory attendance Sharp RD Post-midterm attendance +36 pp; total attendance +25-28 pp; final-examination score +0.41-0.46 SD INT007 Moss &amp; Yeaton (2015) (Journal) US; community college; students enrolled fall and winter; Mail-cohort RD 17,046; email-cohort RD 17,454 Fall term GPA &lt;2.0 → Probation warning; mail/email Sharp RD Winter GPA +0.02 (mail cohort); +0.03 (email cohort) INT008 Bowman et al. (2020) (Journal) US; public university; engineering; Rand. 113; analysed 106 Semester GPA &lt;2.0 → Required plan + adviser meeting RCT GPA +0.251 (SE 0.163; NS); non-first-year subgroup +0.465 (SE 0.194) INT009 Casey et al. (2018) (Journal) US; public university; first-year; Cohort 29,571; RD 10,578 First-term GPA &lt;2.0 → Probation + mandatory advising Donut RD Difference in GPA change +0.203 points (SE 0.061); third-term enrollment -4.7 pp (SE 2.5 pp); no established graduation effect INT010 Wright (2019) (Thesis) Jamaica; public university; firstyear; RD 3,210 (0.75/1.0 cutoffs); 2,600 (2.0 cutoff) GPA cutoffs 0.75, 1.0, and 2.0 → Warning/status + withdrawal rule Fuzzy RD University departure +11 pp; GPA among students who remained enrolled +0.16 points (NS) INT011 Tafreschi &amp; Thiemann (2015) (Working paper) Switzerland; University of St. Gallen; business/economics; Pool 4,382; RD 65-2,378 &gt;12 minus credits → Repeat first year Sharp RD Dropout higher but mostly imprecise (1/5 preferred specifications significant); progression -9 to -20 pp; GPA +0.38-0.70 SD INT012 Grafe et al. (2025) (Journal) US; BYU-Idaho; first-semester; Cohort 4,276 Week-4 predicted GPA &lt;2.5 → Advising invitation Sharp RD Adviser visits: +0.04 to +0.24 visits per student across specifications; GPA estimates near zero. INT013 Canaan et al. (2023) (Working paper) US; public university; first-year; RD 13,821-22,225 Q1 GPA &lt;2.0 → Workshop + plan + follow-up + hold DiRD Third-academic-quarter dropout -6.9 pp (bw 0.75), -8.5 pp (bw 1.0); GPA +0.149 SD (bw 0.75), +0.146 SD (bw 1.0); credits +1.266 (bw 0.75), +1.189 (bw 1.0) INT014 Chen &amp; Okediji (2014b) (Journal) US; public university; economics; 2010: 232; 2011: 220 Midterm &lt;70% → Attendance requirement Sharp RD (quadratic) Fall 2010 exam +10.114 raw points; Fall 2011 +12.200; pre-policy examination discontinuity in the opposite direction INT015 Gordanier et al. (2019) (Journal) US; U. South Carolina; economics; 640; local RD 228 Early performance &lt;70% → Successcentre referral Sharp RD Final-examination score +5 to +8 pp near the cutoff; referral-offer comparison INT016 Brady (2017) (Thesis) US; selective private university; first probation; Cohort 1: 61; later: 300 Probation → Attuned vs standard warning RCT + later cohorts Academic standing improved in the initial cohort; not reproduced later INT017 Kay &amp; Bostock (2023) (Journal) NZ; U. Canterbury; second-year courses; Intervention recipients 319; control/analysis N NR 7 days no LMS activity → Automated SMS/email nudge RCT LMS activity peak +39% (day 5); GPA: absolute between-group difference 0.35 on -1 to 9 scale (p ≈ .285); direction not reported INT018 Yang &amp; Ogata (2023) (Journal) Accounting-information-systems course; country/site not reported; 45 intervention; 42 control Topic-level engagement and knowledge measures → Remedial recommendations Nonrandom classes Post-test 87.4 vs 76.7 INT019 Dwyer (2017) (Thesis) US; Virginia CC system; Model 118,945; flagged 13,747 Faculty academic alerts → Student email and staff notification Matched non-flagged controls + flag-count model College-level courses: persistence OR 1.22 per academic alert (95% CI 1.19-1.25); association from the alert-count model. INT020 Dickey (2014) (Thesis) US; community college; probation; Cohort 1,336; participants 125 Probation → Outreach + success workshop Uptake comparison Next-spring retention: workshop participants vs nonparticipants, OR 8.60 INT021 Kyne et al. (2023) (Journal) AU; public university; chemistry; Cohort 6,334 Cumulative marks tiers → Tiered feedback emails Historical comparison; descriptive subgroup change Week-5 &quot;Poor&quot; subgroup: 16/54 improved to &quot;Midway&quot;/&quot;Good&quot; by final grade (semester 1, 2020); category change, not pass rate; teaching conditions changed across cohorts INT022 Shea (2018) (Thesis) US; private university; probation; 68; analysed 67 fall, 52 spring Probation → Required success course Adjusted comparison GPA differences: +0.06 points in fall; +0.18 in spring (both NS) INT023 Chang et al. (2025) (Journal) TW; university; course; Identified 22; reference 26 Week-6 predictive model → Notification + remedial support Pre/post + non-equivalent nonflagged reference Identified students: mean test score 23.6 before → 42.4 after intervention INT024 Poole (2015) (Report) US; public university; Referred 672; responders 279 Faculty/staff referral → Advising outreach Response groups Author-defined academic-standing success: 49% of responders vs 41% of nonresponders INT025 Elmehdi et al. (2023) (Book chapter) UAE; U. Sharjah; probation; Participants 320 CGPA &lt;2.0 (probation) → Success workshops Uptake comparison Returned to good standing: &gt;75% of full-program completers vs 34% of matched non-attenders INT026 Naidoo &amp; Lemmens (2015) (Journal) ZA; university; first-year; At-risk 200 Admission score + diagnostic → adviser workshops/sessions Uptake/dose comparison In the first-semester academic-success cluster: 13%, 33%, 39% of students attending 0, 1, ≥ 2 sessions, respectively INT027 Cai et al. (2015) (Journal) US; Minnesota State University, Mankato; intermediate algebra; Class 611; alerted 478 Below instructor standard on any assessment (MavCLASS) → Tutorcentre alerts Uptake comparison Exam-score gap between tutor-centre visitors and nonvisitors narrowed from first to final examination; visitors did not outperform nonvisitors INT028 Adkins (2025) (Conference) US; Cornerstone U.; probation; 50 Probation → Software-based tutoring Uncontrolled pre/post Mean examination score: 72.1% before and 85.4% after tutoring INT029 diNovi (2011) (Thesis) US; public university; first-year; 533; spring 499 Predicted GPA; bottom deciles → Staged advising Advised vs comparison academic division Advised vs comparison group: fall GPA 2.35 vs 2.38; spring GPA 2.37 vs 2.42 INT030 John (2019) (Thesis) US; community-college ADN nursing program; Referred 568; documented contact status 428 (completed contact 317) Faculty early alert → adviser contact (≤ 3 attempts) and referral Contact comparison No clear association between documented contact and grades INT031 Clemons (2019) (Thesis) US; public university; probation; 944 Probation → Required strategies course Completer comparison Completed vs did not complete course: adjusted GPA-change difference +0.91 points; lower enrollment among noncompleters INT032 Alalawi et al. (2025) (Journal) AU; U. Newcastle; computing; 57 vs 55 Predictive model → Personalized emails Historical Course pass: 26/57 intervention vs 6/55 historical comparison INT033 Choi et al. (2018) (Journal) HK; Open U.; quantitative methods; Class 83; contacted 45 Predictive model → Staged outreach Response groups Pass counts by observed contact group: 20/33 with 1-2 contacts; 12/12 with more than two exchanges with the instructor INT034 Mahan (2017) (Thesis) US; community college; probation; Workshop 695; tutorial 10 Probation → Online tutorials Tutorial participation comparison Return to good standing next semester: tutorial participants vs nonparticipants, OR 0.47 (NS) INT035 Gammon (2017) (Thesis) US; Central Piedmont CC; Alerted 1,129 (2015); 465 (2014) Instructor alerts → Coach contact + referral Uptake comparison 2015 good standing: 54% users vs 59% non-users (significant, favouring non-users); 2014: 63% vs 52% (NS) INT036 Dai et al. (2025) (Journal) AU; university; programming; Emailed 356; analysed 239 (week 5), 252 (week 8) Predicted final grade &lt;50% → Feedback emails Uncontrolled pre/post More than 30% of identified students accessed previously unused learning activities within two weeks of feedback; uncontrolled comparison INT037 Linden et al. (2023) (Journal) AU; Charles Sturt U.; first-year; Contacted 1,386; analysed 867 Non-submission / LMS inactivity → Phone/SMS/email outreach Engaged in dialogue vs did not Among continuing students, pass 52% vs 44% INT038 Herodotou et al. (2020) (Journal) UK; Open U.; distance learners; 410 students; 630 modules Predicted completion 31-40% → SMS/call/email outreach RCT; module-level Module completion 56.1% vs 45.9% INT039 Surbrook (2025) (Thesis) US; U. Memphis; engineering; 8 ACT Math ≤ 25 → Bridge + peer mentoring Single cohort compared with college retention benchmark 7/8 students (87.5%) retained through the second semester; above the college average INT040 Faught (2023) (Thesis) US; public university; 2,160-3,172 Instructor progress checks → Staff outreach (≥ 2 attempts) Response comparison Fall 2022-spring 2023 retention: responders vs nonresponders to week-10 progresscheck outreach, OR 1.66 (Model E); other retention comparisons NS INT041 Burke León et al. (2019) (Journal) US; Indiana U.; probation; Required 4,673 Cumulative GPA &lt;2.0 → Required success course Uptake comparison Higher persistence at 2, 4, and 6 years among course takers INT042 Marcal (2019) (Journal) US; CSU Northridge; economics; Analysed 125; SAT-adjusted 110 Instructor risk flag → Alert + adviser contact Historical Midterm difference: +1.5 points (developmental-course controls); +0.34 (SAT controls); both NS INT043 Berens et al. (2026) (Journal) DE; state university; Analysed 1,263 Predicted dropout ≥ 0.5 → Warning email RCT Dropout 72% vs 66% (+6.3 pp, SE 2.8; p &lt; .05); no faster dropout timing; inactive subgroup no measurable response INT044 Figueroa-Cañas &amp; Sancho-Vinuesa (2024) (Journal) ES; UOC; online statistics; 35 vs 36 Missed at least one of the first two quizzes → Email + deadline extension Historical Final-exam attendance 28.6% (10/35) vs 11.1% (4/36); no statistical comparison reported INT045 de Oliveira (2024) (Journal) US; public university; 17,861; alerted 1,153 Instructor risk flag → Alert + request to meet professor or retention specialist Matching/weighting Midterm-to-final grade-change ATT -0.135 to -0.08 points (0-4 scale), across specifications INT046 Espinoza &amp; Genna (2021) (Journal) US; public HSI; intro courses; Y1 1,787; Y2 795 Assessment performance tiers → Tiered feedback Concurrent nonrandom sections Grades higher; withdrawals lower INT047 Dawson et al. (2017) (Conference) Country not reported; metropolitan university; At-risk 1,868; contacted 1,271 Predictive model → Telephone outreach Contacted vs not reached Retention, contacted vs not reached: OR 1.31 (single-level model); mixed-model estimate not statistically significant INT048 Tsang et al. (2013) (Conference) US; Western Michigan U.; engineering; 70 identified; 44 attended a meeting Prior-term GPA 1.50-1.99 → Meeting + study plan Response comparison Within-group first-year GPA changes: +0.28 for meeting participants vs -0.41 for nonparticipants INT049 Velasco (2020) (Thesis) US; public university; 3 courses; 22 matched pairs Missed class/work → Instructor/peer outreach Matched sections Final score +11.2 in 22 pairs where both passed; unrestricted pass/fail NS (p = .634) INT050 Wiginton (2017) (Thesis) US; Western Oklahoma State; probation; 70; participants 25 GPA probation → Intrusive advising Uptake comparison Participants vs comparison: fall-spring persistence 64% vs 47%; fall-fall retention 40% vs 42% INT051 Hall (2017) (Thesis) US; community college; Population 4,521; moderate-risk 1,224 Predicted moderate risk → Coaching offer IPT-weighted coached moderate-risk students vs untreated low-and high-risk students Persistence differences: +5.7 pp vs low-risk and -0.1 pp vs high-risk students; corresponding GPA differences +0.08 and +0.01 (NS) INT052 Lehan &amp; Babcock (2020) (Journal) Primarily US-resident online graduate students; university location NR; At-risk 39; classmates 22 Failed first assignment → Tiered support Uptake + class comparison Pass similar; active enrollment at 20 weeks: 46% accepted support, 59% declined, 50% non-failing classmates INT053 Miller et al. (2019) (Journal) US; private college; probation; Online 310; residential 115 Probation → Scheduled advising Response + historical Online, historical → intervention: probation recovery 16.6 → 23.9%; suspension 46.7 → 37.4%. Residential, ≥ 3 vs &lt;3 sessions: recovery 59.2% vs 29.5% INT054 McGrath &amp; Burd (2012) (Journal) US; public university; science firstyear; 254; course 154; historical 100 First-semester GPA &lt;2.0 → Required success course Historical Off probation 49% vs 9%; graduation 25% vs 2%; progression analysis excluded students who withdrew in semester 2 and did not enroll in semester 3 INT055 Seirup &amp; Tirotta (2010) (Journal) Country not reported; anonymous private university in the Northeast; probation; Completers 421 Probation → Required online course Before/after among course completers Within-group GPA increase of 0.16 points among course completers INT056 Syed et al. (2019) (Conference) US; Notre Dame; first-year; Cohorts &gt;1,500; identified 19-45 Midterm grade / prompt rule → adviser feedback/action plan Identified vs non-identified Grade gains larger; achievement ratio (final/maximum possible grade) significantly higher than non-identified group in 2 of 6 semesters INT057 Tampke (2013) (Journal) US; University of North Texas; early-alert; Referred 255; GPA 218-238 Faculty referral → Staff follow-up Response groups Staff contact yes/no: GPA 1.63/1.26; faculty contact yes/no: GPA 2.15/1.30 INT058 Utamachant et al. (2023) (Journal) TH; university; CS2 Java; Class 253 Activity or topic rules → Prompts + tutorials Pre/post + uptake Students attending tutorials scored significantly higher in 2 of 5 topics INT059 Chen, Okediji &amp; Tian (2015) (Journal) US; U. Minnesota; economics; 232; RD windows 116 (±15), 73 (±10), 27 (±5) Midterm I &lt;70% → Attendance requirement Sharp RD; shared Fall 2010 Chen cohort Attendance difference +2.588 to +3.348 points on 0-10 scale across specifications INT060 Syahidi &amp; Voraputhaporn (2026) (Conference) TH; Thai-Nichi IC; ML course; Class 30 Behaviour-profile classification → Instructor-reviewed learningactivity recommendations Uncontrolled pre/post Subgroup with baseline score &lt;70: +5.5 points; whole-class score 73.2 before and 76.8 after INT061 Chen &amp; Okediji (2014a) (Journal) US; U. Minnesota; economics; RD 230 Midterm I &lt;70% → Warning + attendance encouragement Sharp RD; shared Fall 2010 Chen cohort Final exam +5.312 CGE (SE 1.817) full sample; +7.956 (SE 3.160) within a ±10point bandwidth INT062 Cogliano et al. (2022) (Journal) Country not reported; university; biology; Randomized 143 (95 treatment / 48 control); as-treated 79 / 64 Predictive model → Learning-skills module Randomized study; astreated comparison with noncompleters reassigned As-treated final grade: 77.7 vs 67.4 INT063 Ngo &amp; Melguizo (2025) (Journal) US; urban CC district; 33,324; RD ≤ 7,257 Placement cutoffs → Support recommendation RD + uptake comparison English throughput below vs above high-school GPA cutoff: -3 to -7 pp at 2.6 (one bandwidth NS); +5 pp at 1.9 (one bandwidth significant). Maths near zero except one cutoff with estimates in opposing directions INT064 De Paola &amp; Scoppa (2014) (Journal) IT; U. Calabria; first-year; 4,019 Placement cutoff → Remedial offer Fuzzy RD/IV for receipt; sharp-RD ITT for offer Two-year follow-up, across specifications: offer +4.47 to +9.85 credits; IV/LATE +6.46 to +19.80 credits per 100 hours attended</p>
+<h3>References</h3>
+<p>Adkins, M. (2025). Assessing the effectiveness of GenAI tutoring for tertiary academic probation students: A repeated measures study using ChatGPT. In A. I. Cristea, E. Walker, Y. Lu, O. C. Santos, &amp; S. Isotani (Eds.), Artificial intelligence in education. Posters and late breaking results, workshops and tutorials, industry and innovation tracks, practitioners, doctoral consortium, blue sky, and WideAIED (Communications in Computer and Information Science, Vol. 2590, pp. 303-308). Springer. https://doi.org/10.1007/978-3-031-99261-2_28</p>
+<p>Alalawi, K., Athauda, R., Chiong, R., &amp; Renner, I. (2025). Evaluating the student performance prediction and action framework through a learning analytics intervention study. Education and Information Technologies, 30, 2887-2916. https://doi.org/10.1007/s10639-024-12923-5</p>
+<p>Bean, J. P., &amp; Metzner, B. S. (1985). A conceptual model of nontraditional undergraduate student attrition. Review of Educational Research, 55(4), 485-540. https://doi.org/10.3102/00346543055004485</p>
+<p>Berens, J., Henao, L., Rumert, L., &amp; Schneider, K. (2026). Keeping an eye on students: Evidence from a low-cost early alert system. Education Economics. Advance online publication. https://doi.org/10.1080/09645292.2026.2708756</p>
+<p>Berlingieri, F., &amp; Bolz, T. (2026). Earnings of university dropouts across Europe. Education Economics, 34(3), 406-427. https://doi.org/10.1080/09645292.2025.2518379</p>
+<p>Bowman, N. A., Jang, N., Kivlighan III, D. M., Schneider, N., &amp; Ye, X. (2020). The impact of a goal-setting intervention for engineering students on academic probation. Research in Higher Education, 61(1), 142-166. https://doi.org/10.1007/s11162-019-09555-x</p>
+<p>Brady, S. T. (2017). A scarlet letter? Institutional messages about academic probation can, but need not, elicit shame and stigma [Doctoral dissertation, Stanford University]. https://purl.stanford.edu/xq150gy8094</p>
+<p>Burke León, M., Guest-Scott, A., Koke, A., Fiorini, S., &amp; Rangazas, A. (2019). Claiming their education: The impact of a required course for academic probation students with a focus on purpose and motivation. Journal of the Scholarship of Teaching and Learning, 19(4), 43-57. https://doi.org/10.14434/josotl.v19i4.24638</p>
+<p>Cai, Q., Lewis, C. L., &amp; Higdon, J. (2015). Developing an early-alert system to promote student visits to tutor center. The Learning Assistance Review, 20(1), 61-72. https://eric.ed.gov/?id=EJ1058027</p>
+<p>Campbell, M., McKenzie, J. E., Sowden, A., Katikireddi, S. V., Brennan, S. E., Ellis, S., Hartmann-Boyce, J., Ryan, R., Shepperd, S., Thomas, J., Welch, V., &amp; Thomson, H. (2020). Synthesis without meta-analysis (SWiM) in systematic reviews: Reporting guideline. BMJ, 368, l6890. https://doi.org/10.1136/bmj.l6890</p>
+<p>Canaan, S., Fischer, S., Mouganie, P., &amp; Schnorr, G. C. (2023). Keep me in, coach: The short-and long-term effects of targeted academic coaching (CLEF Working Paper No. 60). https://clef.uwaterloo.ca/wp-content/uploads/2023/10/CLEF- 060-2023.pdf</p>
+<p>Casey, M. D., Cline, J., Ost, B., &amp; Qureshi, J. A. (2018). Academic probation, student performance, and strategic course- taking. Economic Inquiry, 56(3), 1646-1677. https://doi.org/10.1111/ecin.12566</p>
+<p>Chang, Y.-H., Chen, F.-C., &amp; Lee, C.-I. (2025). Developing an early warning system with personalized interventions to enhance academic outcomes for at-risk students in Taiwanese higher education. Education Sciences, 15(10), 1321. https://doi.org/10.3390/educsci15101321</p>
+<p>Chen, Q., &amp; Okediji, T. O. (2014a). Incentive matters! The benefit of reminding students about their academic standing in introductory economics courses. The Journal of Economic Education, 45(1), 11-24. https://doi.org/10.1080/00220485.2014.859955</p>
+<p>Chen, Q., &amp; Okediji, T. O. (2014b). What is behind class attendance in college economics courses? Applied Economics Letters, 21(6), 433-437. https://doi.org/10.1080/13504851.2013.864028</p>
+<p>Chen, Q., Okediji, T., &amp; Tian, G. (2015). Exploiting regression-discontinuity design to estimate peer effects in college: The case of class attendance. Economics Bulletin, 35(3), 1563-1571. https://accessecon.com/Pubs/EB/2015/Volume35/EB-15-V35-I3-P157.pdf</p>
+<p>Choi, S. P. M., Lam, S. S., Li, K. C., &amp; Wong, B. T. M. (2018). Learning analytics at low cost: At-risk student prediction with clicker data and systematic proactive interventions. Educational Technology &amp; Society, 21(2), 273-290. https://www.jstor.org/stable/26388407</p>
+<p>Clemons, S. (2019). Assessing the effectiveness of the academic strategies course for students on first academic probation status [Doctoral dissertation, University of Memphis]. https://digitalcommons.memphis.edu/etd/2501</p>
+<p>Clow, D. (2012). The learning analytics cycle: Closing the loop effectively. In Proceedings of the 2nd International Conference on Learning Analytics and Knowledge (pp. 134-138). Association for Computing Machinery. https://doi.org/10.1145/2330601.2330636</p>
+<p>Cogliano, M., Bernacki, M. L., Hilpert, J. C., &amp; Strong, C. L. (2022). A self-regulated learning analytics prediction-and- intervention design: Detecting and supporting struggling biology students. Journal of Educational Psychology, 114(8), 1801-1816. https://doi.org/10.1037/edu0000745</p>
+<p>Dai, W., Lin, J., Jin, F. J.-Y., Tsai, Y.-S., Srivastava, N., Le Bodic, P., Gašević, D., &amp; Chen, G. (2025). Learning analytics for early identification of at-risk students and feedback intervention. Journal of Learning Analytics, 12(3), 102-125. https://doi.org/10.18608/jla.2025.8735</p>
+<p>Dawson, S., Jovanovic, J., Gašević, D., &amp; Pardo, A. (2017). From prediction to impact: Evaluation of a learning analytics retention program. In Proceedings of the Seventh International Learning Analytics &amp; Knowledge Conference (pp. 474- 478). Association for Computing Machinery. https://doi.org/10.1145/3027385.3027405</p>
+<p>de Oliveira, A. R. (2024). Evaluating the short-term causal effect of early alert on student performance. Research in Higher Education, 65(7), 1395-1419. https://doi.org/10.1007/s11162-024-09795-6</p>
+<p>De Paola, M., &amp; Scoppa, V. (2014). The effectiveness of remedial courses in Italy: A fuzzy regression discontinuity design. Journal of Population Economics, 27, 365-386. https://doi.org/10.1007/s00148-013-0466-8</p>
+<p>Dickey, C. (2014). The other side of the open door: Community college students on academic probation [Doctoral dissertation, California State University, Long Beach]. https://www.proquest.com/docview/1618227654</p>
+<p>diNovi, K. N. (2011). Using a risk prediction model with first-year college students: Early intervention to support academic achievement [Doctoral dissertation, Temple University]. https://www.proquest.com/docview/853329832</p>
+<p>Dobkin, C., Gil, R., &amp; Marion, J. (2010). Skipping class in college and exam performance: Evidence from a regression discontinuity classroom experiment. Economics of Education Review, 29(4), 566-575. https://doi.org/10.1016/j.econedurev.2009.09.004</p>
+<p>Dwyer, L. J. (2017). An analysis of the impact of early alert on community college student persistence in Virginia [Doctoral dissertation, Old Dominion University]. https://doi.org/10.25777/54bw-7292</p>
+<p>Elmehdi, H. M., Ibrahem, A. M., &amp; Zaid, Z. A. (2023). Proactive targeted academic advising approach for students under academic probation and at-risk students. In H. M. K. Al Naimiy, M. Bettayeb, H. M. Elmehdi, &amp; I. Shehadi (Eds.), Future trends in education post COVID-19: Teaching, learning and skills driven curriculum (pp. 351-364). Springer. https://doi.org/10.1007/978-981-99-1927-7_27</p>
+<p>Espinoza, P., &amp; Genna, G. M. (2021). Hi, I want to talk to you about your progress: A large course intervention for at-risk college students. Journal of College Student Retention: Research, Theory &amp; Practice, 23(1), 2-27. https://doi.org/10.1177/1521025118790054</p>
+<p>Faught, L. L. B. (2023). Efficacy of early intervention as a retention tool [Doctoral dissertation, North Dakota State University]. https://www.proquest.com/docview/2917722848</p>
+<p>Figueroa-Cañas, J., &amp; Sancho-Vinuesa, T. (2024). Changing the recent past to reduce ongoing dropout: An early learning analytics intervention for an online statistics course. Open Learning: The Journal of Open, Distance and e-Learning, 39(3), 194-211. https://doi.org/10.1080/02680513.2021.1971963</p>
+<p>Gammon, J. B. (2017). An evaluation of the early alert (STAR) program at Central Piedmont Community College [Doctoral capstone research project, Wingate University]. https://www.proquest.com/docview/1885101070</p>
+<p>Gordanier, J., Hauk, W., &amp; Sankaran, C. (2019). Early intervention in college classes and improved student outcomes. Economics of Education Review, 72, 23-29. https://doi.org/10.1016/j.econedurev.2019.05.003</p>
+<p>Grafe, C., Balls, D., Taylor, M., &amp; Worthen, K. (2025). Does that extra email make a difference? Using early-semester targeted outreach to increase academic advising visits. Evaluation and Program Planning, 111, 102594. https://doi.org/10.1016/j.evalprogplan.2025.102594</p>
+<p>Hall, M. M. (2017). The impact of proactive student-success coaching using predictive analytics on community college students [Doctoral dissertation, North Carolina State University]. https://www.proquest.com/docview/2015703066</p>
+<p>Herodotou, C., Naydenova, G., Boroowa, A., Gilmour, A., &amp; Rienties, B. (2020). How can predictive learning analytics and motivational interventions increase student retention and enhance administrative support in distance education? Journal of Learning Analytics, 7(2), 72-83. https://doi.org/10.18608/JLA.2020.72.4</p>
+<p>Ifenthaler, D., &amp; Yau, J. Y.-K. (2020). Utilising learning analytics to support study success in higher education: A systematic review. Educational Technology Research and Development, 68(4), 1961-1990. https://doi.org/10.1007/s11423-020-09788-z</p>
+<p>John, S. A. (2019). Evaluation of the early alert system as a nursing student success initiative [Doctoral thesis, University of Houston]. https://uh-ir.tdl.org/bitstreams/a2d7f67f-5847-4937-83b6-8be77708b8df/download</p>
+<p>Kay, E., &amp; Bostock, P. (2023). The power of the nudge: Technology driving persistence. Student Success, 14(2), 8-18. https://doi.org/10.5204/ssj.2848</p>
+<p>Kluger, A. N., &amp; DeNisi, A. (1996). The effects of feedback interventions on performance: A historical review, a meta- analysis, and a preliminary feedback intervention theory. Psychological Bulletin, 119(2), 254-284. https://doi.org/10.1037/0033-2909.119.2.254</p>
+<p>Kyne, S. H., Lee, M. M. H., &amp; Reyes, C. T. (2023). Enhancing academic performance and student success through learning analytics-based personalised feedback emails in first-year chemistry. Chemistry Education Research and Practice, 24, 971-983. https://doi.org/10.1039/d3rp00032j</p>
+<p>Larrabee Sønderlund, A., Hughes, E., &amp; Smith, J. (2019). The efficacy of learning analytics interventions in higher education: A systematic review. British Journal of Educational Technology, 50(5), 2594-2618. https://doi.org/10.1111/bjet.12720</p>
+<p>Lehan, T. J., &amp; Babcock, A. (2020). Early intervention for struggling online graduate students: Processes and short-term outcomes. The Learning Assistance Review, 25(2), 111-132. https://eric.ed.gov/?id=EJ1281879</p>
+<p>Linden, K., van der Ploeg, N., &amp; Roman, N. (2023). Explainable learning analytics to identify disengaged students early in semester: An intervention supporting widening participation. Journal of Higher Education Policy and Management, 45(6), 626-640. https://doi.org/10.1080/1360080X.2023.2212418</p>
+<p>Lindo, J. M., Sanders, N. J., &amp; Oreopoulos, P. (2010). Ability, gender, and performance standards: Evidence from academic probation. American Economic Journal: Applied Economics, 2(2), 95-117. https://doi.org/10.1257/app.2.2.95</p>
+<p>Mahan, T. L. (2017). Assessing the relationship between grit, efficacy, mindset &amp; motivation (GEMM) and academic probation among community college students [Doctoral dissertation, University of California, Los Angeles]. https://escholarship.org/uc/item/6xz7w67d</p>
+<p>Marcal, L. (2019). Early alert system pilot in a microeconomics principles course. Research in Higher Education Journal, 37, 1-14. https://files.eric.ed.gov/fulltext/EJ1233125.pdf</p>
+<p>McGrath, S. M., &amp; Burd, G. D. (2012). A success course for freshmen on academic probation: Persistence and graduation outcomes. NACADA Journal, 32(1), 43-52. https://doi.org/10.12930/0271-9517-32.1.43</p>
+<p>Miller, N., Greer, K., Cozier, L., Whitener, S., Patton, J., &amp; Koffarnus, J. (2019). An advising initiative for online students on academic probation. NACADA Journal, 39(1), 5-21. https://doi.org/10.12930/nacada-16-019</p>
+<p>Moss, B. G. (2026). Effects of an enhanced academic probation email on reenrollment and academic outcomes: Evidence from a randomized trial. Evaluation Review. Advance online publication. https://doi.org/10.1177/0193841X261472564</p>
+<p>Moss, B. G., &amp; Kelcey, B. (2022). Words of warning: A randomized study of the impact of assorted warning letters on academic probation students. Community College Review, 50(3), 253-268. https://doi.org/10.1177/00915521221087285</p>
+<p>Moss, B. G., &amp; Yeaton, W. H. (2015). Failed warnings: Evaluating the impact of academic probation warning letters on student achievement. Evaluation Review, 39(5), 501-524. https://doi.org/10.1177/0193841X15610192</p>
+<p>Naidoo, A., &amp; Lemmens, J.-C. (2015). Faculty intervention as support for first-year students. Journal of Student Affairs in Africa, 3(2), 17-32. https://doi.org/10.14426/jsaa.v3i2.133</p>
+<p>Ngo, F., &amp; Melguizo, T. (2025). Use and effectiveness of academic supports after developmental education reform in California&#x27;s community colleges. Educational Evaluation and Policy Analysis, 47(3), 751-773. https://doi.org/10.3102/01623737241242108</p>
+<p>Oreopoulos, P., &amp; Petronijevic, U. (2019). The remarkable unresponsiveness of college students to nudging and what we can learn from it (NBER Working Paper No. 26059). National Bureau of Economic Research. https://doi.org/10.3386/w26059</p>
+<p>Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulrow, C. D., Shamseer, L., Tetzlaff, J. M., Akl, E. A., Brennan, S. E., Chou, R., Glanville, J., Grimshaw, J. M., Hróbjartsson, A., Lalu, M. M., Li, T., Loder, E. W., Mayo-Wilson, E., McDonald, S., … Moher, D. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. BMJ, 372, n71. https://doi.org/10.1136/bmj.n71</p>
+<p>Poole, J. (2015). Assessing the effectiveness of targeted intrusive advising and student success using an early intervention program [Research report].</p>
+<p>Raisman, N. (2013). The cost of college attrition at four-year colleges &amp; universities: An analysis of 1669 US institutions. Educational Policy Institute.</p>
+<p>Rust, M. M., &amp; Motz, B. A. (2026). Incorporating an LMS learning analytic into proactive advising: Validity and use in a randomized experiment. The Internet and Higher Education, 68, 101057. https://doi.org/10.1016/j.iheduc.2025.101057</p>
+<p>Schmidt, A., Cechinel, C., Queiroga, E. M., Primo, T., Ramos, V., Bordin, A. S., Mello, R. F., &amp; Muñoz, R. (2025). Analyzing intervention strategies employed in response to automated academic-risk identification: A systematic review. IEEE Revista Iberoamericana de Tecnologias del Aprendizaje, 20, 77-85. https://doi.org/10.1109/RITA.2025.3540161</p>
+<p>Scott-Clayton, J., &amp; Schudde, L. (2016). Performance standards in need-based student aid (CAPSEE Working Paper). https://ccrc.tc.columbia.edu/wp-content/uploads/2016/12/performance-standards-in-need-based-student-aid.pdf</p>
+<p>Seirup, H., &amp; Tirotta, R. (2010). Utilizing distance learning as a strategy for academic success for undergraduate students on academic probation: Atypical candidates for online learning. Online Journal of Distance Learning Administration, 13(3). https://www.westga.edu/~distance/ojdla/Fall133/seirup_tirotta133.html</p>
+<p>Shea, E. (2018). Intervening with students on academic probation: The effectiveness of a student success course [Doctoral dissertation, Alfred University]. https://aura.alfred.edu/bitstreams/96ebf3a6-03d7-4ff0-b0b6-e0d839853e65/download</p>
+<p>Skivington, K., Matthews, L., Simpson, S. A., Craig, P., Baird, J., Blazeby, J. M., Boyd, K. A., Craig, N., French, D. P., McIntosh, E., Petticrew, M., Rycroft-Malone, J., White, M., &amp; Moore, L. (2021). A new framework for developing and evaluating complex interventions: Update of Medical Research Council guidance. BMJ, 374, n2061. https://doi.org/10.1136/bmj.n2061</p>
+<p>Surbrook, I. (2025). Engineering Redshirt: Implementation of an engineering summer bridge program and a year-long cohort for students who start below calculus 1 within engineering [Doctoral dissertation, University of Memphis]. https://digitalcommons.memphis.edu/etd/3774</p>
+<p>Syahidi, A. A., &amp; Voraputhaporn, K. (2026). Personalized learning activity recommendations through learning analytics and GPT-4: A study on assignment log data from Google Classroom. In 2026 14th International Conference on Information and Education Technology (ICIET) (pp. 163-168). IEEE. https://doi.org/10.1109/ICIET69664.2026.11561592</p>
+<p>Syed, M., Anggara, T., Lanski, A., Duan, X., Ambrose, G. A., &amp; Chawla, N. V. (2019). Integrated closed-loop learning analytics scheme in a first year experience course. In Proceedings of the 9th International Conference on Learning Analytics &amp; Knowledge (pp. 521-530). Association for Computing Machinery. https://doi.org/10.1145/3303772.3303803</p>
+<p>Tafreschi, D., &amp; Thiemann, P. (2015). Doing it twice, getting it right? The effects of grade retention and course repetition in higher education (USC Dornsife Institute for New Economic Thinking Working Paper No. 15-08). https://doi.org/10.2139/ssrn.2561048</p>
+<p>Tampke, D. R. (2013). Developing, implementing, and assessing an early alert system. Journal of College Student Retention, 14(4), 523-532. https://doi.org/10.2190/CS.14.4.e</p>
+<p>Tinto, V. (1993). Leaving college: Rethinking the causes and cures of student attrition (2nd ed.). University of Chicago Press.</p>
+<p>Tsang, E., Darrah, L., Engelmann, P. V., Halderson, C., Thumme, B. W., &amp; Grice, A. (2013). Research pilots assess enhanced student success resulting from student affairs collaboration with engineering and applied sciences. ASEE Annual Conference &amp; Exposition, Paper ID #5716. https://doi.org/10.18260/1-2--22426</p>
+<p>Utamachant, P., Anutariya, C., &amp; Pongnumkul, S. (2023). i-Ntervene: Applying an evidence-based learning analytics intervention to support computer programming instruction. Smart Learning Environments, 10, Article 37. https://doi.org/10.1186/s40561-023-00257-7</p>
+<p>Velasco, J. M. (2020). Early alert programs: A closer look [Doctoral dissertation, Valdosta State University]. https://vtext.valdosta.edu/xmlui/bitstream/handle/10428/4225/velasco-jessica_dissertation_2020.pdf</p>
+<p>Wiginton, C. (2017). The impact of an intrusive advisement program on community college students in Oklahoma placed on academic probation [Doctoral dissertation, Northcentral University]. https://www.proquest.com/docview/1926724912</p>
+<p>Wong, B. T. M., &amp; Li, K. C. (2020). A review of learning analytics intervention in higher education (2011-2018). Journal of Computers in Education, 7(1), 7-28. https://doi.org/10.1007/s40692-019-00143-7</p>
+<p>Wright, N. A. (2019). Perform better, or else: Academic probation, public praise, and students&#x27; decision-making. In Higher education policies and students&#x27; behavior [Doctoral dissertation, Georgia State University, Chapter 2]. https://doi.org/10.57709/14450126</p>
+<p>Yang, C. C. Y., &amp; Ogata, H. (2023). Personalized learning analytics intervention approach for enhancing student learning achievement and behavioral engagement in blended learning. Education and Information Technologies, 28, 2509-2528. https://doi.org/10.1007/s10639-022-11291-2</p>
+<p>Yeaton, W. H., &amp; Moss, B. G. (2020). A multiple-design, experimental strategy: Academic probation warning letter&#x27;s impact on student achievement. The Journal of Experimental Education, 88(1), 123-144. https://doi.org/10.1080/00220973.2018.1469110</p>
+<p>Figure 1: Selection of records and reports.</p>
+<p>Table 2: Identification methodsNote. Reports could use more than one method.</p>
+<p>Table 3: Intervention componentsNote. 45 reports combined two or more components.</p>
+<p>Table 4: Participation and delivery features.</p>
+<p>Table 5: Reports containing randomized, student-ID-parity, or cutoff-based evaluations (n = 24)</p>
+<p>Note. RCT = randomized controlled trial; RD = regression discontinuity; DiRD = difference-in-discontinuities; DID = difference-in-differences; ID-parity = assignment by student identification-number parity; DFW = D grades, F grades, and withdrawals; LMS = learning management system; SAP = satisfactory academic progress; HSI = Hispanic-serving institution; ATT = average treatment effect on the treated; IPT = inverse-probability treatment weighting; CGE = course-grade-equivalent points; IV/LATE = instrumental-variable local average treatment effect; ITT = intention-to-treat; OR = odds ratio; SD = standard deviation; SE = standard error; CI = confidence interval; Q1/Q3 = first/third academic quarter; GPA = grade point average; CGPA = cumulative GPA; CC = community college; ADN = Associate Degree in Nursing; CS2 = second-level computer science course; ML = machine learning; Y1/Y2 = year 1/year 2; pp = percentage points; NS = not statistically significant; NR = not reported; Rand. = randomized; bw = RD bandwidth; ACT Math = ACT mathematics test. AU = Australia; DE = Germany; ES = Spain; HK = Hong Kong; IT = Italy; NZ = New Zealand; TH = Thailand; TW = Taiwan; UAE = United Arab Emirates; UK = United Kingdom; US = United States; ZA = South Africa. Country/site not reported indicates that location could not be established from the source. Where two groups lack additional labels, intervention or exposed-group results precede comparison-group results. Ranges across model specifications are not confidence intervals. Key findings report the estimates identified under the rules in Section 2.7.INT011: minus credits sum credit-weighted shortfalls below the passing grade in failed courses. INT024: success included maintained or restored good standing and continued warning status. INT026: the academic-success cluster was derived from academic-performance indicators. INT051: green/yellow/red denote low/moderate/high predicted risk. INT063: throughput means completion of transfer-level English or mathematics within one year.</p>
+</div>
+</details>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
