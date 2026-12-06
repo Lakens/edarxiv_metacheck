@@ -10,6 +10,7 @@
   "8ju4k_v3",
   "8vdme_v1",
   "9j586_v1",
+  "bs7ve_v4",
   "cgyf6_v1",
   "dpb6x_v1",
   "fs7em_v1",
@@ -36,6 +37,21 @@
   "y3vka_v1"
  ],
  "papers": [
+  {
+   "id": "bs7ve_v4",
+   "title": "How Environmental Repetition Affects learning. A meta-analysis of 22 effects from eight experimental papers",
+   "url": "https://osf.io/preprints/edarxiv/bs7ve_v4/",
+   "published": "2026-12-06T23:04:28.997428",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "A design in which whole classes are randomly assigned to static or varied conditions, across units of different lengths, would test H1 through H4 together, with delayed tests given both within the original classroom and in a new setting. Such studies should measure attention allocation using eye-tracking, pupillometry, and EEG. Using the pooled final-test estimate of g = 0.32, a two-group comparison at 80% power and α = .05 requires 155 students per condition, or 274 if the true effect is the 0.24 found without the smallest experiment. Because students within a class resemble one another, the…",
+     "note": "Not found: the software."
+    }
+   ]
+  },
   {
    "id": "dpb6x_v1",
    "title": "Prerequisite-Constrained Learning Pathway Selection for Time-Constrained Personalized Learning: A Computational Study of Feasible Decoding and Certified Optimality Gaps",

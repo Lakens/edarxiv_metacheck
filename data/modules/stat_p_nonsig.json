@@ -10,6 +10,7 @@
   "8ju4k_v3",
   "8vdme_v1",
   "9j586_v1",
+  "bs7ve_v4",
   "cgyf6_v1",
   "dpb6x_v1",
   "fs7em_v1",
@@ -36,6 +37,16 @@
   "y3vka_v1"
  ],
  "papers": [
+  {
+   "id": "bs7ve_v4",
+   "title": "How Environmental Repetition Affects learning. A meta-analysis of 22 effects from eight experimental papers",
+   "url": "https://osf.io/preprints/edarxiv/bs7ve_v4/",
+   "published": "2026-12-06T23:04:28.997428",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "y3vka_v1",
    "title": "Perceived Personality Change and Big Five Scores During Teachers’ First Two Years in Gifted Education",
