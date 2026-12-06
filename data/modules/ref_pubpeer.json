@@ -23,6 +23,7 @@
   "snawz_v1",
   "stpr9_v1",
   "t4xeb_v1",
+  "tga4f_v1",
   "xhf9w_v2",
   "xqf8r_v1"
  ],
@@ -45,6 +46,22 @@
      "reference": "Kaliisa, R., Misiejuk, K., López-Pernas, S., Saqr, M. (2026). How does artificial intel- ligence compare to human feedback? a meta-analysis of performance, feedback perception, and learning dispositions. Educational Psychology, 46 (1), 80-111, https://doi.org/10.1080/01443410.2025.2553639",
      "link": "https://pubpeer.com/publications/4A2B174DF8232A8BC2CA25B0B6A4C9",
      "note": "1 comment on PubPeer (by Carex juniperorum)"
+    }
+   ]
+  },
+  {
+   "id": "tga4f_v1",
+   "title": "Comparing Machine Learning and Traditional Methods for Analysing International Large-Scale Assessment Data with Complex Survey and Measurement Designs",
+   "url": "https://osf.io/preprints/edarxiv/tga4f_v1/",
+   "published": "2026-12-04T22:47:04.218881",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Dongxuan Wang, Dapeng Lian, Yazhou Xing, Shiying Dong, Xinyu Sun, Jia Yu. (2022). Analysis and Prediction of Influencing Factors of College Student Achievement Based on Machine Learning. Frontiers in Psychology, 13. https://doi.org/10.3389/fpsyg.2022.881859",
+     "link": "https://pubpeer.com/publications/D0955269AA1693065195D5F517444E",
+     "note": "3 comments on PubPeer (by Rhipidura albiventris)"
     }
    ]
   }

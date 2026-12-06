@@ -1,0 +1,1833 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Comparing Machine Learning and Traditional
+Methods for Analysing International Large-Scale Assessment Data with
+Complex Survey and Measurement Designs</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Comparing Machine Learning and Traditional Methods for Analysing
+International Large-Scale Assessment Data with Complex Survey and
+Measurement Designs
+</p>
+<p class="meta">
+2026-12-06 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a literature search; figures about groups or things;
+a statement that there are no data), so we do not expect an ethics
+statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Individual Shapley Additive Explanation (SHAP) values are aggregated
+using student weights to evaluate population-level variable
+importance.</p>
+</blockquote>
+<blockquote>
+<p>Accounting for clustering, sampling weights, and PVs is crucial, as
+these features directly influence population-level variable-importance
+rankings and substantive interpretations.</p>
+</blockquote>
+<blockquote>
+<p>It evaluates the implications of incorporating student sampling
+weights into prediction-error evaluation and population-level Shapley
+Additive Explanation (SHAP) value aggregation, and of using multiple
+rather than a single PV, for predictive performance, variable importance
+rankings, and substantive interpretation.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 62 references with DOIs. You cited 1 reference with
+comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Reference
+</th>
+<th style="text-align:right;">
+Comments
+</th>
+<th style="text-align:left;">
+Commenters
+</th>
+<th style="text-align:left;">
+PubPeer Link
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Dongxuan Wang, Dapeng Lian, Yazhou Xing, Shiying Dong, Xinyu Sun, Jia
+Yu. (2022). Analysis and Prediction of Influencing Factors of College
+Student Achievement Based on Machine Learning. Frontiers in Psychology,
+13. <a href="https://doi.org/10.3389/fpsyg.2022.881859" class="uri">https://doi.org/10.3389/fpsyg.2022.881859</a>
+</td>
+<td style="text-align:right;">
+3
+</td>
+<td style="text-align:left;">
+Rhipidura albiventris
+</td>
+<td style="text-align:left;">
+<a href="https://pubpeer.com/publications/D0955269AA1693065195D5F517444E" target="_blank">link</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 62 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 62 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Background: International large-scale assessment (ILSA) data offer rich evidence to inform educational policy and research. While machine learning (ML) provides powerful tools to capture intricate patterns in these data, its effective application hinges on aligning algorithm with ILSA&#x27;s complex survey and measurement designs. This study systematically examines how clustering, sampling weights, and plausible values (PVs) influence ML predictive performance, variable importance, and substantive interpretation.</p>
+<p>Methods: Using eighth-grade mathematics achievement data from the Trends in International Mathematics and Science Study 2023, the study compares traditional and ML approaches. Multilevel Regression (MLR) provides a theory-driven reference, Random Forest (RF) serves as the ML baseline, and Mixed-Effects Random Forest (MERF) extends RF by incorporating school-level clustering. Model performance is evaluated using weighted and unweighted root mean squared error (RMSE) and mean absolute error (MAE). Individual Shapley Additive Explanation (SHAP) values are aggregated using student weights to evaluate population-level variable importance. Model training, evaluation, and interpretation are repeated across five PVs to assess robustness to uncertainty in the measurement of mathematics achievement.</p>
+<p>Results: Incorporating sampling weights into SHAP value aggregation provides more population-representative estimates, while having little influence on RMSE and MAE. Incorporating school-level random effects reduces aggregated SHAP values for several school-level independent variables (IVs), suggesting that RF may overestimate their predictive importance when clustering is ignored. SHAP-based variable-importance rankings are broadly consistent across the five PVs. The three approaches consistently identify several theoretically established IVs, while the ML models also identify less-established IVs with high predictive importance, providing new directions for theoretical development and subsequent statistical investigation.</p>
+<p>Conclusions: Applying ML approaches to ILSA data requires aligning the analytical workflow with survey and measurement designs. Accounting for clustering, sampling weights, and PVs is crucial, as these features directly influence population-level variable-importance rankings and substantive interpretations.</p>
+<p>Keywords: International large-scale assessments; Machine learning; Complex survey and measurement designs; Random Forest; Mixed-Effects Random Forest; Clustering; Sampling weights; Plausible values; SHAP values 1.</p>
+<h3>1. Introduction</h3>
+<p>Introduction</p>
+<h3>1.1 Background and Aims</h3>
+<p>International large-scale assessments (ILSAs) have become central empirical resources for cross-national research on student achievement, educational equity, and the roles of family, school, and policy contexts in shaping educational outcomes. Their value derives not only from the scale and cross-national scope of the data but also from the use of standardised assessment frameworks, harmonised background questionnaires, and carefully designed sampling procedures. However, realising the full potential of these data—and drawing valid and policy-relevant conclusions from them—depends critically on the use of analytical methods appropriate to their distinctive survey and measurement structures.</p>
+<p>Machine learning (ML) methods have been increasingly applied to ILSA data because they can analyse large, high-dimensional datasets containing extensive information on students, families, teachers, and schools while capturing complex nonlinear relationships and interactions among these factors (Wang et al., 2026). However, their growing use also raises important methodological questions about how the complex survey and measurement designs of ILSAs should be addressed. These designs typically feature complex sampling schemes—including stratification, multistage clustering within schools and classrooms, and unequal selection probabilities accounted for by sampling weights—as well as plausible values (PVs) to capture measurement uncertainty in student achievement (Rutkowski et al., 2010). It remains unclear whether and how analysts should account for these features when applying ML methods and what consequences may arise when they are ignored.</p>
+<p>Motivated by concerns about these potential consequences and the lack of systematic empirical evidence, this study systematically examines how different treatments of clustering, sampling weights, and PVs affect ML analyses of ILSA data. Using Trends in International Mathematics and Science Study (TIMSS) 2023 eighth-grade mathematics achievement data, the study compares a standard Random Forest (RF) model with a Mixed-Effects Random Forest (MERF) model incorporating school-level random effects, while using a traditional Multilevel Regression (MLR) model as a statistical reference. It evaluates the implications of incorporating student sampling weights into prediction-error evaluation and population-level Shapley Additive Explanation (SHAP) value aggregation, and of using multiple rather than a single PV, for predictive performance, variable importance rankings, and substantive interpretation.</p>
+<p>Specifically, this paper has four aims: (1) to examine how accounting for school-level clustering in MERF affects SHAP-based variable-importance rankings compared with standard RF; (2) to evaluate the extent to which incorporating sampling weights into model evaluation and SHAP value aggregation alters predictive performance metrics (RMSE and MAE) and SHAP-based variable-importance rankings; and (3) assess the stability of ML predictive performance and SHAP-based variable-importance rankings across five PVs. and (4) to compare the substantive conclusions drawn from the two ML models against the traditional MLR model, highlighting how distinct analytical frameworks can yield different interpretations of the same educational data.</p>
+<p>This paper makes conceptual, methodological, and empirical contributions. Conceptually, it extends the discussion of complex survey and measurement designs from conventional statistical inference to ML prediction and interpretation, emphasising that these design features need to be explicitly considered in the ML analytical pipeline when ML results are used to draw substantive or policy-relevant conclusions. Methodologically, the paper develops and evaluates a design-aware ML framework tailored for ILSA data. This framework systematically integrates school-level train–test splitting, MERF to account for school-level clustering, weighted error metrics to evaluate population-level predictive performance, sampling-weighted mean absolute SHAP values to estimate population-level variable importance, and multiple PVs to assess the robustness of the results. Empirically, using TIMSS 2023 eighth-grade mathematics achievement data, the paper compares standard RF, MERF, and conventional MLR models within a unified data preprocessing and feature set. It systematically examines how accounting for design features affects predictive performance, variable importance rankings, and substantive interpretation, while illustrating the complementary insights that ML approaches and traditional regression models jointly provide for educational research.</p>
+<h3>1.2 Complex Survey and Measurement Design in ILSA Analysis</h3>
+<p>ILSA data are generated through complex survey and measurement designs. The organisations responsible for these assessments and their data releases, such as the International Association for the Evaluation of Educational Achievement (IEA) and the Organisation for Economic Co-operation and Development (OECD), provide detailed user guides on how these design features should be appropriately incorporated into statistical analyses (OECD, 2009, 2025). Sampling weights adjust for unequal probabilities of selection and non-response so that sample-based estimates more closely approximate population-level quantities (Mang et al., 2021; OECD, 2009). When the aim is to draw conclusions about students at the national or education-system level, weights, therefore, determine the extent to which findings from the realised analytic sample can support inference about the target population.</p>
+<p>The clustered structure of ILSA data requires explicit consideration because students are typically nested within schools or classrooms and may share similar educational contexts (Cai, 2013; OECD, 2009). Treating each student as an entirely independent observation may underestimate standard errors and conflate the roles of student- and school-level factors (Asparouhov, 2006; Cai, 2013). Conventional analyses usually address clustering either through design-based variance estimation, such as replicate weights, jackknife repeated replication, or balanced repeated replication, or through model-based multilevel modelling, in which the nested structure is represented through random intercepts or random slopes (Cai, 2013; Mang et al., 2021).</p>
+<p>PVs draws from the posterior distribution of students’ latent ability and are intended to support population-level inference rather than provide a fixed estimate of each student’s “true” ability (Wu, 2005). ILSA analysis should not rely only on the first PV, nor treat multiple PVs as ordinary repeated measures (Wu, 2005). Instead, analyses are usually conducted separately for each PV, with point estimates and uncertainty combined using Rubin’s rules (OECD, 2018; Wu, 2005) .</p>
+<p>Thus, these survey and measurement design features are not merely technical details; they jointly serve a broader methodological purpose: to ensure that empirical findings appropriately reflect the target population. This provides an important methodological foundation for the application of ML methods to ILSA data. When the research purpose is not only to predict outcomes within the observed sample but also to draw generalisable, population-level conclusion, accounting for these designs is essential.</p>
+<h3>1.3 Applications and Challenges of Machine Learning in ILSA Data Analysis</h3>
+<p>In recent years, ML methods have been increasingly applied in educational data analysis, particularly in areas such as student achievement prediction (Bernardo et al., 2022; Huang et al., 2024; D. Wang et al., 2022), dropout risk prediction (Dalipi et al., 2018; S. Lee &amp; Chung, 2019; Prenkaj et al., 2020), learning behaviour identification (Bernardo et al., 2022; Raj &amp; V G, 2022; Y. Wang &amp; Sun, 2025), and the allocation of educational resources (Ahmed et al., 2025; Cheung et al., 2024). However, compared with conventional ILSA analysis, ML applications have not yet developed equally mature or consistent standards for addressing complex survey design.</p>
+<p>First, with respect to clustering, many ML applications either assume independence among student-level observations or do not explicitly account for the nesting of students within schools or classrooms during model training and evaluation (Alkan et al., 2025; Arroyo Resino et al., 2024; Huang et al., 2024; Immekus et al., 2022; H. Lee, 2022; Pan &amp; Cutumisu, 2024; Tahri et al., 2026; Yoo, 2018). If researchers use a student-level random split, some students from the same school may be assigned to the training set while others are assigned to the test set. The model, therefore, learns unobserved school-level contextual patterns during training, while the test set still contains students from these overlapping schools. The training and test sets are, therefore, not fully independent, which introduce data leakage and lead to overly optimistic estimates of predictive performance relative to genuine out-of-school or out-of-cluster prediction. In this sense, the key issue in ILSA data splitting is not simply whether the split is 70/30 or 80/20, but the level at which the split is conducted.</p>
+<p>Second, the use of sampling weights in ML applications with ILSA data remains inconsistent. Some studies ignore weights entirely (Acıslı-Celik &amp; Yesilkanat, 2023; Alkan et al., 2025; Arroyo Resino et al., 2024); others incorporate case weights during model fitting (Huang et al., 2024), but conduct model evaluation and variable-importance interpretation using unweighted metrics (Arroyo Resino et al., 2024; Immekus et al., 2022; Pan &amp; Cutumisu, 2024). It is also important to note that, in most ML algorithms, case weights operate primarily during model fitting by changing observations’ contributions to the loss or splitting criterion or their probabilities of selection in bootstrap and subsampling procedures. For example, the ranger package in R provides a case.weights argument for observation selection during tree construction (Wright &amp; Ziegler, 2017), and its tidymodels engine also supports case weights (Siddiqui, 2025). Similarly, RF estimators in Python’s scikit-learn accept sample_weight during model fitting (Pedregosa et al., 2011). However, these case weights do not necessarily have the same meaning as sampling weights in ILSA data, which account for unequal selection probabilities, non-response adjustments, and population representation (Mang et al., 2021). Their use does not automatically extend to population-level predictive performance evaluation or weighted SHAP-based variable-importance rankings in subsequent analytical stages.</p>
+<p>Third, PVs are often simplified in ML applications. A common strategy is to use only the first PV as the outcome (Bozkuş, 2025; J. Chen et al., 2021; Gorostiaga &amp; Rojo-Álvarez, 2016; Hu et al., 2022; Huang et al., 2024), or to average multiple PVs into a single outcome variable (Acıslı-Celik &amp; Yesilkanat, 2023; Djekourmane et al., 2026; Elouafi et al., 2025; Eren &amp; Niksarlı, 2026). These practices are largely driven by the operational constraints of most ML algorithms, which typically accommodate only a single outcome variable per model run, as well as by trade-offs regarding computational feasibility. A more design-consistent strategy is to repeat model training, evaluation, and interpretation across PVs and examine the stability of predictive performance and feature importance rankings (Arroyo Resino et al., 2024; Song &amp; Cutumisu, 2025). While dedicated packages provide standardised procedures for handling PVs in conventional statistical models, to our knowledge, no package currently exists for ML models that systematically incorporates PVs across model training, predictive evaluation, and SHAP value calculation.</p>
+<p>Fourth, the appropriate treatment of missing data remains an important methodological consideration when applying ML methods to ILSA data. Some ML algorithms, particularly tree-based methods, can accommodate missing values algorithmically, through mechanisms such as surrogate splits, learning default split directions for missing observations, or machine-learning-based imputation (T. Chen &amp; Guestrin, 2016; Prokhorenkova et al., 2018; Stekhoven &amp; Bühlmann, 2012). However, an algorithm&#x27;s computational capacity to handle missing values does not imply that the underlying missing-data mechanism can be disregarded. In ILSA data, missingness is frequently systematic-associated with family background, learning attitudes, or school resources (Robitzsch, 2021), and may therefore carry substantive predictive information. Different strategies to handling missing values may consequently alter the learned feature relationships and distort variable-importance estimates. One defensible strategy is to treat missingness in categorical IVs as an explicit category, enabling the model to directly learn its predictive relevance while enhancing comparability with conventional statistical frameworks (Yoo, 2018).</p>
+<p>Overall, existing ML applications offer new tools for prediction and variable exploration in ILSA data. However, the majority of prior studies adopt generic ML workflows rather than allowing the complex design structure of ILSA data to systematically guide methodological decisions across data preprocessing, model training, predictive evaluation, and variable-importance interpretation.</p>
+<h3>1.4 From Prediction to Interpretation in Machine Learning with ILSA Data</h3>
+<p>Another central focus of this paper is the tension between the predictive orientation of ML approaches and its explanatory use in education research. ML models are typically designed to optimise predictive performance, whereas much research using ILSA data is concerned not only with predictive accuracy but also the relative importance of factors associated with student achievement and their policy implications (Ahmed et al., 2025; Boujmiraz et al., 2026; Hilbert et al., 2021; Huang et al., 2024). When ML methods are applied to ILSA data, an important question therefore arises: do feature importance measures reflect only predictive contribution, or can they also support substantive conclusions?</p>
+<p>Prediction and explanation are distinct analytic goals. Shmueli’s (2010) “To Explain or to Predict?” explicitly distinguishes explanatory modelling from predictive modelling, arguing that the two differ in research aims, variable selection, model assessment, and interpretation. The central criterion for a predictive model is its ability to perform well on new data, whereas the purpose of an explanatory model is to understand relationships among variables, examine theoretical mechanisms, or evaluate causal structures. Breiman’s (2001) discussion of the “two cultures” of statistical modelling offers a related distinction. The data modelling culture emphasises assumptions about the data-generating process and often adopts a more theory-driven approach, in which variables and relationships are specified on the basis of prior knowledge. The algorithmic modelling culture prioritises predictive accuracy and flexible function approximation and is typically more data-driven, allowing patterns and interactions to be learned from the data. Although these orientations are not mutually exclusive, their distinction is important in educational ML research, because strong predictive performance does not necessarily produce variable importance measures that can be interpreted as causal effects or policy priorities (Athey, 2015; Shmueli, 2010).</p>
+<p>The use of SHAP values further sharpens this issue. Proposed by Lundberg and Lee (2017), SHAP assigns each feature its contribution to a particular model prediction. SHAP values are strictly prediction contributions rather than regression coefficients, and certainly not causal effects; causal interpretation requires dedicated research designs and identification assumptions (Athey &amp; Imbens, 2019; Janzing et al., 2020). In general ML applications, interpreting SHAP values as prediction contributions is not problematic. In education research, however, some studies go further by interpreting SHAP rankings as evidence of which factors have the strongest effects on student learning (Huang et al., 2024) and using them to guide educational decisions, including the design of targeted interventions (Ahmed et al., 2025). If prediction importance and substantive importance are not clearly distinguished, this creates a risk of interpretive slippage. For example, high SHAP importance in a tree-based model can indicate that the variable helps the model differentiate between higher- and lower-achieving students; it does not imply that changing this variable would necessarily improve student achievement, nor that it should be treated as a direct policy intervention target.</p>
+<p>Therefore, feature importance measures can provide valuable exploratory evidence, helping researchers identify predictive patterns that may be overlooked by traditional theory-driven or linear modelling approaches. However, the predictive capacity of these methods does not automatically translate into reliable explanatory capacity. Moving from prediction to robust explanation requires a design-aware workflow that aligns ML approaches with complex survey and measurement designs, a crucial step that remains largely unaddressed in current applications.</p>
+<h3>1.5 Research Gap and Questions</h3>
+<p>The preceding review shows that traditional statistical analysis of ILSA data has developed well-established, design-based procedures for handling for addressing sampling weights, clustering-related uncertainty, and PVs. These procedures are central to population-level inference rather than peripheral technical adjustments. At the same time, ML approaches offer new possibilities for predicting achievement and exploring variable importance in ILSA data through its capacity to model non-linear relationships, high-dimensional IVs, and complex interactions. However, existing ML approaches have not yet formed a coherent analytical workflow that simultaneously accounts for the major survey and measurement design features of ILSA data; available methods typically address only one or some of these features.</p>
+<p>Thus, the main gap in the existing literature is the lack of systematic evidence on whether and how different treatments of clustering, sampling weights, and PVs affect the predictive performance, variable importance, and resulting population-level and policy-relevant interpretations of ML models applied to ILSA data. To address the gap, the present paper uses TIMSS 2023 eighth-grade mathematics achievement data as an empirical case, comparing standard RF, MERF, and MLR models. It is guided by the following four research questions:</p>
+<p>RQ1. How does accounting for school-level clustering in MERF affect SHAP-based variable-importance rankings when benchmarked against standard RF?</p>
+<p>RQ2. To what extent do RF and MERF differ in predictive performance and aggregated SHAP values when incorporating versus ignoring sampling weights??</p>
+<p>RQ3. To what extent do ML predictive performance and SHAP-based variable-importance rankings vary across different PVs?</p>
+<p>RQ4. How do standard RF, MERF, and MLR compare in identifying key factors associated with students’ mathematics achievement, and what do any differences imply?</p>
+<h3>3. Methods</h3>
+<p>3. Methods</p>
+<h3>3.1 Data Source</h3>
+<p>This study is based on the IEA TIMSS 2023 eighth-grade mathematics achievement data. Since its inception in 1995, TIMSS has been implemented regularly to compare students’ mathematics and science achievements, as well as the contextual factors influencing learning outcomes, across different educational systems. As a key ILSA study, TIMSS is particularly well suited to the methodological investigation in this study because its data incorporate the core complex design features examined here, including clustering, sampling weights, and PVs (J. Chen et al., 2023; Sideridis &amp; Alghamdi, 2026). Furthermore, TIMSS offers a wide array of background variables encompassing students’ learning attitudes, strategies, instructional contexts, family environments, and educational resources. These dimensions reflect the multifaceted nature of student learning behaviours, thereby providing a robust data foundation for developing predictive models of learning behaviour and academic achievement. Within this unified data framework, the study systematically compares multilevel modelling and ML approaches in terms of their ability to handle high-dimensional educational features, identify key IVs, and improve predictive accuracy. Moreover, given that TIMSS has accumulated substantial empirical evidence on the relationship between learning behaviours and academic outcomes (Drent et al., 2013), allowing the results derived from ML models to be examined against established theoretical and empirical findings—thereby strengthening the interpretive and external validity of the study’s conclusions.</p>
+<p>In addition, eighth-grade students are at the early stage of lower secondary education, a transitional period from teacher-guided structured learning to more autonomous and abstract thinking. At this stage, variations in students’ learning behaviours and motivations have an increasingly significant impact on academic performance, while differences in school environments and instructional practices are more readily reflected in achievement outcomes. This makes eighth-grade students an inherently heterogeneous and analytically valuable group for examining patterns linking learning behaviours and academic achievement. Furthermore, the design of TIMSS—sharing structural and contextual similarities with other ILSA programs such as Progress in International Reading Literacy Study and Programme for International Student Assessment—enhances the transferability of the analytical logic and modelling syntax developed in this study, facilitating methodological extension and cross-project comparisons in future research. 3.2 Dependent Variable Student achievement in TIMSS is represented in five PVs. The OECD and IEA generally recommend that researchers conduct separate analyses for each PV and then combine the results using Rubin’s Rules (OECD, 2012, 2018; Wu, 2005). We follow this standard procedure in the MLR analysis. However, Rubin’s rules cannot be applied directly to the predictive performance and variable importance measures reported for the RF and MERF analyses because these analyses do not provide the required within-imputation variance estimates for those measures under each PV. We therefore train separate RF and MERF models using each of the five PVs in turn as the outcome (see Table 3.2). We then then compare predictive performance across PVs using weighted and unweighted RMSE and MAE, and examine the stability of SHAP-based variable-importance rankings across the PVs.</p>
+<p>3.3 Independent Variables The selection of IVs in this study combines two strategies: theory-driven selection and a data-driven sensitivity check. As the purpose of this study is to compare the results produced by ML models and traditional MLR model, variable selection cannot rely entirely on automated or purely data-driven procedures. Including a very large number of variables from the TIMSS database may help ML models detect complex predictive patterns. However, such a high-dimensional variable set may lead to severe multicollinearity in traditional MLR models. Additionally, if all variables were selected through a purely data-driven procedure, it is difficult to assess whether the SHAP-based variable-importance rankings produced by ML models are theoretically meaningful or substantively interpretable. Third, including an excessively large number of IVs would substantially increase the computational burden. Therefore, this study primarily adopts a theory-driven IVs selection strategy, ensuring that the comparison across models is based on a set of IVs that are both theoretically interpretable and methodologically comparable.</p>
+<p>The theory-driven selection of IVs (see Table 3.1) is guided by Bronfenbrenner’s (1979) ecological systems theory and the data structure of TIMSS, considering determinants of learning behaviour across four interconnected levels: student, family, classroom, and school. Learning behaviour is conceptualised as a sustained orientation and pattern of engagement that emerges from the dynamic interaction between cognition, motivation, and environment. Its development is shaped not only by individual characteristics but also by the combined influences of family and educational contexts. Accordingly, IVs are selected from multiple levels to systematically capture the key influences on learning behaviour and to provide a unified analytical framework for comparing ML and MLR modelling approaches.</p>
+<p>The study also includes a set of IVs with weaker theoretical links to mathematics achievement as a data-driven sensitivity check (see Table 3.1). These mainly capture students’ attitudes and behaviours related to nature, environmental protection, resource saving, and climate change. They are included to simulate a more data-driven ML setting: when the model is given variables with weaker theoretical relevance, will it still identify them as highly important IVs? This may indicate a difference between prediction-based importance and coefficient-based interpretation. If variables with weak theoretical relevance are assigned high importance by the model, researchers need to consider whether these variables have substantive explanatory meaning, or whether they are simply capturing background structures, group differences, or indirect associations. If they appear important across different models, this may suggest that they capture background structures or indirect mechanisms that are not yet fully explained by existing theory and should be examined further in future research.</p>
+<p>Although RF and MERF models do not explicitly incorporate the concept of “control variables”, a comparable set of background covariates is included to facilitate comparison with traditional MLR model (see Table 3.1). Within the ML framework, these variables serve not only to adjust for individual background differences but also to reveal the relative importance of students’ learning behaviour features in relation to broader contextual factors.</p>
+<p>Thus, in terms of feature construction, the study includes 36 IVs. Before entering the models, continuous variables are grand-mean centred and standardised to have a mean of zero and a standard deviation of one. Categorical variables are transformed using one-hot encoding, and missing values were retained as explicit categories. After preprocessing, the 36 original IVs are expanded into 118 model input feature terms, including standardised continuous variables, category-specific dummy variables, and missing-value categories. These feature terms form the common IV basis for the comparison between RF, MERF, and MLR models.</p>
+<p>Table 3. 1 Independent variables Included in the Machine Learning and Multilevel Regression Models</p>
+<h3>3.4 Data Preparation</h3>
+<p>A common data preparation framework is applied across the three modelling approaches, including missing data handling, standardisation of continuous variables, train–test splitting, and the treatment of survey weights (See Table 3.2).</p>
+<p>Missing data. For categorical variables, missing values are retained as an explicit category rather than being removed from the analysis. This approach is adopted for two reasons. First, missing responses in ILSA data are often not completely random. Whether a student responds to a particular questionnaire item may itself be associated with family background, learning behaviours, or school characteristics (Marcq &amp; Braeken, 2025). As a result, missingness may contain predictive information (Sperrin et al., 2020), and deleting these observations could both reduce the effective sample size and introduce additional bias. Second, treating missing values as a separate category ensures that both the ML models and the MLR model are estimated using the same data structure, thereby improving comparability across modelling approaches. It also allows the potential predictive value of missingness itself to be evaluated.</p>
+<p>For continuous variables, no additional imputation is performed in either the RF or the MERF models. Instead, missing values are retained and passed directly to the ML models for estimation. Both models are implemented using the RandomForestRegressor in scikit-learn (Version 1.8.0) (Pedregosa et al., 2011), which provides native support for handling missing values in continuous IVs without requiring prior mean, median, or other forms of numerical imputation. Specifically, during tree construction, at each node split, the algorithm learns whether observations with missing values should be assigned to the left or right child node according to the optimal splitting criterion. This allows observations containing missing values to remain in the tree-building process throughout model estimation.</p>
+<p>Adopting this strategy preserves observations with missing continuous values and avoids reductions in the analytical sample resulting from listwise deletion. Consequently, the RF and MERF models are estimated using the same analytical sample. The MLR model does not directly accommodate missing values in continuous IVs under the estimation framework adopted in this study. Continuous missing values are imputed using country-specific median imputation prior to model estimation, providing a transparent and reproducible preprocessing step that can be readily implemented in replication studies.</p>
+<p>Train–test split at the school level. The training and testing datasets are partitioned at the school level rather than at the student level. Within each participating country, approximately 80% of schools are randomly assigned to the training set, while the remaining 20% are allocated to the testing set. Thus, all students from the same school are assigned to the same dataset, ensuring that no school contributed observations to both the training and testing samples. This strategy is adopted because TIMSS data have a hierarchical structure in which students within the same school share common educational environments, resources, and institutional characteristics. If students from the same school appeared in both the training and testing sets, the model could partially learn school-specific patterns during training and subsequently encounter similar observations during evaluation, resulting in overly optimistic estimates of predictive performance. Splitting the data at the school level therefore provides a more realistic assessment of model generalisability to previously unseen schools.</p>
+<p>Survey weights are incorporated into model evaluation through weighted RMSE and MAE and into model interpretation through weighted SHAP value aggregation. The formulas for these measures are provided in Section 3.6, Equations (6) – (8).</p>
+<p>Table 3.2 Comparison of Data Preparation and Analytical Procedures Across the Three Modelling Approaches 3.5.1 Model formulation</p>
+<h3>3.5 Analytical Approaches</h3>
+<p>To facilitate comparison across the three analytical approaches, the model formulations are presented using a common notation. All three models aim to predict students&#x27; mathematics achievement using the same set of student-, family-, classroom-, and school-level IVs. Their primary differences lie in how the systematic relationship between IVs and the outcome is modelled and whether the hierarchical structure of the data is explicitly incorporated. Presenting the three models within a unified framework highlights both their common components and their methodological differences.</p>
+<p>The three models considered in this study are formulated as follows:</p>
+<p>Random Forest:yij = f(Xij)+εij#(1)</p>
+<p>Mixed-effect Random Forest:yij = f(Xij)+bi+εij#(2)</p>
+<p>Multilevel Regression:yij = β0+βXij+bi+εij#(3) where the notation used in Equations (1) – (3) is summarised in Table 3.3.</p>
+<p>Table 3. 3 Common notation used in the three modelling approaches</p>
+<p>Although the three models share the same outcome and IVs set, they differ in how the systematic component and school-level clustering are modelled. These methodological differences are summarised in Table 3.4.</p>
+<p>Table 3. 4 Comparison of the Model Specifications of the Three Modelling Approaches 3.5.2 Estimation of Models with School-level Random Effects</p>
+<p>Building on the unified model formulation presented in Equations (1) – (3), this section focuses on how the MERF and the MLR models estimate school-level random effects. Although both models account for clustering by incorporating a school-level random intercept, they differ fundamentally in how the prediction component, and the random effects are estimated. Presenting the two estimation procedures within a common framework facilitates a direct methodological comparison.</p>
+<p>For the MERF, the prediction function and the school-level random effects are estimated iteratively. At iteration t, the RF is first fitted after adjusting the outcome using the current estimates of the school-level random effects, f(t)(Xij) = RF(yijbi(t1))#(4) where f(t)(Xij) denotes the RF prediction at iteration t, and bi(t1) represents the estimated random effect from the previous iteration.</p>
+<p>The school-level random effects are subsequently updated using the residuals from the RF prediction, bi(t) = yij-f(t)(Xij)#(5)and these two steps are repeated until convergence.</p>
+<p>By contrast, the MLR model estimates the regression coefficients and the school-level random effects simultaneously within a likelihood-based framework. Specifically, the model parameters are obtained by jointly estimating the fixed effects (β), the random effects (bi), and the associated variance components using maximum likelihood or restricted maximum likelihood. Unlike the MERF, which alternates between estimating the prediction function and the random effects, the MLR model estimates all model components simultaneously under the assumption of a linear relationship between the IVs and the outcome. The key differences between the two estimation procedures are summarised in Table 3.5.</p>
+<p>Table 3. 5 Comparison of the Estimation Mechanisms of Mixed-Effects Random Forest and Multilevel Regression</p>
+<p>Thus, although both models represent school-level clustering through a random intercept, MERF estimates the non-parametric prediction function and random effects iteratively, whereas MLR estimates the linear fixed effects and random effects jointly within a likelihood-based framework.</p>
+<h3>3.6 Machine Learning Model Development and Evaluation</h3>
+<p>To ensure a comparison between the RF and the MERF, these two models are trained using the same training and testing datasets, IVs set, preprocessing procedures, hyperparameter optimisation strategy, and model evaluation criteria. The only methodological difference between the two models is whether school-level clustering is explicitly incorporated through random effects in the MERF.</p>
+<p>Group-based cross-validation. Hyperparameter tuning is performed using 10-fold Group Cross-Validation. Rather than randomly partitioning individual students into different folds, the data are divided at the school level using GroupKFold, with the school identifier serving as the grouping variable. All students from the same school are assigned to the same fold and were never split between the training and validation subsets.</p>
+<p>Hyperparameter optimisation. To ensure consistency between the two ML models, hyperparameters are optimised using the same Bayesian optimisation procedure implemented in Optuna. Compared with traditional grid search, Bayesian optimisation updates the search strategy according to the performance of previously evaluated parameter combinations, allowing subsequent trials to focus on regions of the parameter space that are more likely to produce improved model performance. This adaptive search strategy generally achieves efficient hyperparameter optimisation while requiring substantially fewer model evaluations than exhaustive search approaches.</p>
+<p>Because the MERF model uses the RF model as its base learner, both models shared an identical hyperparameter search space. The following parameters are optimised: the number of trees (n_estimators, 200–700), maximum tree depth (max_depth, 5–30), minimum number of samples required to split an internal node (min_samples_split, 5–20), minimum number of samples required at a leaf node (min_samples_leaf, 2–20), and the number of variables randomly selected at each split (max_features; sqrt or log2). A total of 50 Bayesian optimisation trials is conducted for each model.</p>
+<p>Model selection and evaluation. We calculated unweighted and weighted RMSE and MAE on each validation fold and averaged each metric across the ten folds for every optimisation trial. We selected the hyperparameter configuration with the lowest mean weighted RMSE. For an evaluation set of n students, let yi denote the mathematics achievement PV used as the outcome for student i, yi the corresponding model prediction, and wi the student’s sampling weight (SENWGT). Weighted RMSE and MAE were calculated as follows:</p>
+<p>RMSEw = sqrt(∑i = 1nwi(yi-yi)2/∑i = 1nwi)#(6)</p>
+<p>MAEw = ∑i = 1nwi|yi-yi|/∑i = 1nwi#(7)</p>
+<p>Unweighted RMSE and MAE were calculated using the same formulas with wi = 1 for all students. After the optimal hyperparameter combination has been identified, the final model is refitted using the entire training dataset and subsequently evaluated on the independent testing dataset. The same evaluation procedure was applied to RF and MERF models.</p>
+<p>Population-weighted SHAP-based model interpretation. For each feature, individual-level SHAP values are first calculated for all N students in test dataset. Let φᵢⱼ denote the SHAP value of IV jfor student i, and let wᵢdenote that student’s sampling weight, measured using the TIMSS student weight SENWGT. Because the analysis focuses on the magnitude rather than the direction of each IV’s contribution, the absolute value of each SHAP value is taken. These individual absolute SHAP values are then aggregated across students using the following weighted mean:</p>
+<p>Ijw = ∑i = 1Nwi|ϕij|/∑i = 1Nwi#(8)</p>
+<p>Here, Iⱼʷrepresents the average absolute predictive contribution of IV jin the weighted student population. The IVs are subsequently ranked in descending order according to Iⱼʷ, with larger values indicating greater population-weighted predictive importance.</p>
+<p>Software and computational implementation. The initial preparation of the TIMSS 2023 dataset is conducted using the IEA International Database Analyzer, which is used to merge student achievement and background data with selected variables from the student, mathematics teacher, and school questionnaires. The RF and MERF analyses are conducted in Python (Version 3.12.6) on the University of Southampton’s Iridis high-performance computing cluster, accessed through the Open OnDemand platform. RF models are implemented using RandomForestRegressor from scikit-learn (Version 1.8.0), while the MERF models are implemented using the merf (Version 1.0) package. The MLR analyses are conducted in R (Version 4.4.1) using the WeMix (Version 4.0.3) package. SHAP-based model interpretation and hyperparameter optimisation are conducted in Python using the shap (Version 0.50.0) and Optuna (Version 4.7.0) packages, respectively.</p>
+<h3>4. Results</h3>
+<p>4. Results</p>
+<h3>4.1 Effect of Accounting for School-level Clustering on Variable Importance</h3>
+<p>Table 4.1 compares the aggregated SHAP values and corresponding rankings obtained from RF and MERF models. The results show that several school-level variables experience substantial declines in their importance rankings after the inclusion of school-level random effects in the MERF model. For example, Instruction affected by shortage of mathematics resources declines from rank 3 to rank 22, School Discipline – Principal drops from rank 11 to rank 31, and School Emphasis on Academic Success decreases from rank 13 to rank 30. Similarly, notable reductions are observed for School Socioeconomic Composition, Teaching limited by students not ready to learn, and Mathematics Instruction Hours per Week. At the same time, the importance of several student-level attitudinal and educational aspiration variables increases after school-level clustering is taken into account. For example, Students Like Learning Mathematics moves from rank 29 to 12, Expected educational attainment (Postgraduate degree) from rank 40 to 11, and How often do you work on mathematics problems on your own (Some lessons) from rank 18 to 7.</p>
+<p>These findings indicate that accounting for school-level clustering changes not only the ranking of variable importance but also the interpretation of ML results. Ignoring clustering may lead to an overestimation of the contribution of several school-level IVs, whereas explicitly modelling school-level random effects redistributes part of the between-school variation away from the observed school-level variables. This highlights the importance of incorporating clustering when interpreting variable importance in ML analyses of hierarchically structured ILSA data.</p>
+<p>Table 4. 1 Comparison of Predictor Importance and Regression Coefficients Across the Three Modelling Approaches</p>
+<h3>4.2 Effect of Incorporating Sampling Weights on Predictive Performance and Variable Importance</h3>
+<p>To examine whether incorporating sampling weights influences two ML models predictive performance, we compare the prediction accuracy of each ML model before and after weighting using both RMSE and MAE (Table 4.2).</p>
+<p>Table 4.2 Prediction Performance of the Random Forest and Mixed-Effects Random Forest Under Weighted and Unweighted Evaluation across Five PVs.</p>
+<p>Incorporating sampling weights results in only modest changes in predictive performance. For the RF model, weighted RMSE was 0.86–1.16 points higher than unweighted RMSE, and weighted MAE was 0.56–0.79 points higher. For the MERF model, weighted RMSE was 0.01–0.21 points lower, and weighted MAE was 0.35–0.57 points lower. The direction of these differences was consistent across PV1–PV5 for each model. These differences are relatively small, indicating that accounting for sampling weights has only a limited influence on overall predictive accuracy. These findings suggest that the inclusion of sampling weights does not substantially alter the models&#x27; ability to predict individual student achievement. From a predictive perspective, both weighted and unweighted evaluations produce broadly comparable levels of model performance.</p>
+<p>Although sampling weights have only a limited impact on predictive performance, they produce noticeable changes in SHAP-based variable importance. Table 4.3 compares the weighted and unweighted aggregated SHAP values for the RF and MERF models and summarises the corresponding changes in variable rankings. The results show that the weighted and unweighted SHAP importance rankings show a high degree of consistency. The most influential learning-related IVs, including Home Resources for Learning, Students Confident in Mathematics, Instruction affected by shortage of mathematics resources, How often do you work on mathematics problems on your own, and Teaching limited by students not ready to learn, remain consistently among the highest-ranked variables after incorporating sampling weights. This suggests that weighting does not alter the identification of the core IVs associated with mathematics achievement.</p>
+<p>In contrast, more noticeable ranking changes are observed for several variables describing student composition, family background, and school characteristics. For example, modest changes are observed for Parents&#x27; Highest Education Level, assessment format, Students Like Learning Mathematics, School Emphasis on Academic Success, and several environmental attitude variables (e.g., Protect nature for enjoyment). Although these ranking shifts are generally modest, they indicate that the relative contribution of these variables changes after the sample is reweighted to represent the target population.</p>
+<p>These findings suggest that incorporating sampling weights does not fundamentally change which variables are identified as the most important IVs. Instead, weighting primarily adjusts the relative contribution of variables whose importance depends more strongly on the composition of the observed sample. Consequently, the principal contribution of sampling weights lies not in identifying a different set of influential IVs, but in producing SHAP-based variable-importance estimates that better reflect variable importance at the population level rather than within the analysed sample.</p>
+<p>Comparing predictive performance with SHAP-based variable-importance rankings suggests that the primary effect of incorporating sampling weights lies in improving the population-level interpretation of ML results rather than enhancing predictive performance. Specifically, weighted SHAP value aggregation recalibrates the relative contribution of several IVs, particularly variables related to family background, school context, and student composition that exhibit substantial heterogeneity across the target population, whereas the importance of core learning-resource and learning-capability variables remains largely stable.</p>
+<p>This distinction is particularly important for large-scale assessments such as TIMSS, where the objective extends beyond achieving high predictive accuracy to understanding the relative importance of factors associated with student achievement at the population level. Unweighted SHAP values aggregation primarily reflect the contribution of IVs within the analysed sample, whereas weighted SHAP value aggregation accounts for the complex sampling design, producing variable importance estimates that more accurately represent the target population. Consequently, the principal value of incorporating sampling weights lies not in improving model prediction, but in producing ML explanations that are more representative of the underlying population, thereby providing a more reliable basis for population-level inference and education policy interpretation.</p>
+<p>Table 4. 3 Comparison of Unweighted and Weighted Aggregated SHAP Values and Variable-Importance Rankings in the Random Forest and Mixed-Effects Random Forest Models</p>
+<h3>4.3 Robustness of Predictive Performance and Variable Importance Across Multiple PVs</h3>
+<p>To evaluate whether the use of different PVs influences the interpretation of variable importance in ML models, we compare the aggregated SHAP values and rankings obtained from RF and MERF models across the five plausible values (PV1–PV5) (Tables 4.4 and 4.5). Overall, both models demonstrate a high degree of consistency. Regardless of which PV is used, the models consistently identify the same core IVs, while the corresponding aggregated SHAP values exhibit only minimal variation. Further examination reveals a common pattern across RF and MERF models, whereby the stability of variable importance exhibits a clear importance-gradient pattern. Specifically, the top 10 IVs remain highly stable across the five PVs, with only minor changes in their rankings and consistently similar aggregated SHAP values. Greater rank fluctuations are observed among variables with lower importance. However, these changes are not accompanied by substantial differences in their aggregated SHAP values and are primarily confined to IVs with very similar levels of importance. In other words, for ML models, the uncertainty introduced by PVs is reflected mainly in ranking uncertainty, rather than importance uncertainty. Consequently, relying solely on changes in variable rankings may overstate the impact of different PVs, whereas considering the corresponding aggregated SHAP values indicates that overall variable importance remains highly stable across PVs.</p>
+<p>A similar pattern is also observed across different types of IVs. Continuous standardised indices, including measures of student characteristics, family resources, and school environments, generally exhibit high stability, with both their aggregated SHAP values and rankings remaining largely unchanged across PVs. Categorical IVs represented through one-hot encoding, particularly different levels of the same variable, are more likely to exchange ranking positions. Nevertheless, the corresponding changes in their aggregated SHAP values remain small, suggesting that these ranking changes primarily reflect minor reordering among IVs with similar levels of importance rather than substantive changes in their contributions to model predictions.</p>
+<p>Comparing the two models further suggests that incorporating school-level random effects result in greater stability of variable importance estimates (Table 4.5). In particular, the highest-ranked IVs in MERF exhibit almost no changes in ranking across the five PVs, while their aggregated SHAP values remain highly consistent. These findings indicate that accounting for the hierarchical structure of educational data not only reduces the influence of school-level clustering on variable importance estimates but also further improves the robustness of SHAP-based interpretations to uncertainty arising from PVs.</p>
+<p>Table 4. 4 Random Forest aggregated SHAP values and rankings comparison across plausible values</p>
+<p>Table 4. 5 Mixed Effect Random Forest aggregated SHAP values and rankings comparison across plausible values</p>
+<h3>4.4 Comparison of Results from Machine Learning and Multilevel Regression Models</h3>
+<p>To examine the consistency and differences between ML and traditional regression models in interpreting factors associated with students&#x27; mathematics achievement, we compare the results obtained from the baseline RF, MERF, and MLR (Table 4.1). In the MLR model, all continuous IVs are transformed into z-scores, allowing comparisons of the relative magnitude of regression coefficients among continuous variables. However, regression coefficients for categorical variables are estimated relative to their reference groups and are, therefore, not directly comparable across different categorical IVs. Meanwhile, the ML models use aggregated SHAP values to quantify the overall contribution of each IV to model predictions. Given that regression coefficients are not directly comparable between continuous and categorical IVs, and that SHAP values generated by ML models are not directly comparable with MLR coefficients, the comparison focuses primarily on whether the three approaches identify broadly similar IVs as important and on the overarching substantive patterns emerging from their results, rather than on strict one-to-one comparisons of variable rankings (Table 4.6).</p>
+<p>Table 4. 6 Summary of Comparisons Between Machine Learning and Multilevel Regression Results</p>
+<p>As summarized in Table 4.6, the three modeling approaches demonstrate a high degree of consistency in identifying the most influential IVs associated with mathematics achievement. Variables ranked among the most important in the ML models, such as Home Resources for Learning, Students Confident in Mathematics, Educational Expectations, and Learning Behaviors, also exhibit relatively large regression coefficients or statistically significant associations in the MLR model.</p>
+<p>While the three approaches converge on the most influential IVs, their results differ in two particularly interesting ways. First, several background variables that are traditionally regarded as important IVs of educational achievement—including gender, teachers&#x27; mathematics qualifications, and language spoken at home—show statistically significant regression coefficients in the MLR model, but consistently low aggregated SHAP values and rankings in both RF and MERF. These seemingly conflicting findings coexist because MLR coefficients and SHAP rankings answer different questions. For example, MLR asks: Do boys and girls with similar backgrounds differ in their average mathematics achievement? The SHAP values and rankings ask: When the model predicts an individual student’s mathematics score, how much does the student’s gender typically contribute to that prediction? Thus, boys and girls may differ in average achievement, yet knowing whether an individual student is a boy or a girl may make only a small difference to the score the model predicts.</p>
+<p>In contrast, another group of variables that are not traditionally regarded as primary determinants of mathematics achievement, such as environmental attitude variables (e.g., Protect nature for enjoyment and Save resources), show a different pattern. These variables are intentionally included in the analyses to examine whether a data-driven ML approach identifies IVs with relatively limited theoretical support. These variables show relatively high predictive importance in both RF and MERF. When they are subsequently examined within the MLR model, several of them also exhibit statistically significant regression coefficients.</p>
+<p>Finally, compared with RF, the variable-importance patterns identified by MERF show greater consistency with those obtained from the MLR model. Although both ML models identify broadly similar core IVs, incorporating school-level random effects leads MERF to reallocate the relative importance of several variables, making student-level IVs (e.g., Students Confident in Mathematics, Learning Behaviors, and Educational Expectations) relatively more prominent while reducing the importance of several school-level variables. The resulting pattern of variable importance more closely aligns with the overall trends reflected by the regression coefficients from the MLR model.</p>
+<h3>6. Discussion</h3>
+<p>6. Discussion</p>
+<h3>6.1 Main Findings</h3>
+<p>Based on the four research questions addressed in this study, four main findings emerge. First, the standard RF model may overestimate the predictive contribution of school-level factors when the hierarchical structure of the data is not taken into account. Incorporating school-level random effects in MERF reduces the estimated importance of several school-level variables. In addition, the overall pattern of results obtained from MERF is more closely aligned with MLR. This suggests that some of the differences between standard RF and MLR may arise not only from the differences between predictive and traditional statistical modelling, but also from how the clustering structure of the data is handled. By retaining the ability of RF to capture complex and nonlinear patterns while explicitly accounting for the hierarchical structure of educational data, MERF helps bridge the gap between purely predictive ML and theory-driven MLR. This further demonstrates that accounting for clustering in ML analysis of ILSA data may affect not only variable-importance estimates but also the substantive interpretation of model results.</p>
+<p>Second, incorporating sampling weights into model evaluation and SHAP value aggregation has only a limited effect on predictive performance but produces variable-importance estimates that are more representative of the target population. After weighting, IVs that are particularly sensitive to sample composition, including those related to family background, school context, and student composition, show more noticeable changes in their aggregated SHAP values and rankings. This indicates that when the research objective shifts from sample-level prediction toward substantive interpretation at the population level, the importance of sampling weights lies in ensuring that variable-importance estimates represent the target population, rather than in driving changes in overall predictive performance.</p>
+<p>Third, repeating model training, evaluation, and interpretation across multiple PVs provides an important means of assessing the robustness of ML findings to measurement uncertainty. Although predictive performance is broadly consistent across PVs, some variation is observed in the magnitude and ranking of aggregated SHAP values. Thus, incorporating multiple PVs provides an important safeguard against over-interpreting variable-importance rankings obtained from a single PV and drawing overly confident substantive conclusions.</p>
+<p>Fourth, ML and traditional statistical models differ in how they assess the importance of IVs, while also providing important complementary value. IVs with strong theoretical foundations or statistically significant associations in MLR do not necessarily make substantial contributions to prediction in ML models. Conversely, IVs with high predictive importance in ML models do not necessarily have strong theoretical support. This difference reflects the different questions addressed by the two approaches: SHAP values quantify the contribution of IVs to model predictions, whereas regression coefficients estimate conditional associations between IVs and the outcome while holding other variables constant. Therefore, the “importance” represented by the two approaches is not the same statistical concept and should not be interpreted as directly corresponding to one another.</p>
+<p>These differences highlight the distinctive value of ML as a tool for hypothesis generation rather than direct theory validation. In this study, several IVs with relatively limited prior theoretical support show high predictive importance in ML and subsequently exhibit statistically significant associations in MLR. This suggests that ML can use its ability to handle high-dimensional data and identify complex and nonlinear patterns to uncover potential relationships that may receive less attention in traditional theory-driven analyses. Such IVs should not be treated as direct evidence for theory or policy, but rather as hypotheses generated from data that require further examination and interpretation in conjunction with existing theory and further statistical analysis.</p>
+<p>ML should therefore not be viewed as a substitute for traditional statistical models, but as an important complement to them. A two-step approach that uses ML for exploratory discovery and traditional statistical models to further examine conditional associations provides a complementary framework for analysing high-dimensional ILSA data: ML broadens the scope for identifying potential IVs, while traditional statistical models further examine their conditional associations with the outcome. This approach can reduce both the risk of over-interpreting predictive importance and the possibility of overlooking potentially important variables due to reliance on predefined theoretical frameworks. For ILSA data, this complementarity is particularly important because effective analysis requires not only making use of the exploratory and predictive capabilities of ML, but also accounting for the survey and measurement designs of ILSA data and drawing on traditional statistical inference to interpret the findings carefully.</p>
+<h3>6.2 Limitations</h3>
+<p>This study has three main limitations. First, its findings are specific to the tree-based models examined here. Whether other ML methods produce similar results when accounting for the survey and measurement designs of ILSA data remains to be established. Second, multiple PVs are used to assess the robustness of the ML findings rather than being formally combined using Rubin’s rules, as recommended by the IEA and OECD. The estimation of predictive-performance metrics and SHAP values generally does not provide the variance estimates required for the direct application of Rubin’s rules. Consequently, the present analysis assesses the consistency of the findings across PVs but does not formally integrate measurement uncertainty into a single pooled estimate. Third, the replication weights provided by TIMSS are not incorporated into the analysis. Unlike MLR coefficients, ML outputs such as prediction errors and variable-importance estimate generally do not have directly corresponding conventional standard errors. Applying replication weights would require each model to be retrained, evaluated, and interpreted for every replicate sample. With 150 replication weights in TIMSS data, five PVs, and two ML models, estimation of the final models alone would require approximately 1,510 model fits, excluding hyperparameter optimization and SHAP value computation. As a result, the study does not fully quantify the sampling uncertainty associated with its predictive-performance metrics and aggregated SHAP values.</p>
+<h3>6.3 Implications</h3>
+<p>For analysts using ILSA data, it is necessary to distinguish between the predictive and exploratory uses of ML models and its use for substantive interpretation at the population level, because these analytical purposes impose different requirements for addressing the data design. For sample-level exploration or prediction, predictive performance is generally the principal concern. When survey and measurement designs are simplified in the analysis, researchers should clearly explain the implications of such simplifications and the resulting limits on the generalizability of their findings. For example, omitting sampling weights means that predictive performance primarily applies to the analytical sample and cannot be directly generalized to the target population. Using only one PV does not fully reflect uncertainty in the measurement of academic achievement.</p>
+<p>However, even in purely predictive applications, clustering affects how training and testing sets are constructed. If students are randomly allocated at the individual level, students from the same school appear in both sets, allowing the model to encounter school-context information during training that is also shared by students in the testing set. When the objective is to predict outcomes for previously unobserved schools, such cluster-level information leakage leads to an overestimation of predictive performance. By contrast, when ML results are used to generalize findings to the target population or develop policy-relevant interpretations, survey and measurement designs require a more systematic treatment. Researchers must also clearly distinguish among predictive contributions, conditional associations, and causal effects, thereby avoiding the elevation of variable importance directly into a ranking of policy intervention priorities.</p>
+<p>For developers and administrators of ILSA data, operational guidelines and reproducible example programs are needed to demonstrate how complex survey and measurement designs can be addressed under different research objectives. Collaboration with ML software developers is also essential to create standardized and interoperable tools for commonly used analytical environments, including R, Python, and Stata, that integrate these features throughout model training, evaluation, and interpretation. Currently, researchers must combine multiple independent packages, which increases analytical complexity and the risk of inconsistent implementation and reduced reproducibility.</p>
+<p>For policymakers, ML approaches can identify complex, non-linear relationships and interactions that are often overlooked by conventional linear models or theory-driven analyses. However, in the absence of an quasi-experimental, or other explicit causal identification design, ML models and their variable-importance results cannot be directly interpreted as causal relationships. When ML evidence is used to inform policy decisions, it should be regarded as exploratory evidence for identifying potentially important factors and generating research hypotheses. Such evidence must be evaluated alongside relevant theory, existing causal evidence, and the specific institutional context.</p>
+<h3>7. Conclusion</h3>
+<p>This study demonstrates that, when ML approaches are applied to ILSA data, the analytical workflow must be aligned with both the research purpose and the survey and measurement design of the data. Clustering, sampling weights, and PVs are not optional technical details—rather, they provide an essential methodological foundation for moving ML beyond sample-level prediction and description toward substantive interpretation at the population level. Research on systematically incorporating ILSA design features into ML analysis remains at an early stage. While this study provides an initial integrated analytical workflow, further theoretical research and empirical comparison are required to establish more mature and reproducible methodological standards that can be applied across different ILSA programs.</p>
+<h3>List of abbreviations</h3>
+<p>IEA: International Association for the Evaluation of Educational Achievement ILSA: International Large-Scale Assessment IV: Independent Variable MAE: Mean Absolute Error MERF: Mixed-Effect Random Forest ML: Machine Learning MLR: Multilevel Regression OECD: Organisation for Economic Co-operation and Development PV: Plausible Value RF: Random Forest RMSE: Root Mean Squared Error SHAP: SHapley Additive exPlanations TIMSS: Trends in International Mathematics and Science Study</p>
+<h3>Competing interests</h3>
+<p>The authors declare that they have no competing interests.</p>
+<h3>Availability of data and materials</h3>
+<p>The datasets analyzed during the current study are from the Trends in International Mathematics and Science Study (TIMSS) 2023 International Database, hosted by the International Association for the Evaluation of Educational Achievement (IEA), and are publicly available via the TIMSS 2023 Data Repository (https://timssandpirls.bc.edu/). No primary data were collected or generated during this research. The analytical code used to support the findings of this study is available from the corresponding author upon reasonable request.</p>
+<h3>Funding</h3>
+<p>This research was supported by UK Research and Innovation (UKRI) through the New Approaches to Digital Skills Development project (UKRI295) and the Using Artificial Intelligence (AI) Methods in Education Data project. The funder had no role in the study design, data analysis, interpretation of the results, preparation of the manuscript, or decision to publish.</p>
+<h3>Authors&#x27; contributions</h3>
+<p>YW: Conceptualization, Methodology, Software, Formal analysis, Data curation, Visualization, Writing – original draft, Writing – review &amp; editing, Funding acquisition. GD: Conceptualization, Methodology, Supervision, Project administration, Visualization, Writing – review &amp; editing, Funding acquisition. CB: Conceptualization, Methodology, Visualization, Writing – review &amp; editing, Funding acquisition. All authors read and approved the final manuscript.</p>
+<h3>Acknowledgements</h3>
+<p>The authors acknowledge the use of the Iridis High-Performance Computing Facility and associated support services at the University of Southampton in the completion of this work.</p>
+<h3>References</h3>
+<p>Faming Wang, Zhoutiao Li, Ronnel B. King. (2026). The application of machine learning approaches in international large-scale educational assessments: A scoping review. Studies in Educational Evaluation, 89, 101608. https://doi.org/10.1016/j.stueduc.2026.101608</p>
+<p>Leslie Rutkowski, Eugenio Gonzalez, Marc Joncas, Matthias Davier. (2010). International large-scale assessment data: Issues in secondary analysis and reporting. Educational Researcher, 39(2), 142-151</p>
+<p>OECD. (2009). PISA Data Analysis Manual: SPSS Second Edition. OECD Publishing. https://doi.org/10.1787/9789264056275-en</p>
+<p>OECD. (2025). How to Prepare and Analyse the PISA Database</p>
+<p>Julia Mang, Helmut Küchenhoff, Sabine Meinck, Manfred Prenzel. (2021). Sampling weights in multilevel modelling: an investigation using PISA sampling structures. Large-scale Assessments in Education, 9(1), 6. https://doi.org/10.1186/s40536-021-00099-0</p>
+<p>Tianji Cai. (2013). Investigation of Ways to Handle Sampling Weights for Multilevel Model Analyses. Sociological Methodology, 43(1), 178-219. https://doi.org/10.1177/0081175012460221</p>
+<p>Tihomir Asparouhov. (2006). General Multi-Level Modeling with Sampling Weights. Communications in Statistics - Theory and Methods, 35(3), 439-460. https://doi.org/10.1080/03610920500476598</p>
+<p>Margaret Wu. (2005). The role of plausible values in large-scale surveys. Studies in Educational Evaluation, 31(2), 114-128. https://doi.org/10.1016/j.stueduc.2005.05.005</p>
+<p>OECD. (2018). PISA 2018 Technical Report</p>
+<p>Allan B. I. Bernardo, Macario O. Cordel, Minie Rose C. Lapinid, Jude Michael M. Teves, Sashmir A. Yap, Unisse C. Chua. (2022). Contrasting Profiles of Low-Performing Mathematics Students in Public and Private Schools in the Philippines: Insights from Machine Learning. Journal of Intelligence, 10(3), 61. https://doi.org/10.3390/jintelligence10030061</p>
+<p>Ying Huang, Ying Zhou, Jihe Chen, Danyan Wu. (2024). Applying Machine Learning and SHAP Method to Identify Key Influences on Middle-School Students’ Mathematics Literacy Performance. Journal of Intelligence, 12(10), 93. https://doi.org/10.3390/jintelligence12100093</p>
+<p>Dongxuan Wang, Dapeng Lian, Yazhou Xing, Shiying Dong, Xinyu Sun, Jia Yu. (2022). Analysis and Prediction of Influencing Factors of College Student Achievement Based on Machine Learning. Frontiers in Psychology, 13. https://doi.org/10.3389/fpsyg.2022.881859</p>
+<p>Fisnik Dalipi, Ali Shariq Imran, Zenun Kastrati. (2018). MOOC dropout prediction using machine learning techniques: Review and research challenges. 2018 IEEE Global Engineering Education Conference (EDUCON), 1007-1014. https://doi.org/10.1109/EDUCON.2018.8363340</p>
+<p>Sunbok Lee, Jae Young Chung. (2019). The Machine Learning-Based Dropout Early Warning System for Improving the Performance of Dropout Prediction. Applied Sciences, 9(15), 3093. https://doi.org/10.3390/app9153093</p>
+<p>Bardh Prenkaj, Paola Velardi, Giovanni Stilo, Damiano Distante, Stefano Faralli. (2020). A Survey of Machine Learning Approaches for Student Dropout Prediction in Online Courses. ACM Comput. Surv., 53(3), 57:1-57:34. https://doi.org/10.1145/3388792</p>
+<p>Nisha S Raj, Renumol V G. (2022). Early prediction of student engagement in virtual learning environments using machine learning techniques. E-Learning and Digital Media, 19(6), 537-554. https://doi.org/10.1177/20427530221108027</p>
+<p>Ying Wang, Xinghua Sun. (2025). Analysis method of student learning behaviour based on machine learning and data mining. International Journal of Information and Communication Technology, 26(28), 49-66. https://doi.org/10.1504/IJICT.2025.147707</p>
+<p>Wesam Ahmed, Mudasir Ahmad Wani, Pawel Plawiak, Souham Meshoul, Amena Mahmoud, Mohamed Hammad. (2025). Machine learning-based academic performance prediction with explainability for enhanced decision-making in educational institutions. Scientific Reports, 15(1), 26879. https://doi.org/10.1038/s41598-025-12353-4</p>
+<p>Kwok-cheung Cheung, Pou-seong Sit, Jia-qi Zheng, Chi-chio Lam, Soi-kei Mak, Man-kai Ieong. (2024). A machine-learning model of academic resilience in the times of the COVID-19 pandemic: Evidence drawn from 79 countries/economies in the PISA 2022 mathematics study. British Journal of Educational Psychology, 94(4), 1224-1244. https://doi.org/10.1111/bjep.12715</p>
+<p>Bilal Baris Alkan, Serafettin Kuzucuk, Şevki Yetkin Odabasi, Leyla Karakuş. (2025). Educational improvement through machine learning: Strategic models for better PISA scores. PLOS ONE, 20(7), e0326121. https://doi.org/10.1371/journal.pone.0326121</p>
+<p>Delia Arroyo Resino, Alexander Constante-Amores, Pedro Gil Madrona, Pedro José Carrillo López. (2024). Student well-being and mathematical literacy performance in PISA 2018: a machine-learning approach. Educational Psychology, 44(3), 340-357. https://doi.org/10.1080/01443410.2024.2359104</p>
+<p>Jason C. Immekus, Tai-sun Jeong, Jin Eun Yoo. (2022). Machine learning procedures for predictor variable selection for schoolwork-related anxiety: evidence from PISA 2015 mathematics, reading, and science assessments. Large-scale Assessments in Education, 10(1), 30. https://doi.org/10.1186/s40536-022-00150-8</p>
+<p>Hanol Lee. (2022). What drives the performance of Chinese urban and rural secondary schools: A machine learning approach using PISA 2018. Cities, 123, 103609. https://doi.org/10.1016/j.cities.2022.103609</p>
+<p>Zexuan Pan, Maria Cutumisu. (2024). Using machine learning to predict UK and Japanese secondary students&#x27; life satisfaction in PISA 2018. British Journal of Educational Psychology, 94(2), 474-498. https://doi.org/10.1111/bjep.12657</p>
+<p>Dahman Tahri, Ji Liu, Millicent Aziku. (2026). Machine-Learning Applications in Predicting Students’ Non-Cognitive Skills: Evidence from PISA 2022. Fudan Journal of the Humanities and Social Sciences, 19(2), 245-275. https://doi.org/10.1007/s40647-026-00459-6</p>
+<p>Jin Eun Yoo. (2018). TIMSS 2011 Student and Teacher Predictors for Mathematics Achievement Explored and Identified via Elastic Net. Frontiers in Psychology, 9. https://doi.org/10.3389/fpsyg.2018.00317</p>
+<p>Sibel Acıslı-Celik, Cafer Mert Yesilkanat. (2023). Predicting science achievement scores with machine learning algorithms: a case study of OECD PISA 2015–2018 data. Neural Computing and Applications, 35(28), 21201-21228. https://doi.org/10.1007/s00521-023-08901-6</p>
+<p>Marvin N. Wright, Andreas Ziegler. (2017). ranger: A Fast Implementation of Random Forests for High Dimensional Data in C++ and R. Journal of Statistical Software, 77(1), 1-17. https://doi.org/10.18637/jss.v077.i01</p>
+<p>Nabeel Siddiqui. (2025). Machine Learning with Tidy Models. Cultural Analytics in R: A Tidy Approach, 257-291</p>
+<p>Fabian Pedregosa, Gaël Varoquaux, Alexandre Gramfort, Vincent Michel, Bertrand Thirion, Olivier Grisel, Mathieu Blondel, Peter Prettenhofer, Ron Weiss, Vincent Dubourg, Jake Vanderplas, Alexandre Passos, David Cournapeau, Matthieu Brucher, Matthieu Perrot, Édouard Duchesnay. (2011). Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research, 12(85), 2825-2830</p>
+<p>Kıvanç Bozkuş. (2025). Predictors of Reading Performance of Fourth-Graders. European Journal of Education, 60(2), e70062. https://doi.org/10.1111/ejed.70062</p>
+<p>Jiangping Chen, Yang Zhang, Yueer Wei, Jie Hu. (2021). Discrimination of the Contextual Features of Top Performers in Scientific Literacy Using a Machine Learning Approach. Research in Science Education, 51(1), 129-158. https://doi.org/10.1007/s11165-019-9835-y</p>
+<p>Arantza Gorostiaga, José Luis Rojo-Álvarez. (2016). On the use of conventional and statistical-learning techniques for the analysis of PISA results in Spain. Neurocomputing, 171, 625-637. https://doi.org/10.1016/j.neucom.2015.07.001</p>
+<p>Jie Hu, Xin Dong, Yi Peng. (2022). Discovery of the key contextual factors relevant to the reading performance of elementary school students from 61 countries/regions: insight from a machine learning-based approach. Reading and Writing, 35(1), 93-127. https://doi.org/10.1007/s11145-021-10176-z</p>
+<p>Denis Djekourmane, Wei Zhang, Millicent Aziku, Dongfang Wu, Yang Zhang. (2026). Using machine learning to predict student mathematics performance in six East Asian countries: evidence from PISA 2022. Frontiers in Psychology, 17. https://doi.org/10.3389/fpsyg.2026.1840049</p>
+<p>Abdelamine Elouafi, Ilyas Tammouch, Souad Eddarouich, Raja Touahni. (2025). Uncovering Key Factors of Student Performance in Math: An Explainable Deep Learning Approach Using TIMSS 2019 Data. Information, 16(6), 480. https://doi.org/10.3390/info16060480</p>
+<p>Büşra Eren, Tuğba Niksarlı. (2026). Benchmarking and interpreting a tabular foundation model for PISA 2022 mathematical literacy. International Journal of Assessment Tools in Education, (Advanced Online Publication)</p>
+<p>Yajie Song, Maria Cutumisu. (2025). Using machine learning to predict student science achievement based on science curriculum type in TIMSS 2019. International Journal of Science Education. https://doi.org/10.1080/09500693.2024.2359099</p>
+<p>Tianqi Chen, Carlos Guestrin. (2016). XGBoost: A Scalable Tree Boosting System. Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, 785-794. https://doi.org/10.1145/2939672.2939785</p>
+<p>Liudmila Prokhorenkova, Gleb Gusev, Aleksandr Vorobev, Anna Veronika Dorogush, Andrey Gulin. (2018). CatBoost: unbiased boosting with categorical features. Advances in Neural Information Processing Systems, 31</p>
+<p>Daniel J. Stekhoven, Peter Bühlmann. (2012). MissForest—non-parametric missing value imputation for mixed-type data. Bioinformatics, 28(1), 112-118. https://doi.org/10.1093/bioinformatics/btr597</p>
+<p>Alexander Robitzsch. (2021). On the Treatment of Missing Item Responses in Educational Large-Scale Assessment Data: An Illustrative Simulation Study and a Case Study Using PISA 2018 Mathematics Data. European Journal of Investigation in Health, Psychology and Education, 11(4), 1653-1687. https://doi.org/10.3390/ejihpe11040117</p>
+<p>Salma Boujmiraz, Hassane Darhmaoui, Ahmed Drissi el maliani. (2026). Predicting student performance: A comprehensive review of machine learning, deep learning, and explainable AI approaches. Computers and Education: Artificial Intelligence, 10, 100548. https://doi.org/10.1016/j.caeai.2026.100548</p>
+<p>Sven Hilbert, Stefan Coors, Elisabeth Kraus, Bernd Bischl, Alfred Lindl, Mario Frei, Johannes Wild, Stefan Krauss, David Goretzko, Clemens Stachl. (2021). Machine learning for the educational sciences. Review of Education, 9. https://doi.org/10.1002/rev3.3310</p>
+<p>Galit Shmueli. (2010). To explain or to predict?. Statistical science, 289-310</p>
+<p>Leo Breiman. (2001). Statistical modeling: The two cultures (with comments and a rejoinder by the author). Statistical science, 16(3), 199-231</p>
+<p>Susan Athey. (2015). Machine learning and causal inference for policy evaluation. Proceedings of the 21th ACM SIGKDD international conference on knowledge discovery and data mining, 5-6</p>
+<p>Scott M Lundberg, Su-In Lee. (2017). A unified approach to interpreting model predictions. Advances in neural information processing systems, 30</p>
+<p>Susan Athey, Guido W. Imbens. (2019). Machine Learning Methods That Economists Should Know About. Annual Review of Economics, 11, 685-725. https://doi.org/10.1146/annurev-economics-080217-053433</p>
+<p>Dominik Janzing, Lenon Minorics, Patrick Bloebaum. (2020). Feature relevance quantification in explainable AI: A causal problem. Proceedings of the Twenty Third International Conference on Artificial Intelligence and Statistics, 108, 2907-2916</p>
+<p>Jianan Chen, Saskia Laar, Johan Braeken. (2023). Who are those random responders on your survey? The case of the TIMSS 2015 student questionnaire. Large-scale Assessments in Education, 11(1), 37. https://doi.org/10.1186/s40536-023-00184-6</p>
+<p>Georgios D. Sideridis, Mohammed Alghamdi. (2026). Mathematics Partial Associations with Subject-Specific Science Confidence: Evidence from 11 Education Systems in TIMSS 2023. Behavioral Sciences, 16(10), 1924. https://doi.org/10.3390/bs16101924</p>
+<p>Marjolein Drent, Martina R.M. Meelissen, Fabienne M. Kleij. (2013). The contribution of TIMSS to the link between school and classroom factors and student achievement. Journal of Curriculum Studies, 45(2), 198-224. https://doi.org/10.1080/00220272.2012.727872</p>
+<p>OECD. (2012). PISA 2012 Technical Report</p>
+<p>Urie Bronfenbrenner. (1979). The ecology of human development: Experiments by nature and design. Harvard university press</p>
+<p>Edward L. Deci, Richard M. Ryan. (1985). Intrinsic Motivation and Self-Determination in Human Behavior. Springer US. https://doi.org/10.1007/978-1-4899-2271-7</p>
+<p>Jacquelynne Eccles. (1983). Expectancies, values and academic behaviors. Achievement and achievement motives</p>
+<p>Paul R. Pintrich. (2000). Chapter 14 - The Role of Goal Orientation in Self-Regulated Learning. Handbook of Self-Regulation, 451-502. https://doi.org/10.1016/B978-012109890-2/50043-3</p>
+<p>Reinhard Pekrun. (2006). The Control-Value Theory of Achievement Emotions: Assumptions, Corollaries, and Implications for Educational Research and Practice. Educational Psychology Review, 18(4), 315-341. https://doi.org/10.1007/s10648-006-9029-9</p>
+<p>Barry J. Zimmerman. (2000). Chapter 2 - Attaining Self-Regulation: A Social Cognitive Perspective. Handbook of Self-Regulation, 13-39. https://doi.org/10.1016/B978-012109890-2/50031-7</p>
+<p>Jennifer A Fredricks, Phyllis C Blumenfeld, Alison H Paris. (2004). School Engagement: Potential of the Concept, State of the Evidence. Review of Educational Research, 74(1), 59-109. https://doi.org/10.3102/00346543074001059</p>
+<p>James S Coleman. (1968). Equality of educational opportunity. Integrated education, 6(5), 19-28</p>
+<p>Joyce L Epstein. (2010). School/family/community partnerships: Caring for the children we share. Phi delta kappan, 92(3), 81-96</p>
+<p>Kathryn R. Wentzel. (1997). Student motivation in middle school: The role of perceived pedagogical caring. Journal of Educational Psychology, 89(3), 411-419. https://doi.org/10.1037/0022-0663.89.3.411</p>
+<p>John B Carroll. (1963). A model of school learning. Teachers college record, 64(8), 1-9</p>
+<p>Eckhard Klieme, Christine Pauli, Kurt Reusser. (2009). The Pythagoras study: Investigating effects of teaching and learning in Swiss and German mathematics classrooms. The power of video studies in investigating teaching and learning in the classroom, 8(9), 137-160</p>
+<p>Jonathan Cohen, Elizabeth M McCabe, Nicholas M Michelli, Terry Pickeral. (2009). School climate: Research, policy, practice, and teacher education. Teachers college record, 111(1), 180-213</p>
+<p>Charles Teddlie, David Reynolds. (2000). The international handbook of school effectiveness research. Psychology Press</p>
+<p>Kseniia Marcq, Johan Braeken. (2025). Where nonresponse is at its loudest: Cross-country and individual differences in item nonresponse across the PISA 2018 student questionnaire. International Journal of Testing, 25(1), 1-24. https://doi.org/10.1080/15305058.2024.2377550</p>
+<p>Matthew Sperrin, Glen P. Martin, Rose Sisk, Niels Peek. (2020). Missing data should be handled differently for prediction than for description or causal explanation. Journal of Clinical Epidemiology, 125, 183-187. https://doi.org/10.1016/j.jclinepi.2020.03.028</p>
+<p>Traditional statistical modelling and machine learning sometimes use different terminology for broadly corresponding concepts. This study retains the terminology conventionally used within each methodological tradition when discussing the respective approaches and adopts more general terminology when discussing them jointly. For example, variables used to explain or predict an outcome may be called independent variables (IVs) in traditional statistical modelling and predictors or features in machine learning. In this study, we use IVs when referring to the original variables across all three models and input features when referring to the columns supplied to the machine learning models, including those created by one-hot encoding.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

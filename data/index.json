@@ -734,6 +734,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "tga4f_v1",
+   "base_id": "tga4f",
+   "version": 1,
+   "title": "Comparing Machine Learning and Traditional Methods for Analysing International Large-Scale Assessment Data with Complex Survey and Measurement Designs",
+   "authors": [
+    "Yin Wang",
+    "Gabriele Durrant",
+    "Christian Bokhove"
+   ],
+   "published": "2026-12-04T22:47:04.218881",
+   "url": "https://osf.io/preprints/edarxiv/tga4f_v1/",
+   "checked": "2026-12-06T20:12:04+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
