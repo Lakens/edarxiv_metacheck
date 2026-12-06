@@ -39,12 +39,23 @@
   "stpr9_v1",
   "t4xeb_v1",
   "tga4f_v1",
+  "u284d_v2",
   "xhf9w_v2",
   "xqf8r_v1",
   "xt5dm_v1",
   "y3vka_v1"
  ],
  "papers": [
+  {
+   "id": "u284d_v2",
+   "title": "Human Learning Through AI-Mediated Conversation: The Human Learning Conversation Framework for Academic Writing and Assessment",
+   "url": "https://osf.io/preprints/edarxiv/u284d_v2/",
+   "published": "2026-12-06T23:51:12.039902",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
   {
    "id": "dw6nm_v1",
    "title": "Database education tools in the generative AI era: integration and interactivity",
