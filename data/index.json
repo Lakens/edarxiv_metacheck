@@ -703,6 +703,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "87cxr_v1",
+   "base_id": "87cxr",
+   "version": 1,
+   "title": "Motivational Beliefs, Metacognition and Self-Regulated Learning: Investigating the Learning Triumvirate With Stuart Karabenick",
+   "authors": [
+    "Jean-Louis Berger"
+   ],
+   "published": "2026-12-04T22:50:05.225343",
+   "url": "https://osf.io/preprints/edarxiv/87cxr_v1/",
+   "checked": "2026-12-06T20:09:52+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
