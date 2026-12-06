@@ -31,7 +31,19 @@
   "tga4f_v1",
   "xhf9w_v2",
   "xqf8r_v1",
-  "xt5dm_v1"
+  "xt5dm_v1",
+  "y3vka_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "y3vka_v1",
+   "title": "Perceived Personality Change and Big Five Scores During Teachers’ First Two Years in Gifted Education",
+   "url": "https://osf.io/preprints/edarxiv/y3vka_v1/",
+   "published": "2026-12-06T23:03:03.186082",
+   "report_page": true,
+   "light": "info",
+   "summary": "No preregistration links were found.",
+   "findings": []
+  }
+ ]
 }
