@@ -28,7 +28,8 @@
   "t4xeb_v1",
   "tga4f_v1",
   "xhf9w_v2",
-  "xqf8r_v1"
+  "xqf8r_v1",
+  "xt5dm_v1"
  ],
  "papers": [
   {
@@ -65,6 +66,22 @@
      "reference": "Dongxuan Wang, Dapeng Lian, Yazhou Xing, Shiying Dong, Xinyu Sun, Jia Yu. (2022). Analysis and Prediction of Influencing Factors of College Student Achievement Based on Machine Learning. Frontiers in Psychology, 13. https://doi.org/10.3389/fpsyg.2022.881859",
      "link": "https://pubpeer.com/publications/D0955269AA1693065195D5F517444E",
      "note": "3 comments on PubPeer (by Rhipidura albiventris)"
+    }
+   ]
+  },
+  {
+   "id": "xt5dm_v1",
+   "title": "Lesson Perceptions and Momentary Motivation in Secondary School: Within-Student and Between-Student Associations",
+   "url": "https://osf.io/preprints/edarxiv/xt5dm_v1/",
+   "published": "2026-12-04T22:45:26.506575",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Schubert, A.-L., Steinhilber, M., Kang, H., & Quintana, D. S. (2025). Improving statistical reporting in psychology. Communications Psychology, 3, 156. https://doi.org/10.1038/s44271-025-00356-w",
+     "link": "https://pubpeer.com/publications/3B2755D29CC232287A17C526A5363A",
+     "note": "1 comment on PubPeer (by Guillaume A. Rousselet)"
     }
    ]
   }

@@ -28,7 +28,8 @@
   "t4xeb_v1",
   "tga4f_v1",
   "xhf9w_v2",
-  "xqf8r_v1"
+  "xqf8r_v1",
+  "xt5dm_v1"
  ],
  "papers": [
   {
@@ -89,6 +90,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "xt5dm_v1",
+   "title": "Lesson Perceptions and Momentary Motivation in Secondary School: Within-Student and Between-Student Associations",
+   "url": "https://osf.io/preprints/edarxiv/xt5dm_v1/",
+   "published": "2026-12-04T22:45:26.506575",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]

@@ -28,7 +28,8 @@
   "t4xeb_v1",
   "tga4f_v1",
   "xhf9w_v2",
-  "xqf8r_v1"
+  "xqf8r_v1",
+  "xt5dm_v1"
  ],
  "papers": [
   {
@@ -43,6 +44,32 @@
     {
      "sentence": "Values P > 0.5 indicate A is preferred.",
      "mark": "P > 0.5",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "xt5dm_v1",
+   "title": "Lesson Perceptions and Momentary Motivation in Secondary School: Within-Student and Between-Student Associations",
+   "url": "https://osf.io/preprints/edarxiv/xt5dm_v1/",
+   "published": "2026-12-04T22:45:26.506575",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 30 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Net of the morning state, morning encouragement, enjoyability, and strictness did not predict afternoon states (all ps ≥ .129).",
+     "mark": "ps ≥ .129",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The difficulty slope was -0.006, -0.026, and -0.046 at -1 SD, the mean, and +1 SD of self-efficacy, all ps ≥ .064 (supplementary Table S12).",
+     "mark": "ps ≥ .064",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "When the ratings were modeled as ordinal, the four significant associations remained (odds ratios 0.90 to 1.58, all ps ≤ .002), and the difficulty association was negative and significant (odds ratio 0.93, p = .038; supplementary Table S18).",
+     "mark": "ps ≤ .002",
      "note": "imprecise"
     }
    ]

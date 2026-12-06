@@ -28,7 +28,8 @@
   "t4xeb_v1",
   "tga4f_v1",
   "xhf9w_v2",
-  "xqf8r_v1"
+  "xqf8r_v1",
+  "xt5dm_v1"
  ],
  "papers": [
   {
@@ -43,6 +44,25 @@
     {
      "sentence": "TABLE V Staged Validation Agenda from Computational Benchmark to Educational Deployment Stage Design and data Primary outcomes Requirements 1. Real-curriculum benchmark Catalog-based pilot completed (Section VII: MIT EECS subjects, declared units, degree-coverage benefits); extension to learner-trace corpora such as the Junyi Academy exercise corpus or MOOCCube, with observed median time-on-task and outcome-based or instructor-assigned benefits Optimality gaps of all five methods; runtime; sensitivity to duration and benefit operationalizations Dataset license and field verification; no learn…",
      "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "xt5dm_v1",
+   "title": "Lesson Perceptions and Momentary Motivation in Secondary School: Within-Student and Between-Student Associations",
+   "url": "https://osf.io/preprints/edarxiv/xt5dm_v1/",
+   "published": "2026-12-04T22:45:26.506575",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "The design had 80% power to detect true within-student associations of 0.042 to 0.063 raw points (supplementary Table S8).",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Four sets of additional analyses were conducted. First, for RQ2, the contextual effect, the difference between the between-student and the within-student coefficient, was tested as a linear contrast of two fixed effects with a two-sided Wald test (Bell & Jones, 2015). Second, for RQ3, lag models regressed the 13:05 state on the 09:45 lesson rating and controlled for the same state at 09:45, both decomposed at the student level. Third, for RQ4, a cross-level interaction between within-student difficulty and grand-mean-centered self-efficacy was added to the difficulty model. Fourth, following …",
+     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
     }
    ]
   }
