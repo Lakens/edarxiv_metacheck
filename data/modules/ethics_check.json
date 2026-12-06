@@ -4,7 +4,19 @@
  "looked_at": [
   "5cfha_v2",
   "8vdme_v1",
-  "jqaxz_v6"
+  "jqaxz_v6",
+  "stpr9_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "stpr9_v1",
+   "title": "AUTHOR DECLARATIONS AND GENERATIVE AI A scoping paper on AI Declarations in education",
+   "url": "https://osf.io/preprints/edarxiv/stpr9_v1/",
+   "published": "2026-12-05T03:32:56.503799",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  }
+ ]
 }
