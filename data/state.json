@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-05T06:23:12.457932",
  "backfill_day": "2026-12-04",
- "backfill_sent": 4,
+ "backfill_sent": 5,
  "queue": [
-  {
-   "id": "8ju4k_v3",
-   "published": "2026-12-05T02:42:26.262577",
-   "source": "older"
-  },
   {
    "id": "6p8a2_v1",
    "published": "2026-12-05T02:18:52.171758",
@@ -38,5 +33,11 @@
  "skipped": {},
  "failed": {},
  "rerun_failed": {},
- "again": {}
+ "again": {
+  "8ju4k_v3": {
+   "tries": 0,
+   "checked": "2026-12-06T17:29:01+00:00",
+   "why": "We found 1 OSF link, but no accessible registrations. 1 OSF link could not be checked, because the OSF did not answer."
+  }
+ }
 }
