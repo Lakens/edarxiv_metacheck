@@ -6,6 +6,7 @@
   "6p8a2_v1",
   "8ju4k_v3",
   "8vdme_v1",
+  "9j586_v1",
   "cgyf6_v1",
   "dpb6x_v1",
   "fs7em_v1",
@@ -40,6 +41,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 7 files in 3 repositories. The paper cites https://doi.org/10.5281/zenodo.24520196, https://doi.org/10.5281/zenodo.24435435, https://doi.org/10.5281/zenodo.24549175 only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  We found 0 README files and 3 repositories without READMEs.\n-  We found 1 file naming problem to fix.",
+   "findings": []
+  },
+  {
+   "id": "9j586_v1",
+   "title": "A framework for critical AI literacy in higher education",
+   "url": "https://osf.io/preprints/edarxiv/9j586_v1/",
+   "published": "2026-12-04T22:59:05.659488",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  The OSF project https://osf.io/emr32 is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 4 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 4 file naming problems to fix.",
    "findings": []
   }
  ]

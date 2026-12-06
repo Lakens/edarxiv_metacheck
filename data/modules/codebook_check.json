@@ -6,6 +6,7 @@
   "6p8a2_v1",
   "8ju4k_v3",
   "8vdme_v1",
+  "9j586_v1",
   "cgyf6_v1",
   "dpb6x_v1",
   "fs7em_v1",
@@ -30,6 +31,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 44 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "9j586_v1",
+   "title": "A framework for critical AI literacy in higher education",
+   "url": "https://osf.io/preprints/edarxiv/9j586_v1/",
+   "published": "2026-12-04T22:59:05.659488",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 93 extracted data columns.",
    "findings": []
   }
  ]
