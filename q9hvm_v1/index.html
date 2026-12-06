@@ -1,0 +1,1866 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: (no title found in the file)</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+(no title found in the file)
+</p>
+<p class="meta">
+2026-12-06 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>16</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="na">Not applicable <span class="n">(16)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a literature search), so we do not expect an ethics
+statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 163 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 163 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 163 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Presión del mundo exterior para cambiar la orientación sexual, la identidad de género y la expresión de las personas en las instituciones educativas.</p>
+<p>Una revisión de alcance &gt;Introducción</p>
+<h3>1.1. El problema</h3>
+<p>Las experiencias en las instituciones educativas también están influenciadas por las normas sociales que rodean la identidad sexual y de género, en ciertas escuelas estas normas sociales se traducen en políticas y acciones que obligan a cualquier estudiante o miembro del personal que sea LGBTQ (lesbianas, gays, bisexuales, transgénero y queer) a conformarse, callar o disfrazar su identidad sexual o de género.</p>
+<p>La literatura examinada habla de los esfuerzos de conversión que se han dado dentro de contextos religiosos, la prohibición de expresiones de afecto o de la vestimenta, la negativa a utilizar el nombre o los pronombres preferidos, la vigilancia de los cuerpos y la eliminación de contenido relacionado con la diversidad. También habla del castigo, la expulsión, la terminación de contrato y la exigencia de la discreción como condición para permanecer.</p>
+<p>Las repercusiones antes mencionadas abarcan diversos campos. Incluyen angustia en términos psicológicos, la interrupción de procesos educativos o laborales y problemas asociados con el reconocimiento por parte de las instituciones. En caso de que estas limitaciones se apliquen a los miembros del personal docente, pueden limitar la disponibilidad de referencias para los estudiantes.</p>
+<p>Esta dimensión de la institución debe tomarse en cuenta por separado. La elección del nombre, la participación o la continuación en el centro pueden influir en el acceso a la experiencia educativa. Por consiguiente, además de tener conciencia de las actitudes hacia el clima escolar es esencial identificar las normas o acciones asociadas y las autoridades que las hacen cumplir.</p>
+<p>La distinción entre los componentes de la SOGIE nos permite identificar con mayor facilidad lo que estamos estudiando. El término orientación sexual indica la atracción sexual, el término identidad de género indica la experiencia de género y la expresión de género indica la presentación de género. Las normas pueden regular la presentación de género sin conocer la orientación sexual de la persona en cuestión. Esto nos ha permitido codificar con mayor facilidad la literatura.</p>
+<h3>1.2. Discriminación general y presión dirigida: una distinción necesaria</h3>
+<p>La revisión distingue entre la discriminación general y la presión. La primera es una combinación de la desigualdad y una experiencia negativa; la segunda implica un descubrimiento de un llamado al cambio y la represión. La prohibición de hablar de la pareja sentimental y obligar a cambiar su orientación sexual son dos cosas distintas. Igual que la elección de ser privado y la obligación de permanecer en silencio impuesta por alguien más.</p>
+<p>Estas consideraciones también deben tenerse en cuenta cuando se discute el análisis normativo. La sección 28 del Reino Unido, las leyes de los Estados Unidos llamadas &quot;no promo homo&quot; y las prohibiciones de la terapia de conversión tienen objetivos y caminos diferentes. La importancia de esta ley para esta revisión está conectada con sus restricciones y su relación con la educación.</p>
+<p>Esto significa que el análisis no puede entenderse como sinónimo de las definiciones legales. Las presiones morales y religiosas pueden afectar a la SOGIE independientemente de si existe o no una definición de la terapia de conversión en la ley. Por otro lado, una política contra el acoso no tiene por qué tener nada que ver con la censura curricular.</p>
+<h3>1.3. Marco teórico</h3>
+<p>Existen dos enfoques teóricos que se pueden utilizar para contextualizar el problema. La teoría del estrés de la minoría nos permite explicar la conexión entre la adversidad social y la felicidad (Meyer,2003). Los enfoques centrados en la heteronormatividad y la cisnormatividad resaltan las representaciones, las reglas y las prácticas de la escuela que pueden generar esa adversidad.</p>
+<p>La heteronormatividad implica que existe una norma en las relaciones basada en la heterosexualidad. La cisnormatividad implica que existe una equivalencia entre el sexo con el que uno nace y su identidad de género y dicha norma también puede estar relacionada con uniformes, registros o espacios. La diferencia entre ambos términos nos permite ver que la aceptación de la orientación sexual no siempre significa la aceptación de la identidad de género.</p>
+<p>Desde esta perspectiva se han identificado cuatro niveles de análisis: el nivel estructural (leyes y políticas); el nivel institucional (reglamentos y procesos); el nivel interpersonal (relaciones entre pares, maestro-alumno y familia); y el nivel individual (como la internalización y la negación). Los tres primeros ayudan a identificar las posibles presiones externas; el último se puede utilizar para interpretar la reacción de los individuos involucrados.</p>
+<h3>1.4. Qué aporta esta revisión</h3>
+<p>Investigaciones relacionadas con el acoso escolar y el clima escolar han puesto al descubierto a las víctimas de estos fenómenos. Sin embargo, estas clasificaciones generales pueden abarcar casos que tienen mecanismos distintos. El encubrimiento, las limitaciones de los planes de estudio y un castigo institucional pueden ser considerados como aspectos de la relación de la desigualdad sin tener los mismos sujetos y métodos. Analizar las peticiones de cambio, supresión y encubrimiento permite identificar estas características sin construir ninguna jerarquía entre los tipos de discriminación.</p>
+<h3>1.5. Objetivo y preguntas de investigación</h3>
+<p>A partir de esta definición se estableció el propósito de describir la investigación empírica sobre las presiones externas para cambiar, suprimir y/o ocultar la SOGIE en las instituciones educativas. El estudio se formuló en términos de las siguientes cuatro preguntas de investigación: 1) ¿Qué tipos de presiones selectivas (cambio, supresión o encubrimiento) se han reportado dentro de los entornos educativos?</p>
+<p>2) ¿Qué actores ejercen esas presiones y a qué poblaciones afectan?</p>
+<p>3) ¿Qué países y niveles educativos se han investigado? 4) ¿Qué diseños de investigación predominan y qué vacíos persisten?</p>
+<p>Las presiones que provienen de fuera del centro también fueron incluidas en su análisis siempre y cuando estén vinculadas con las instituciones educativas. Por el contrario, los esfuerzos de conversión ya sean clínicos o religiosos pero que no retengan esta conexión fueron rechazados.</p>
+<h3>2. Métodos</h3>
+<p>&gt;Métodos</p>
+<h3>2.1. Diseño y protocolo</h3>
+<p>La revisión de alcance se realizó mediante el marco PCC del Instituto Joanna Briggs, de acuerdo con PRISMA-ScR (Tricco et al.,2018). No existe un protocolo público para el estudio, pero el archivo contiene un protocolo interno.</p>
+<p>El investigador principal realizó el proceso de preselección inicial. Posteriormente, se realizó una revisión independiente de parte de los registros (R²) y una auditoría (R3). El alcance de las dos fases y el manejo de cualquier diferencia se discuten en la sección 2.5.</p>
+<p>El proceso de búsquedas e investigación histórica de los informes se realizó en cinco ciclos.</p>
+<p>Los procesos editoriales involucrados para este informe en particular se documentaron en el suplemento S2.</p>
+<h3>2.2. Pregunta de investigación y marco PCC</h3>
+<p>La revisión se guió por la siguiente pregunta de investigación: ¿Qué evidencia empírica existe que muestre la presión externa para el cambio, la supresión o el encubrimiento de la orientación sexual, la identidad de género o la expresión de una persona en el entorno educativo, y qué tipos de prácticas, agentes, poblaciones y brechas de conocimiento revela la literatura?</p>
+<p>Este estudio incluyó a personas del cuerpo estudiantil, el personal docente y otros miembros de instituciones educativas. El concepto abarcaba actos, expectativas o normas que tenían como objetivo alterar, suprimir u ocultar aspectos de la SOGIE. El contexto comprendía la educación de la primera infancia, la educación primaria, la educación secundaria y la educación superior, así como las instituciones de formación profesional y docente. Se analizaron fuentes con fechas entre los años 2000-2026.</p>
+<h3>2.3. Criterios de elegibilidad</h3>
+<p>Los criterios de inclusión fueron la presencia de una presión dirigida hacia un grupo específico (E2), un entorno educativo (E3) y aquellos documentos que tuvieran algo que ver con la investigación primaria (E4), no incluyendo las revisiones, ensayos, editoriales, tesis, capítulos de libros, presentaciones o preimpresos. El periodo de tiempo se determinó teniendo en cuenta el desarrollo del campo y los recursos digitales.</p>
+<p>El proceso de toma de decisiones se basó en la práctica que se describió anteriormente y la presencia de una demanda externa. Por lo tanto, la ausencia de la divulgación por sí sola no fue suficiente para cumplir con el criterio; la ausencia de material en el currículo tuvo que estar conectada con una decisión contextual específica.</p>
+<p>Las entrevistas, el trabajo etnográfico, la fenomenología, las narrativas, las autoetnografías, las encuestas, los estudios de población, los métodos mixtos y la investigación de acción fueron todos permitidos. El análisis primario de los planes de estudio, los libros de texto, las políticas y la ley también se incluyeron. La Tabla 1 es un esquema de los criterios de inclusión y exclusión.</p>
+<p>Tabla 1 Criterios de inclusión y exclusión Criterio Inclusión Exclusión Población Estudiantes, docentes, personal y contextos educativos Población no vinculada a instituciones educativas Concepto Presión externa dirigida a cambiar, suprimir u ocultar SOGIE Discriminación general o autocensura sin acto dirigido (E2) Contexto Instituciones educativas, 2000-2026 Sin contexto educativo (E3) Tipo de estudio Empírico con datos primarios Revisiones, ensayos, editoriales, tesis, capítulos, ponencias, preprints (E4) Tema SOGIE Sin población o fenómeno SOGIE (E1) SOGIE es un acrónimo que significa Orientación Sexual, Identidad de Género y Expresión. Los códigos de exclusión son E1 (Falta del constructo SOGIE), E2 (Falta de presión externa), E3 (Falta de un entorno educativo) y E4 (Tipo de publicación inaceptable).</p>
+<h3>2.4. Fuentes de información y estrategia de búsqueda</h3>
+<p>Las fuentes bibliográficas enumeran 6701 referencias de Lens (siete listas; 4661 elementos), ProQuest (tres extracciones; 1443) y Scopus (cuatro extracciones; 597). La base de datos consolidada R1 incluye 5383 referencias luego de eliminar 1318 referencias sin un historial individual que permita reproducir el procedimiento de eliminación. PsycINFO, ERIC, PubMed y Web of Science están listadas como fuentes en el protocolo a pesar de que los documentos se refieren principalmente a extracciones agregadas de estas bases de datos.</p>
+<p>Las estrategias de búsqueda incluyeron palabras clave para SOGIE y educación con variaciones lingüísticas y truncamiento. Se observaron presiones para búsquedas específicas durante el proceso de selección y por ello una tasa de recuperación histórica del 54% no se consideró como una medida de la sensibilidad de la estrategia de búsqueda final.</p>
+<p>Las fórmulas del Apéndice C se reconstruyeron a partir del protocolo y las fórmulas exportadas, por lo que no necesariamente representan las consultas ejecutadas.</p>
+<p>Los bloques conceptuales se presentan en la Tabla 2 a continuación. El apéndice describe los orígenes de las estrategias y diferencia entre las investigaciones históricas y las búsquedas bibliográficas realizadas con fines de comparación.</p>
+<h3>Tabla 2</h3>
+<p>Bloques conceptuales y términos utilizados en la búsqueda bibliográfica.</p>
+<h3>Bloque conceptual Términos y expresiones representativas</h3>
+<p>Orientación sexual, identidad y expresión de género (SOGIE)</p>
+<p>LGBTQ+, lesbian, gay, bisexual, transgender, queer, homosexual, sexual orientation, gender identity, gender expression, heteronormativity, homophobia, transphobia, conversion therapy, change efforts y travesti.</p>
+<p>Contextos educativos School, teacher, student, education, university, curriculum, pedagogy, escola, docente, educación y ensino.</p>
+<p>Presiones de cambio, supresión u ocultamiento Prohibición, censura, supresión, ocultamiento, silenciamiento, borrado, expulsión, sanción y vigilancia. También se consideraron términos relativos a la revelación de la identidad, como closeted y coming out.</p>
+<p>Tenga en cuenta que los términos han sido ordenados por su significado para facilitar la comprensión. Se han tenido en cuenta diferentes versiones de los idiomas, es decir, Inglés, Español, Portugués, Francés, Alemán e Italiano. Las abreviaturas y la reconstrucción de la estrategia se pueden encontrar en el suplemento de metodología.</p>
+<h3>2.5. Selección, adjudicación y conciliación de registros</h3>
+<p>El archivo maestro R1 comprendía 5.383 citas bibliográficas. Nueve registros eran duplicados y, luego de revisar 5.374 títulos/resúmenes, se excluyeron 2.832 registros basados en los criterios de inclusión/exclusión predeterminados (E1: 466; E2: 7; E3: 1.048; E4: 1.311). Los otros 2.542 registros pasaron al proceso de recuperación de la documentación. En total 1.673 informes fueron inaccesibles; por lo tanto, solo 869 estuvieron disponibles para la evaluación. De estos, 618 registros fueron excluidos porque no cumplían con los criterios de inclusión/exclusión predeterminados. Cuatro registros eran duplicados tardíos mientras que tres eran incompletos. Así 244 registros fueron incluidos para la extracción de datos.</p>
+<p>Como se indica en el diagrama de flujo de PRISMA en el paso seis, existen al principio trece entradas duplicadas, pero el cribado se realizó a partir de los nueve duplicados identificados en el Master R1.</p>
+<p>Una evaluación independiente R² involucró 408 citas: 177 del conjunto de citas considerado anteriormente y 231 del proceso de exclusión asistida. El número total de acuerdos fue de 360, mientras que el número total de desacuerdos fue de 48, los cuales fueron resueltos en Proceso de selección, conciliación y depuración del corpus analizado Nota: El diagrama anterior muestra el proceso de la primera selección (R1), la evaluación independiente (R²), la auditoría (R3) y la conciliación con la extracción histórica hasta obtener 148 fuentes. Las inclusiones sin referencia equivalente se proporcionan en S3 mientras que las exclusiones adicionales se enumeran en S2. E1-E4 representan las razones de exclusión. 2.6. Extracción y organización de datos Para cada fuente se extrajeron los siguientes elementos: la referencia bibliográfica, el país, el diseño, el nivel educativo, el grupo objetivo, los actores involucrados, la problemática SOGIE y la modalidad de la presión así como también fragmentos documentales. El proceso de análisis se ha realizado de acuerdo a ocho categorías no excluyentes: (1) la conversión; (2) la censura o la retirada del currículo; (3) la prohibición o la regulación de la expresión, especialmente de los El suplemento S1 consiste en las 148 fichas de extracción. De las 148 fichas, 131 tienen algún fragmento de documento relacionado con la presión que se está estudiando y 17 no (S4). La categoría de &quot;No Identificado&quot; se mantuvo en siete documentos como parte de los límites del proceso de codificación.</p>
+<p>En el procesamiento de este conjunto de datos en particular se hicieron cambios a dos registros bibliográficos: uno se refiere al país de registro ID 3224 y el otro es el título del registro ID 2907. Todas las demás variables de extracción se mantuvieron sin cambios de su forma inicial.</p>
+<h3>2.7. Síntesis y análisis de la evidencia</h3>
+<p>Se realizó una síntesis de ocho temas utilizando un enfoque descriptivo. Las frecuencias coinciden con las etiquetas almacenadas en las 148 fichas. No se realizó ningún metaanálisis ni una evaluación de la calidad metodológica. Se mantuvieron los cruces entre las categorías de manera exploratoria: la presencia de dos etiquetas en la misma referencia no significa que las prácticas se hayan dado al mismo tiempo.</p>
+<h3>3. Resultados</h3>
+<p>&gt;Resultados</p>
+<h3>3.1. Selección de fuentes de evidencia</h3>
+<p>La Figura 1 muestra la conciliación de la extracción histórica con las decisiones de R² y R3, de la que resultaron 168 referencias.</p>
+<p>Tras seis exclusiones preliminares, trece exclusiones finales y la unificación de dos versiones lingüísticas de un mismo estudio, quedaron 148 referencias. 3.2. Características bibliográficas de las fuentes cartografiadas Las 148 referencias tienen una atribución de país basándose en las atribuciones encontradas en el archivo. Estas pueden ser ya sea el lugar de estudio o simplemente referencias bibliográficas y, por lo tanto, no deben entenderse como una distribución territorial. La figura 2 muestra las atribuciones comunes. La atribución para el ID 3224 se revisó para Sudáfrica desde la publicación original. En cuanto al periodo de publicación, la base de datos tiene un documento para el periodo 2000-2010, 49 documentos para el periodo 2011-2020 y 98 documentos para el periodo 2021-2026. Estas cifras no indican ningún cambio en el desarrollo de la incidencia de la presión, sino que reflejan la elección de la documentación. Los años con mayor número de documentos son 2025 (27), 2026 (24), 2020 (15), 2024 (13) y 2022 (12). En cuanto a la clasificación de la ficha existen etiquetas para indicar cualitativa (142), cuantitativa (86), documental (91), mixto (29), y de investigación de acción (7). Estas clasificaciones pueden coexistir en una misma fuente. Las categorías del código son las siguientes: Educación Superior (143); Secundaria (84); Primaria o Elemental (67); Formación Docente (49); Técnica o Profesional (9). Estas categorías no son mutuamente excluyentes, por lo tanto no se deben sumar para llegar a un número total de estudiantes. Las dimensiones de SOGIE incluidas son: Identidad de Género (144), Orientación Sexual (138) y Expresión de Género (104). Los números anteriores representan las etiquetas en las publicaciones no los porcentajes de los afectados. Figura 2 Atribución de país en el registro histórico Tabla 3 Características del corpus documental, general, metodológicas y pedagógicas Dimensión Indicador n % Corpus documental Estudios incluidos 148 100 Distribución temporal 2000-2010 1 0,7 2011-2020 49 33,1 2021-2026 98 66,2 Distribución geográfica Estudios con atribución explícita de país 148 100 Estudios con atribución inferida de país 0 0,0 Países identificados 30 -Identificación bibliográfica Estudios con DOI registrado 141 95,3 Estudios sin DOI registrado 7 4,7 Codificación de las modalidades de presión Estudios con alguna modalidad identificada 141 95,3 Estudios con modalidad no identificada 7 4,7 Características metodológicas Diseño cualitativo 142 95,9 Diseño cuantitativo 86 58,1 Análisis documental 91 61,5 Métodos mixtos 29 19,6 Investigación-acción 7 4,7 Ámbitos educativos Educación superior 143 96,6 Educación secundaria 84 56,8 Educación primaria e infantil 67 45,3 Formación docente 49 33,1 Formación profesional y técnica 9 6,1 Tenga en cuenta que los porcentajes se han calculado según los 148 estudios examinados. Las categorías de los métodos utilizados y los campos de la educación no son exclusivos. Es por eso que los porcentajes totales para ellos suman más del 100%. Los países se han contado como entidades geográficas separadas más que como estudios.</p>
+<h3>3.3. Tipos de presión documentados</h3>
+<p>Las frecuencias de las ocho modalidades de presión se muestran en la Figura 3. Una fuente podría ser codificada con más de un tipo de presión sin implicar que las presiones se aplicaron simultáneamente.</p>
+<h3>Figura 3</h3>
+<p>Ocurrencias de las ocho categorías de codificación en 148 textos.</p>
+<p>Se toma nota. Los ejemplos dados demuestran el mecanismo pero no constituyen los testimonios reales de los participantes sin tener una referencia verificada en la fuente original.</p>
+<h3>3.3.1. Esfuerzos de cambio o conversión (n = 16)</h3>
+<p>Las prácticas de cambio o conversión pueden clasificarse en actividades que pueden incluir intentos de alterar la orientación sexual y/o la identidad de género de alguien. Las 16 fichas que están marcadas están diseñadas de manera diferente y contienen objetos diferentes, por lo tanto este número no equivale a 16 medidas independientes de estas prácticas.</p>
+<p>Las fuentes ayudan a investigar la conexión conceptual entre la heterosexualidad y la presión. Pero no hay información acerca de la cadena causal entre la práctica y el resultado en la fuente. Para identificar un objetivo de la conversión se debería tener disponible en la fuente la descripción detallada de la práctica.</p>
+<p>Estos contextos incluyen la educación, la familia y la religión. Esta diferencia es necesaria para distinguir entre las influencias que operan en una institución educativa y las que solo operan fuera de ella.</p>
+<h3>3.3.2. Censura y retirada curricular (n = 24)</h3>
+<p>Las restricciones que se refieren a los planes de estudio son evaluadas usando opciones con respecto al contenido y al material. Las restricciones como las que han sido analizadas por McKenzie (2015), enfocadas en la educación sexual en Ontario, no corresponden a otros casos de censura que pueden ser identificados a través de los trabajos de Johnson (2024) y Lundin (2025).</p>
+<p>Sin embargo, la ausencia de diversidad en el contenido en sí no prueba la existencia de la censura. La clasificación implica el reconocimiento de las limitaciones en la forma de la eliminación de contenido o la incapacidad de incluirlo en el contexto.</p>
+<p>Los testimonios de los profesores muestran que surge otro aspecto del dilema: el miedo a las repercusiones puede afectar las elecciones de materiales incluso sin una prohibición directa en cada aula.</p>
+<h3>3.3.3. Prohibición y regulación de la expresión (n = 36)</h3>
+<p>Las fichas de regulación de la expresión discuten las regulaciones y estándares acerca de la visibilidad de la identidad sexual o la orientación sexual y la vestimenta o la apariencia de comportamiento. Johnson (2024) y Lundin (2025) consideran estos problemas desde una perspectiva educativa.</p>
+<p>Estos requisitos pueden expresarse en códigos de conducta o procedimientos administrativos. No usar el nombre o los pronombres elegidos por ejemplo puede verse como un problema de autoridad o de coordinación aunque esto afecte el reconocimiento de la institución hacia la persona.</p>
+<h3>3.3.4. Vigilancia de género (n = 37)</h3>
+<p>El control de cómo uno se presenta es parte de la vigilancia de género. Mittleman (2023) mira el acoso homofóbico como un ejemplo de vigilancia de género. La conexión entre estas normas y el espacio así como los registros escolares necesitan ser vistos usando las fuentes.</p>
+<p>A diferencia de las sanciones que solo ocurren una vez, estos controles pueden reaparecer en los registros escolares, las evaluaciones y las decisiones de segregación. La pregunta de los compañeros y la anticipación de nuevas sanciones pueden prolongar su impacto.</p>
+<h3>3.3.5. Silenciamiento y borrado (n = 104)</h3>
+<p>El acallamiento y el borrado se refieren a los límites que existen cuando se trata del reconocimiento o los límites de hablar de las propias experiencias como individuo LGBTQ+. Este concepto es explicado por Johnson (2024) y Lundin (2025).</p>
+<p>Las entrevistas y el enfoque documental tendrán distintos ángulos al abordar este mecanismo. Las entrevistas nos permiten obtener información acerca de las implicaciones de la incapacidad de hablar o ser reconocido mientras que los documentales nos ayudan a analizar las elecciones y no elecciones de los materiales. En cualquier caso, la identificación de la presión depende del contexto y de la capacidad de actuar de la institución.</p>
+<h3>3.3.6. Expulsión y sanción (n = 52)</h3>
+<p>La sanción se refiere a las medidas disciplinarias, las medidas laborales y la posible amenaza de consecuencias asociadas con la SOGIE. Se han analizado fichas del recorrido de personas transgénero y sus experiencias de enseñanza en forma de las de McBride &amp; Schubotz (2017) y Johnson (2024) a través de este lente. En este contexto debe señalarse que el codificado no es una indicación de una sanción inminente que sea una sanción efectiva.</p>
+<p>El alcance de las sanciones depende del estado de las personas afectadas. Las consecuencias para los estudiantes podrían incluir una interrupción en su educación mientras que para los profesores podría ser simplemente una amenaza de despido.</p>
+<p>Cuando las reglas son vagas y discrecionales entonces también existe la incertidumbre para los individuos que aún no han sido castigados. Esto crea la necesidad de revisar el proceso disciplinario y las garantías involucradas.</p>
+<h3>3.3.7. Presión por ocultar o no revelar (n = 98)</h3>
+<p>La conformidad es diferente a la privacidad voluntaria en los casos donde existe un factor externo que influye en la divulgación de la orientación sexual y la identidad de género. La divulgación de la identidad durante el proceso de la formación médica se considera por Mansh y otros (2015), mientras que Lundin (2025) se enfoca en profesores LGBT.</p>
+<p>Las entrevistas y las encuestas describen tácticas como no mencionar a la pareja, gesticular de manera diferente o no usar ciertos pronombres. Para comprender lo que se está diciendo es importante diferenciar entre la elección personal de un individuo y su reacción a la presión externa.</p>
+<p>Las decisiones sobre la visibilidad también pueden variar según el entorno y las personas que se encuentren en instituciones donde existen políticas establecidas para la inclusión.</p>
+<p>El nivel educativo crea otro conjunto de distinciones. El énfasis en las relaciones entre pares es característico de la escuela secundaria mientras que la educación superior presenció la aparición de la dependencia académica y profesional a pesar del aumento de la independencia. El tema de la revelación de la identidad se vuelve relevante incluso durante el proceso de enseñar en la etapa profesional.</p>
+<h3>3.3.8. Hostilidad y violencia homofóbica o transfóbica (n = 117)</h3>
+<p>La hostilidad y la agresión incluyen los insultos, la intimidación, las amenazas y la exclusión y pueden estar relacionadas con otros tipos de coacción. Mittleman (2023) incluye pruebas de la población sobre el acoso homofóbico como una forma de vigilancia de género; otras investigaciones recogen historias de situaciones particulares sobre la experiencia escolar. La hostilidad que es general sin ninguna demanda dirigida fue insuficiente para la inclusión.</p>
+<p>Esta hostilidad puede tomar la forma de una hostilidad verbal, física, sexual o de relación.</p>
+<p>El miedo a una represalia y la desconfianza de los procesos organizacionales nos dan una idea de por qué ciertos casos no se denuncian.</p>
+<h3>3.4. Actores de la presión</h3>
+<p>Los agentes identificados son: compañeros, maestros, la administración escolar, las familias, las organizaciones religiosas y las entidades públicas. Pero la nomenclatura histórica no diferencia necesariamente entre los que hacen las demandas y los que las satisfacen. Por esa razón no se han usado para medir la responsabilidad individual.</p>
+<p>La política puede ser transformada en los reglamentos internos del centro y en las decisiones de sus profesionales. Esta coincidencia de nombres en la ficha no puede tomarse como una prueba de esta secuencia particular de transformaciones pero sí nos da el derecho de plantear preguntas sobre los niveles de responsabilidad institucional.</p>
+<p>Estas expectativas pueden ser institucionalizadas a través de demandas de reforma o condiciones de pertenencia. En ciertas instituciones religiosas estas expectativas también pueden ser institucionalizadas dentro de un proceso educativo o de un código disciplinario. Identificar claramente quién hace la demanda, quién la implementa y quién puede revisar la demanda evita errores.</p>
+<h3>3.5. Sujetos y dimensiones afectadas</h3>
+<p>Las fuentes se centran en las vidas de los estudiantes LGBTQ+ pero también miran la situación de los profesores y el personal académico. Otras fuentes consideran los planes de estudio y los documentos y los materiales en cuestión. Esta variedad hace necesario hacer una distinción entre lo que se impone a las personas y lo que concierne a la educación.</p>
+<p>Las dimensiones de SOGIE no pueden utilizarse de manera intercambiable. Una ley puede restringir la expresión de género sin hacer mención alguna de la orientación sexual, o puede requerir que se revele una identidad sin alterar la participación educativa. Identificar la dimensión que estamos considerando nos permitirá identificar el mecanismo que se está estudiando.</p>
+<p>Esta literatura fragmentada hace difícil analizar las desigualdades que pueden existir simultáneamente en un recorrido educativo. Las conclusiones sobre este problema se pueden sacar del análisis de la literatura anterior.</p>
+<h3>3.6. Hallazgo transversal</h3>
+<p>Aunque la cartografía señala asociaciones temáticas entre las modalidades, la superposición de los códigos en una ficha no puede probar la simultaneidad y la causalidad en el proceso. Las intersecciones se retienen en S1 con fines exploratorios.</p>
+<p>El análisis del currículo nos ayuda a comprender las decisiones y las lagunas realizadas en el contexto mientras que las narrativas de los estudiantes y de los profesores nos dan las presiones y los miedos vividos reconstruidos. Ambos aportan a la descripción aunque su unidad de análisis no corresponda.</p>
+<p>Tabla 4 Integración de los límites de la modalidad, el mecanismo y la interpretación. Categoría Mecanismo característico Contexto o actores Precaución analítica Esfuerzos de cambio o conversión (16) Intervenciones terapéuticas o religiosas asociadas al entorno educativo Agentes familiares, religiosos o institucionales; diferenciar de prácticas solo comunitarias La codificación no estima exposición ni efecto causal Censura y retirada curricular (24) Retirada o restricción documentada de contenidos y materiales Decisiones legales, curriculares, editoriales o docentes La mera ausencia de contenidos no demuestra censura deliberada Prohibición y regulación de la expresión (36) Reglas sobre nombre, pronombres, vestimenta, afecto y acceso Reglamentos y prácticas administrativas y pedagógicas La norma formal y su aplicación requieren examen contextual Vigilancia de género (37) Control de cuerpos, espacios segregados y presentación de género Baños, vestuarios, actividades y controles de acceso No debe confundirse toda segregación con presión documentada Silenciamiento y borrado (104) Negación de reconocimiento, omisiones contextualizadas e inacción Materiales, respuestas institucionales y vida de aula Una omisión aislada no determina la intencionalidad Expulsión y sanción (52) Castigos, exclusiones y consecuencias disciplinarias o laborales Autoridad del centro y regímenes de permanencia El miedo anticipado y una sanción observada son evidencias distintas Presión por ocultar o no revelar (98) Demandas de discreción como condición de participación Relaciones con docentes, pares, familias e institución No equiparar confidencialidad voluntaria y ocultamiento impuesto Hostilidad y violencia homofóbica o transfóbica (117) Insultos, amenazas, acoso y agresiones vinculadas con otras presiones Entorno escolar y relaciones interpersonales La hostilidad general, sin exigencia dirigida, no bastó para incluir Nota: Estas categorías no se excluyen mutuamente. Las frecuencias se refieren a los códigos de 148 fichas y no a las frecuencias de la población.</p>
+<h3>4. Discusión</h3>
+<p>&gt;Discusión</p>
+<h3>4.1. Interpretación de los hallazgos y diálogo con la literatura</h3>
+<p>La literatura mapeada revela diversos tipos de presiones las cuales pueden aplicarse para cambiar, suprimir o ocultar la orientación sexual o la identidad o la expresión de género de una persona. Algunas presiones se manifiestan en términos de agresiones o sanciones, mientras que otras se manifiestan en términos de las expectativas diarias y las decisiones institucionales. Este rango de tipos nos permite considerar las dos influencias por separado.</p>
+<p>La mayor frecuencia documental de actos hostiles, el silencio y la ocultación llevan a una mayor reflexión acerca de la correlación entre la discriminación y la visibilidad. En este sentido, Schmitz &amp; Tyler (2018) discuten los problemas asociados con la gestión de la identidad entre los jóvenes LGBTQ+ mientras que Lundin (2025) analiza la experiencia de los profesores LGBT en las escuelas suecas bajo la heteronormatividad. A pesar de las diferentes poblaciones y entornos, ambos autores destacan la importancia de comprender la elección de la visibilidad influenciada por factores externos.</p>
+<p>El elemento de la vigilancia de género aporta otra perspectiva a estos problemas. Según La interacción entre estas dos teorías pone en evidencia el punto de que las disposiciones para el reconocimiento y el propio reconocimiento son aspectos relacionados pero diferentes.</p>
+<p>En pocas palabras, estos análisis nos permiten distinguir entre las dinámicas interpersonales, curriculares e institucionales sin considerar que sean exactamente el mismo tipo de proceso. El valor de este mapa radica en su capacidad de determinar los requerimientos del cambio, la represión y el encubrimiento basados en las personas, las relaciones de poder y el contexto involucrados.</p>
+<h3>4.2. Tensiones conceptuales y metodológicas</h3>
+<p>El modelo de estrés de la minoría (Meyer,2003) nos brinda la oportunidad de considerar las limitaciones institucionales dentro del contexto de las condiciones de adversidad social. Sin embargo, las fuentes analizadas no proporcionan suficiente información para medir su impacto en la salud o para establecer relaciones de causa y efecto; para eso necesitamos un diseño de investigación adecuado para ello.</p>
+<p>Otra contradicción de ideas surge cuando una regla abstracta limita un elemento concreto de la SOGIE en el proceso de su implementación. Para determinar la presión específica no es suficiente considerar las intenciones detrás de la regla: también es importante comprender su implementación y encontrar una conexión entre ambas.</p>
+<h3>4.3. Implicaciones para la política y la práctica</h3>
+<p>Estas modalidades identifican dónde la institución debería dirigir sus esfuerzos: proteger a los estudiantes de ser convertidos, el currículo y la disciplina, el reconocimiento de la identidad y la formación de los docentes. Estos problemas se ofrecen como problemas a examinar más que como intervenciones que han sido evaluadas por esta revisión de la literatura.</p>
+<p>En cuanto a las consideraciones institucionales, es esencial mirar métodos accesibles de reporte, la protección contra la represalia y criterios claros para la eliminación del contenido. En cuanto a los procedimientos que involucran nombres, pronombres y espacios, se debe observar la colaboración y la confidencialidad.</p>
+<p>Estos están incluidos en el entorno de trabajo de la enseñanza. El apoyo de los organismos administrativos y las garantías de empleo aliviarán la carga de cada individuo en cuanto a la posibilidad de afrontar el contenido diverso sin que la participación dependa de revelar su propia identidad.</p>
+<h3>4.4. Implicaciones para la investigación</h3>
+<p>Algunos de los temas clave para futuras investigaciones incluyen estudios longitudinales, el análisis de políticas específicas y herramientas para hacer la distinción entre la coacción y la discriminación. Las comparaciones requieren la aclaración de la población, el nivel educativo, los actores involucrados y el componente SOGIE.</p>
+<p>Las comparaciones entre países enfrentan dificultades relacionadas con la trazabilidad contextual. No siempre es claro de qué país provienen los datos, la institución a la que están afiliados los autores y el lugar de esa institución. Sería razonable diferenciar estos aspectos en futuras extracciones y fundamentar la equivalencia terminológica de los contextos.</p>
+<p>El uso de metodologías participativas hace que las preguntas de investigación sean más relevantes para las experiencias vividas de las comunidades involucradas. La formulación de estas metodologías es posible gracias a la confidencialidad y la retroalimentación de los resultados a la comunidad.</p>
+<p>Tabla 5 Brechas en el conocimiento y la priorización basadas en el corpus Dimensión Observación en la revisión Prioridad específica Niveles educativos La matriz histórica presenta atribuciones amplias y simultáneas de nivel educativo que necesitan cotejo específico. Estudios específicos en formación profesional y educación infantil Distribución geográfica Las 148 fichas registran un país explícito, pero este campo puede corresponder a metadatos y no al escenario de campo. La atribución requiere contrastes contextuales. Comparaciones contextualizadas y recuperación ampliada de literatura regional Temporalidad La literatura recuperada incluye distintos diseños; su tipología y temporalidad no han sido validadas una a una. Seguimientos longitudinales de prácticas y trayectorias escolares Interseccionalidad Clase social, racialización, discapacidad y migración aparecen dispersas Analizar cómo se combinan las presiones y barreras de participación Evaluación de respuestas La revisión no compara efectividad de protocolos o políticas Estudios cuasiexperimentales y evaluaciones institucionales Acceso y trazabilidad El archivo registra 1.673 informes no recuperados; 17 fichas carecen de extracto específico de presión. Mejorar acceso a texto completo y documentación de procesos Nota. Estas lagunas existen como zonas que han sido mal cubiertas por la literatura. No significan que no exista el fenómeno y no dan ninguna oportunidad para estimar la eficiencia de los enfoques actuales.</p>
+<h3>4.5. Fortalezas y limitaciones</h3>
+<p>La revisión mantiene el archivo maestro, las revisiones R² y R3 y las decisiones de conciliación junto con 148 fichas de extracción. Los archivos ayudan a seguir el proceso del documento y sus límites de decisión.</p>
+<p>Es necesario tener en cuenta el hecho de que hubo consultas incompletas del tipo histórico y el hecho de que la revisión independiente R² involucró 408 documentos pero no todo el proceso de preselección. Las 76 incorporaciones históricas que no tuvieron asignaciones correspondientes se pueden encontrar en S3. Además hubo 17 fichas sin el extracto pertinente sobre la presión así como 7 fichas sin la modalidad asignada, por lo tanto no se pudieron verificar en cuanto a la elegibilidad y el codificado. Además todavía existe una discrepancia en el número de duplicados históricos entre nueve y trece.</p>
+<h3>5. Conclusiones</h3>
+<p>Esta revisión de la literatura categoriza 148 fuentes en ocho tipos de presiones que enfrentan las personas LGBTI externamente. La contribución principal de esta revisión es la identificación de mecanismos que necesitan un análisis separado de la demanda de cambio, las limitaciones de la expresión, el silencio institucional y la presión de ocultarse.</p>
+<p>Estos hallazgos indican la necesidad de examinar las formas en las cuales las instituciones reconocen a los individuos, eligen los materiales del plan de estudios, utilizan acciones disciplinarias y protegen a los individuos que se quejan. La importancia de estas medidas depende del contexto; el éxito de estas medidas no fue evaluado en esta revisión.</p>
+<p>Para que se puedan llevar a cabo futuras investigaciones, se deben tener formas estandarizadas de medir los procedimientos de selección y de extracción.</p>
+<h3>Declaraciones</h3>
+<p>Atribución del crédito: Carolina Buitrago Rivera, conceptualización, metodología, curación de datos, análisis formal, investigación, escritura, revisión y edición.</p>
+<p>Apoyo financiero: No se recibió ningún apoyo financiero para esta investigación.</p>
+<p>Conflicto de intereses: El autor declara que no existe ningún conflicto de intereses.</p>
+<h3>Apéndice A. Checklist PRISMA-ScR</h3>
+<h3>Tabla A1</h3>
+<p>Cumplimentación del checklist PRISMA-ScR (Tricco et al., 2018) Ítem PRISMA-ScR (2018) Localización / estado 1. Título Portada 2. Resumen estructurado Resumen / Abstract 3. Justificación 1.1-1.4 4. Objetivos 1.5 5. Protocolo y registro 2.1: protocolo interno no registrado públicamente 6. Elegibilidad 2.3 y Tabla 1 7. Fuentes de información Métodos 2.4: fuentes y exportaciones agregadas; fechas conservadas en el expediente 8. Estrategia de búsqueda 2.4 y Apéndice C. Reporte parcial: existen reconstrucciones retrospectivas; no constan todas las consultas históricas literales ejecutadas. 9. Selección de fuentes 2.5 y S2-S3. Segunda revisión sobre 408 registros; no constituye cribado doble de todos los registros. 10. Extracción de datos 2.6 y suplemento S1 11. Variables extraídas 2.6 y suplemento S1 12. Evaluación crítica (opcional) No realizada (2.7; 4.5) 13. Síntesis de resultados 2.7 14. Selección de evidencia 2.5, Figura 1 y S2-S3: intersección de 168, seis exclusiones previas, trece nuevas exclusiones por criterios E2/E4 y una versión duplicada consolidada; n=148.15. Características de los estudios 3.2 y S1 (148 fichas). Códigos provenientes del archivo de extracción; cotejo integral no acreditado. 16. Evaluación crítica, resultados (opcional) No aplicable 17. Resultados individuales S1 y S4. Reporte parcial: 17 fichas sin fragmento específico de presión y siete sin modalidad identificada. 18. Síntesis global 3.2-3.6, Tablas 3-5 y Figuras 2-3, recuentos recalculados sobre 148 fichas. 19. Resumen de la evidencia 4.1 20. Limitaciones 4.5: limitaciones metodológicas, historiales parciales, alcance R² y evidencia desigual. 21. Conclusiones 5 22. Financiación Declaraciones (después de sección 5) Nota. La tabla reproduce los 22 ítems de PRISMA-ScR: 20 esenciales y dos opcionales. Apéndice B. Resoluciones R²/R3 y conciliación histórica La segunda revisión independiente R² examinó 408 registros y registró 360 acuerdos (88,2 %) y 48 discrepancias, resueltas en el Paso 4. La lista resultante comprendió 178 registros. En R3 se auditaron 203 registros y se señalaron doce casos para adjudicación. De las once exclusiones acordadas, diez afectaban a la lista de 178, que quedó así en 168 fuentes. Al conciliar la extracción histórica del Paso 5 (244 referencias) con la lista del Paso 4 (178), se identificaron 168 referencias compartidas, 76 presentes solo en la extracción y diez exclusivas Scopus TITLE-ABS-KEY((lgbt* OR lesbian* OR gay* OR bisexual* OR transgender* OR queer* OR homosexual* OR &quot;sexual orientation&quot; OR &quot;orientación sexual&quot; OR &quot;orientação sexual&quot; OR &quot;gender identity&quot; OR &quot;identidad de género&quot; OR &quot;identidade de gênero&quot; OR &quot;gender expression&quot; OR heteronormativ* OR homophobi* OR transphobi* OR &quot;conversion therapy&quot; OR &quot;change efforts&quot; OR travesti) AND (school* OR classroom* OR teacher* OR student* OR education* OR universit* OR college* OR curriculum OR pedagogy* OR academia* OR escola* OR docente* OR profesor* OR estudiante* OR educación OR educação OR ensino)) AND PUBYEAR &gt; 1999 AND PUBYEAR &lt; 2027 PubMed ((lgbt*[tiab] OR lesbian*[tiab] OR gay*[tiab] OR bisexual*[tiab] OR transgender*[tiab] OR queer*[tiab] OR homosexual*[tiab] OR &quot;sexual orientation&quot;[tiab] OR &quot;gender identity&quot;[tiab] OR &quot;gender expression&quot;[tiab] OR heteronormativ*[tiab] OR homophobi*[tiab] OR transphobi*[tiab] OR &quot;conversion therapy&quot;[tiab] OR &quot;change efforts&quot;[tiab]) AND (school*[tiab] OR classroom*[tiab] OR teacher*[tiab] OR student*[tiab] OR education*[tiab] OR universit*[tiab] OR college*[tiab] OR curriculum[tiab] OR pedagogy*[tiab])) AND (&quot;2000&quot;[dp] : &quot;2026&quot;[dp])</p>
+<p>Disponibilidad de materiales complementarios: Los materiales complementarios de la investigación incluyen S1 (148 fichas), S2 (criterios de selección y filtrado), S3 (86 movimientos posteriores a la conciliación) y S4 (17 fichas sin extracto). Estos materiales no están disponibles públicamente). Se utilizaron herramientas digitales: Software de Inteligencia Artificial y automatización para organizar los datos, y comparar los metadatos. Las decisiones tomadas históricamente tienen su origen en el autor quien es responsable de la revisión, análisis y aprobación del manuscrito.</p>
+<h3>References</h3>
+<p>Adams, A., &amp; Anderson, E. (2012). Exploring the Relationship between Homosexuality and Sport among the Teammates of a Small, Midwestern Catholic College Soccer Team. Sport, Education and Society. https://doi.org/10.1080/13573322.2011.608938</p>
+<p>Algarin, A. B., Salerno, J. P., Shrader, C. H., Lee, J. Y., &amp; Fish, J. N. (2022). Associations between living arrangement and sexual and gender minority stressors among university students since the start of the covid-19 pandemic. Journal of American College Health. https://doi.org/10.1080/07448481.2022.2076560</p>
+<p>Ališauskienė, M., Pocė, G., &amp; Tereškinas, A. (2023). Inclusive and Safe Environment for LGBTI+ in Lithuanian Universities? Reflecting Realities and Challenges. Filosofija. Sociologija. https://doi.org/10.6001/fil-soc.2023.34.2.4</p>
+<p>Amodeo, A. L., Esposito, C., &amp; Bacchini, D. (2020). Heterosexist microaggressions, student academic experience and perception of campus climate: Findings from an Italian higher education context. PloS one. https://doi.org/10.1371/journal.pone.0231580</p>
+<p>Amos, R., White, R., Patalay, P., &amp; Donnellan, W. (2026). The Dynamic Identity Formation of Sexual Minority Adolescents: A Constructivist Grounded Theory of Adversity and Resilience. Journal of homosexuality. https://doi.org/10.1080/00918369.2025.2493150</p>
+<p>Anan, B. P., &amp; Soles, B. (2026). Being/Becoming Invisible: Trans and/or Nonbinary Gender Expression and Academic Experiences. Journal of Higher Education Theory and Practice. https://doi.org/10.33423/0gndpg73</p>
+<p>Arimori, J. (2020). Toward More Inclusive Japanese Language Education: Incorporating an Awareness of Gender and Sexual Diversity among Students. Japanese Language and Literature. https://doi.org/10.5195/jll.2020.129</p>
+<p>Bañez, R. M., &amp; Guia, A. M. (2026). Teaching queer literature to foster gender diversity awareness. International Journal of Evaluation and Research in Education (IJERE). https://doi.org/10.11591/ijere.v15i2.38210</p>
+<p>Beukes, A., &amp; Francis, D. (2020). &quot;We don&#x27;t want to stand out, yet some of us do&quot;: The experience and responses of gender counter-normative students at Stellenbosch University. South African Journal of Higher Education. https://doi.org/10.20853/34-6-4105</p>
+<p>Bopape, P. N., &amp; Mavundla, T. R. (2025). Psychosocial Experiences of Sexual and Gender Minority Nursing Students in a South African College. New Voices in Psychology. https://doi.org/10.25159/2958-3918/19703</p>
+<p>Borges, R. O., &amp; Borges, Z. N. (2018). Moral Panic and Gender Ideology Articulated in the Suppression of Guidelines on Gender and Sexuality Issues in Schools. Revista Brasileira de Educacao. https://doi.org/10.1590/s1413-24782018230039</p>
+<p>Brandão, K. S., &amp; Silva, F. P. A. (2026). Narrativas de um jovem gay amazônico. Revista Macambira. https://doi.org/10.35642/rm.v10i2.1667</p>
+<p>Broadway-Horner, M. (2024). Necessity the mother of (RE) invention: using positive autoethnography for trauma and loss. Mental Health and Social Inclusion. https://doi.org/10.1108/mhsi-02-2024-0031</p>
+<p>Brown, A. (2024). Out in the classroom: Self-disclosure as a &#x27;pedagogical tool&#x27;. African Journal of Career Development. https://doi.org/10.4102/ajcd.v6i2.142</p>
+<p>Brown, A. (2025). &quot;Are You Really Gay Prof?&quot;: The Transgressive Self as a Pedagogical Tool. Social and Health Sciences. https://doi.org/10.25159/2957-3645/16882</p>
+<p>Brown, A., &amp; Haitembu, R. (2025). The &quot;Secrets in the Gay Hive&quot; Facebook page: A tool to fill gaps left by inadequate school sexuality education for gay youth in South Africa. African Perspectives of Research in Teaching and Learning. https://doi.org/10.70875/v9i5article11</p>
+<p>Brown, M., McCann, E., Webster-Henderson, B., Lim, F., &amp; McCormick, F. (2023). The Inclusion of LGBTQ+ Health across the Lifespan in Pre-Registration Nursing Programmes: Qualitative Findings from a Mixed-Methods Study. Healthcare (Basel, Switzerland). https://doi.org/10.3390/healthcare11020198</p>
+<p>Bruno Santos Ferreira; Luisa Aguiar Machado; Ana Júlia Pedreira (2020). O tema sexualidade humana nos livros didáticos de Biologia mais distribuídos pelo Programa Nacional do Livro Didático 2015. Educação em Perspectiva. https://doi.org/10.22294/eduperppgeufv.v11i00.8726</p>
+<p>Buthelezi, J. (2025). Transgender students&#x27; resilience in compulsory cisnormative university environments. Journal of Education. https://doi.org/10.17159/2520-9868/i102a09</p>
+<p>Buthelezi, J., &amp; Brown, A. (2023). In(ex)clusion of transgender students in South African higher education institutions. Transformation in Higher Education. https://doi.org/10.4102/the.v8i0.278</p>
+<p>Buthelezi, J., &amp; Brown, A. (2025). Transgender Students&#x27; Responses to Systemic Stressors in South African Universities. International Journal of Humanities, Education, and Social Sciences. https://doi.org/10.58578/ijhess.v3i2.5293</p>
+<p>Butler, K., Yak, A., &amp; Veltman, A. (2019). &quot;Progress in Medicine Is Slower to Happen&quot;: Qualitative Insights Into How Trans and Gender Nonconforming Medical Students Navigate Cisnormative Medical Cultures at Canadian Training Programs. Academic medicine : journal of the Association of American Medical Colleges. https://doi.org/10.1097/acm.0000000000002933</p>
+<p>Jay Mike I. Cademia (2025). Reciprocity of the Identity: Perception of Students and Influence of LGBTQIA+ Teacher A Qualitative Study. International Journal of Research and Innovation in Social Science.</p>
+<p>Caetano, M., Silva, P. M., &amp; Goulart, T. E. S. (2016). MASCULINIDADES HEGEMÔNICAS E DISSIDÊNCIAS: TENSÕES CURRICULARES EM COTIDIANOS DE ESCOLAS DA PERIFERIA. Reflexão e Ação. https://doi.org/10.17058/rea.v24i1.6851</p>
+<p>Cameron, Y. T., &amp; Gaerlan, E. (2026). Queer bodies in school spaces: dis/orienting practicum in Aotearoa New Zealand. Gender and Education. https://doi.org/10.1080/09540253.2026.2672600</p>
+<p>Cárdenas, F. R. (2012). LGBT Students&#x27; Short Range Narratives and Gender Performance in the EFL Classroom. Colombian Applied Linguistics Journal. https://doi.org/10.14483/22487085.3814</p>
+<p>Cardozo-Torres, H., Leon-Stimson, R., Ullón-Godoy, M., Mancuello-Gómez, J., Palma-Cegla, C., Pipirig, T., &amp; Co, L. J. (2021). ¿Dentro o fuera del clóset? Apertura y/</p>
+<p>Asunción. Medicina Clínica y Social. https://doi.org/10.52379/mcs.v5i1.163</p>
+<p>Carnegie, I. (2024). Googling Girls Kissing. The iJournal: Student Journal of the Faculty of Information. https://doi.org/10.33137/ijournal.v10i1.44529</p>
+<p>Carvajal-Ruiz, S. (2025). Autoetnografía queer/cuy(r) decolonial. Apuntes de la docencia universitaria para una (re)educación sentimental antirracista. RELIES: Revista del Laboratorio Iberoamericano para el Estudio Sociohistórico de las Sexualidades. https://doi.org/10.46661/relies.11255</p>
+<p>Cassar, J. (2026). Beyond Binaries: Non-Heteronormative Vignettes in School Workbooks. International Journal of Educational and Life Transitions. https://doi.org/10.20933/app1wf92</p>
+<p>Cederved, C., Glasdam, S., &amp; Stjernswärd, S. (2021). A Clash of Sexual Gender Norms and Understandings: A Qualitative Study of Homosexual, Bisexual, Transgender, and Queer Adolescents&#x27; Experiences in Junior High Schools. Journal of Adolescent Research. https://doi.org/10.1177/07435584211043290</p>
+<p>Chi Chang (2026). Intersectional Microaggressions: Developing Resistance and Resilience of Transnational Queer Students Through Translingual Writing. International Journal of Literacy, Culture, and Language Education. https://doi.org/10.14434/ijlcle.v6i.40992</p>
+<p>Cooper, Kathleen (2017). Challenging Dominance in the Education Sector: Why Is It Important and How Can I Do It?. Waikato Journal of Education.</p>
+<p>Correa-Uribe, B. L., &amp; Rueda-Díaz, L. J. (2024). Stigma and discrimination in sexually diverse nursing students: a qualitative study. Revista Cuidarte. https://doi.org/10.15649/cuidarte.4043</p>
+<p>Costa, B. R., Prado, V. M., &amp; Santos, W. B. (2025). O suicídio como efeito dos aprendizados moralizantes: uma conversa com Durkheim, Foucault e estudantes LGBTI+. Ensino em Re-Vista. https://doi.org/10.14393/er-v32e2025-41</p>
+<p>Costa, J. A. (2024). A experiência da formação de um corpo não recomendado para a universidade: resistências às violências, exclusões e injustiças socioeducativas. Interritórios. https://doi.org/10.51359/2525-7668.2024.261528</p>
+<p>Steven J. Courtney (2012). Inadvertently queer school leadership: reconciling the tensions in queer empirical study. Gender, Work and Organization.</p>
+<p>Cullen, F., &amp; Sandy, L. (2009). Lesbian Cinderella and Other Stories: Telling Tales and Researching Sexualities Equalities in Primary School. Sex Education: Sexuality, Society and Learning. https://doi.org/10.1080/14681810902829513</p>
+<p>David Olvera López (2025). &quot;Para evitar el lesbianismo&quot;: la heteronormatividad como discurso pedagógico y sus efectos en alumnos y docentes. Iberoforum. Revista de Ciencias Sociales. https://doi.org/10.48102/if.2025.v5.n2.391</p>
+<p>David, S. (2026). Trauma-informed queer pedagogy in vulnerable contexts: a phenomenological inquiry. Scientific reports. https://doi.org/10.1038/s41598-026-40063-y</p>
+<p>DeBiasse, M. &quot;., Branham, A., &amp; McFarland, N. (2022). Experiences of LGBTQ-identifying students, interns and practitioners of dietetics. Critical Dietetics. https://doi.org/10.32920/cd.v6i2.1444</p>
+<p>Denise Regina Quaresma da Silva; Bruna Bertuol (2015). Estás sempre chorando, tu é de açúcar? Pedagogias de gênero na educação infantil. [Publicación no consignada en S1].</p>
+<p>Dogliotti, P., &amp; Quitzau, E. (2023). Women&#x27;s Physical Exercise and Gymnastics in Uruguay: Bodies, Gender, and Sexualities in Physical Education Teacher Training in the 1950s. Historia y Memoria de la Educación. https://doi.org/10.5944/hme.18.2023.35601</p>
+<p>Duran, A., Rodriguez, F., &amp; Patrón, O. (2020). Queer Love in the Lives of Gay Latino Men in College. International Journal of Qualitative Studies in Education (QSE). https://doi.org/10.1080/09518398.2019.1687957</p>
+<p>Dylan Göpfert (2025). Mal gucken, wie die Anderen reagieren: Outing &amp; Coming Out- Erfahrungen LGBTQ+-Studierender. Qucosa -Monarch (Chemnitz University of Technology). https://doi.org/10.60687/2025-0205</p>
+<p>Elipe, P., &amp; Martos Castro, M. (2022). Abriendo armarios: la visión del alumnado sobre la diversidad afectivo sexual en las aulas. Revista de estudios socioeducativos RESED. https://doi.org/10.25267/rev_estud_socioeducativos.2022.i10.08</p>
+<p>Evensen, K. V., Larsson, H., &amp; Strømman, E. (2025). &quot;They&#x27;re Rubbing it in my Face.&quot; A study of Embodiment When Being Trans in PE. Scandinavian Sport Studies Forum. https://doi.org/10.24834/sssf.16.75</p>
+<p>Franco, N., &amp; Cicillini, G. A. (2015). Professoras trans brasileiras em seu processo de escolarização. Revista Estudos Feministas. https://doi.org/10.1590/0104-026x2015v23n2p325</p>
+<p>Frizelle, K. L. (2020). The personal is pedagogical (?): Personal narratives and embodiment as teaching strategies in higher education. South African Journal of Higher Education. https://doi.org/10.20853/34-2-3533</p>
+<p>Jamie Fynes (2014). &quot;It Starts with Having a Conversation&quot;: Lesbian Student-Athletes&#x27; Experience of U.S. NCAA Division I Sport. [Publicación no consignada en S1].</p>
+<p>García, L. M. (2017). Socialización diferenciada por razón de género en educación infantil: Un estudio etnográfico. Revista Complutense de Educación. https://doi.org/10.5209/rced.54263</p>
+<p>Gelpi, G. I., &amp; Montes de Oca, D. (2020). Heteronormatividad institucional en Enseñanza Media: La percepción de los adolescentes de Montevideo. Athenea Digital. Revista de pensamiento e investigación social. https://doi.org/10.5565/rev/athenea.2593</p>
+<p>Guerrero, C. A. Z., Pasichaná, P. H., &amp; Montero, A. G. (2019). Proceso de reconocimiento de la orientación sexual homosexual en estudiantes de una universidad pública. PSICOGENTE. https://doi.org/10.17081/psico.22.41.3310</p>
+<p>Guimarães, E. B. M., Silva, I. R., Ferreira, I. C. F., &amp; Esperança, A. C. (2023). ANALYZING COURSE PEDAGOGIC PROJECTS: GENDER AND SEXUALITY IN TEACHER EDUCATION. Educação em Revista. https://doi.org/10.1590/0102-469841675t</p>
+<p>Halifin, N. (2025). Between Silence and Structure: A qualitative analysis of LGBTQ+ student inclusion and institutional responses in Malaysian universities. World Journal of Advanced Research and Reviews. https://doi.org/10.30574/wjarr.2025.26.3.2469</p>
+<p>Harny Carlos Chan Lim (2026). Queering Early Childhood Education: LGBTQ+ Early Childhood Educators Navigating and Challenging Heteronormativity in Early Childhood Education Settings. Journal of Childhood Studies. https://doi.org/10.18357/jcs513202621795</p>
+<p>Harvey, L., &amp; Farnoud, T. (2026). Canada is Not an Educational &quot;Dreamland&quot;: Activism and Exploring Layers of Oppression and Denial. Research in Educational Policy and Management. https://doi.org/10.46303/repam.2026.3</p>
+<p>Henning, J. A., Ballen, C. J., Molina, S. A., &amp; Cotner, S. (2019). Hidden Identities Shape Student Perceptions of Active Learning Environments. Frontiers in Education. https://doi.org/10.3389/feduc.2019.00129</p>
+<p>Henry, N., &amp; Christian, U. (2021). Parental Perspectives on a Heteronormative and Heterosexist Schooling Space for Children with Same-Sex Sexual Orientations: A Qualitative Research Approach. International Journal of Current Research and Review. https://doi.org/10.31782/ijcrr.2021.131816</p>
+<p>Hernádez, J. T. (2023). Desafíos a la masculinidad hegemónica en secundarias de la Ciudad de México. Emerging Trends in Education. https://doi.org/10.19136/etie.a5n10.5367</p>
+<p>Horton, C. (2023). Institutional cisnormativity and educational injustice: Trans children&#x27;s experiences in primary and early secondary education in the UK. British Journal of Educational Psychology. https://doi.org/10.1111/bjep.12540</p>
+<p>Hundertmarck, K. (2026). SAÚDE SEXUAL E REPRODUTIVA NA PESQUISA NACIONAL DE SAÚDE DO ESCOLAR: um currículo que educa e produz. Revista Brasileira de Estudos da Homocultura. https://doi.org/10.29327/2410051.9.24-14</p>
+<p>Ilse, P. B., &amp; Hagerlid, M. (2025). &#x27;My trust in strangers has disappeared completely&#x27;: How hate crime, perceived risk, and the concealment of sexual orientation affect fear of crime among Swedish LGBTQ students. International Review of Victimology. https://doi.org/10.1177/02697580241271464</p>
+<p>Kedrick James (2019). Mapping SOGI Inclusion through Curriculum and Practice in a Canadian Teacher Education Program. Canadian Journal of Education.</p>
+<p>João Pinheiro de Barros Neto; Amanda Morgado Barbosa (2026). TECHNICAL TRAINING AND TRANS INCLUSION IN THE BRAZILIAN LABOR MARKET: BARRIERS, CHALLENGES, AND PATHWAYS TO EQUITY. Revista Políticas Públicas &amp; Cidades. https://doi.org/10.23900/2359-1552v15n1-70-2026</p>
+<p>John, C., &amp; Henry, N. (2024). Exploring how Parents can Promote Gender Diversity in South African High Schools. Journal of Ecohumanism. https://doi.org/10.62754/joe.v3i8.5204</p>
+<p>Johnson, B. (2024). Exploring the Impact of Panoptic Heteronormativity on UK Primary Teachers Advocating for LGBTQ+ Inclusive Education. Education, Citizenship and Social Justice. https://doi.org/10.1177/17461979231151615</p>
+<p>Joy, P., &amp; Hawthorne, L. (2023). Schooling of Peter Pan. Journal of Critical Dietetics. https://doi.org/10.32920/cd.v6i3.1691</p>
+<p>Kariyawasam, N., Rai, N., &amp; Sharma, M. (2025). Beyond inclusion politics: A critical discourse analysis of sex and gender in medical education. Medical Education. https://doi.org/10.1111/medu.15532</p>
+<p>Kleinhans, A. V. (2019). Lesbian gay bisexual transgender and intersex (LGBTI) students are scrambling for access to healthcare services in the campus healthcare system: Perceptions of key informants. South African Journal of Higher Education. https://doi.org/10.20853/33-5-3581</p>
+<p>Kobayashi, A., &amp; Henninger, A. (2023). From Chastity Education to the Inclusion of Sexual Minorities? Textbooks on Ethics (dôtoku) and Hygiene (hoken) in Contemporary Japan. Historia y Memoria de la Educación. https://doi.org/10.5944/hme.18.2023.35941</p>
+<p>Lacerda, L. C. S., &amp; Pinho, P. H. (2022). Experiências de sofrimento psíquico em estudantes universitários LGBTQIA+. Revista Portuguesa de Enfermagem de Saúde Mental. https://doi.org/10.19131/rpesm.351</p>
+<p>Leung, E. (2021). Thematic Analysis of My &quot;Coming Out&quot; Experiences Through an Intersectional Lens: An Autoethnographic Study. Frontiers in psychology. https://doi.org/10.3389/fpsyg.2021.654946</p>
+<p>Lima, A. C., &amp; Luna, C. F. (2024). PODCAST DESENROLA!. Corpoconsciência. https://doi.org/10.51283/rc.28.e17743</p>
+<p>Liu, Y. (2026). Psychological distress, stigma, and intersectional marginalization in lesbian and bisexual cisgender women in Chinese higher education: a thematic analysis guided by minority stress theory. Frontiers in public health. https://doi.org/10.3389/fpubh.2026.1893495</p>
+<p>Lundin, M. (2025). Heteronormativity in Swedish Schools: Making a Difference as an LGBT Teacher. Teachers and Teaching: Theory and Practice. https://doi.org/10.1080/13540602.2024.2381045</p>
+<p>M. Santos, H. (2020). ABORDAGENS E PRÁTICAS LGBTQ INCLUSIVAS NAS ESCOLAS EM PORTUGAL: ENTRE A MARGINALIZAÇÃO, A DESORIENTAÇÃO E O ASSIMILACIONISMO. Diversidade e Educação. https://doi.org/10.14295/de.v8i1.11402</p>
+<p>Magid, B. (2026). Straightforward? Queering High School Show Choir. Action Criticism and Theory for Music Education. https://doi.org/10.22176/act25.1.115</p>
+<p>Mansh, M., White, W., Gee-Tong, L., Lunn, M. R., Obedin-Maliver, J., Stewart, L., Goldsmith, E., &amp; Brenman, S. (2015). Sexual and gender minority identity disclosure during undergraduate medical education: &quot;In the closet&quot; in medical school. Academic Medicine. https://doi.org/10.1097/acm.0000000000000657</p>
+<p>Marco Antonio Torres; Marco Aurélio Máximo Prado (2014). Professoras transexuais e travestis no contexto escolar: entre estabelecidos e outsiders. Educação &amp; Realidade. https://doi.org/10.1590/s2175-62362014000100012</p>
+<p>Mareli Eliane Graupe; Cleci Terezinha Lima de Lins (2018). Gênero e diversidade sexual: homofobia no contexto escolar. Educação (UFSM). https://doi.org/10.5902/1984644427530</p>
+<p>Marija Bartulović; Barbara Kušević (2023). Is It Time (Yet) to Shelve LGBTIQ Topics? The Contextual Adequacy of (De-)Essentialism as an Educational Strategy. Acta Iadertina. https://doi.org/10.15291/ai.3971</p>
+<p>Marín, Y. A. O. (2021). Identidades de género en la enseñanza de la biología: entre la violencia objetificadora de la cisnormatividad y los saberes trans-gresores en sala de aula. Revista de Ensino de Biologia da SBEnBio. https://doi.org/10.46667/renbio.v14i1.458</p>
+<p>Marshall, M. A. C. (2018). Docentes Abriendo las Puertas del Clóset. educación inclusiva. https://doi.org/10.4067/s0718-73782018000100057</p>
+<p>Martino, W., &amp; Cumming-Potvin, W. (2016). Teaching about Sexual Minorities and &quot;Princess Boys&quot;: A Queer and Trans-Infused Approach to Investigating LGBTQ-Themed Texts in the Elementary School Classroom. Discourse: Studies in the Cultural Politics of Education. https://doi.org/10.1080/01596306.2014.940239</p>
+<p>Martino, W., Omercajic, K., &amp; Kassen, J. (2022). &quot;We Have No &#x27;Visibly&#x27; Trans Students in Our School&quot;: Educators&#x27; Perspectives on Transgender-Affirmative Policies in Schools. Teachers College record (1970). https://doi.org/10.1177/01614681221121522</p>
+<p>Mateus Aparecido de Faria; Celina Maria Modena (2020). A LUTA É COLETIVA, MAS A RESISTÊNCIA É INDIVIDUAL? VIOLÊNCIAS VIVENCIADAS E ESTRATÉGIAS DE ENFRENTAMENTO CONSTRUÍDAS PELA COMUNIDADE UNIVERSITÁRIA DE LÉSBICAS, GAYS, BISSEXUAIS, TRAVESTIS, TRANSEXUAIS E OUTRAS IDENTIDADES. Revista Baiana de Saúde Pública. https://doi.org/10.22278/2318-2660.2018.v42.n3.a2935</p>
+<p>Matta, T. F., Taquette, S. R., Souza, L. M. B. M., &amp; Moraes, C. L. (2021). Sexual diversity in schools: a qualitative study with high school students in the Municipality of Rio de Janeiro, Brazil. Cadernos de saude publica. https://doi.org/10.1590/0102-311x00330820</p>
+<p>Matthyse, G. (2017). Heteronormative higher education: challenging this status quo through LGBTIQ awareness-raising. South African Journal of Higher Education. https://doi.org/10.20853/31-4-890</p>
+<p>Mbanjwa, S. T. (2025). Belonging and exclusion: Exploring the social and academic adjustment of LGBTQ+ students in South African higher institutions. A cross-sectional mixed method study. Student&#x27;s Journal of Health Research Africa. https://doi.org/10.51168/sjhrafrica.v6i12.1976</p>
+<p>McBride, R. S., &amp; Schubotz, D. (2017). Living a Fairy Tale: The Educational Experiences of Transgender and Gender Non-Conforming Youth in Northern Ireland. Child Care in Practice. https://doi.org/10.1080/13575279.2017.1299112</p>
+<p>McKenzie, C. (2015). Is queer sex education in Ontario finally out of the closet? Aporia, 7(3). https://doi.org/10.18192/aporia.v7i3.2807</p>
+<p>McKinney, P., Peacock, C., &amp; Cox, A. (2024). The self-tracking information literacy practices of LGBTQ+ students. Journal of Information Literacy. https://doi.org/10.11645/18.1.561</p>
+<p>Melis, R. P., Muñoz, F. R., &amp; Valderrama, C. G. (2021). Bullying a la niñez trans en las escuelas chilenas y sus efectos en los cuerpos disidentes. Perfiles Educativos. https://doi.org/10.22201/iisue.24486167e.2021.173.59942</p>
+<p>Mense, L., Sera, S., &amp; Vader, S. (2019). Queering and diversifying gender in equality work at European higher education institutions. GENDER -Zeitschrift für Geschlecht, Kultur und Gesellschaft. https://doi.org/10.3224/gender.v11i1.06</p>
+<p>Merse, T., &amp; König, L. (2023). &quot; Compairing [sic] a girl to a summers day is gay&quot; -Que(e)rying EFL learners&#x27; engagement with Shakespeare&#x27;s Sonnet 18 and contemporary YA fiction. Revista Latinoamericana de Estudios Educativos. https://doi.org/10.48102/rlee.2023.53.2.559</p>
+<p>Meyer, I. H. (2003). Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: Conceptual issues and research evidence. Psychological Bulletin, 129(5), 674-697. https://doi.org/10.1037/0033-2909.129.5.674</p>
+<p>Mittleman, J. (2023). Homophobic Bullying as Gender Policing: Population-Based Evidence. Gender and Society. https://doi.org/10.1177/08912432221138091</p>
+<p>Mitton, J., Tompkins, J., &amp; Kearns, L. L. (2021). Exploring the Impact of an Anti-Homophobia and Anti-Transphobia Program on a Teacher Education Program: LGBTQ Pre-Service Teachers Identify Benefits and Challenges. Alberta Journal of Educational Research. https://doi.org/10.55016/ojs/ajer.v67i1.56915</p>
+<p>Mizzi, R., Schmidt, C., &amp; Moura, G. (2021). Complexity amidst Diversity: Exploring the Lives of LGBTQ International Teachers. Comparative and International Education. https://doi.org/10.5206/cieeci.v50i1.11063</p>
+<p>Moore, S., &amp; Lopuck, K. (2025). Discursive Decoys: The Legitimation of Homophobia and Transphobia, Educational Neutrality, and Teacher Deprofessionalization in Mainstream Media&#x27;s Coverage of the &quot;Parental Rights&quot; Movement in Manitoba. Canadian Journal of Education. https://doi.org/10.53967/cje-rce.6933</p>
+<p>Moretti-Pires, R. O., &amp; Grisotti, M. (2022). The wrong(&#x27;s) place: discrimination against lesbians, gays, and bisexual women in medical education. Saúde e Sociedade. https://doi.org/10.1590/s0104-12902022180349en</p>
+<p>Moretti-Pires, R. O., Vieira, M., &amp; Finkler, M. (2022). Violência simbólica na experiência de estudantes universitários LGBT. Saúde e Sociedade. https://doi.org/10.1590/s0104-12902022200662pt</p>
+<p>Mostert, H. P., Gordon, C., &amp; Kriegler, S. (2014). Educators&#x27; perceptions of homophobic victimisation of learners at private secondary schools. South African Journal of Psychology. https://doi.org/10.1177/0081246314555595</p>
+<p>Mota, M. S., &amp; Nichols, H. J. (2026). Exploring Teacher Attitudes towards Queer Learners in Lesotho Schools: A Call for Inclusive Education Programs. International Journal of Research and Innovation in Social Science. https://doi.org/10.47772/ijriss.2026.1026edu0062</p>
+<p>Motschenbacher, H. (2025). How heteronormative are English textbooks in Norway?. ELLA - utdanning, litteratur, språk. https://doi.org/10.58215/ella.36</p>
+<p>Murphy, S., Harris, R., &amp; Wilson-Daily, A. (2024). The courage to be: LGBTQ+ youth within the heteronormative and cisgenderist school environment. International Journal of LGBTQ+ Youth Studies. https://doi.org/10.1080/29968992.2024.2427618</p>
+<p>Naidu, M., &amp; Mutumbara, V. (2017). Questioning heteronormative higher education spaces: experiences of lesbian women at a South African university. South African Journal of Higher Education. https://doi.org/10.20853/31-4-1320</p>
+<p>Narciso, H. A. A. (2026). Naviga1ng Physical Educa1on: LBQ Women Students&#x27; Experiences in Philippine Colleges. International Sports Studies. https://doi.org/10.69665/iss.v48i1s.148</p>
+<p>Narui, M. (2011). Understanding Asian/American gay, lesbian, and bisexual experiences from a poststructural perspective. Journal of Homosexuality. https://doi.org/10.1080/00918369.2011.605734</p>
+<p>Nascimento, A. P. L., Cruz, M. H. S., &amp; Santos, J. S. (2020). Assistência estudantil no contexto da EPT. Revista Labor. https://doi.org/10.29148/labor.v1i24.60128</p>
+<p>Ndabeni, N. G. (2025). Teachers&#x27; perspectives on the absence of gender-diverse voices in South African literature. Eureka: Journal of Educational Research. https://doi.org/10.56773/ejer.v4i1.95</p>
+<p>Ngidi, N. D., &amp; Dlamini, M. A. C. (2017). Challenging heteronormative scripts through film and transformative pedagogy among TVET college students. South African Journal of Higher Education. https://doi.org/10.20853/31-4-977</p>
+<p>Noel, E. N. D., &amp; Nabor, S. G. (2026). Understanding The Lived Experiences of Lgbtqia+ College Students in Physical Education: An Exploration of Body Positivity, Stereotyping, And Participation. INTERNATIONAL JOURNAL OF MULTIDISCIPLINARY RESEARCH AND ANALYSIS. https://doi.org/10.47191/ijmra/v9-i8-47</p>
+<p>Nolan, M. M., Blythe, I. M., &amp; Vincent-Ruz, P. (2025). The challenges of transgender and nonbinary graduate students in chemistry: A qualitative study on trans identity, science culture, and institutional support using reflexive thematic analysis. PloS one. https://doi.org/10.1371/journal.pone.0320493</p>
+<p>Nomkhosi Nzimande (2017). Experiences of challenging heteronormativity in pre-service teacher training at the University of KwaZulu-Natal: A reflective critical incident approach. South African Journal of Higher Education. https://doi.org/10.20853/31-4-876</p>
+<p>null Alcione Januária Teixeira da Silveira; null Renata Aparecida Fontes; null Letícia Maria Teixeira Pereira; null Carolina Moreira Santann (2026). CULTURA HETERONORMATIVA E IDENTIDADE LGBTQIAPN+: VIVÊNCIAS, RESISTÊNCIAS E DESAFIOS NA AUTODESCOBERTA DE UNIVERSITÁRIOS. Pensar Acadêmico. https://doi.org/10.21576/pensaracadmico.2026v24i2.4593</p>
+<p>Oliveira, D. A. (2018). DISCURSOS HETERONORMATIVOS E PRODUÇÃO DE SUJEITOS GENERIFICADOS NO CURRÍCULO ESCOLAR. Revista Margens Interdisciplinar. https://doi.org/10.18542/rmi.v11i17.5436</p>
+<p>Oliveira, R. C. (2025). A escola é para quem?: uma análise dos comentários na comunidade do G1 na rede social Facebook sobre adolescentes trans na escola. Educação e Cultura Contemporânea. https://doi.org/10.5935/2238-1279.2025v220049</p>
+<p>Ortiz, V. G. B. (2026). , Medellín. Emerging Trends in Education. https://doi.org/10.19136/etie.v8n16.6344</p>
+<p>Perger, N. (2018). LGBTIQ+ Youth and Experiences with Violence in Education. Ars &amp; Humanitas. https://doi.org/10.4312/ars.12.1.88-103</p>
+<p>Peters, M. D. J., Godfrey, C., McInerney, P., Munn, Z., Tricco, A. C., &amp; Khalil, H. (2020). Chapter 11: Scoping reviews (2020 version). En E. Aromataris &amp; Z. Munn (Eds.), JBI Manual for Evidence Synthesis. JBI. https://doi.org/10.46658/JBIMES-20-12</p>
+<p>Petrokaitis, M. (2025). Būti &quot;tikram berniukui&quot;: homoseksualių vyrų vidurinės mokyklos patirtys. Socialinė teorija, empirija, politika ir praktika. https://doi.org/10.15388/stepp.2025.30.5</p>
+<p>Pitoňák, M., Fric, K., &amp; Smetáčková, I. (2025). Recognizing diversity in Czech classrooms: Teachers&#x27; perceptions and (un)certainty. Moravian Geographical Reports. https://doi.org/10.2478/mgr-2025-0021</p>
+<p>Piza-Duarte, E., Santos-Pereira, G., Costa, G. C. N., Oliveira, J., &amp; Araruna, M. L. (2020). Corpolítica: Coletiva e Projeto de Extensão LGBT. Extensão Popular e Guerrilha Estético-Política de Vivências LGBT. Revista CS. https://doi.org/10.18046/recs.i32.3772</p>
+<p>Quintero, J. D. V., &amp; Montañez, A. M. M. (2020). Violencia hacia las otras formas de ser mujer y de ser hombre. Ciencias Sociales y Educación. https://doi.org/10.22395/csye.v9n18a9</p>
+<p>Ribeiro, S. S., &amp; Gomes, M. C. A. (2020). Práticas sociodiscursivas de resistência motivadas pela iterabilidade de violências: análise discursivo-crítica dos relatos de homens trans estudantes. Trabalhos em Linguística Aplicada. https://doi.org/10.1590/01031813814331620201005</p>
+<p>Rickard, A. (2014). &quot;A Not-So-Simple Story from My Life&quot;: Using Auto-Ethnography and Creative Writing to Re-Frame the Heteronormative Narratives of School Life. Changing English: Studies in Culture and Education. https://doi.org/10.1080/1358684x.2014.969021</p>
+<p>Ripley, M., Anderson, E., McCormack, M., &amp; Rockett, B. (2012). Heteronormativity in the University Classroom: Novelty Attachment and Content Substitution among Gay- Friendly Students. Sociology of Education. https://doi.org/10.1177/0038040711427315</p>
+<p>Rodríguez-Pizarro, A. N., &amp; Rivera-Crespo, J. C. (2020). Diversidades sexuales e identidades de género: entre la aceptación y el reconocimiento. Instituciones de Educación Superior (IES)*. Revista CS. https://doi.org/10.18046/recs.i31.3261</p>
+<p>Rossouw, J. (2025). Curricular Scholasticide: LGBTQ+ Omissions and Representation in South African Sexuality Education. African Perspectives of Research in Teaching and Learning. https://doi.org/10.70875/v9i5article9</p>
+<p>Rouse, W. L. (2022). &quot;A Very Crushable, Kissable Girl&quot;: Queer Love and the Invention of the Abnormal Girl Among College Women in the Gilded Age and Progressive Era. The Journal of the Gilded Age and Progressive Era. https://doi.org/10.1017/s1537781422000147</p>
+<p>Russell, C. C. (2018). El dispositivo de acoso escolar homofóbico y transfóbico: voces en una comunidad educativa. Sociedad e Infancias. https://doi.org/10.5209/soci.59456</p>
+<p>Røthing, Å., Langeland, M. L., &amp; Widahl, H. (2025). Queer Pupils at Christian Private Schools. lambda nordica. https://doi.org/10.34041/ln.v30.1056</p>
+<p>Salas-Herrera, J. L. (2022). Intragender Violence: An Approach from LGBTIQ+ University Students in Chile. Mental Health &amp; Human Resilience International Journal. https://doi.org/10.23880/mhrij-16000188</p>
+<p>Sánchez-Millán, A. X., Tiburcio-Sainz, M., Lara-Cantú, M. A., &amp; Rocha-Sánchez, T. E. (2025). The double closet: Mental health needs of LGB college students from an intersectional perspective. PLoS ONE. https://doi.org/10.1371/journal.pone.0335710</p>
+<p>Santos, A. C. S., Poker, T. C. D., Gonçalves, M. S., Silva, M. C. G., &amp; Solig, Â. F. (2026). Entre pronomes, banheiros e currículo. Psicologia da Educação. https://doi.org/10.23925/2175-3520.2025i59p130-142</p>
+<p>Schmitz, R. M., &amp; Tyler, K. A. (2018). Contextual constraints and choices: Strategic identity management among LGBTQ youth. Journal of LGBT Youth. https://doi.org/10.1080/19361653.2018.1466754</p>
+<p>Shattuck, D., Richard, B. O., Jaramillo, E. T., Byrd, E., &amp; Willging, C. (2022). Power and resistance in schools: Implementing institutional change to promote health equity for sexual and gender minority youth. Frontiers in health services. https://doi.org/10.3389/frhs.2022.920790</p>
+<p>Shiyu Lin (2025). Globalization, masculinity, and gender norms in education: Challenges of inclusive leadership and identity formation. Linguistics and Culture Review. https://doi.org/10.21744/lingcure.v9n1.2345</p>
+<p>Sierra-Gordillo, J. (2024). Gendered Subjectivities in English Classrooms: A Critically Queered Examination of Sex-Segregated Education. Profile: Issues in Teachers&#x27; Professional Development. https://doi.org/10.15446/profile.v26n2.108875</p>
+<p>Silva, C. M., &amp; Duque, T. (2026). Entre heróis e heroínas no Pantanal: aspectos currículo- pedagógicos das fantasias da escola de samba mirim de Corumbá (MS). Série-Estudos. https://doi.org/10.20435/serie-estudos.v31i71.2131</p>
+<p>Silva, E. L. S. (2020). Pânico moral e as questões de gênero e sexualidade na BNCC. História, histórias. https://doi.org/10.26512/rhh.v8i16.31928</p>
+<p>Silva, R., &amp; Gurgel, E. (2026). CORPOS DISSIDENTES E TERRITÓRIOS ESCOLARES. Imagens da Educação. https://doi.org/10.4025/imagenseduc.v16i1.81122</p>
+<p>Silvano, A. H. (2026). Jóvenes choles chokwinik: más allá de lo binario en escuelas indígenas del municipio de Palenque, Chiapas. Alteridades. https://doi.org/10.24275/rxad3783</p>
+<p>Silvano, A. H., Zavala, R. E. M., &amp; Muñoz, M. A. M. (2019). Antsiwinik. Expresarse como homosexual en una secundaria de contexto indígena. LiminaR. Estudios Sociales y Humanísticos. https://doi.org/10.29043/liminar.v18i1.724</p>
+<p>Siqueira, M. D., &amp; Klidzio, D. (2020). BISSEXUALIDADE E PANSEXUALIDADE: IDENTIDADES MONODISSIDENTES NO CONTEXTO INTERIORANO DO RIO GRANDE DO SUL. Revista Debates Insubmissos. https://doi.org/10.32359/debin2020.v3.n9.p186-217</p>
+<p>Slovin, L. J. (2016). Learning That &quot;Gay Is Okay&quot;: Educators and Boys Re/Constituting Heteronormativity through Sexual Health. Sex Education: Sexuality, Society and Learning. https://doi.org/10.1080/14681811.2015.1124257</p>
+<p>Smestad, B. (2018). LGBT Issues in Norwegian Textbooks: Shared or Fragmented Responsibility?. Nordic Journal of Comparative and International Education (NJCIE). https://doi.org/10.7577/njcie.2208</p>
+<p>Souza, A. F. S. de, &amp; Santos, K. P. dos (2022). O translado da ideologia heteronormativa na universidade: estudo de caso em universidade pública. International Journal of Development Research. https://doi.org/10.37118/ijdr.24878.07.2022</p>
+<p>Souza, W. V., Cunha, A. L. S., Barros, Y. C. S., &amp; Castro, H. É. B. (2026). CURRÍCULO, DISCURSO E CISNORMATIVIDADE: UMA ANÁLISE QUEER DO DOCUMENTO CURRICULAR REFERENCIAL DA BAHIA (DCRB). Revista Tópicos. https://doi.org/10.70773/revistatopicos/778464864</p>
+<p>Steck, A., &amp; Perry, D. (2017). Secondary School Leader Perceptions about the Inclusion of Queer Materials in the School Course Curricula. Curriculum Journal. https://doi.org/10.1080/09585176.2017.1292180</p>
+<p>Suebkinnon, T., &amp; Sukying, A. (2021). QUEER LEARNER IDENTITY AND ENGLISH LANGUAGE LEARNING IN A THAI CONTEXT. European Journal of English Language Teaching. https://doi.org/10.46827/ejel.v6i5.3837</p>
+<p>Toman, L. (2019). Navigating medical culture and LGBTQ identity. Clinical Teacher. https://doi.org/10.1111/tct.13078</p>
+<p>Tricco, A. C., Lillie, E., Zarin, W., O&#x27;Brien, K. K., Colquhoun, H., Levac, D., … Straus, S. E. (2018). PRISMA extension for scoping reviews (PRISMA-ScR): Checklist and explanation. Annals of Internal Medicine, 169(7), 467-473. https://doi.org/10.7326/M18-0850</p>
+<p>Ubisi, L. (2021). Addressing LGBT+ issues in comprehensive sexuality education for learners with visual impairment: guidance from disability professionals. Sex Education. https://doi.org/10.1080/14681811.2020.1803058</p>
+<p>Valade, T. (2023). Postfeminism at Play: Pretend Play with Disney Princess Transmedia in the Early Childhood Education Classroom. McGill Journal of Education. https://doi.org/10.26443/mje/rsem.v58i3.10092</p>
+<p>Valdevieso, M. (2024). &quot;Going beyond the margin&quot; work ecology model: A Filipino representation of gay instructional leaders in basic education. Bedan Research Journal. https://doi.org/10.58870/berj.v9i1.74</p>
+<p>Mark Vicars (2006). &#x27;Queer Goings-on&#x27;: An Autoethnographic Account of the Experiences and Practice of Performing a Queer Pedagogy. Auto\/biography.</p>
+<p>Voigt, M. (2022). A quantitative exploration of Queer-spectrum students&#x27; experiences in introductory undergraduate mathematics courses. PloS one. https://doi.org/10.1371/journal.pone.0275325</p>
+<p>Voigt, M. (2024). Identifying queer discourses and navigational strategies in mathematics for undergraduate STEM students. Frontiers in Education. https://doi.org/10.3389/feduc.2024.1442806</p>
+<p>Whitten, C. (2025). Retracing rural and Queer literacies. Australian and International Journal of Rural Education. https://doi.org/10.47381/aijre.v35i3.794</p>
+<p>Wilmot, M., &amp; Naidoo, D. (2018). Entrenching heterosexuality through language in South African Life Orientation (LO) textbooks. Perspectives in Education. https://doi.org/10.38140/pie.v35i1.3446</p>
+<p>Zandomenico, Y. (2022). Português para todes: ensino não binário de língua e justiça social. Portuguese Language Journal. https://doi.org/10.56515/plj562476601</p>
+<p>elFigura 1 Figura 1</p>
+<p>Mittleman ( 2023 ) el acoso homofóbico es un instrumento para regular las normas de género, mientras que Horton (2023) explora la institución de la cisnormatividad en las escuelas donde estudian niñas y niños transgénero en el Reino Unido. El contraste nos brinda la oportunidad de diferenciar entre las expectativas basadas en los pares y las institucionalizadas sin tomar por sentado que su influencia sea similar en cuanto al alcance y el impacto. La inclusión curricular es otra área que requiere que se tomen decisiones. Martino y Cumming-Potvin (2016) exploran el potencial educativo de utilizar textos queer en la escuela primaria y Steck y Perry (2017) consideran las opiniones de los administradores de escuelas secundarias con respecto a la literatura queer. Ambos estudios consideran la inclusión curricular a través del lente de la conexión entre las decisiones y el contexto en el que operan los maestros. Es importante distinguir el potencial de la inclusión a través de la pedagogía de las restricciones impuestas al contenido. Se puede observar en el estudio sobre el reconocimiento de estudiantes transgénero donde Martino, Omercajic y Kassen (2022) se enfocan en las opiniones de los docentes sobre políticas escolares positivas y Horton (2023) se centra en la cisnormatividad en las instituciones educativas.</p>
+<p>* or lesbian* or gay* or bisexual* or transgender* or queer* or homosexual* or &quot;sexual orientation&quot; or &quot;gender identity&quot; or &quot;gender expression&quot; or heteronormativ* or homophobi* or transphobi* or &quot;conversion therapy&quot; or &quot;change efforts&quot;).ab,ti,id. AND (school* or classroom* or teacher* or student* or education* or universit* or college* or curriculum or pedagogy*).ab,ti,id.) Limit 2000-2026 ERIC (EBSCO) ((DE &quot;Homosexuality&quot; OR DE &quot;Homophobia&quot; OR DE &quot;Sexual Orientation&quot; OR DE &quot;Gender Identity&quot; OR TI (lgbt* OR lesbian* OR gay* OR bisexual* OR transgender* OR queer* OR homosexual* OR &quot;sexual orientation&quot; OR &quot;gender identity&quot; OR heteronormativ* OR homophobi* OR transphobi* OR &quot;conversion therapy&quot;)) AND (DE &quot;Educational Environment&quot; OR TI (school* OR classroom* OR teacher* OR student* OR education* OR universit* OR curriculum OR pedagogy*))) Web of Science TS=((lgbt* OR lesbian* OR gay* OR bisexual* OR transgender* OR queer* OR homosexual* OR &quot;sexual orientation&quot; OR &quot;gender identity&quot; OR &quot;gender expression&quot; OR heteronormativ* OR homophobi* OR transphobi* OR &quot;conversion therapy&quot; OR &quot;change efforts&quot;) AND (school* OR classroom* OR teacher* OR student* OR education* OR universit* OR college* OR curriculum OR pedagogy*)) AND PY=(2000-2026) Lens (title:(lgbt* OR lesbian* OR gay* OR bisexual* OR transgender* OR queer* OR &quot;sexual orientation&quot; OR &quot;gender identity&quot; OR &quot;conversion therapy&quot;) OR abstract:(lgbt* OR lesbian* OR gay* OR bisexual* OR transgender* OR queer* OR &quot;sexual orientation&quot; OR &quot;gender identity&quot; OR heteronormativ* OR homophobi* OR transphobi* OR &quot;conversion therapy&quot;)) AND (title:(school* OR teacher* OR student* OR education* OR universit* OR curriculum) OR abstract:(school* OR classroom* OR teacher* OR student* OR education* OR universit* OR curriculum OR pedagogy*)) AND date_range=(2000-01-01 -2026-12-31)</p>
+<p>de la lista del Paso 4. De las 76 incorporaciones posteriores, 19 constaban en el Paso 2 actualizado y 57 en el Paso 5. El suplemento S3 describe individualmente los 86 movimientos. Las 76 fuentes no se consideraron inelegibles; quedaron fuera del conjunto analítico al no conservarse una adjudicación independiente comparable. La primera depuración documentó seis exclusiones (cinco E3, una E4). Las comprobaciones siguientes excluyeron el estudio sin presión dirigida ID 1430 (E2), el trabajo conceptual ID 5395, diez publicaciones en actas y un preprint (E4); además, la versión lingüística ID 3720 se fusionó con ID 3510. Las 148 fuentes que permanecen y las decisiones sobre los 14 movimientos posteriores se identifican en S1 y S2. Se corrigieron dos datos bibliográficos: el país del ID 3224, confirmado como Sudáfrica en la revista de origen, y el título del ID 2907, recuperado de la ficha editorial de Aporia. No se extiende esta verificación a otras variables. En 17 fichas no se conserva un fragmento textual relativo a la presión (suplemento S4). Su permanencia en el corpus responde a las decisiones humanas documentadas; esa ausencia debe tenerse en cuenta al utilizar la matriz. Apéndice C. Estrategias de búsqueda reconstruidas Se presentan aquí las estrategias operativas reconstruidas en el protocolo SER_PROTOCOLO_OSF_Y_BUSQUEDAS_19OCT2026 a partir de las familias terminológicas y las exportaciones conservadas. Las cadenas son formulaciones retrospectivas, no capturas literales de todas las consultas ejecutadas. El expediente consigna exportaciones de Scopus el 12 de octubre de 2026 y de ProQuest el 13 de octubre de 2026, pero no conserva todas las fechas individuales. La ventana documental fue 2000-2026.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
