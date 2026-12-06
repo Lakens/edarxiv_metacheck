@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-05T06:23:12.457932",
  "backfill_day": "2026-12-03",
- "backfill_sent": 29,
+ "backfill_sent": 30,
  "queue": [
-  {
-   "id": "pg2jc_v1",
-   "published": "2026-12-04T22:15:55.496545",
-   "source": "older"
-  },
   {
    "id": "s9uf5_v1",
    "published": "2026-12-04T22:15:30.495661",
@@ -49,5 +44,5 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-06T20:27:34+00:00"
+ "older_sent_at": "2026-12-06T21:28:44+00:00"
 }
