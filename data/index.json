@@ -542,6 +542,42 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "snawz_v1",
+   "base_id": "snawz",
+   "version": 1,
+   "title": "Knowledge Tracing in Open-ended GenAI Conversational Assessments",
+   "authors": [
+    "Yimeng Zhou",
+    "Ryan Shaun Baker",
+    "Srecko Joksimovic",
+    "Alex Scarlatos",
+    "Shane Dawson",
+    "Abhinava Barthakur"
+   ],
+   "published": "2026-12-04T23:10:53.334009",
+   "url": "https://osf.io/preprints/edarxiv/snawz_v1/",
+   "checked": "2026-12-06T18:00:44+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "red",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

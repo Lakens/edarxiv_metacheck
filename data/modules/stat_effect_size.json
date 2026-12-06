@@ -15,10 +15,28 @@
   "nj7qw_v1",
   "p9g2m_v1",
   "sdq2j_v1",
+  "snawz_v1",
   "stpr9_v1",
   "t4xeb_v1",
   "xhf9w_v2",
   "xqf8r_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "snawz_v1",
+   "title": "Knowledge Tracing in Open-ended GenAI Conversational Assessments",
+   "url": "https://osf.io/preprints/edarxiv/snawz_v1/",
+   "published": "2026-12-04T23:10:53.334009",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "The LLM assigned a mean score of 0.824 (SD = 0.307) and the human assigned a mean of 0.783 (SD = 0.355), indicating that the human expert graded slightly more strictly than the LLM (paired t(397) = 3.726, p < .001).",
+     "mark": "t(397) = 3.726",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  }
+ ]
 }
