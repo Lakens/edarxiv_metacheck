@@ -350,6 +350,41 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "ngrh5_v1",
+   "base_id": "ngrh5",
+   "version": 1,
+   "title": "Recent Developments in AI-Powered Feedback Generation Systems for K-12 and Higher Education: A Scoping Review",
+   "authors": [
+    "Muhammad Haseeb",
+    "Maaz Amjad",
+    "Ahmad Imam Amjad",
+    "Muhammad Waqas",
+    "Victor S. Sheng"
+   ],
+   "published": "2026-12-04T23:25:55.088113",
+   "url": "https://osf.io/preprints/edarxiv/ngrh5_v1/",
+   "checked": "2026-12-06T17:48:36+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
