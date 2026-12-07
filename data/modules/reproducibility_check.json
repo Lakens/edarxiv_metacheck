@@ -50,6 +50,7 @@
   "snvr4_v1",
   "stpr9_v1",
   "t4xeb_v1",
+  "tcdhp_v1",
   "tga4f_v1",
   "u284d_v2",
   "xhf9w_v2",
@@ -283,6 +284,30 @@
     }
    ],
    "scripts": 3
+  },
+  {
+   "id": "tcdhp_v1",
+   "title": "Teachers as Makers: Generative AI, Pedagogical Artefacts and Multiple Routes into Higher Education",
+   "url": "https://osf.io/preprints/edarxiv/tcdhp_v1/",
+   "published": "2026-11-24T21:20:39.940982",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "capital-lab/tools/package_skill.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "SKILL.md introuvable dans /sandbox/capital-lab/skill/scenario-capital-lab",
+     "missing_files": null
+    },
+    {
+     "file": "contract-lab/tools/package_skill.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "SKILL.md introuvable dans /sandbox/contract-lab/skill/scenario-contract-lab",
+     "missing_files": null
+    }
+   ],
+   "scripts": 2
   }
  ]
 }
