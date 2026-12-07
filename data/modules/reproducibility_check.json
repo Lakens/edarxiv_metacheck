@@ -25,6 +25,7 @@
   "dpb6x_v1",
   "dw6nm_v1",
   "e8fs4_v1",
+  "ehmcu_v1",
   "ek6mq_v1",
   "et2vp_v1",
   "fs7em_v1",
@@ -265,6 +266,23 @@
     }
    ],
    "scripts": 17
+  },
+  {
+   "id": "ehmcu_v1",
+   "title": "Matching with local and non-local control groups: An R rebuild of Stuart and Rubin’s (2008) simulation",
+   "url": "https://osf.io/preprints/edarxiv/ehmcu_v1/",
+   "published": "2026-11-24T21:22:51.613029",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "run_smoke.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in normalizePath(\"R\", mustWork = TRUE) : path[1]=\"R\": No such file or directory",
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
   }
  ]
 }

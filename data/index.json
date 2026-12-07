@@ -1810,6 +1810,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "ehmcu_v1",
+   "base_id": "ehmcu",
+   "version": 1,
+   "title": "Matching with local and non-local control groups: An R rebuild of Stuart and Rubin’s (2008) simulation",
+   "authors": [
+    "Qiu Wang"
+   ],
+   "published": "2026-11-24T21:22:51.613029",
+   "url": "https://osf.io/preprints/edarxiv/ehmcu_v1/",
+   "checked": "2026-12-07T12:35:18+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "red",
+    "codebook_check": "na",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

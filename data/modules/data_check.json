@@ -25,6 +25,7 @@
   "dpb6x_v1",
   "dw6nm_v1",
   "e8fs4_v1",
+  "ehmcu_v1",
   "ek6mq_v1",
   "et2vp_v1",
   "fs7em_v1",
@@ -781,6 +782,16 @@
      "detail": "Column is empty: all 120 values are missing."
     }
    ]
+  },
+  {
+   "id": "ehmcu_v1",
+   "title": "Matching with local and non-local control groups: An R rebuild of Stuart and Rubin’s (2008) simulation",
+   "url": "https://osf.io/preprints/edarxiv/ehmcu_v1/",
+   "published": "2026-11-24T21:22:51.613029",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 50 files: 2 data, 10 code, 22 documentation, 10 materials, 6 output.\n-  We found 2 tabular data files and extracted 0 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1), plus 4 collection-level files (README/ro-crate metadata). We found no readable tabular data files to validate.",
+   "findings": []
   }
  ]
 }

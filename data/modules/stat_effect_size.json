@@ -25,6 +25,7 @@
   "dpb6x_v1",
   "dw6nm_v1",
   "e8fs4_v1",
+  "ehmcu_v1",
   "ek6mq_v1",
   "et2vp_v1",
   "fs7em_v1",
@@ -73,6 +74,67 @@
     {
      "sentence": "The LLM assigned a mean score of 0.824 (SD = 0.307) and the human assigned a mean of 0.783 (SD = 0.355), indicating that the human expert graded slightly more strictly than the LLM (paired t(397) = 3.726, p < .001).",
      "mark": "t(397) = 3.726",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "ehmcu_v1",
+   "title": "Matching with local and non-local control groups: An R rebuild of Stuart and Rubin’s (2008) simulation",
+   "url": "https://osf.io/preprints/edarxiv/ehmcu_v1/",
+   "published": "2026-11-24T21:22:51.613029",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 10 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "The caliper after the loop alone fits the 16 σ² t = 1 cells of Tables B2-B4 (mean absolute difference from the paper 1.45 points) but falls well short at σ² t = 1.5 (overall mean 71.7, 26 cells more than 5 points off).",
+     "mark": "t = 1.5",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Table 4 Cells Where the Corrected Rebuild Differs Most From the Published Value Cell Paper Original 2009 program Caliper after loop + flag update Rebuild, corrected B4, σ² t = 1.5, a = 0.5 44 44 44 67 B2, σ² t = 1.5, δ1 = 1.25 -30 -27 -27 -14 B4, σ² t = 1, a = 0.5 78 78 79 91 B1, a = 0.5 73 72 73 85 B2, σ² t = 1, δ1 = 1.25 76 76 77 87 B1, δ1 = 1.25 47 48 48 57 B4, σ² t = 1.5, a = -1 70 75 74 65",
+     "mark": "t = 1.5",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Table 4 Cells Where the Corrected Rebuild Differs Most From the Published Value Cell Paper Original 2009 program Caliper after loop + flag update Rebuild, corrected B4, σ² t = 1.5, a = 0.5 44 44 44 67 B2, σ² t = 1.5, δ1 = 1.25 -30 -27 -27 -14 B4, σ² t = 1, a = 0.5 78 78 79 91 B1, a = 0.5 73 72 73 85 B2, σ² t = 1, δ1 = 1.25 76 76 77 87 B1, δ1 = 1.25 47 48 48 57 B4, σ² t = 1.5, a = -1 70 75 74 65",
+     "mark": "t = 1.5",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Table 4 Cells Where the Corrected Rebuild Differs Most From the Published Value Cell Paper Original 2009 program Caliper after loop + flag update Rebuild, corrected B4, σ² t = 1.5, a = 0.5 44 44 44 67 B2, σ² t = 1.5, δ1 = 1.25 -30 -27 -27 -14 B4, σ² t = 1, a = 0.5 78 78 79 91 B1, a = 0.5 73 72 73 85 B2, σ² t = 1, δ1 = 1.25 76 76 77 87 B1, δ1 = 1.25 47 48 48 57 B4, σ² t = 1.5, a = -1 70 75 74 65",
+     "mark": "t = 1.5",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The corrected rebuild gains up to 23 points in one cell (Table B4, σ² t = 1.5, a = 0.5: 67 vs 44).",
+     "mark": "t = 1.5",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "It is not better everywhere: at σ² t = 1.5, a = -1 it gives 65 vs 70.",
+     "mark": "t = 1.5",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Figure 3 shows the difference for every cell of Tables B2-B4: the correction matters most at σ² t = 1.5.",
+     "mark": "t = 1.5",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Blue points mark the largest gain (B4, σ² t = 1.5, a = 0.5: +23 points) and the largest loss (B4, σ² t = 1.5, a = -1: -5 points).",
+     "mark": "t = 1.5",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Blue points mark the largest gain (B4, σ² t = 1.5, a = 0.5: +23 points) and the largest loss (B4, σ² t = 1.5, a = -1: -5 points).",
+     "mark": "t = 1.5",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "At σ² t = 1.5, the reduction without the intercept rises from 69 (δ1 = 0) to 97 before falling to 73.",
+     "mark": "t = 1.5",
      "note": "No effect size reported with this test."
     }
    ]

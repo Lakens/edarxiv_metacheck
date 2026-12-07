@@ -25,6 +25,7 @@
   "dpb6x_v1",
   "dw6nm_v1",
   "e8fs4_v1",
+  "ehmcu_v1",
   "ek6mq_v1",
   "et2vp_v1",
   "fs7em_v1",
@@ -119,6 +120,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 32 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (renv.lock).\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "ehmcu_v1",
+   "title": "Matching with local and non-local control groups: An R rebuild of Stuart and Rubin’s (2008) simulation",
+   "url": "https://osf.io/preprints/edarxiv/ehmcu_v1/",
+   "published": "2026-11-24T21:22:51.613029",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 6 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]
