@@ -26,6 +26,7 @@
   "fs7em_v1",
   "hb9u8_v1",
   "jqaxz_v6",
+  "m2czv_v1",
   "ngrh5_v1",
   "nj7qw_v1",
   "p37be_v1",
@@ -92,6 +93,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 24 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (__init__.py, validate_generalization.py) had no comments.\n-  Libraries/imports were loaded in multiple places in llm.py, similarity.py, utils.py, test_core.py, test_extrapolation.py.\n-  A list of Python packages was found (pyproject.toml).",
+   "findings": []
+  },
+  {
+   "id": "m2czv_v1",
+   "title": "How Georgia’s Unified National Mathematics Exam Struggles to Distinguish Its Strongest Students",
+   "url": "https://osf.io/preprints/edarxiv/m2czv_v1/",
+   "published": "2026-11-25T19:11:00.709524",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 20 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  4 code files (02_resolution.ipynb, 06_model_checks.ipynb, build_nb.py, make_sources.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (pyproject.toml, uv.lock).",
    "findings": []
   }
  ]
