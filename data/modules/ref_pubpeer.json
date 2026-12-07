@@ -53,6 +53,7 @@
   "u284d_v2",
   "xhf9w_v2",
   "xqf8r_v1",
+  "xsv5g_v1",
   "xt5dm_v1",
   "y3vka_v1",
   "y7hpj_v1",
@@ -163,6 +164,22 @@
      "reference": "Schubert, A.-L., Steinhilber, M., Kang, H., & Quintana, D. S. (2025). Improving statistical reporting in psychology. Communications Psychology, 3, 156. https://doi.org/10.1038/s44271-025-00356-w",
      "link": "https://pubpeer.com/publications/3B2755D29CC232287A17C526A5363A",
      "note": "1 comment on PubPeer (by Guillaume A. Rousselet)"
+    }
+   ]
+  },
+  {
+   "id": "xsv5g_v1",
+   "title": "Opportunity to learn, socioeconomic status and school ICT in US achievement: from TIMSS 2011 to PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/xsv5g_v1/",
+   "published": "2026-11-24T21:24:43.860098",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Gelman, A., & Carlin, J. (2014). Beyond power calculations: Assessing Type S (sign) and Type M (magnitude) errors. Perspectives on Psychological Science, 9(6), 641-651. https://doi.org/10.1177/1745691614551642",
+     "link": "https://pubpeer.com/publications/27CD0B0867576D04BC90D81F5C1E3E",
+     "note": "1 comment on PubPeer (by Kleber Neves)"
     }
    ]
   }

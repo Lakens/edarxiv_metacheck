@@ -1779,6 +1779,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "xsv5g_v1",
+   "base_id": "xsv5g",
+   "version": 1,
+   "title": "Opportunity to learn, socioeconomic status and school ICT in US achievement: from TIMSS 2011 to PISA 2012",
+   "authors": [
+    "Qiu Wang"
+   ],
+   "published": "2026-11-24T21:24:43.860098",
+   "url": "https://osf.io/preprints/edarxiv/xsv5g_v1/",
+   "checked": "2026-12-07T11:34:16+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

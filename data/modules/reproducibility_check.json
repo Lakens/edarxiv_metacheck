@@ -53,6 +53,7 @@
   "u284d_v2",
   "xhf9w_v2",
   "xqf8r_v1",
+  "xsv5g_v1",
   "xt5dm_v1",
   "y3vka_v1",
   "y7hpj_v1",
@@ -205,6 +206,65 @@
     }
    ],
    "scripts": 20
+  },
+  {
+   "id": "xsv5g_v1",
+   "title": "Opportunity to learn, socioeconomic status and school ICT in US achievement: from TIMSS 2011 to PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/xsv5g_v1/",
+   "published": "2026-11-24T21:24:43.860098",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "a2_01_prepare_pisa2012.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: file.exists(sav_path) is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "a2_02_read_smartpls.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in cls$lv : $ operator is invalid for atomic vectors",
+     "missing_files": null
+    },
+    {
+     "file": "a2_04_seminr_crosscheck.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "a2_05_seminr_runs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "a2_06_moderation_figures.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "run_all.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : Missing data/raw/pisa2012/user_sav/US_PISA_2012_STSCH.sav. data/README.md says how to obtain it.",
+     "missing_files": null
+    },
+    {
+     "file": "a2_00_audit_pisa2012.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    }
+   ],
+   "scripts": 17
   }
  ]
 }

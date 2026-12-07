@@ -53,6 +53,7 @@
   "u284d_v2",
   "xhf9w_v2",
   "xqf8r_v1",
+  "xsv5g_v1",
   "xt5dm_v1",
   "y3vka_v1",
   "y7hpj_v1",
@@ -152,6 +153,21 @@
     {
      "sentence": "The IMPROVE authors did not report a priori power analysis or a statistical justification for selecting the sample size. However, the sample size is adequate for detecting a medium effect size (f² = 0.15) in between-groups and regression analyses at α = .05 and power = .80 (Cohen, 1988). According to Green's (1991) rule of thumb, the sample size of this experiment is adequate for testing the overall model fit (R²) and individual predictors in a multiple regression. A sensitivity power analysis conducted for the current research indicated that the study was powered to detect small-to-medium ef…",
      "note": "Not found: the sample size, the alpha level, the power, the software."
+    }
+   ]
+  },
+  {
+   "id": "xsv5g_v1",
+   "title": "Opportunity to learn, socioeconomic status and school ICT in US achievement: from TIMSS 2011 to PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/xsv5g_v1/",
+   "published": "2026-11-24T21:24:43.860098",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Power: by the inverse square root rule (Kock & Hadaya, 2018), about 140 schools detect |β| ≥ .21 with 80% power. For a true β of .11 the power is about 25% two-tailed, and about 510 schools would be needed for 80%. A significant estimate at that power is likely to overstate the true effect.",
+     "note": "Not found: the sample size, the alpha level, the software."
     }
    ]
   }

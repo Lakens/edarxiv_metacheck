@@ -53,6 +53,7 @@
   "u284d_v2",
   "xhf9w_v2",
   "xqf8r_v1",
+  "xsv5g_v1",
   "xt5dm_v1",
   "y3vka_v1",
   "y7hpj_v1",
@@ -218,6 +219,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "xsv5g_v1",
+   "title": "Opportunity to learn, socioeconomic status and school ICT in US achievement: from TIMSS 2011 to PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/xsv5g_v1/",
+   "published": "2026-11-24T21:24:43.860098",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]

@@ -53,6 +53,7 @@
   "u284d_v2",
   "xhf9w_v2",
   "xqf8r_v1",
+  "xsv5g_v1",
   "xt5dm_v1",
   "y3vka_v1",
   "y7hpj_v1",
@@ -755,6 +756,29 @@
      "column": "rotations_agree",
      "label": "Empty column",
      "detail": "Column is empty: all 117 values are missing."
+    }
+   ]
+  },
+  {
+   "id": "xsv5g_v1",
+   "title": "Opportunity to learn, socioeconomic status and school ICT in US achievement: from TIMSS 2011 to PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/xsv5g_v1/",
+   "published": "2026-11-24T21:24:43.860098",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 166 files: 50 data, 46 code, 31 documentation, 17 materials, 18 output, 4 unknown.\n-  We found 46 tabular data files and extracted 414 columns from 44 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 10 collection-level files (README/ro-crate metadata).\n-  2 files read as a table but are not a usable rectangular dataset (results/a2/a2_00_pisa2012_data_audit_output.txt: 100% of columns are free text, not variables; wangqiu-syr/ses-olt-achievement-TIMSS2011vsPISA2012-v0.1.0.zip/wangqiu-syr-ses-olt-achievement-TIMSS2011vsPISA2012-9c3c5fe/results/a2/a2_00_pisa2012_data_audit_output.txt: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: results/a2/a2_00_pisa2012_data_audit_output.txt, wangqiu-syr/ses-olt-achievement-TIMSS2011vsPISA2012-v0.1.0.zip/wangqiu-syr-ses-olt-achievement-TIMSS2011vsPISA2012-9c3c5fe/results/a2/a2_00_pisa2012_data_audit_output.txt. We ran automated data-quality checks on 414 columns; 2 columns have at least one potential issue (2 columns with no observed values (entirely empty)).",
+   "findings": [
+    {
+     "file": "results/paper_zhang_wang_2020.csv",
+     "column": "tolerance",
+     "label": "Empty column",
+     "detail": "Column is empty: all 120 values are missing."
+    },
+    {
+     "file": "wangqiu-syr/ses-olt-achievement-TIMSS2011vsPISA2012-v0.1.0.zip/wangqiu-syr-ses-olt-achievement-TIMSS2011vsPISA2012-9c3c5fe/results/paper_zhang_wang_2020.csv",
+     "column": "tolerance",
+     "label": "Empty column",
+     "detail": "Column is empty: all 120 values are missing."
     }
    ]
   }
