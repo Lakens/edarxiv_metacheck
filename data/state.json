@@ -4,11 +4,6 @@
  "backfill_sent": 46,
  "queue": [
   {
-   "id": "349rc_v1",
-   "published": null,
-   "source": "redo"
-  },
-  {
    "id": "396sf_v1",
    "published": null,
    "source": "redo"
@@ -335,6 +330,7 @@
  "again_search": 2,
  "older_sent_at": "2026-12-07T17:45:36+00:00",
  "not_stored": {
-  "2tfp3_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist."
+  "2tfp3_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
+  "349rc_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist."
  }
 }
