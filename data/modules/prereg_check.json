@@ -54,6 +54,7 @@
   "tcdhp_v1",
   "tga4f_v1",
   "u284d_v2",
+  "x8ybj_v1",
   "xhf9w_v2",
   "xqf8r_v1",
   "xsv5g_v1",
@@ -82,6 +83,16 @@
    "report_page": true,
    "light": "info",
    "summary": "No preregistration links were found.",
+   "findings": []
+  },
+  {
+   "id": "x8ybj_v1",
+   "title": "When Telemetry Cannot See Quality: A Preregistered Construct Validation of a Student–AI Collaboration Index",
+   "url": "https://osf.io/preprints/edarxiv/x8ybj_v1/",
+   "published": "2026-11-24T06:56:36.242791",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 preregistration.",
    "findings": []
   }
  ]

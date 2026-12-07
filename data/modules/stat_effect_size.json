@@ -54,6 +54,7 @@
   "tcdhp_v1",
   "tga4f_v1",
   "u284d_v2",
+  "x8ybj_v1",
   "xhf9w_v2",
   "xqf8r_v1",
   "xsv5g_v1",
@@ -137,6 +138,27 @@
     {
      "sentence": "At σ² t = 1.5, the reduction without the intercept rises from 69 (δ1 = 0) to 97 before falling to 73.",
      "mark": "t = 1.5",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "x8ybj_v1",
+   "title": "When Telemetry Cannot See Quality: A Preregistered Construct Validation of a Student–AI Collaboration Index",
+   "url": "https://osf.io/preprints/edarxiv/x8ybj_v1/",
+   "published": "2026-11-24T06:56:36.242791",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "The discriminant test failed decisively: the bare intensity indicator correlated .595 with the criterion-significantly higher than the index itself (Steiger t = -3.81)-while prior grades correlated .137 (discriminant test passed on that arm, t = 1.64).",
+     "mark": "t = -3.81",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The discriminant test failed decisively: the bare intensity indicator correlated .595 with the criterion-significantly higher than the index itself (Steiger t = -3.81)-while prior grades correlated .137 (discriminant test passed on that arm, t = 1.64).",
+     "mark": "t = 1.64",
      "note": "No effect size reported with this test."
     }
    ]

@@ -54,6 +54,7 @@
   "tcdhp_v1",
   "tga4f_v1",
   "u284d_v2",
+  "x8ybj_v1",
   "xhf9w_v2",
   "xqf8r_v1",
   "xsv5g_v1",
@@ -183,6 +184,22 @@
      "reference": "Gelman, A., & Carlin, J. (2014). Beyond power calculations: Assessing Type S (sign) and Type M (magnitude) errors. Perspectives on Psychological Science, 9(6), 641-651. https://doi.org/10.1177/1745691614551642",
      "link": "https://pubpeer.com/publications/27CD0B0867576D04BC90D81F5C1E3E",
      "note": "1 comment on PubPeer (by Kleber Neves)"
+    }
+   ]
+  },
+  {
+   "id": "x8ybj_v1",
+   "title": "When Telemetry Cannot See Quality: A Preregistered Construct Validation of a Student–AI Collaboration Index",
+   "url": "https://osf.io/preprints/edarxiv/x8ybj_v1/",
+   "published": "2026-11-24T06:56:36.242791",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600-2606. https://doi.org/10.1073/pnas.1708274114",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
     }
    ]
   }
