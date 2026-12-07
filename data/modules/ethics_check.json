@@ -48,9 +48,20 @@
   "xt5dm_v1",
   "y3vka_v1",
   "y7hpj_v1",
-  "yzkg9_v1"
+  "yzkg9_v1",
+  "zamb3_v1"
  ],
  "papers": [
+  {
+   "id": "zamb3_v1",
+   "title": "Nine Structural Inadequacies of the Current Education Model in the AI Era",
+   "url": "https://osf.io/preprints/edarxiv/zamb3_v1/",
+   "published": "2026-12-07T00:04:09.939956",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
   {
    "id": "et2vp_v1",
    "title": "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012",
