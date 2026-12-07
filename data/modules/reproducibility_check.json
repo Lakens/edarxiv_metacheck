@@ -20,6 +20,7 @@
   "dpb6x_v1",
   "dw6nm_v1",
   "ek6mq_v1",
+  "et2vp_v1",
   "fs7em_v1",
   "hb9u8_v1",
   "jqaxz_v6",
@@ -48,5 +49,44 @@
   "y3vka_v1",
   "yzkg9_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "et2vp_v1",
+   "title": "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/et2vp_v1/",
+   "published": "2026-12-06T23:59:55.880780",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "x_g04_design.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "b_res_cc.csv"
+    },
+    {
+     "file": "x_s3_bridge_explore.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: 'data/raw/pisa2012/user_sav/US_PISA_2012_STSCH.sav' does not exist in current working directory ('/sandbox').",
+     "missing_files": "b_res_fiml.csv"
+    },
+    {
+     "file": "x_s3_mlC.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "b_res_cc.csv"
+    },
+    {
+     "file": "x_s3_pls_bridgeB.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "b_res_cc.csv"
+    }
+   ],
+   "scripts": 23
+  }
+ ]
 }

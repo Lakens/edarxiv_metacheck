@@ -20,6 +20,7 @@
   "dpb6x_v1",
   "dw6nm_v1",
   "ek6mq_v1",
+  "et2vp_v1",
   "fs7em_v1",
   "hb9u8_v1",
   "jqaxz_v6",
@@ -49,6 +50,33 @@
   "yzkg9_v1"
  ],
  "papers": [
+  {
+   "id": "et2vp_v1",
+   "title": "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/et2vp_v1/",
+   "published": "2026-12-06T23:59:55.880780",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 4 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Results. The within-school SES gap was 16.4 PISA points per SD of SES. One SD more ICT resources was associated with a change of 0.5 points in this gap 95% CI 3.4 to 2.4; onesided p = .64, so the pre-specified hypothesis was not supported. In post hoc analyses, the interval excluded the smallest moderation the design had 80% power to detect 4.3 points), and γ11 was statistically equivalent to zero at bounds of 17.6% of the SES slope or wider. The null held across 14 sensitivity analyses, including students whose digital reading was measured rather than imputed, although that interval wa…",
+     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Power. A Monte Carlo simulation in Mplus 1,000 replications per cell; the 139 observed school sizes; assumed population values; no outcome data) gave the minimum detectable γ11, the smallest value with 80% power under H1ʼs rule: 0.048 SD 0.0440.053 across 12 design variants; Arend & Schäfer, 2019; Mathieu et al., 2012. That is about 4.3 PISA points for digital reading (outcome SD 89.0. The minimum detectable Δ for H2 was about 0.0280.034 SD, interpolated between the simulated values Δ  0.02 and 0.04. Equivalence (post hoc; deviation 8. The minimum detectable effect is a power benchmar…",
+     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric."
+    },
+    {
+     "sentence": "Figure 4. γ11 in the H1 cell (digital reading  ICT resources) under the primary model B2, the 14 sensitivity runs and the S3 reference run (labels as in TableS2, with 95% CIs (points). The shaded band, MDE, runs from minus to plus the minimum detectable effect MDE  4.3 points, the smallest γ11 the design had 80% power to detect); it is a power benchmark, not an equivalence region. S3 and S10 use specifications chosen after the H1 result (deviations 3 and 4.",
+     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Indirect effects. These estimates are exploratory. Part of the SES gradient is statistically accounted for by opportunity to learn, mostly between schools. This is a decomposition of observational associations, not evidence of mediation, and OTL is a mathematics self-report used as a proxy for reading. The indirect effect of SES via OTL was 3.67 points per SD of student SES within schools SE 0.72 and 54.7 points per SD of school-mean SES between schools SE 14.6. S2, with 95% CIs (points). The shaded band, MDE, runs from minus to plus the minimum detectable effect MDE  4.3 points, the …",
+     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
   {
    "id": "bs7ve_v4",
    "title": "How Environmental Repetition Affects learning. A meta-analysis of 22 effects from eight experimental papers",

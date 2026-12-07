@@ -20,6 +20,7 @@
   "dpb6x_v1",
   "dw6nm_v1",
   "ek6mq_v1",
+  "et2vp_v1",
   "fs7em_v1",
   "hb9u8_v1",
   "jqaxz_v6",
@@ -49,6 +50,16 @@
   "yzkg9_v1"
  ],
  "papers": [
+  {
+   "id": "et2vp_v1",
+   "title": "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/et2vp_v1/",
+   "published": "2026-12-06T23:59:55.880780",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "349rc_v1",
    "title": "Stealth Assessments in Technology-Rich Learning Environments: A Systematic Review of Implementation, Modeling, and Psychometric Quality",

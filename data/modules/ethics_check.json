@@ -20,6 +20,7 @@
   "dpb6x_v1",
   "dw6nm_v1",
   "ek6mq_v1",
+  "et2vp_v1",
   "fs7em_v1",
   "hb9u8_v1",
   "jqaxz_v6",
@@ -49,6 +50,16 @@
   "yzkg9_v1"
  ],
  "papers": [
+  {
+   "id": "et2vp_v1",
+   "title": "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/et2vp_v1/",
+   "published": "2026-12-06T23:59:55.880780",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
   {
    "id": "u284d_v2",
    "title": "Human Learning Through AI-Mediated Conversation: The Human Learning Conversation Framework for Academic Writing and Assessment",
