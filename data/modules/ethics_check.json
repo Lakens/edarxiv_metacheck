@@ -29,6 +29,7 @@
   "fs7em_v1",
   "hb9u8_v1",
   "jqaxz_v6",
+  "jv2fc_v1",
   "m2czv_v1",
   "ngrh5_v1",
   "nj7qw_v1",
@@ -206,6 +207,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "jv2fc_v1",
+   "title": "An Individual Sung-Check Protocol for Whole-Class Primary Music: Design, Rationale, and Application to a Kodály-Based Curriculum for Ages 7 to 11",
+   "url": "https://osf.io/preprints/edarxiv/jv2fc_v1/",
+   "published": "2026-11-24T21:38:03.170387",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]
