@@ -4,24 +4,20 @@
  "backfill_sent": 33,
  "queue": [
   {
-   "id": "3wzuq_v1",
-   "published": "2026-12-04T23:06:03.483517",
-   "source": "older"
-  },
-  {
    "id": "2zm94_v1",
    "published": "2026-12-04T22:54:06.139722",
    "source": "older"
   }
  ],
  "tries": {
-  "3wzuq_v1": 1,
   "2zm94_v1": 1
  },
  "skipped": {},
- "failed": {},
+ "failed": {
+  "3wzuq_v1": "This server has no bibr server. The GROBID server could not convert it either (Internal Server Error)."
+ },
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-07T00:57:54+00:00"
+ "older_sent_at": "2026-12-07T01:58:14+00:00"
 }
