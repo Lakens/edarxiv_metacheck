@@ -1655,6 +1655,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "bpc45_v1",
+   "base_id": "bpc45",
+   "version": 1,
+   "title": "A Limits-and-Choices Protocol for Classroom Management in Ensemble Music Rooms: Design, Rationale, and Application to Solo-Singing Avoidance in the Primary Years",
+   "authors": [
+    "Ignasi Sole"
+   ],
+   "published": "2026-11-24T21:39:33.261459",
+   "url": "https://osf.io/preprints/edarxiv/bpc45_v1/",
+   "checked": "2026-12-07T07:18:17+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

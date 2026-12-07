@@ -16,6 +16,7 @@
   "8vdme_v1",
   "9j586_v1",
   "bj546_v1",
+  "bpc45_v1",
   "bs7ve_v4",
   "bxt7n_v1",
   "cgyf6_v1",
@@ -184,6 +185,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "bpc45_v1",
+   "title": "A Limits-and-Choices Protocol for Classroom Management in Ensemble Music Rooms: Design, Rationale, and Application to Solo-Singing Avoidance in the Primary Years",
+   "url": "https://osf.io/preprints/edarxiv/bpc45_v1/",
+   "published": "2026-11-24T21:39:33.261459",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]
