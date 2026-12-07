@@ -24,6 +24,7 @@
   "cvj2k_v1",
   "dpb6x_v1",
   "dw6nm_v1",
+  "e8fs4_v1",
   "ek6mq_v1",
   "et2vp_v1",
   "fs7em_v1",
@@ -132,6 +133,25 @@
     {
      "sentence": "Four sets of additional analyses were conducted. First, for RQ2, the contextual effect, the difference between the between-student and the within-student coefficient, was tested as a linear contrast of two fixed effects with a two-sided Wald test (Bell & Jones, 2015). Second, for RQ3, lag models regressed the 13:05 state on the 09:45 lesson rating and controlled for the same state at 09:45, both decomposed at the student level. Third, for RQ4, a cross-level interaction between within-student difficulty and grand-mean-centered self-efficacy was added to the difficulty model. Fourth, following …",
      "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "e8fs4_v1",
+   "title": "Examining the Effects of Mobile Phone Use, Presence, and Removal on Online Learning Outcomes: Testing Attention as a Mediator",
+   "url": "https://osf.io/preprints/edarxiv/e8fs4_v1/",
+   "published": "2026-11-24T21:27:55.404749",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "The IMPROVE authors did not report a priori power analysis or a statistical justification for selecting the sample size. However, the sample size is adequate for detecting a medium effect size (f² = 0.15) in between-groups and regression analyses at α = .05 and power = .80 (Cohen, 1988). According to Green's (1991) rule of thumb, the sample size of this experiment is adequate for testing the overall model fit (R²) and individual predictors in a multiple regression. A sensitivity power analysis conducted for the current research indicated that the study was powered to detect small-to-medium ef…",
+     "note": "Not found: the sample size, the software."
+    },
+    {
+     "sentence": "The IMPROVE authors did not report a priori power analysis or a statistical justification for selecting the sample size. However, the sample size is adequate for detecting a medium effect size (f² = 0.15) in between-groups and regression analyses at α = .05 and power = .80 (Cohen, 1988). According to Green's (1991) rule of thumb, the sample size of this experiment is adequate for testing the overall model fit (R²) and individual predictors in a multiple regression. A sensitivity power analysis conducted for the current research indicated that the study was powered to detect small-to-medium ef…",
+     "note": "Not found: the sample size, the alpha level, the power, the software."
     }
    ]
   }

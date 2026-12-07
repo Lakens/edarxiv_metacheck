@@ -24,6 +24,7 @@
   "cvj2k_v1",
   "dpb6x_v1",
   "dw6nm_v1",
+  "e8fs4_v1",
   "ek6mq_v1",
   "et2vp_v1",
   "fs7em_v1",
@@ -225,6 +226,22 @@
     {
      "sentence": "When the ratings were modeled as ordinal, the four significant associations remained (odds ratios 0.90 to 1.58, all ps ≤ .002), and the difficulty association was negative and significant (odds ratio 0.93, p = .038; supplementary Table S18).",
      "mark": "ps ≤ .002",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "e8fs4_v1",
+   "title": "Examining the Effects of Mobile Phone Use, Presence, and Removal on Online Learning Outcomes: Testing Attention as a Mediator",
+   "url": "https://osf.io/preprints/edarxiv/e8fs4_v1/",
+   "published": "2026-11-24T21:27:55.404749",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 14 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Pre-test scores were positively associated with post-test scores, r(105) = .43, p < .01.",
+     "mark": "p < .01",
      "note": "imprecise"
     }
    ]
