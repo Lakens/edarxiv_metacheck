@@ -1189,7 +1189,7 @@
    ],
    "published": "2026-12-04T22:55:25.524663",
    "url": "https://osf.io/preprints/edarxiv/2tfp3_v1/",
-   "checked": "2026-12-06T18:15:37+00:00",
+   "checked": "2026-12-07T18:36:35+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "green",
@@ -1205,7 +1205,7 @@
     "code_check": "na",
     "data_check": "na",
     "reproducibility_check": "na",
-    "ref_pubpeer": "na",
+    "ref_pubpeer": "fail",
     "ref_retraction": "na",
     "ref_replication": "na"
    }
