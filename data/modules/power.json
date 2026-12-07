@@ -62,7 +62,8 @@
   "y3vka_v1",
   "y7hpj_v1",
   "yzkg9_v1",
-  "zamb3_v1"
+  "zamb3_v1",
+  "ztdj6_v1"
  ],
  "papers": [
   {
@@ -171,6 +172,25 @@
    "findings": [
     {
      "sentence": "Power: by the inverse square root rule (Kock & Hadaya, 2018), about 140 schools detect |β| ≥ .21 with 80% power. For a true β of .11 the power is about 25% two-tailed, and about 510 schools would be needed for 80%. A significant estimate at that power is likely to overstate the true effect.",
+     "note": "Not found: the sample size, the alpha level, the software."
+    }
+   ]
+  },
+  {
+   "id": "ztdj6_v1",
+   "title": "Operational gains without detectable critical change: measurement lessons from a pilot study with a generative artificial intelligence assistant in higher education",
+   "url": "https://osf.io/preprints/edarxiv/ztdj6_v1/",
+   "published": "2026-11-24T06:51:22.016283",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "With 92 pairs at α = .05, 80% power corresponds to about dz = 0.29. The ODL index change reported as significant sits at about that level, leaving no power margin for smaller effects; an effect detected at that floor is also more likely to overstate the true change than to understate it. Note. The dotted line marks dz = 0.29, the smallest effect detectable with 80% power at 92 pairs and α = .05. Filled markers indicate p < .05 (paired Wilcoxon).",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "The CDL null admits several explanations that the design cannot separate. The first concerns the coverage of the measure: no item asks about security beyond the vetting of resources (CDL5), and authenticity is reached only as self-rated confidence in the general truthfulness of information; the null is therefore a null on the part of the construct the instrument reaches. The second is the ceiling effect: the confidence items were already answered around 4 of 5 at the first administration, and a student who becomes more aware of how hard it is to evaluate online information may report the same…",
      "note": "Not found: the sample size, the alpha level, the software."
     }
    ]

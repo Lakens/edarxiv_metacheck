@@ -62,7 +62,8 @@
   "y3vka_v1",
   "y7hpj_v1",
   "yzkg9_v1",
-  "zamb3_v1"
+  "zamb3_v1",
+  "ztdj6_v1"
  ],
  "papers": [
   {
@@ -76,6 +77,20 @@
    "findings": [
     {
      "sentence": "The higher GPA may therefore reflect who remained rather than better performance. Casey et al. (2018) found that students placed on probation had higher GPAs, but third-term enrollment was about 5 percentage points lower (marginally significant)."
+    }
+   ]
+  },
+  {
+   "id": "ztdj6_v1",
+   "title": "Operational gains without detectable critical change: measurement lessons from a pilot study with a generative artificial intelligence assistant in higher education",
+   "url": "https://osf.io/preprints/edarxiv/ztdj6_v1/",
+   "published": "2026-11-24T06:51:22.016283",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 1 effect with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "The three-item information-search self-efficacy core moved from 11.79 to 12.15 on its 3-15 range, a shift of +0.36 that does not approach significance (95% CI [-0.24, +0.96]; Wilcoxon p = .150; pairedt p = .239; dz = 0.12; Table 3)."
     }
    ]
   }

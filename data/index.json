@@ -1936,6 +1936,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "ztdj6_v1",
+   "base_id": "ztdj6",
+   "version": 1,
+   "title": "Operational gains without detectable critical change: measurement lessons from a pilot study with a generative artificial intelligence assistant in higher education",
+   "authors": [
+    "Ángela Novoa-Echaurren",
+    "Manuel Torres-Sahli",
+    "Alejandra Canales-Tapia"
+   ],
+   "published": "2026-11-24T06:51:22.016283",
+   "url": "https://osf.io/preprints/edarxiv/ztdj6_v1/",
+   "checked": "2026-12-07T16:44:32+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "red",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

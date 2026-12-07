@@ -62,7 +62,8 @@
   "y3vka_v1",
   "y7hpj_v1",
   "yzkg9_v1",
-  "zamb3_v1"
+  "zamb3_v1",
+  "ztdj6_v1"
  ],
  "papers": [
   {
@@ -200,6 +201,22 @@
      "reference": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600-2606. https://doi.org/10.1073/pnas.1708274114",
      "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
      "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    }
+   ]
+  },
+  {
+   "id": "ztdj6_v1",
+   "title": "Operational gains without detectable critical change: measurement lessons from a pilot study with a generative artificial intelligence assistant in higher education",
+   "url": "https://osf.io/preprints/edarxiv/ztdj6_v1/",
+   "published": "2026-11-24T06:51:22.016283",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Gerlich, M. (2025). AI tools in society: impacts on cognitive offloading and the future of critical thinking. Societies 15:6. doi: 10.3390/soc15010006",
+     "link": "https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098",
+     "note": "2 comments on PubPeer (by Diaporthe perseae, Sandra Grinschgl)"
     }
    ]
   }
