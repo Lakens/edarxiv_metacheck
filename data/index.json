@@ -1686,6 +1686,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "4tcsu_v1",
+   "base_id": "4tcsu",
+   "version": 1,
+   "title": "A Concept-Led Redesign Protocol for Topic-Based Arts Units: Design, Rationale, and Application to a Primary Music Unit on The Nutcracker",
+   "authors": [
+    "Ignasi Sole"
+   ],
+   "published": "2026-11-24T21:38:54.743515",
+   "url": "https://osf.io/preprints/edarxiv/4tcsu_v1/",
+   "checked": "2026-12-07T08:19:20+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
