@@ -74,7 +74,7 @@
    "published": "2026-12-06T23:59:55.880780",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We classified 1031 files: 20 data, 485 code, 23 documentation, 22 materials, 471 output, 10 unknown.\n-  We found 19 tabular data files and extracted 145 columns from 18 of them.\n-  We grouped the files into 1 study group (ex1), plus 7 collection-level files (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (data_manifest.csv: 80% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: data_manifest.csv. We ran automated data-quality checks on 145 columns; 1 column has at least one potential issue (1 column with numeric values stored as text).",
+   "summary": "-  We classified 1032 files: 21 data, 485 code, 23 documentation, 22 materials, 471 output, 10 unknown.\n-  We found 19 tabular data files and extracted 145 columns from 18 of them.\n-  We grouped the files into 1 study group (ex1), plus 7 collection-level files (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (data_manifest.csv: 80% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: data_manifest.csv. We ran automated data-quality checks on 145 columns; 1 column has at least one potential issue (1 column with numeric values stored as text).",
    "findings": [
     {
      "file": "b_01_variables.csv",
