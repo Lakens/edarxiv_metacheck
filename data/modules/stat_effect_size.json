@@ -34,6 +34,7 @@
   "fs7em_v1",
   "gz7th_v1",
   "hb9u8_v1",
+  "jm6bv_v1",
   "jqaxz_v6",
   "jv2fc_v1",
   "m2czv_v1",
@@ -168,6 +169,22 @@
      "sentence": "The discriminant test failed decisively: the bare intensity indicator correlated .595 with the criterion-significantly higher than the index itself (Steiger t = -3.81)-while prior grades correlated .137 (discriminant test passed on that arm, t = 1.64).",
      "mark": "t = 1.64",
      "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "jm6bv_v1",
+   "title": "Développement et preuves de validité de l’Échelle du flow dans la rédaction scientifique (ÉFR), sous la loupe de l’autorégulation",
+   "url": "https://osf.io/preprints/edarxiv/jm6bv_v1/",
+   "published": "2026-11-17T18:46:43.421070",
+   "report_page": true,
+   "light": "red",
+   "summary": "All effect sizes were reported, but some appear inconsistent with the test statistic. This can be because the effect size is not clearly labeled (e.g., d, instead of d_rm), because the effect sizes is not reported with enough precisions (e.g., 0.3 instead of 0.32), or because the effect size is incorrectly reported.",
+   "findings": [
+    {
+     "sentence": "En outre, les scores de l'ÉFR en condition habituelle comparés à ceux en condition structurée se sont avérés varier de manière significative (t(97) = -11,64, p < .001 ; M_diff = -14,70 ; IC 95 % : [-17,21 à -12,20] ; d = 1,18), montrant que la stabilité factorielle de l'ÉFR ne fait pas d'elle une échelle insensible aux variations de flow dans différents environnements de rédaction.",
+     "mark": "t(97) = -11,64",
+     "note": "The effect size d = 1,18 does not fit the test. No match under tested assumptions (paired dz, independent equal-n, independent unequal-n range, each also with Hedges' small-sample correction). Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
     }
    ]
   }

@@ -2190,6 +2190,41 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "jm6bv_v1",
+   "base_id": "jm6bv",
+   "version": 1,
+   "title": "Développement et preuves de validité de l’Échelle du flow dans la rédaction scientifique (ÉFR), sous la loupe de l’autorégulation",
+   "authors": [
+    "Cynthia Vincent",
+    "Kathy Beaupré Boivin",
+    "Isabelle Plante",
+    "Émilie Tremblay-Wragg",
+    "Sébastien Béland"
+   ],
+   "published": "2026-11-17T18:46:43.421070",
+   "url": "https://osf.io/preprints/edarxiv/jm6bv_v1/",
+   "checked": "2026-12-08T13:52:30+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "red",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

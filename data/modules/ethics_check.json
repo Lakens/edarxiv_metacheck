@@ -34,6 +34,7 @@
   "fs7em_v1",
   "gz7th_v1",
   "hb9u8_v1",
+  "jm6bv_v1",
   "jqaxz_v6",
   "jv2fc_v1",
   "m2czv_v1",
@@ -271,6 +272,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "jm6bv_v1",
+   "title": "Développement et preuves de validité de l’Échelle du flow dans la rédaction scientifique (ÉFR), sous la loupe de l’autorégulation",
+   "url": "https://osf.io/preprints/edarxiv/jm6bv_v1/",
+   "published": "2026-11-17T18:46:43.421070",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]
