@@ -2448,6 +2448,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "fcb6z_v1",
+   "base_id": "fcb6z",
+   "version": 1,
+   "title": "Power, Resistance and Reflexivity in a Global Era: An Exploration of the Framework for Aboriginal and Torres Strait Islander Languages in Australia",
+   "authors": [
+    "Danielle H. Heinrichs"
+   ],
+   "published": "2026-11-17T03:27:35.787258",
+   "url": "https://osf.io/preprints/edarxiv/fcb6z_v1/",
+   "checked": "2026-12-08T23:13:38+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
