@@ -64,6 +64,7 @@
   "tga4f_v1",
   "trm7f_v2",
   "u284d_v2",
+  "vcqdm_v1",
   "x8ybj_v1",
   "xhf9w_v2",
   "xqf8r_v1",
@@ -291,6 +292,22 @@
     {
      "sentence": "Figure1shows all 48 primary interaction estimates. Four reach p < .05, all in Model 2 (ICT resources):",
      "mark": "p < .05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "vcqdm_v1",
+   "title": "Penerapan Model Discovery Learning Berbasis Potensi Lokal Taman Nasional Way Kambas pada Materi Keanekaragaman Hayati",
+   "url": "https://osf.io/preprints/edarxiv/vcqdm_v1/",
+   "published": "2026-11-17T15:24:28.811096",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 1 detected *p* value.",
+   "findings": [
+    {
+     "sentence": "Empirical biology and biodiversity studies demonstrate consistent improvements: Classroom Action Research (CAR) on ecosystems improved mastery from 25% to 87.5% (85.31% learning outcome); CAR on viruses and bacteria raised average learning scores from 70.65 (pre-cycle) to 74.7 (Cycle I) and 82.8 (Cycle II) with activity rising from 16.3 to 18.9; a quasi-experiment on biodiversity assisted by Educandy achieved a posttest score of 73 (N-Gain 0.39; Mann-Whitney p < 0.05) and 95% student activity compared to 67 (N-Gain 0.25) and 79% activity in the control group; and a synthesis of 10 biology studies reported 78%-100% Cycle II mastery across pure, mediaassisted, and game-assisted implementations.",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]
