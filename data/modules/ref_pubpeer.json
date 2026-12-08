@@ -53,6 +53,7 @@
   "t4xeb_v1",
   "tcdhp_v1",
   "tga4f_v1",
+  "trm7f_v2",
   "u284d_v2",
   "x8ybj_v1",
   "xhf9w_v2",
@@ -216,6 +217,22 @@
    "findings": [
     {
      "reference": "Gerlich, M. (2025). AI tools in society: impacts on cognitive offloading and the future of critical thinking. Societies 15:6. doi: 10.3390/soc15010006",
+     "link": "https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098",
+     "note": "2 comments on PubPeer (by Diaporthe perseae, Sandra Grinschgl)"
+    }
+   ]
+  },
+  {
+   "id": "trm7f_v2",
+   "title": "Learning about Learning: Key Pedagogical Takeaways in the Age of AI",
+   "url": "https://osf.io/preprints/edarxiv/trm7f_v2/",
+   "published": "2026-11-23T23:13:41.573529",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Gerlich, M. (2025). AI tools in society: impacts on cognitive offloading and the future of critical thinking. Societies, 15(1), 6. https://doi.org/10.3390/soc15010006",
      "link": "https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098",
      "note": "2 comments on PubPeer (by Diaporthe perseae, Sandra Grinschgl)"
     }
