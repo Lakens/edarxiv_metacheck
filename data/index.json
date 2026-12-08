@@ -2127,6 +2127,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "zubx7_v1",
+   "base_id": "zubx7",
+   "version": 1,
+   "title": "Institution-Wide Eight-Week Terms and Associate-Degree Award Production: A Synthetic-Control Design Study of Four Texas Community Colleges",
+   "authors": [
+    "Francisca Botchway"
+   ],
+   "published": "2026-11-17T18:57:00.637781",
+   "url": "https://osf.io/preprints/edarxiv/zubx7_v1/",
+   "checked": "2026-12-08T11:49:45+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
