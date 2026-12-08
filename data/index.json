@@ -2096,6 +2096,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "b64yh_v1",
+   "base_id": "b64yh",
+   "version": 1,
+   "title": "Assessing Gamified Morphological Awareness Instruction for EAL Learners: A Secondary School Case Study",
+   "authors": [
+    "Matthew Gary Stanyard"
+   ],
+   "published": "2026-11-17T19:04:12.458521",
+   "url": "https://osf.io/preprints/edarxiv/b64yh_v1/",
+   "checked": "2026-12-08T10:48:37+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "green",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

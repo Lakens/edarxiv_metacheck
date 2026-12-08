@@ -17,6 +17,7 @@
   "8ju4k_v3",
   "8vdme_v1",
   "9j586_v1",
+  "b64yh_v1",
   "bj546_v1",
   "bpc45_v1",
   "bs7ve_v4",
@@ -248,6 +249,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "b64yh_v1",
+   "title": "Assessing Gamified Morphological Awareness Instruction for EAL Learners: A Secondary School Case Study",
+   "url": "https://osf.io/preprints/edarxiv/b64yh_v1/",
+   "published": "2026-11-17T19:04:12.458521",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]
