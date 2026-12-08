@@ -795,7 +795,7 @@
    "published": "2026-11-24T21:22:51.613029",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We classified 50 files: 2 data, 10 code, 22 documentation, 10 materials, 6 output.\n-  We found 2 tabular data files and extracted 0 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1), plus 4 collection-level files (README/ro-crate metadata). We found no readable tabular data files to validate.",
+   "summary": "-  We classified 51 files: 3 data, 10 code, 22 documentation, 10 materials, 6 output.\n-  We found 2 tabular data files and extracted 0 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1), plus 4 collection-level files (README/ro-crate metadata). We found no readable tabular data files to validate.",
    "findings": []
   }
  ]
