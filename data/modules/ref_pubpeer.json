@@ -37,6 +37,7 @@
   "et2vp_v1",
   "fs7em_v1",
   "gz7th_v1",
+  "h982u_v1",
   "hb9u8_v1",
   "jm6bv_v1",
   "jqaxz_v6",
@@ -263,6 +264,27 @@
      "reference": "Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the future of critical thinking. Societies, 15(1), 6. https://doi.org/10.3390/soc15010006",
      "link": "https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098",
      "note": "2 comments on PubPeer (by Diaporthe perseae, Sandra Grinschgl)"
+    }
+   ]
+  },
+  {
+   "id": "h982u_v1",
+   "title": "Assessing the process, not the product: the PACE framework for generative AI in higher education",
+   "url": "https://osf.io/preprints/edarxiv/h982u_v1/",
+   "published": "2026-11-17T03:28:23.163977",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Gerlich, M. (2025). AI Tools in Society: Impacts on Cognitive Offloading and the Future of Critical Thinking. Societies, 15(1), 6. https://doi.org/10.3390/soc15010006",
+     "link": "https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098",
+     "note": "2 comments on PubPeer (by Diaporthe perseae, Sandra Grinschgl)"
+    },
+    {
+     "reference": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), 100779. https://doi.org/10.1016/j.patter.2023.100779",
+     "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
+     "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
     }
    ]
   }
