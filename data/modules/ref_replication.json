@@ -39,6 +39,7 @@
   "hb9u8_v1",
   "jm6bv_v1",
   "jqaxz_v6",
+  "jt5uf_v2",
   "jv2fc_v1",
   "m2czv_v1",
   "ngrh5_v1",
@@ -138,6 +139,22 @@
      "reference": "Baron, J., and Hershey, J. C. (1988). Outcome bias in decision evaluation. Journal of Personality and Social Psychology, 54(4), 569-579. https://doi.org/10.1037/0022-3514.54.4.569",
      "link": "https://doi.org/10.17605/osf.io/knjhu",
      "note": "Replication, outcome: successful. Ng Ka Yuk, Ching, K. H., Young, N. A., Feldman, G., Jiaxin Shi, &amp; Aiyer, S. (2021). Outcomes affect evaluations of decision quality: ‎ Replication and extension of Baron and Hershey's (1988) Outcome Bias Experiment 1‎. <i>OSF</i>."
+    }
+   ]
+  },
+  {
+   "id": "jt5uf_v2",
+   "title": "Learning-consequential assessment: making learning count when students use generative AI",
+   "url": "https://osf.io/preprints/edarxiv/jt5uf_v2/",
+   "published": "2026-11-17T15:32:31.999990",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Loibl, K., and N. Rummel. 2014. “Knowing What You Don’t Know Makes Failure Productive.” Learning and Instruction 34: 74–85. https://doi.org/10.1016/j.learninstruc.2014.08.004",
+     "link": "https://doi.org/10.1007/s11251-024-09670-y",
+     "note": "Replication, outcome: failed. Loibl, K., & Leuders, T. (2024). Can failure be made productive also in Bayesian reasoning? A conceptual replication study. Instructional Science, 53(6), 1739–1758."
     }
    ]
   }
