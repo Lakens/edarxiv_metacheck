@@ -2384,6 +2384,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "cuygs_v1",
+   "base_id": "cuygs",
+   "version": 1,
+   "title": "The Cost of Learning Judgment: Retrieval–Judgment Structure and Adolescent Learning Motivation in AI-Age China",
+   "authors": [
+    "Yilin Li"
+   ],
+   "published": "2026-11-17T03:29:06.826362",
+   "url": "https://osf.io/preprints/edarxiv/cuygs_v1/",
+   "checked": "2026-12-08T20:50:02+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

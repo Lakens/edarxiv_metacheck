@@ -27,6 +27,7 @@
   "bs7ve_v4",
   "bxt7n_v1",
   "cgyf6_v1",
+  "cuygs_v1",
   "cvj2k_v1",
   "dpb6x_v1",
   "dw6nm_v1",
@@ -244,6 +245,22 @@
    "findings": [
     {
      "reference": "Gerlich, M. (2025). AI tools in society: impacts on cognitive offloading and the future of critical thinking. Societies, 15(1), 6. https://doi.org/10.3390/soc15010006",
+     "link": "https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098",
+     "note": "2 comments on PubPeer (by Diaporthe perseae, Sandra Grinschgl)"
+    }
+   ]
+  },
+  {
+   "id": "cuygs_v1",
+   "title": "The Cost of Learning Judgment: Retrieval–Judgment Structure and Adolescent Learning Motivation in AI-Age China",
+   "url": "https://osf.io/preprints/edarxiv/cuygs_v1/",
+   "published": "2026-11-17T03:29:06.826362",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the future of critical thinking. Societies, 15(1), 6. https://doi.org/10.3390/soc15010006",
      "link": "https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098",
      "note": "2 comments on PubPeer (by Diaporthe perseae, Sandra Grinschgl)"
     }

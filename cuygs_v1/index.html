@@ -1,0 +1,2009 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: The Cost of Learning Judgment
+Retrieval-Judgment Structure and Adolescent Learning Motivation in
+AI-Age China</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+The Cost of Learning Judgment Retrieval-Judgment Structure and
+Adolescent Learning Motivation in AI-Age China
+</p>
+<p class="meta">
+2026-12-08 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>13</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 1 non-significant p value that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<table class="dt-static">
+<colgroup>
+<col style="width:10%" />
+<col style="width:90%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align:left;">
+Text
+</th>
+<th style="text-align:left;">
+Sentence
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+p = .117
+</td>
+<td style="text-align:left;">
+Its registered metaanalysis (West, 2026b) of 80 real deployments offers
+only weak support: residual concentration is d = +0.073 (95% CI [-0.020,
++0.166], p = .117), oversight burden shows no mean effect,
+accountability is not estimable, and GRADE certainty is very low.
+</td>
+</tr>
+</tbody>
+</table>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</div>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 1 reference with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We found no imprecise <em>p</em> values, <em>p</em>-values of exactly
+zero or impossible <em>p</em> values out of 1 detected.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(13)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: figures about groups or things; a statement that
+there are no data), so we do not expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>At the individual level this loop has an emergent counterpart at the
+aggregate level: the more people withdraw, the fewer visible cases of
+success there are, the more those who follow revise their expectations
+downward, and the more people withdraw.</p>
+</blockquote>
+<blockquote>
+<p>Proposition What to observe What support looks like What a falsifier
+looks like When it does not apply P1 Within the same task, the
+AI-control difference in time and accuracy; verification time when
+candidate number or reliability is manipulated The time gain is larger
+on retrieval tasks than on judgment tasks; the AI advantage narrows as
+mobilisation rises; verification time does not fall, or rises, when
+candidates proliferate No difference between task types; a larger AI
+advantage on highvolume tasks; verification time falling when candidates
+proliferate Only comparable within one end: on closed tasks AI may give
+the answer directly, so R and J fall together and the gradient
+disappears; model-only evaluations do not apply; if AI gives answers
+without process, the judgment stage is skipped and the claim cannot be
+tested P2 The direction of change in students’ own invested time (or
+selfrated effort) and in output quality On low-volume tasks, invested
+time falls while output holds; on highvolume tasks, invested time does
+not fall or rises, and output rises On low-volume tasks, invested time
+rises; on high-volume tasks, invested time falls and output falls If
+tasks cannot be ordered by mobilisation, standardization can only serve
+as a proxy, and the claim fails when the proxy fails; subject count is
+the manipulated variable and mobilisation the controlled one, so
+attribution fails when the two cannot be separated; not applicable when
+invested time and output cannot be measured apart P3 E (admission rates,
+quotas) and T (delivery rates, graduate employment rates) measured
+separately; a motivation scale T retains an independent effect after E
+is controlled; periods exist in which E rises while T falls The T effect
+disappears once E is controlled; E and T move together Individual and
+aggregate levels must be kept apart, so cross-level inference fails; E
+and T need separate scales, and “independent prediction” is meaningless
+without discriminant validity; applies only where the investment and
+delivery periods can be separated Proposition What to observe What
+support looks like What a falsifier looks like When it does not apply P4
+Perceived signal unreliability, fairness F, motivation Perceived
+unreliability lowers F, and F lowers motivation (mediation holds)
+Perceived unreliability still predicts motivation directly once F is
+controlled; or it does not affect F Holds only for perceived signal
+unreliability-governance itself is a macro variable that individuallevel
+designs cannot reach; credential fraud, ghostwriting and purchased
+internships cannot be pooled if they point in different directions; the
+mediated proportion must be reported when F is not the only mediator P5
+In one model, the coefficients of observed older-youth outcomes and of
+one’s own learning experience on motivation The former is significantly
+larger than the latter, measured on the same scale The own-experience
+coefficient is larger; or the two do not differ Applies only to students
+who have seen examination results and can observe older-youth outcomes;
+closed information environments do not apply; not applicable when
+reference groups cannot be identified, or when own experience and
+observation are not measured on the same scale P6 One group interaction
+added to each of P1-P5 (fewer alternative paths, thinner fallback) The
+interactions run in the predicted direction and are significant for most
+of the five The interaction reverses; or most of the five are null A
+group proxy (rural, county high school, low cultural capital) is not the
+same as having fewer alternative paths, so the interaction is
+meaningless without proxy validity; a reversal on one proposition counts
+as partial failure P7 Change in expected return among leavers and
+stayers (lagged design), controlling the pre-exit level; and the
+openness of the information environment Expected return keeps falling
+after exit (information update: observing peers’ outcomes), and the act
+of exit itself lowers it further (self-verification); update comes
+first, verification second The decline is unrelated to duration; or
+vanishes once selection is controlled; or there is update but no
+verification (expectations stop moving after exit) Requires a lagged
+design controlling the pre-exit level; cross-sectional data, or exit and
+expectation measured at the same time, do not apply; if nonexamination
+returns to learning remain after exit, self-verification fails; in a
+closed information environment no update occurs, and verification has
+nothing to confirm</p>
+</blockquote>
+<blockquote>
+<p>Ethics: This is a conceptual study and does not involve human
+participants; ethical approval is not applicable.</p>
+</blockquote>
+<p>Ethics statement:</p>
+<blockquote>
+<p>Ethics: This is a conceptual study and does not involve human
+participants; ethical approval is not applicable.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 53 references with DOIs. You cited 1 reference with
+comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Reference
+</th>
+<th style="text-align:right;">
+Comments
+</th>
+<th style="text-align:left;">
+Commenters
+</th>
+<th style="text-align:left;">
+PubPeer Link
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading
+and the future of critical thinking. Societies, 15(1), 6. <a href="https://doi.org/10.3390/soc15010006" class="uri">https://doi.org/10.3390/soc15010006</a>
+</td>
+<td style="text-align:right;">
+2
+</td>
+<td style="text-align:left;">
+Diaporthe perseae, Sandra Grinschgl
+</td>
+<td style="text-align:left;">
+<a href="https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098" target="_blank">link</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 53 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 53 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>This is a working paper. It has not been peer reviewed. Comments are welcome.</p>
+<h3>1. Introduction 1.1 A Puzzle</h3>
+<p>Over the past few years, discussions of AI and education have rested on an optimistic premise: if knowledge becomes cheaper to obtain, learning should become easier, more widespread, and more motivating. In China, however, a contrary phenomenon has become visible.</p>
+<p>As AI tools have spread, a subset of adolescents has become less willing to invest in learning. This is not a claim that they stop encountering knowledge. It is a claim that they withdraw from the specific exchange of studying for examinations, credentials, and establishment positions. This article does not treat &quot;high exposure&quot; as a label for a special group. It treats it as a continuous condition faced by a generation growing up amid dense digital media, generative AI, global cultural flows, and high-stakes educational competition. The model is not restricted to a subgroup: its conditions are widely distributed among adolescents, but the risk state emerges only when information heterogeneity, judgment load, weak closure support, and deteriorating terms of exchange accumulate beyond a threshold. Below the threshold, the model predicts ordinary fluctuations in exchange-based motivation; above it, judgment disintegration and nihilism risk become plausible. The way this state accumulates is akin to learned helplessness, where the binding variable is not adversity itself but whether a controllable link between action and outcome can be established (Maier &amp; Seligman, 1976; Maier &amp; Seligman, 2016). The threshold is not fixed; it varies by region, family, and institutions. Throughout, &quot;AI&quot; refers to accessible, mass-market generative AI tools available to ordinary Chinese users-chatbots, mobile assistants, and study or work plug-ins-not specialized research systems used to discover new mathematics or run laboratory science.</p>
+<p>This article treats the phenomenon as a widely discussed puzzle, not a prevalence estimate; how widespread it is remains an empirical question.</p>
+<p>The relevant dimension is not the volume of a single type of information but the heterogeneity of types: sources, positions, media, and value frames. Homogeneous volume reinforces existing predictions; heterogeneous exposure introduces the kind of irreducible uncertainty that judgment must resolve. Timing may also matter; this article treats it as a boundary condition and, in Section 3.1, as a theoretical bridge to the default mode network (DMN).</p>
+<p>Existing explanations fall into two families. The first attributes the problem to AI: attention is fragmented, homework is outsourced, and thinking is delegated. The second attributes it to credential inflation: diplomas lose value, employment becomes difficult, and studying no longer pays. Both are partly right, but neither answers the central question: why has cheaper learning not made learning more worthwhile?</p>
+<p>The puzzle is sharper in China because the returns to education are institutionalized rather than purely marketized. A degree is tied to hukou, housing, marriage prospects, and access to establishment positions (bianzhi, publicly funded posts with security and status); when one link weakens, the entire composite return is re-priced. Students are not reacting to a single wage signal but to a package of social recognition.</p>
+<p>China&#x27;s current youth problem is not only a skills mismatch but a cohort-opportunity mismatch. Higher-education expansion has produced a large cohort of credential holders, while establishment quotas and formal positions have not expanded proportionally. At the same time, capital deepening and labour-displacing automation have raised the technology intensity of production and reduced routine employment. The result is a double squeeze: more credentialed youth competing for fewer stable positions, and a rising judgment premium for the positions that remain. These are stylized facts, not causal estimates (see Lin et al., 2024; Li &amp; Lu, 2026).</p>
+<p>This article focuses only on learning motivation. How high-exposure environments reshape worldviews-and how adolescents move from nihilism toward re-closure-is a separate question.</p>
+<p>This article returns to that question only in the conclusion, as a bridge rather than a claim.</p>
+<h3>1.2 Core Claims</h3>
+<p>The answer developed here is that AI lowers retrieval cost and low-level judgment, but substitutes less for high-level judgment; high-stakes, standardized assessment regimes have long rewarded retrieval-based learning; and when AI makes the rewarded part of learning cheap while the credential-establishment composite return makes the return to learning uncertain, motivation falls. This is not a cognitive failure of students. It is a failure of the evaluation system and the terms of exchange.</p>
+<p>Four claims organize the argument: 1.</p>
+<p>AI compresses the front end of retrieval; the fall in judgment is derivative. The further judgment moves towards its higher-order end, the more knowledge structure it must mobilise, and the more expensive and less substitutable it becomes. Learning becomes cheaper, but judging well does not.</p>
+<p>2. High-stakes, standardized assessment regimes have evaluated learning through retrievable answers; AI therefore devalues precisely the part of learning that is rewarded.</p>
+<p>3. The credential-establishment-hukou-housing-marriage composite return has depreciated; the decline in learning motivation is a rational revaluation, not a moral collapse. 4. Restoring motivation requires making judgment visible, teachable, and rewardable-not banning AI or exhorting students to study harder.</p>
+<p>The article does not claim that high exposure necessarily produces disengagement or nihilism.</p>
+<p>It claims that when high exposure meets an evaluation system that rewards retrieval only, motivation may break first. High exposure is not the problem; the terms of exchange are.</p>
+<h3>1.3 Research Questions and Contributions</h3>
+<p>The article asks three questions. First, how does AI change retrieval cost and judgment cost asymmetrically? Second, how do credential devaluation, the shrinkage of establishment positions, and weak signal governance change the exchange value of educational investment? Third, under these conditions, why does learning motivation decline, and under what conditions might it recover?</p>
+<p>The article makes five contributions. First, it proposes the concept of learning judgment cost, extending West&#x27;s (2026a) judgment cost from the workplace to learning, distinguishing accountable from epistemic judgment, and setting out a subsuming principle: substitution is governed by mobilisation. Second, it reframes learning motivation as an exchange variable and specifies a Chinese composite return of credentials, establishment security, hukou, housing, and marriage prospects. Third, it connects the substitutability of AI to the retrievability of high-stakes assessment regimes, generating seven testable propositions. Fourth, it separates the return into whether it can be obtained (E) and whether it will be delivered (T), and writes T as the credibility of an intertemporal commitment, independent of E and F. Fifth, it sets out a self-verification loop from withdrawal to learned helplessness, explaining why a decline in motivation becomes hard to reverse once it enters that loop.</p>
+<h3>1.4 Structure</h3>
+<p>Section 2 reviews research on AI and learning costs, credentials and signaling, and Chinese education assessment and youth. Section 3 develops the framework: the R/J distinction, the exchange model of motivation, three mechanisms, and seven propositions. Section 4 situates the framework in the Chinese context. Section 5 discusses contributions, implications, and limitations. Section 6 concludes. This is a conceptual analysis, not a causal identification. It draws on theoretical literature, public discussion, and stylized facts; its aim is to generate testable propositions, not to estimate effects.</p>
+<h3>2. Literature Review and Theoretical Gap</h3>
+<p>&gt;Literature Review and Theoretical Gap</p>
+<h3>2.1 AI and the Cost of Learning: From Retrieval to Judgment</h3>
+<p>Learning cost is usually understood as time, money, and effort. Cognitive load theory emphasizes that learning occupies limited working memory (Sweller, 1988). Research on cognitive offloading shows that delegating tasks to tools can reduce immediate load while weakening long-term capacity. Gerlich (2025) found that AI use was associated with cognitive offloading and lower critical thinking; however, the study used a UK sample and cross-sectional self-report data, so it establishes correlation rather than causation.</p>
+<p>In the Chinese context, Jiang and Chen (2026) distinguish lower-order from higher-order cognitive offloading in AI-assisted learning. When students&#x27; AI evaluation capacity is high, lower-order offloading becomes non-significant, while higher-order offloading persists. This provides direct local evidence for the R/J distinction: AI can replace &quot;finding an answer&quot; more easily than it can replace &quot;judging an answer.&quot;</p>
+<p>West&#x27;s (2026a) Judgment Cost Theory goes further: as AI drives the marginal cost of prediction toward zero, the binding constraint shifts from prediction to bearing judgment. His judgment cost refers to the burden of making and owning accountable decisions at work. This article translates it into learning judgment cost: the burden of judging whether information is credible, relevant, and sufficient for problem solving. The two are adjacent but distinct: West addresses accountable judgment; this article addresses epistemic judgment.</p>
+<p>Learning judgment differs from workplace judgment in three respects. The stakes are developmental rather than immediately consequential; feedback is delayed; and the evaluator is often the same system that is supposed to teach judgment. These differences justify a separate construct rather than a direct application of JCT.</p>
+<p>A related line of research concerns productive struggle and desirable difficulties. Learning requires manageable difficulty; if AI removes all difficulty, learning becomes shallow (Bjork &amp; Bjork, 2011; see also Biswas &amp; Venkatesaramani, 2026). Royer (2024) warns that ChatGPT may outsource thinking and weaken the intellectual core of higher education. Guo et al. (2026), reviewing 65 studies, find that ChatGPT mainly improves analysis and evaluation skills but provides weak training in reasoning and argument generation, as well as in deeper dispositions such as truth-seeking and mature judgment. The effect of AI therefore depends on what it is used for, not on the tool alone. Yang et al. (2026), using Chinese data, find that AI development is associated with lower adolescent academic performance, with cognitive ability and parental educational expectations as mediators. This cautions against assuming that AI automatically improves learning. The relevant question is not whether AI is present, but which costs it lowers and which it leaves intact. Spence (1973) shows that credentials function as signals of ability, not merely as records of learning. Collins (1979) shows that when credential supply expands, the signal depreciates: employers raise thresholds, students pursue more schooling, and the cycle reproduces itself. Lin et al. (2024), analysing 802 Chinese universities and 159,752 faculty resumes, find that domestic credentials have depreciated while overseas credentials have appreciated, and that credential inflation is most pronounced in elite and 211 universities. Credential devaluation is therefore not uniform; it is stratified by credential type, institutional tier, discipline, and region. Li and Lu (2026) capture the political consequence of graduate employment hardship in their title: &quot;precarity without protest.&quot; Their framing suggests that hardship is more likely to produce low-intensity withdrawal than collective contention. This article uses that framing only as a directional reference, not as evidence about specific mechanisms.</p>
+<h3>2.2 Credentials, Signaling, and the Returns to Education</h3>
+<p>Signal theory explains how employers screen, but it explains less about why students continue to invest. In China, a credential is not a single signal but a composite return: credentialestablishment-hukou-housing-marriage. The term refers to the package that educational investment buys back-income and security, social status, urban citizenship, housing, and marriage prospects-bound together by the same set of institutions and not separately redeemable.</p>
+<p>As any judgment carries an unobserved residual, so does this redeemable package: part of it cannot be seen in advance. This article works only with the observable part and does not develop the residual here. The exchange value of that composite return, not the wage it yields, is what anchors learning motivation. This article therefore expands the return to education from a wage variable into a composite return.</p>
+<p>The composite return is also temporally structured. Students invest now for returns that arrive years later, and the credibility of those returns depends on visible cases of success and failure. When older youth fail to convert credentials into establishment positions, the credibility of the entire composite return falls, even if the average return remains positive.</p>
+<h3>2.3 Chinese Education and Adolescents</h3>
+<p>One point here is not this article&#x27;s discovery. Taking retrievable, reproducible, and scorable answers as the main object of assessment is a long-standing structural feature of Chinese educational evaluation, not something AI introduced. The criticism is old: Freire&#x27;s (1970) banking model describes knowledge treated as a deposit to be stored and withdrawn; Whitehead (1929) names inert ideas as knowledge that can be reproduced in examinations yet cannot be used in real situations; and research on washback shows that when examinations require recall of factual information, students move to surface learning (Khan &amp; Ashraf, 2023). In the Chinese literature, Li and Liu (2026; originally in Peking University Education Review, 2026(4)) put the mechanism bluntly: assessment rewards fast answers to given questions and penalises redefining the question; it affirms accurate reproduction of the standard answer and suppresses exploration of alternatives. This article takes the claim as background fact and does not attempt to establish it.</p>
+<p>The high-stakes, standardized assessment regime in China is scalable and assessable; its weakness lies in the same features. The gaokao, graduate entrance examinations, and establishment examinations are filters for retrievable answers: whoever knows the standard answer and can reproduce it under time pressure wins. Judgment-how to define a problem, evaluate evidence, and make trade-offs under uncertainty-is difficult to standardize and therefore difficult to reward.</p>
+<p>The relevant contrast is not &quot;school&quot; versus &quot;AI&quot; but mono-source standardized knowledge transmission versus multi-source, cross-validated learning. The former can be accelerated by AI; the latter requires judgment. If assessment rewards only the former, AI hollows out the rewarded part of learning rather than producing judgment. This system was effective during industrial catch-up: it produced large numbers of replaceable, manageable &quot;screws.&quot; As AI makes retrieval cheap, however, the marginal value of Chinese youth research has examined involution (neijuan), lying flat (tangping), and the figure of the test-taking specialist (zuotijia). Hsu (2022) finds that return expectations moderate moral evaluations of tangping and effort: tangping is generally disapproved, but becomes acceptable under low return expectations. Han and Ding (2026) argue that tangping is not merely withdrawal; it also involves a reconsideration of how one should live. Ren et al. (2026) show that the relationship between tangping and mental health is complex. Guan and Blair (2026) use the concept of neijuan habitus to describe how family capital is converted into emotional and bodily investment in educational competition. Tang et al. (2026) show that critical questioning with generative AI does not emerge automatically; it depends on instructional design, teacher roles, and classroom conditions. This supports treating J as a capacity that must be trained and assessed, not as a by-product of using AI.</p>
+<p>These studies provide the Chinese context, but they focus mostly on university students, graduates, or urban youth. They pay less attention to adolescents who are still forming expectations. The distinctive feature of this group is that they do not need to enter the labour market first; they observe the outcomes of older youth, the competition for establishment positions, and credential inflation, and form expectations about the return to studying. High exposure is not evenly distributed. Urban students may encounter global youth cultures, multiple platforms, and AI tools earlier; county and rural students may encounter them later, through narrower media repertoires and stronger local frames. The difference is not simply access but the sequence, mediation, and interpretation of exposure. This is why the category is analytical rather than demographic.</p>
+<h3>2.4 Theoretical Gap</h3>
+<p>Three gaps follow. First, research on AI and learning focuses on outcomes more than motivation. Second, research on credentials and signaling focuses on employment more than on the exchange involved in learning. Third, Chinese youth research focuses on older youth and graduates more than on the expectations of adolescents. This article connects these gaps through learning judgment cost: AI changes the R/J cost structure, the credential-establishment composite return changes the return structure, and adolescents form expectations through observation.</p>
+<h3>2.5 Counterevidence and Boundary Conditions</h3>
+<p>A publishable framework must specify the evidence before which it retreats. Five boundaries are incorporated here.</p>
+<p>First, AI is not uniformly harmful. Guo et al. (2026) find that ChatGPT can improve analysis and evaluation, although it provides weak training in reasoning, argument generation, truthseeking, and mature judgment. The claim is therefore not that AI lowers judgment, but that AI lowers the cost of the earliest search stage, while the internal selection that follows becomes harder because there is so much more to choose from. There is also an internal reason, one that is cognitive: in mass-market applications AI interprets words by their public meaning, and what a person can say is not the same as what that person actually feels and wants; the more background knowledge a judgement implicates, the harder it is to state accurately. Lower-order retrieval and evaluation are therefore easier to substitute; higher-order argument and judgement are harder (see Section 3.1).</p>
+<p>Second, Gerlich&#x27;s (2025) evidence is correlational. The study is based on 666 UK participants and cross-sectional self-report data; it cannot establish that AI causes a decline in critical thinking. This article treats it as a mechanism cue, not as causal evidence.</p>
+<p>Third, credential devaluation is not homogeneous. Lin et al. (2024) find that domestic credentials depreciate while overseas credentials appreciate, and that inflation is most visible in elite and 211 universities. The credential-establishment composite return must therefore be stratified by credential type, institutional tier, discipline, and region. Fourth, tangping is not a widely endorsed value. Hsu (2022) finds that it is generally morally disapproved but becomes acceptable under low return expectations. The withdrawal of adolescents is better described as conditional tolerance than as value commitment.</p>
+<p>Fifth, employment hardship does not necessarily produce a trust crisis. Li and Lu&#x27;s (2026) title-level framing of &quot;precarity without protest&quot; suggests that the consequence may be lowintensity disengagement rather than high-intensity conflict.</p>
+<p>Finally, West&#x27;s (2026a) Judgment Cost Theory is an SSRN preprint. Its registered metaanalysis (West, 2026b) of 80 real deployments offers only weak support: residual concentration is d = +0.073 (95% CI [-0.020, +0.166], p = .117), oversight burden shows no mean effect, accountability is not estimable, and GRADE certainty is very low. Theory-consistent signals appear only in binary outcomes and randomized designs. This article therefore treats JCT as a sensitizing theory rather than an established causal theory; it borrows the conceptual distinction without importing its conclusions into learning.</p>
+<p>The learning extension would be falsified if AI lowered R and J equally and students rewarded judgment-based tasks more than retrieval tasks; if credential devaluation did not predict motivation once perceived learning cost was controlled; or if adolescents responded to observed older-youth outcomes in the opposite direction. These conditions are stated in advance so that the framework can fail. There is precedent for the practice: the review in West (2026b) registered its disconfirmation conditions before analysis (West, 2026c) and the results offered only weak support. Writing the conditions down does not guarantee that a claim survives; it guarantees that it can lose.</p>
+<h3>3. Analytical Framework: Learning Judgment Cost and the Terms of Exchange</h3>
+<p>&gt;Analytical Framework: Learning Judgment Cost and the Terms of Exchange</p>
+<h3>3.1 Two Costs: R and J</h3>
+<p>The comparison used here should be stated first. Every claim below about AI lowering a particular cost is made on the assumption that other things are equal: it compares the cost structure of the same task with and without AI. The article does not attempt causal identification and does not estimate effect sizes; it claims only directional differences in the cost structure under that comparison. This article distinguishes two costs of learning.</p>
+<p>Retrieval cost (R) is the time and cognitive resources spent scanning a large body of information, locating a target, keeping the goal in mind, filtering out irrelevant material, holding candidate items, and making a first pass of comparison among them. Selecting a few candidates out of many is itself retrieval: it compares, but it does not yet settle anything about the candidates.</p>
+<p>That search is a paid activity is the starting point of the economics of information (Stigler, 1961).</p>
+<p>Decomposed into cognitive operations, R includes at least scanning, locating, maintaining the goal, inhibiting the irrelevant, holding candidates, and a first pass of matching; each draws on attention and working memory.</p>
+<p>Judgment cost (J) is the time and cognitive resources spent assessing candidates for relevance, value, and consistency; monitoring conflict; setting a decision threshold; inhibiting alternatives; and switching between frames. Credibility assessment is not a one-off act but a standing form of vigilance (Sperber et al., 2010). Decomposed into cognitive operations, J includes at least evaluation, conflict monitoring, threshold setting, inhibiting alternatives, frame switching, and bearing responsibility; inhibition and switching are cognitive control, and the more objects are controlled, the higher the cost.</p>
+<p>Screening stays inside retrieval here and is not listed separately. Real retrieval is not a single act of locating but a cycle of scanning, discarding, holding, and re-comparing within an information environment, and splitting retrieval from screening would be hard to measure apart in practice. Judgment begins once candidates are already on the table: assessing whether they are relevant, credible, and mutually consistent, settling the conflict, and inhibiting the alternatives in order to do so.</p>
+<p>The distinction is analytical, not neurological. At the neural level the two are largely entangled: selection already involves judgment; integration requires item-by-item comparison of which information corresponds and which is more similar, together with placing it; only retrieval from long-term memory is comparatively pure retrieval. They are kept apart here for one purpose only: to capture the fact that AI substitutes at the two fronts with different strength.</p>
+<p>This fixes the article&#x27;s position on AI. AI did not create the preference for retrievability; it made a long-standing mismatch in assessment explicit and accelerated its exposure. It did not change what assessment rewards, only the price of the thing rewarded.</p>
+<p>In simplified form:</p>
+<p>Here L is total learning cost, and α and β are weights that vary by task and assessment regime. AI&#x27;s asymmetric effect is not that J is unchanged, but that it makes the end requiring the least mobilisation almost free while leaving the end requiring the most largely untouched. There are four reasons. The first three sit on the capability side: information overload makes selection more expensive; hallucination makes verification more expensive-on whether quality can be judged at all, AI-generated content is closer to a credence good: it reads fluently, yet whether it is reliable can be settled neither beforehand nor immediately afterwards (Darby &amp; Karni, 1973); and problem definition, value trade-offs, and accountability remain human tasks. The fourth sits on the interface side: in mass-market applications addressed to ordinary users, the system interprets input by its public meaning, and what it receives is only the string of words that was said. What a person actually thinks and actually wants need not be fully expressible in his own words; the more background knowledge a judgement implicates, the smaller the share that can be stated accurately. AI is therefore weaker at higher-order judgement not because it is not intelligent enough, but because the input is already incomplete: people have only limited metacognitive access to their own judgement-many cannot accurately describe their needs or the grounds of their judgement, and the reasons they can state are often reconstructed after the fact rather than the basis actually used (Nisbett &amp; Wilson, 1977)-so what can be stated is shorter than the judgement they actually perform.</p>
+<p>Where the cost falls also needs stating. The fall in R comes from the retrieval step being replaced: AI can return the few items that match the keywords and the factors the user has described, skipping the whole string of scanning, comparing, and holding candidates; the steps after R are not replaced in the same way. The cost of J is proportional to how many objects must be controlled: the more options to inhibit, conflicts to monitor, and frames to switch between, the dearer the control. Fewer candidates come back from the retrieval end, fewer objects have to be controlled at the judgement end, and that is where J falls-not because AI judges on the person&#x27;s behalf.</p>
+<p>The two-term expression is an entry point, not a complete cost structure. Beyond retrieval and judgment there are at least internalisation and iteration: internalisation asks whether the material can become one&#x27;s own capacity, and iteration covers the loop of opening, closing, and reopening an attempt. Both move against retrieval under AI: retrieval tends toward zero while internalisation and iteration rise. This article keeps retrieval and judgment because the relative movement of these two already supports the propositions below; the full treatment of the remaining terms belongs to a separate paper, and only the interface is flagged here.</p>
+<p>One further point: discrimination is not a third cost. It is the first act of screening and comparison in the brain, and it carries both retrieval and judgment at once, which places it exactly where this article says the two are inseparable at the neural level. Where a stage is entangled in this way, the article does not cut it into a separate cost item but treats it under the inseparability of R and J. This is also why only two items are set out rather than four or five.</p>
+<p>This explains a paradox: learning looks easier, but &quot;learning correctly&quot; becomes harder.</p>
+<p>Students can obtain answers quickly, but they have more difficulty judging whether those answers are credible and applicable.</p>
+<p>Cost Definition AI effect Rewarded by highstakes exams? Observable indicators Retrieval (R) Finding, organizing, restating information Sharp decline Highly rewarded Search time, coverage, reproduction of standard answers Judgment (J) Verifying, evaluating, defining problems Low-level decline; high-level slower Weakly rewarded; weaker at higher levels Source discrimination, evidence evaluation, openproblem performance Judgment is not a single capacity. It is a composite of information basis, discrimination, closure, and responsibility/action: what one observes, whether one can distinguish sources and evidence, whether one can close open cues into an actionable judgment, and whether one is willing to own the consequences and revise under new evidence.</p>
+<p>Critical thinking is itself composed of analysis, evaluation, and inference, among other skills (Halpern, 1998), and inhibition and switching are executive functions (Miyake et al., 2000). This structure connects to the worldview/closure extension, but this article addresses only the learning-judgment slice.</p>
+<p>Judgment development may also have a temporal dimension. One developmental hypothesis is that early, sustained heterogeneous input shapes whether integration succeeds, whereas later input is more likely to intrude into an already consolidated structure. The DMN supports selfreferential processing, episodic simulation, and integration across time; it is one substrate of the integrative processes judgment draws on, not a judgment module (Buckner et al., 2008; Buckner &amp; DiNicola, 2019). This remains an analogy and a hypothesis; this article does not test neural mechanisms.</p>
+<h3>3.2 An Exchange Model of Learning Motivation</h3>
+<p>This article does not treat motivation as a single psychological variable. It treats motivation as an exchange variable: students ask not only whether learning is useful, but whether the returns they receive are worth the investment. In simplified form:</p>
+<p>M is learning motivation; E(V) is expected return; T(V) is the credibility of that return; F is perceived fairness (the classic statement of equity theory is Adams, 1963); C_R and C_J are the two costs. The equation is heuristic rather than structural: it decomposes motivation into return, credibility, fairness, and cost. Its lineage is expectancy-value theory (Wigfield &amp; Eccles, 2000), recast here as an exchange relation rather than a within-person belief.</p>
+<p>The multiplicative form is deliberate. If expected return is zero, motivation is zero regardless of credibility; if credibility is zero, a high expected return cannot motivate action. The subtraction of costs captures the fact that cheap retrieval does not compensate for expensive judgment if the latter is not rewarded. E(V) and T(V) are easily conflated, yet they ask different questions. E(V) asks whether, once I invest, I can obtain the qualification; this is a probability on the production side. T(V) asks whether, even having obtained it, the return originally promised will actually be delivered; this is credibility on the delivery side. The first depends on effort, competition, and quotas; the second on whether the promisor is still willing, or still able, to honour the promise years later. The two can diverge: admission rates can rise while delivery rates fall, and quotas can be locked while delivery stays stable. Folding them into a single probability makes it impossible to tell whether the problem is that it cannot be obtained or that, once obtained, it does not count-and the remedies are opposite: the first calls for more opportunity, the second for credible institutions.</p>
+<p>The distinction has a partial genealogy. Vroom (1964) already separated expectancy, running from effort to performance, from instrumentality, running from performance to outcome; the latter is adjacent to what is called T here. But instrumentality is instantaneous and does not handle time. Returns to education are delayed-the promise is made on entry and delivered after graduation-and that lag is precisely the window in which a promise may not be kept (Kydland &amp; Prescott, 1977). T is therefore not instrumentality but the credibility of an intertemporal commitment. Nor is it the same as F: T asks whether delivery happens, F asks whether delivery is fair. Each of the three governs something different, and they cannot be collapsed into one coefficient.</p>
+<p>In the Chinese context, V is the composite return of credential, establishment position, hukou, housing, and marriage prospects. These are not independently tradable goods but items bound together by the same set of institutions.</p>
+<p>V is not a weighted sum that can be totalled up, but a ranking within a feasible set S_i. S_i is determined by economic, regional, and institutional conditions; preferences are meaningful only when a choice set exists. If |S_i| = 1, the observed &quot;choice&quot; is the social default, not a preference.</p>
+<p>Economic thresholds work by bringing new options into S_i: where a choice set exists, families engage in preference cultivation (Lareau, 2003); where it does not, they reproduce the default mode.</p>
+<p>The choice set must be further qualified. It is not an objective menu but an effective set filtered through family culture, social environment, and self-regulation. Two families facing the same objective path may invest different effective resources; two individuals with the same effective input may produce different outputs because conversion is heterogeneous. Family cultural capital, emotional support, social networks, discrimination, luck, and self-regulation all affect conversion efficiency (on the reproduction of cultural capital, see Bourdieu, 1984).</p>
+<p>Families are not single-utility maximizers; they act under bounded rationality, emotion, habit, and local norms.</p>
+<p>Formally, let X_i denote objective resources, φ_i conversion efficiency, and Y_i outcomes:</p>
+<p>S_i) is not constant: it differs across individuals, families, and regions, and its position can only be fixed by experiment (see Section 5.3). Observed similarity in path or outcome therefore does not imply similarity in input, and observed similarity in input does not imply similarity in output. Nor can observed choices be read directly as preferences, or observed outcomes as ability. Heterogeneity is not an escape clause: family culture, social support, and self-regulation should be measured as moderators, not left in the residual. Credential devaluation lowers E; the shrinkage of establishment positions lowers T; weak signal governance lowers F; AI lowers C_R, and also C_J-low, but C_J-high less so. The result is that &quot;low-cost learning is no longer rewarded.&quot;</p>
+<h3>3.3 Three Mechanisms</h3>
+<p>The first is substitution. AI replaces retrieval-based learning first. The more standardized the task, the stronger the substitution; the more judgment-dependent the task, the weaker the substitution. This explains why AI disrupts drilling, summarizing, and template writing more than problem posing, research design, and evidence evaluation.</p>
+<p>One step is usually skipped here. AI lowers judgment cost not by judging on anyone&#x27;s behalf but by reducing how much there is to judge: the retrieval front compresses thousands of candidates into a few, and the assessment, conflict monitoring, and decision that follow face a lighter load. The decline in J is therefore derivative, carried by the decline in R, rather than AI taking over judgment.</p>
+<p>This is one mechanism, not two. The scale of the knowledge structure that must be mobilised subsumes the distinction between lower-and higher-order judgment. Lower-order judgment is cheap, and readily substituted, because most people have already organised it into a workable retrieval system, so attaching a new label costs little structure; the further judgment moves towards its higher-order end, the taller the knowledge tree it must call up and the more the system it draws in, so the more energy it costs and the harder it is to substitute. On this reading, lower and higher order are not two kinds of judgment but two positions along a scale of mobilisation.</p>
+<p>The subsumption needs a name and a measure. The name is **substitution governed by mobilisation**: whether a judgment can be substituted does not depend on which kind it is, but on how much structure it must call up-mobilisation, the number of information nodes that must be held, compared and called up at once for a single judgment. The measure has only candidates so far: the number of concept nodes that must be held at once, the number of crossings between knowledge branches, and the path length from problem to answer in a knowledge network. None has yet been validated as a reliable proxy, and this article does not develop them. Measuring mobilisation is the first task the framework hands to later work.</p>
+<p>This yields a testable prediction: a derivative decline can only push J down as far as the number of candidates allows; once AI returns a large volume of plausible but doubtful candidates, mobilisation rises again and the marginal cost of J rises with it.</p>
+<p>Research on automation offers a ready warning: once the machine performs the operation, the person remains answerable for the result, while the skill needed to monitor is precisely what automation erodes (Bainbridge, 1983); and when output appears authoritative enough, people more readily accept it without checking (Skitka et al., 1999). This suggests that AI&#x27;s effect on J may not be monotonic: in the short run J falls because there are fewer candidates, while in the long run verification capacity is weakened and the marginal cost of J rises.</p>
+<p>Heterogeneity does not produce judgment directly. It raises the frequency of cognitive conflict; individuals must resolve the conflict, attribute it, and bear the consequences before it becomes judgment. Cognitive conflict frequency is therefore a plausible mediator between exposure diversity and judgment.</p>
+<p>The second is devaluation. Credential expansion and the shrinkage of establishment positions lower the exchange value of educational investment. When the credential-establishment channel narrows, students do not conclude that credentials have no value; they conclude that the marginal return is falling.</p>
+<p>The third is signal distortion. When ghostwriting, credential fraud, and purchased internship certificates are difficult to detect, the signal separating genuine from simulated learning becomes noisy (on signal failure under quality uncertainty, see Akerlof, 1970). When the signal is noisy, effort is no longer reliably recognized, and fairness F falls.</p>
+<p>Signal distortion is particularly consequential in education because the signal is produced over years. A single case of credential fraud can cast doubt on the efforts of many; a visible case of a purchased internship can reset what students believe is required. The result is not a general collapse of trust but a shift from effort to signal management.</p>
+<p>Together, the three mechanisms produce the &quot;reward rupture&quot; experienced by adolescents: learning is not useless, but its terms of exchange have deteriorated.</p>
+<p>Something happens after the reward rupture, and this article sets it out as a round of selfverification. The student arrives at a judgement first: this subject offers him no return (the judgement originates in the outcomes of others; see Section 4.3). He then withdraws; once he has withdrawn, studying yields nothing exchangeable, and the judgement is confirmed by his own behaviour. One loop closes here-starting from &quot;it is not worth anything&quot; and ending at &quot;I have found that it really is not worth anything.&quot; The threshold for the second round is lower than for the first, because this time there is evidence. After a few rounds, withdrawal turns from a choice into a conclusion, and from this subject into nothing is worth studying whatever. This is a path to learned helplessness: what makes people helpless is not adversity but the loss of any connection between action and outcome (Maier &amp; Seligman, 1976; Abramson et al., 1978). Once attribution widens from the local to the global, return becomes harder-not because conditions have not improved, but because improvement is no longer expected.</p>
+<p>At the individual level this loop has an emergent counterpart at the aggregate level: the more people withdraw, the fewer visible cases of success there are, the more those who follow revise their expectations downward, and the more people withdraw. The two are isomorphic but sit at different levels. This article deals with the individual level only and treats the aggregate one (the positive feedback loop in the graduate labour market) as background.</p>
+<p>Figure 1 The chain of learning judgment cost</p>
+<h3>3.4 Seven Propositions</h3>
+<p>The framework yields seven testable propositions.</p>
+<p>1. P1: AI reduces time on retrieval more than on judgment; but the decline in judgment cost is derivative, and the marginal cost of judgment rises again once AI returns a large volume of plausible but doubtful candidates.</p>
+<p>2. P2: AI&#x27;s substitution for student effort declines as the mobilisation a task requires rises: at the lowest end it substitutes, at the highest it complements; standardization is a coarse proxy for this gradient.</p>
+<p>3. P3: Controlling for the probability of obtaining the qualification (E), the credibility of delivery (T) still independently predicts the decline in motivation; the two diverge when expansion and devaluation occur together.</p>
+<p>4. P4: Weak signal governance lowers perceived fairness and, through it, learning motivation.</p>
+<p>5. P5: The learning motivation of adolescents is predicted more by observed outcomes among older youth than by their own prior learning experience.</p>
+<p>6. P6: These effects (P1-P5) are stronger among students with fewer alternative paths and thinner fallback-for example, rural students, students with lower family cultural capital, and county high school students; the claim is supported when the direction is consistent and significant for at least three of the five.</p>
+<p>7. P7: After withdrawal from the learning exchange, the individual&#x27;s estimate of return continues to fall, and the fall scales with the duration of withdrawal: the expectation is confirmed by the behaviour that follows it.</p>
+<p>These are group-level and conditional-mean propositions, not claims about individuals. It does not follow from &quot;this person is in a high-exposure condition&quot; that &quot;this person does not want to learn.&quot; This is also what separates the framework from generational determinism.</p>
+<p>The propositions are not a structural model. They specify directional relationships that can be tested separately; they do not imply that all coefficients are positive or that the composite return is exhaustive. The value of the framework lies in the distinctions it makes, not in the precision of the equations.</p>
+<h3>3.5 Boundary Conditions</h3>
+<p>Five boundaries matter. First, the composite structure of judgment was set out in Section 3.1; what is added here is another layer: the same operations carry different weight in different disciplines, and they do not transfer automatically across domains.</p>
+<p>Mathematical proof, historical interpretation, experimental design, and literary reading make different demands on J; the same person&#x27;s judgment does not hold intact across fields, so prior experience does not carry over and judgment falls markedly (Halpern, 1998). J therefore has no single cross-domain scale. Second, learning motivation is multidimensional; this article explains exchange-based motivation without denying interest, curiosity, or peer influence. Expectancy-value, achievement-goal, and selfdetermination accounts each carry their own evidence base; for Chinese contexts see Huang and Wang (2025), Sun (2025), Zhu and Zhou (2026), and Liu et al. (2026). Third, adolescents are heterogeneous: urban/rural, public/private, academic/vocational, and provincial examination regimes change the weights of the composite return. Fourth, AI use is not exogenous: school bans, teacher guidance, and family resources shape the actual R/J effects.</p>
+<p>Fifth, one individual difference is structural rather than psychological: how well a person&#x27;s prior knowledge has been organised. Where the system is clear, new information has somewhere to attach, and later retrieval is shorter, with fewer candidates and faster comparison; where it is not, retrieval is slower and the learner keeps testing where the new item should go. For the same task and the same AI, the cost of R therefore depends on how far that person has organised the system beforehand. This also gives the experience multiplier a measurable anchor: the multiplier is not an abstract psychological coefficient, but at least in part the degree of organisation of knowledge, since the cost of locating information tracks the quality of the cues available (Pirolli &amp; Card, 1999).</p>
+<p>These propositions are also bounded in three ways. Who: school and university students still in the investment phase, excluding those already in the labour market, for whom both the structure of judgment and the terms of exchange differ. Where: high-stakes regimes with a single evaluation scale and a credential-establishment link; China is the paradigm case and East Asia the comparable range. When: the period in which generative AI is widely available while assessment has not yet changed; after a jump in model capability or an assessment reform, the substitution boundary between R and J must be re-estimated.</p>
+<p>Within these conditions the effects are strongest for those with fewer alternative paths and thinner fallback (a smaller choice set S_i). Their situation resembles a single-chain problem: there are few branches, but no step can be got wrong, and one wrong turn-or a failure to get out at all-makes the return fall sharply.</p>
+<p>Most of them therefore do not choose the socially default path of cultivation; they have no other to take. This is not a further mechanism but the scope of the whole account: it constrains P1 to P5 at once, and it also constrains the reading of county and rural students in Section 4.</p>
+<p>&quot;Fewer alternative paths&quot; here is not a geographic label but the result of a family calculation: the second path is either unaffordable, or not reachable within the expected time, or does not add up in the parents&#x27; ledger-the model of choice by cost, benefit and probability of success is the rational action account of educational transitions (Boudon, 1974; Breen &amp; Goldthorpe, 1997), and Chinese families are no exception: rational estimation of chances and risk aversion push them toward the more conservative, less ambitious option (Liu, 2018).</p>
+<p>The path with the lowest input and the highest output for the family then becomes the only option-the group everyone plainly knows and parents themselves recognise. Conversely, a family that can afford another path, is willing to let the child take it, and can arrange matching output does have an alternativethe difference between concerted cultivation and the accomplishment of natural growth (Lareau, 2003); the constraint there is not the absence of a choice but the ratio of input to output between the two paths. One further point is usually missed: in many families&#x27; ledger, emotion and ease do not count as value-the taste for necessity and the taste for freedom are two different things (Bourdieu, 1984); some families include that item only after they become well off, and let the child take another path only once the ratio looks proportionate.</p>
+<h3>3.6 Scope Conditions and Falsification Criteria</h3>
+<p>The seven propositions are conditional-mean claims, each holding only under the conditions below; every row also states what support and what refutation would look like, so that later studies can design against it directly.</p>
+<p>Proposition What to observe What support looks like What a falsifier looks like When it does not apply P1 Within the same task, the AI-control difference in time and accuracy; verification time when candidate number or reliability is manipulated The time gain is larger on retrieval tasks than on judgment tasks; the AI advantage narrows as mobilisation rises; verification time does not fall, or rises, when candidates proliferate No difference between task types; a larger AI advantage on highvolume tasks; verification time falling when candidates proliferate Only comparable within one end: on closed tasks AI may give the answer directly, so R and J fall together and the gradient disappears; model-only evaluations do not apply; if AI gives answers without process, the judgment stage is skipped and the claim cannot be tested P2 The direction of change in students&#x27; own invested time (or selfrated effort) and in output quality On low-volume tasks, invested time falls while output holds; on highvolume tasks, invested time does not fall or rises, and output rises On low-volume tasks, invested time rises; on high-volume tasks, invested time falls and output falls If tasks cannot be ordered by mobilisation, standardization can only serve as a proxy, and the claim fails when the proxy fails; subject count is the manipulated variable and mobilisation the controlled one, so attribution fails when the two cannot be separated; not applicable when invested time and output cannot be measured apart P3 E (admission rates, quotas) and T (delivery rates, graduate employment rates) measured separately; a motivation scale T retains an independent effect after E is controlled; periods exist in which E rises while T falls The T effect disappears once E is controlled; E and T move together Individual and aggregate levels must be kept apart, so cross-level inference fails; E and T need separate scales, and &quot;independent prediction&quot; is meaningless without discriminant validity; applies only where the investment and delivery periods can be separated Proposition What to observe What support looks like What a falsifier looks like When it does not apply P4 Perceived signal unreliability, fairness F, motivation Perceived unreliability lowers F, and F lowers motivation (mediation holds) Perceived unreliability still predicts motivation directly once F is controlled; or it does not affect F Holds only for perceived signal unreliability-governance itself is a macro variable that individuallevel designs cannot reach; credential fraud, ghostwriting and purchased internships cannot be pooled if they point in different directions; the mediated proportion must be reported when F is not the only mediator P5 In one model, the coefficients of observed older-youth outcomes and of one&#x27;s own learning experience on motivation The former is significantly larger than the latter, measured on the same scale The own-experience coefficient is larger; or the two do not differ Applies only to students who have seen examination results and can observe older-youth outcomes; closed information environments do not apply; not applicable when reference groups cannot be identified, or when own experience and observation are not measured on the same scale P6 One group interaction added to each of P1-P5 (fewer alternative paths, thinner fallback) The interactions run in the predicted direction and are significant for most of the five The interaction reverses; or most of the five are null A group proxy (rural, county high school, low cultural capital) is not the same as having fewer alternative paths, so the interaction is meaningless without proxy validity; a reversal on one proposition counts as partial failure P7 Change in expected return among leavers and stayers (lagged design), controlling the pre-exit level; and the openness of the information environment Expected return keeps falling after exit (information update: observing peers&#x27; outcomes), and the act of exit itself lowers it further (self-verification); update comes first, verification second The decline is unrelated to duration; or vanishes once selection is controlled; or there is update but no verification (expectations stop moving after exit) Requires a lagged design controlling the pre-exit level; cross-sectional data, or exit and expectation measured at the same time, do not apply; if nonexamination returns to learning remain after exit, self-verification fails; in a closed information environment no update occurs, and verification has nothing to confirm</p>
+<p>The moderator in P6 applies to P1-P5 one at a time, not as a single pooled test; support requires a consistent and significant direction for at least three of the five.</p>
+<h3>4. The Chinese Context: The Credential-Establishment Composite Return and Adolescents</h3>
+<p>Before turning to the institutions themselves, a more basic question needs answering: why is the same mechanism steeper in China? The answer lies not in AI but in the single polarity of the assessment system, and in the informational conditions around it.</p>
+<p>Chinese higher education and selection have long rested on one standardized scale, used generation after generation to extract high-quality talent. Where the population is large and the number of valued positions limited, this is the cheapest and most executable arrangement; its cost is that individual differences are set aside for long periods-what is cultivated is the part that can be selected out, and the rest falls outside assessment.</p>
+<p>The arrangement carried an implicit premise: for the logic of selection to hold for those being selected, they must not see the endgame. In an era of slow information flow that premise roughly held. What a young person encountered during the investment phase was mainly the chain of value and feedback drawn by family and school; the other end of that chain-whether it would be honoured after graduation-was distant and hard to see.</p>
+<p>Once information flows changed, the premise loosened. Employment difficulty after the expansion of higher education, together with extreme events and psychological distress that recur in public discussion, spread quickly through short video and social platforms and reached a generation that had not yet entered its payoff period. They acquired what earlier generations did not have: sight of the endgame at the beginning of the investment phase. This bears directly on the credibility of delivery discussed in Section 3.2-T need not wait until delivery to fall; it can be pre-empted during investment by the outcomes of others.</p>
+<p>The difficulty is not that information should not circulate, but a mismatch of timing: news of the endgame arrives when nothing positive offsets it. Young people stand at the front of a long unrewarded phase and depend on belief in the return; what they meet is counter-evidence, while supporting experience has not yet accumulated. The chain of value and feedback is therefore not refuted but overdrawn in advance.</p>
+<h3>4.1 Gaokao, Kaoyan, and Kaobian as Exchange Institutions</h3>
+<p>In China, educational competition is not merely a competition for knowledge; it is a competition for exchange entitlements. The gaokao exchanges into university; university exchanges into employment; employment exchanges into hukou, housing, and marriage-market position; establishment examinations exchange into security, benefits, and respectability.</p>
+<p>Students invest time and attention in exchange for a package of social recognition.</p>
+<p>When one link in this composite return loosens-credential devaluation, establishment shrinkage, rising housing and living costs-students do not suddenly become lazy.</p>
+<p>They recalculate the exchange rate. The relevant question is not whether students still believe in studying, but what studying can still exchange for.</p>
+<p>The composite return is not a market price; it is a political-institutional package.</p>
+<p>Establishment positions are allocated through examinations and quotas; hukou is tied to local welfare; housing is tied to household registration and credit; marriage markets incorporate all three. This is why a change in one administrative rule can re-price years of educational investment.</p>
+<h3>4.2 Zuotijia, County High Schools, and Regional Inequality</h3>
+<p>The figure of the zuotijia is not an insult; it is an exchange strategy-conformist rather than oppositional, unlike the counter-school culture described by Willis (1977). When cultural and relational capital are scarce, students maximize standardized answers in exchange for upward mobility. County high schools institutionalize this strategy: high intensity, standardization, and assessability.</p>
+<p>This strategy matters more for rural and county students because they have fewer alternative paths. When the credential-establishment composite return depreciates, their investment is more exposed: continuing to invest yields lower returns; exiting offers no substitute. This is the structural basis of delayed disillusionment. Liu et al. (2026), using Chinese Education Panel Survey data, find that extracurricular tutoring produces larger marginal gains in academic performance for disadvantaged students but does not significantly improve cognitive ability. Additional investment can therefore raise scores without raising judgment capacity; this is an empirical footnote to the claim that regional and family resources shape exchange strategies.</p>
+<p>Regional inequality is not merely background; it is a mechanism. It determines which strategies students can use to participate in the exchange, and who bears the greater cost when the exchange fails.</p>
+<p>County high schools concentrate this exposure. They are often the only route to upward mobility for local students, and their legitimacy depends on visible conversions of study into admission and employment. When those conversions become rarer, the school&#x27;s promise becomes harder to sustain, and students&#x27; expectations adjust before the institution&#x27;s rhetoric does.</p>
+<h3>4.3 Observational Learning</h3>
+<p>High-exposure adolescents do not need to hit the wall themselves. They observe the employment outcomes of older youth, the competition for establishment positions, and credential inflation, and they form expectations. This is observational learning: expectations are not generated only from one&#x27;s own experience, but from the outcomes of those slightly ahead.</p>
+<p>Their reluctance to study is therefore not a mood. It is a rational update of the previous generation&#x27;s experience. They do not disbelieve knowledge; they disbelieve the exchange rate among knowledge, credentials, and establishment positions.</p>
+<p>Observational learning is mediated by reference groups. Students compare themselves with slightly older peers from similar backgrounds, not with abstract national averages. When a nearby senior returns home after graduation without a stable position, the signal is more vivid than any official employment statistic.</p>
+<h3>4.4 The Asymmetric Embedding of AI in Chinese Classrooms</h3>
+<p>AI in Chinese education has two features: it is mobile-first, low-cost, and rapidly diffused; and assessment remains dominated by standardized examinations.</p>
+<p>As a result, students can use AI easily for retrieval tasks, but schools have difficulty assessing the judgment process.</p>
+<p>This produces a mismatch: AI makes submitting homework easier, but makes proving one&#x27;s judgment harder. AI is therefore treated both as a cheating tool and as a learning tool; schools both want to ban it and to use it. The way out is not to ban AI, but to shift assessment from answers to process.</p>
+<p>High-exposure adolescents are not a homogeneous &quot;AI-native&quot; group. Urban students may encounter multimodal tools earlier; county students may rely more on low-cost, mobile, singlefunction tools. Such differences amplify inequality in R/J.</p>
+<h3>5. Discussion</h3>
+<p>&gt;Discussion</p>
+<h3>5.1 Theoretical Contributions</h3>
+<p>First, the article divides learning cost into R and J and identifies AI&#x27;s asymmetric effect.</p>
+<p>Unlike West (2026a), it focuses not on accountable judgment at work but on epistemic judgment in learning: judging whether information is credible, relevant, and sufficient for problem solving.</p>
+<p>This distinction brings judgment cost from organizational research into education research, and yields a subsuming principle: substitution is governed by mobilisation.</p>
+<p>Second, the article connects learning motivation to a composite return rather than to psychological factors alone. Spence (1973) and Collins (1979) explain how credential signals depreciate, but not why students continue to invest. The credential-establishment-hukouhousing-marriage composite return fills that gap.</p>
+<p>Third, the article aligns the retrievability of high-stakes assessment with the substitutability of AI, explaining why AI first hollows out &quot;the learning that is rewarded.&quot; This reframes the AI education crisis: it is not that students become lazy, but that the evaluation system still rewards what AI has made cheap. This also fixes the place of AI: it did not create the preference for retrievability, but made an existing mismatch explicit and accelerated its exposure.</p>
+<p>Two more specific advances follow. Fourth, the article separates the return into whether it can be obtained (E) and whether it will be delivered (T), writes the latter as the credibility of an intertemporal commitment, and lets it stand independently of expected return in the motivation equation. Existing motivation theory, such as Vroom&#x27;s expectancy-instrumentality-valence model, handles instrumentality as instantaneous and does not handle the lag between promise and delivery, whereas returns to education are lagged by construction.</p>
+<p>Fifth, the article sets out a loop running from withdrawal to helplessness. Once the student withdraws, studying yields nothing exchangeable, the earlier judgement is confirmed by his own behaviour, and withdrawal turns from a choice into a conclusion. The loop connects the established mechanism of learned helplessness back to educational withdrawal, and explains why a decline in motivation becomes hard to reverse once it enters this loop.</p>
+<p>The framework also specifies what it does not claim. It does not claim that AI uniformly reduces judgment, that credentials are worthless, or that a generation has lost its work ethic. It claims that specific costs and specific returns have moved in opposite directions, and that motivation responds to that gap.</p>
+<h3>5.2 Practical Implications</h3>
+<p>First, assessment reform. Reduce pure retrieval items and increase open problems, process portfolios, oral defense, and project-based assessment. The point is not to abandon knowledge, but to let judgment enter evaluation.</p>
+<p>Second, AI literacy. Teach students not how to look up answers, but how to verify, question, and define problems. The core of AI literacy is epistemic vigilance, not tool operation (for a structured account of AI literacy, see Hackl et al., 2026).</p>
+<p>Third, signal governance. Address ghostwriting, credential fraud, and purchased internship certificates in order to restore the signal value of genuine learning. Without credible signals, effort cannot be recognized. Second, AI-assisted homework: AI lowers retrieval cost but leaves verification, judgment, and responsibility with the student. Students who cannot judge experience the tool as harder, not easier. This explains why the same tool feels liberating to some and destabilizing to others.</p>
+<p>admissions rules, or the local arrival of AI tools. Qualitative interviews are needed to capture how students interpret the composite return and how they decide to withdraw.</p>
+<p>The marginal effect of the choice set is not homogeneous. Regional development, economic capital, and cultural capital give the same level of exposure different binding force across families; a &quot;forced few choices&quot; may produce a nonlinear threshold in the capacity to bear judgment cost. This &quot;choice paradox&quot; and its link to the slope metaphor are left for a separate paper.</p>
+<p>One point should be stated in advance to prevent misreading. Where this article uses learned helplessness, it takes the descriptive side-the passivity that follows when action and outcome lose their controllable link-not the term as a clinical diagnosis or a synonym for depression.</p>
+<p>What is cited is that mechanism, not its clinical conclusions. A decline in learning motivation is not psychopathology: the claim is not that students are ill, but that they have worked out that the terms of exchange no longer pay.</p>
+<p>To guard against overreach, what the article does not claim is stated here in one place. First, it does not claim that AI causes the decline in learning motivation: the article compares cost structures with and without AI, offers no causal identification, and estimates no effect size. Second, it does not claim that high exposure necessarily produces disengagement or nihilism: exposure is a condition that may or may not accumulate past a threshold, and where the threshold lies varies by family, region and institution. Third, it does not claim that students are ill: learned helplessness is used here as a description of a state, not a clinical diagnosis, and only its formation mechanism is cited. Fourth, it does not claim that judgment matters more than retrieval, or that education should abandon knowledge: the two are inseparable in cognition, and the claim is only that the assessment system prices one side and not the other. Fifth, it does not claim that China is a special case: the mechanism holds in other high-stakes systems too, and what differs in China is the single polarity of the scale combined with the size of the population. Sixth, it does not estimate the threshold or measure mobilisation; both are left as interfaces for later work. A final interface must be handed over. This article keeps the notion of an exit threshold τ_i but does not estimate it. Doing so would require longitudinal data and an experimental design: manipulating judgment load, observing exit behaviour, measuring restorative capacity (closure support) independently, and comparing threshold positions across regions and family conditions. That step is not taken here. The threshold is retained not to make the framework look complete, but because it can be handed to someone else: whoever takes up the measurement can use the cost structure and propositions set out here as the starting point for a design. The interface is left open; whether it is ever used is another matter. Measurement of mobilisation is handed over along with the threshold: it too requires an independent set of indicators, and can likewise be carried out in collaboration.</p>
+<h3>6. Conclusion</h3>
+<p>AI is not making students lazy; it is making the learning that is rewarded cheap. It takes over the part that can be said aloud and located; what it cannot take over is the part that cannot be said and requires calling up an entire structure. The real crisis in the high-stakes assessment regime is not a crisis of access to knowledge but a crisis of evaluating judgment: machines make retrieval cheap, yet education still selects people by retrieval; judgment becomes scarce, yet the evaluation system has no way to price it.</p>
+<p>The reluctance of adolescents is a signal that the terms of exchange have failed. Restoring motivation requires redesigning the exchange: making judgment visible, teachable, and rewardable; making signals credible, fair, and verifiable.</p>
+<p>This article deals only with learning motivation, not with worldview. Whether high exposure pushes adolescents toward nihilism, and whether they can move from nihilism toward re-closure, is a separate question. The framework leaves one bridge: if the evaluation system rewards retrieval only, high exposure produces not more mature judgment but a higher burden of judgment. In the language of closure, high exposure adds unresolved cues without providing training in closure. The decline in learning motivation may be the first crack in a broader closure failure.</p>
+<p>Funding: No specific funding was received for this work.</p>
+<h3>Data availability: This article does not involve primary data.</h3>
+<p>Preprint: This manuscript is deposited as a working paper on OSF Preprints under CC BY 4.0.</p>
+<p>Conflicts of interest: The author declares no conflict of interest.</p>
+<p>Author contribution: Yilin Li is the sole author and is responsible for the research design, literature review, and writing. Generative AI disclosure: DeepSeek Harness (dsh v4.1 flash) was used to assist with literature organization, structural checking, and language editing. The research question, core propositions, theoretical framework, and judgments are the author&#x27;s own, and the author is responsible for all content.</p>
+<p>Third, county high schools and rural students: exposure arrives through mobile devices, but closure support is low. When the credential-establishment composite return depreciates, these students lack alternative pathways and have difficulty converting exposure into judgment. This is the concrete setting of delayed disillusionment.</p>
+<h3>5.3 Limitations and Future Research</h3>
+<p>This is a conceptual article and does not provide causal identification. The measurement of R/J, the sampling of adolescents, and the endogeneity of AI use all require empirical work. The propositions are group-level and conditional-mean claims, not individual classifications; Robinson&#x27;s (1950) ecological fallacy is a useful methodological warning.</p>
+<p>Future research can proceed in three directions. First, task experiments: compare time, accuracy, and motivation when students complete retrieval and judgment tasks with and without AI. Second, surveys and multilevel models: measure R/J, expected returns, credibility, and fairness across regions, family backgrounds, and exposure levels. Third, natural experiments: use shocks such as the shrinkage of establishment positions or admissions-policy changes to test the causal chain from return decline to motivation decline.</p>
+<p>The concept of judgment also remains a black box. Future work should decompose J into source discrimination, evidence evaluation, problem definition, and counterfactual reasoning, and measure these dimensions separately rather than treating judgment as a single capacity.</p>
+<p>High exposure can be operationalized with four indicators: category entropy (the dispersion of information categories), cross-position exposure (the frequency of engaging opposing views), longitudinal timing (early versus late exposure), and the ratio of active retrieval to passive recommendation. Together they capture type, conflict, timing, and agency rather than time online.</p>
+<p>Cognitive conflict frequency is a plausible mediator between exposure diversity and judgment.</p>
+<p>The scope is also historically bounded. The argument applies to a period in which credentials still organize access to establishment positions and AI tools are widely available but unevenly governed. If either condition changes, the composite return and the R/J asymmetry may change with it.</p>
+<p>Measurement should distinguish R and J with task batteries rather than self-report alone.</p>
+<p>Identification can exploit staggered policy changes in establishment quotas, provincial Appendix A. Propositions and Testable Implications Proposition Claim Testable implication / data P1 Retrieval time falls more than judgment time; but the fall in judgment cost is derivative and reverses when candidates proliferate Task experiment with and without AI; vary the number and reliability of candidates; measure time and verification behaviour P2 Standardized tasks are more substitutable; judgment tasks are more complementary Stratify by task type; measure effort and output P3 With access held constant, delivery credibility still predicts motivation independently Survey/multilevel model; measure both admission and delivery rates and test their divergence P4 Weak signal governance lowers fairness and motivation Vignette experiment with genuine versus simulated signals P5 Motivation is predicted by observed older-youth outcomes Age/exposure comparison; measure observational learning P6 Effects (P1-P5) are stronger where alternative paths are fewer and fallback thinner Add the group interaction to each of P1-P5; urban/rural, family cultural capital, county high school P7 Expectations of return keep falling after withdrawal, in proportion to its duration Longitudinal panel: change in expected returns among leavers versus stayers</p>
+<h3>Declarations</h3>
+<p>Ethics: This is a conceptual study and does not involve human participants; ethical approval is not applicable.</p>
+<h3>References</h3>
+<p>Abramson, L. Y., Seligman, M. E. P., &amp; Teasdale, J. D. (1978). Learned helplessness in humans: Critique and reformulation. Journal of Abnormal Psychology, 87(1), 49-74. https://doi.org/10.1037/0021-843X.87.1.49</p>
+<p>Adams, J. S. (1963). Toward an understanding of inequity. Journal of Abnormal and Social Psychology, 67(5), 422-436. https://doi.org/10.1037/h0040968</p>
+<p>Akerlof, G. A. (1970). The market for &quot;lemons&quot;: Quality uncertainty and the market mechanism. Quarterly Journal of Economics, 84(3), 488-500. https://doi.org/10.2307/1879431</p>
+<p>Bainbridge, L. (1983). Ironies of automation. Automatica, 19(6), 775-779. https://doi.org/10.1016/0005-1098(83)90046-8</p>
+<p>Biswas, A., &amp; Venkatesaramani, R. (2026). Encouraging productive struggle in the age of generative AI. Patterns, 7(5), 101540. https://doi.org/10.1016/j.patter.2026.101540</p>
+<p>Bjork, E. L., &amp; Bjork, R. A. (2011). Making things hard on yourself, but in a good way: Creating desirable difficulties to enhance learning. In M. A. Gernsbacher, R. W. Pew, L. M. Hough, &amp; J. R. Pomerantz (Eds.), Psychology and the real world (pp. 56- 64). Worth Publishers.</p>
+<p>Boudon, R. (1974). Education, opportunity, and social inequality: Changing prospects in Western society. Wiley.</p>
+<p>Bourdieu, P. (1984). Distinction: A social critique of the judgement of taste. Harvard University Press.</p>
+<p>Breen, R., &amp; Goldthorpe, J. H. (1997). Explaining educational differentials: Towards a formal rational action theory. Rationality and Society, 9(3), 275-305. https://doi.org/10.1177/104346397009003002</p>
+<p>Buckner, R. L., Andrews-Hanna, J. R., &amp; Schacter, D. L. (2008). The brain&#x27;s default network: Anatomy, function, and relevance to disease. Annals of the New York Academy of Sciences, 1124, 1-38. https://doi.org/10.1196/annals.1440.011</p>
+<p>Buckner, R. L., &amp; DiNicola, L. M. (2019). The brain&#x27;s default network: Updated anatomy, physiology and evolving insights. Nature Reviews Neuroscience, 20, 593-608. https://doi.org/10.1038/s41583-019-0212-7</p>
+<p>Collins, R. (1979). The credential society: An historical sociology of education and stratification. Academic Press.</p>
+<p>Darby, M. R., &amp; Karni, E. (1973). Free competition and the optimal amount of fraud. Journal of Law and Economics, 16(1), 67- 88. https://doi.org/10.1086/466756</p>
+<p>Freire, P. (1970). Pedagogy of the oppressed. Herder and Herder.</p>
+<p>Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the future of critical thinking. Societies, 15(1), 6. https://doi.org/10.3390/soc15010006</p>
+<p>Guan, S., &amp; Blair, E. (2026). Student narratives on family capital and higher education in China: The role of neijuan habitus and emotional capital. International Review of Sociology. https://doi.org/10.1080/03906701.2026.2645711</p>
+<p>Guo, Y., Huang, L., Zhang, C., Li, Q., &amp; Chen, M. (2026). ChatGPT in education: A systematic review of its impact on critical thinking skills and dispositions. Thinking Skills and Creativity, 60, 102106. https://doi.org/10.1016/j.tsc.2025.102106</p>
+<p>Hackl, V., Müller, A. E., &amp; Sailer, M. (2026). The AI literacy heptagon: A structured approach to AI literacy in higher education. Computers and Education: Artificial Intelligence, 10, 100540. https://doi.org/10.1016/j.caeai.2026.100540</p>
+<p>Halpern, D. F. (1998). Teaching critical thinking for transfer across domains: Disposition, skills, structure training, and metacognitive monitoring. American Psychologist, 53(4), 449-455. https://doi.org/10.1037/0003-066X.53.4.449</p>
+<p>Han, X., &amp; Ding, T. (2026). Beyond withdrawal: Chinese personhood and the &quot;lying flat&quot; movement among urban youth. Journal of Youth Studies. https://doi.org/10.1080/13676261.2026.2750494</p>
+<p>Hsu, H.-Y. (2022). How do Chinese people evaluate &quot;Tang-Ping&quot; (lying flat) and effort-making: The moderation effect of return expectation. Frontiers in Psychology, 13, 871439. https://doi.org/10.3389/fpsyg.2022.871439</p>
+<p>Huang, Y., &amp; Wang, H. (2025). Chinese engineering students&#x27; perceived emotional experiences in AI-mediated education: An expectancy-value theory (EVT) perspective. Learning and Motivation, 92, 102180. https://doi.org/10.1016/j.lmot.2025.102180</p>
+<p>Jiang, Y., &amp; Chen, H. (2026). AI-based cognitive offloading by students in higher education in China. Computers in Human Behavior: Artificial Humans, 8, 100327. https://doi.org/10.1016/j.chbah.2026.100327</p>
+<p>Khan, Q., &amp; Ashraf, S. (2023). Examination-centered approach instead of student-centered; negative washbacks, spoiling real learning in education. Bulletin of Education and Research, 45(2), 93-106.</p>
+<p>Kydland, F. E., &amp; Prescott, E. C. (1977). Rules rather than discretion: The inconsistency of optimal plans. Journal of Political Economy, 85(3), 473-491. https://doi.org/10.1086/260580</p>
+<p>Lareau, A. (2003). Unequal childhoods: Class, race, and family life. University of California Press.</p>
+<p>Li, Y., &amp; Liu, F. (2026). The alienation of educational evaluation: How the selection function obscures the educative function [教 育评价的异化：选拔功能对育人功能的遮蔽]. Peking University Education Review, 2026(4). Online version: Aisixiang, https://www.aisixiang.com/data/184128.html (accessed 14 October 2026).</p>
+<p>Li, Y., &amp; Lu, Y. (2026). Precarity without protest: The muted political consequences of college-graduate employment hardship in China. The China Journal, 95, 50-76. https://doi.org/10.1086/739397</p>
+<p>Lin, S., Zhang, K., Liu, J., &amp; Lyu, W. (2024). Credential inflation and employment of university faculty in China. Humanities and Social Sciences Communications, 11(1), 1191. https://doi.org/10.1057/s41599-024-03653-7</p>
+<p>Liu, B., Li, M., &amp; Chen, S. (2026). The heterogeneous effects of extracurricular tutoring on academic performance and cognitive ability among Chinese junior high school students. International Journal of Educational Development, 121, 103527. https://doi.org/10.1016/j.ijedudev.2026.103527</p>
+<p>Liu, H., Niu, J., &amp; Wang, P. (2026). Academic thriving in AI-assisted learning: Necessary psychological conditions among Chinese university students. Learning and Motivation, 96, 102374. https://doi.org/10.1016/j.lmot.2026.102374</p>
+<p>Liu, Y. (2018). Choices, risks and rational conformity: Extending Boudon&#x27;s positional theory to understand higher education choices in contemporary China. Higher Education, 77(3), 525-540. https://doi.org/10.1007/s10734-018-0285-7</p>
+<p>Maier, S. F., &amp; Seligman, M. E. P. (1976). Learned helplessness: Theory and evidence. Journal of Experimental Psychology: General, 105(1), 3-46. https://doi.org/10.1037/0096-3445.105.1.3</p>
+<p>Maier, S. F., &amp; Seligman, M. E. P. (2016). Learned helplessness at fifty: Insights from neuroscience. Psychological Review, 123(4), 349-367. https://doi.org/10.1037/rev0000033</p>
+<p>Miyake, A., Friedman, N. P., Emerson, M. J., Witzki, A. H., Howerter, A., &amp; Wager, T. D. (2000). The unity and diversity of executive functions and their contributions to complex &quot;frontal lobe&quot; tasks: A latent variable analysis. Cognitive Psychology, 41(1), 49-100. https://doi.org/10.1006/cogp.1999.0734</p>
+<p>Nisbett, R. E., &amp; Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. Psychological Review, 84(3), 231-259. https://doi.org/10.1037/0033-295X.84.3.231</p>
+<p>Pirolli, P., &amp; Card, S. (1999). Information foraging. Psychological Review, 106(4), 643-675. https://doi.org/10.1037/0033-295X.106.4.643</p>
+<p>Ren, X., Abdullah, H., Shaffril, H. A. M., Rahman, H. A., &amp; Zaremohzzabieh, Z. (2026). A scoping review of &quot;Tang ping&quot; (lying flat) and mental health status among Chinese youth. PLOS One, 21(3), e0342591. https://doi.org/10.1371/journal.pone.0342591</p>
+<p>Robinson, W. S. (1950). Ecological correlations and the behavior of individuals. American Sociological Review, 15(3), 351-357. https://doi.org/10.2307/2087176</p>
+<p>Royer, C. (2024). Outsourcing humanity? ChatGPT, critical thinking, and the crisis in higher education. Studies in Philosophy and Education, 43(5), 479-497. https://doi.org/10.1007/s11217-024-09946-3</p>
+<p>Skitka, L. J., Mosier, K. L., &amp; Burdick, M. (1999). Does automation bias decision-making? International Journal of Human- Computer Studies, 51(5), 991-1006. https://doi.org/10.1006/ijhc.1999.0252</p>
+<p>Spence, M. (1973). Job market signaling. Quarterly Journal of Economics, 87(3), 355-374. https://doi.org/10.2307/1882010</p>
+<p>Sperber, D., Clé ment, F., Heintz, C., Mascaro, O., Mercier, H., Origgi, G., &amp; Wilson, D. (2010). Epistemic vigilance. Mind &amp; Language, 25(4), 359-393. https://doi.org/10.1111/j.1468-0017.2010.01394.x</p>
+<p>Stigler, G. J. (1961). The economics of information. Journal of Political Economy, 69(3), 213-225. https://doi.org/10.1086/258464</p>
+<p>Sun, Y. (2025). Unveiling Chinese youth students&#x27; AI adoption goals and experiences: An achievement goal theory (AGT) perspective. Learning and Motivation, 92, 102198. https://doi.org/10.1016/j.lmot.2025.102198</p>
+<p>Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257-285. https://doi.org/10.1207/s15516709cog1202_4</p>
+<p>Tang, K.-S., Cooper, G., Rappa, N., &amp; Edwards, J. (2026). Critical questioning with generative AI: Developing AI literacy in secondary education. Thinking Skills and Creativity, 59, 102043. https://doi.org/10.1016/j.tsc.2025.102043</p>
+<p>Vroom, V. H. (1964). Work and motivation. Wiley.</p>
+<p>West, J. (2026a). Judgment cost theory: The accountable bearing of judgment in an age of cheap prediction [Preprint]. SSRN. https://doi.org/10.2139/ssrn.6992679</p>
+<p>West, J. (2026b). Judgment Cost Theory, Study 2 -Replication and audit archive: When automation concentrates judgment: A systematic review and meta-analysis of residual decision difficulty and oversight burden following AI adoption [Data set].</p>
+<p>Zenodo. https://doi.org/10.5281/zenodo.22883355</p>
+<p>West, J. (2026c). When automation concentrates judgment: A systematic review and meta-analysis of residual decision difficulty and oversight burden following AI adoption [Registration]. OSF. https://doi.org/10.17605/OSF.IO/8YB9G</p>
+<p>Whitehead, A. N. (1929). The aims of education and other essays. Macmillan.</p>
+<p>Wigfield, A., &amp; Eccles, J. S. (2000). Expectancy-value theory of achievement motivation. Contemporary Educational Psychology, 25(1), 68-81. https://doi.org/10.1006/ceps.1999.1015</p>
+<p>Willis, P. (1977). Learning to labor: How working class kids get working class jobs. Columbia University Press.</p>
+<p>Yang, S., Bai, H., &amp; Sun, S. (2026). A silent drag: Does artificial intelligence lower adolescents&#x27; academic performance? Technological Forecasting and Social Change, 231, 124784. https://doi.org/10.1016/j.techfore.2026.124784</p>
+<p>Zhu, M., &amp; Zhou, Y. (2026). Understanding AI-mediated academic disengagement among under-privileged Chinese EFL students: A self-determination theory perspective. Learning and Motivation, 96, 102375. https://doi.org/10.1016/j.lmot.2026.102375</p>
+<p>this system declines. It rewards what machines can also do; it does not reward what remains distinctively human.</p>
+<p>Fourth, regional equity. Provide judgment training and alternative pathways for county and rural students, rather than only access to information. If tools are provided without judgment training, AI may widen rather than narrow gaps. These implications are not a list of fixes. They follow from a single design principle: align what is taught, what is assessed, and what is rewarded. If judgment is taught but not assessed, or assessed but not rewarded, the exchange remains broken. It also follows that expanding objective options without raising conversion efficiency may reproduce inequality in another form. Policy must target both the choice set and the capacity to use it: the former through economic and institutional conditions, the latter through family culture, social support, and self-regulation. Three concrete applications follow. First, exam preparation for the gaokao, graduate entrance examinations, and establishment examinations: AI makes retrieval-based preparation cheaper, but the examination still rewards retrieval; students feel that investment no longer buys the expected return, and motivation falls. The problem is not that students cannot use AI, but that assessment still rewards what AI has made cheap.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

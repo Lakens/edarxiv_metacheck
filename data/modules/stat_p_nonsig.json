@@ -27,6 +27,7 @@
   "bs7ve_v4",
   "bxt7n_v1",
   "cgyf6_v1",
+  "cuygs_v1",
   "cvj2k_v1",
   "dpb6x_v1",
   "dw6nm_v1",
@@ -217,6 +218,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 7 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "cuygs_v1",
+   "title": "The Cost of Learning Judgment: Retrieval–Judgment Structure and Adolescent Learning Motivation in AI-Age China",
+   "url": "https://osf.io/preprints/edarxiv/cuygs_v1/",
+   "published": "2026-11-17T03:29:06.826362",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
