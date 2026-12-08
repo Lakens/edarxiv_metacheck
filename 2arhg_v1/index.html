@@ -1,0 +1,1865 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: The AI-Era Learning Taxonomy A Framework for
+Developing Knowledge, Intellectual Independence, and Transferable
+Understanding</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+The AI-Era Learning Taxonomy A Framework for Developing Knowledge,
+Intellectual Independence, and Transferable Understanding
+</p>
+<p class="meta">
+2026-12-08 · Metacheck 0.5.2.3
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>For 1 of 1 paper we could not tell whether it reports data about
+people or animals, and found no ethics statement.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We could not tell whether this paper reports data about people or
+animals: the signs we look for were missing or pointed both ways. If it
+does, it needs an ethics statement, and we found none.</p>
+</div>
+</details>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 11 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 11 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 11 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Generative AI has weakened a long-standing assumption in schooling: that the quality of a student&#x27;s work is evidence of the quality of the student&#x27;s thinking. This working paper proposes the AI-Era Learning Taxonomy, a framework that builds on the revised Bloom&#x27;s Taxonomy rather than replacing it. The framework names six capabilities (Ground, Question, Reason, Validate, Create, and Transfer) arranged as a lattice rather than a ladder: a generative track (Question to Create) and a critical track (Reason to Validate) grow from a shared foundation and converge on Transfer, the test of independence across contexts. It adds an epistemic dimension of four questions, crossed with the six capabilities: Is this the right question? How do I know? Does this apply here? What is the strongest argument against it? Three lenses (independent understanding, AI-assisted performance, and transfer) specify how teachers can gather evidence of learning that does not rest on the finished product, and five expectations (ethics, intellectual agency, responsibility, metacognition, and collaboration) govern the work. The paper distinguishes transfer from the diffusion of ideas between learners, draws on research tracing how ideas travel between student groups in an online collaborative environment, and records the strongest objections to the framework. It is offered as an unvalidated proposal for classroom piloting.</p>
+<h3>Introduction: Why Reconsider Bloom&#x27;s Taxonomy?</h3>
+<p>Bloom&#x27;s Taxonomy has helped educators organize learning objectives for decades. Its revised form (Anderson &amp; Krathwohl, 2001) identifies six cognitive processes (Remember, Understand, Apply, Analyze, Evaluate, and Create) and crosses them with four kinds of knowledge: factual, conceptual, procedural, and metacognitive.</p>
+<p>These processes remain important. The question is whether a framework built for one set of conditions still applies under new ones, and that depends on whether the reason it worked is still present. Bloom&#x27;s itself classifies learning objectives; it is not a theory of assessment. But the way schools use it rests on an inference from assessment practice: a student&#x27;s work is evidence of the student&#x27;s thinking. An essay that analyzed showed a student who could analyze. That inference could always fail, through copying, outside help, or paid-for work, but failure was costly and uncommon enough that the inference mostly held.</p>
+<p>Artificial intelligence makes that failure cheap and everywhere. Students can now generate sophisticated essays, analyze information, build mathematical models, write computer programs, and create presentations with substantial AI assistance. The finished product may show considerable sophistication without showing equivalent understanding. Bloom&#x27;s categories still describe real thinking. What no longer holds by default is the inference from the product to the thinker. This creates a fundamental educational challenge:</p>
+<p>How do we distinguish the sophistication of a student&#x27;s work from the sophistication of the student&#x27;s thinking?</p>
+<p>Is that the right question? It is an assessment question, and a larger one stands behind it: what is worth learning when answers are cheap? This framework starts from the assessment question because teachers can act on it on Monday. The six capabilities, taken together, are its attempt at the larger one.</p>
+<p>The proposed AI-Era Learning Taxonomy addresses this challenge through six interconnected capabilities: 1.</p>
+<p>Ground: develop foundational knowledge and understanding. 2. Question: identify meaningful problems and opportunities for inquiry. 3. Reason: explain, analyze, model, and connect ideas. 4. Validate: test evidence, recognize errors, and justify conclusions. 5. Create: design, synthesize, innovate, and build solutions. 6. Transfer: apply learning independently in unfamiliar contexts.</p>
+<h3>The framework at a glance</h3>
+<p>The framework has four parts plus a set of planning questions for teachers. Each answers a different question:</p>
+<h3>Relationship to Bloom&#x27;s</h3>
+<p>Ground combines Bloom&#x27;s Remember and Understand. Reason corresponds to Analyze and much of Apply. Validate reframes Evaluate around error detection and the critique of generated content. Create is unchanged. Two capabilities are new: Question, because the ability to form a productive inquiry gains value when answers become cheap, and Transfer, which draws on Perkins and Salomon&#x27;s (1992) work on near and far transfer and on Wiggins and McTighe&#x27;s (2005) position in Understanding by Design that transfer is the ultimate evidence of understanding.</p>
+<p>Bloom&#x27;s metacognitive knowledge dimension is kept as a foundational expectation that runs through all six capabilities (see The Foundation Across All Capabilities).</p>
+<h3>An added epistemic dimension: four questions</h3>
+<p>Revised Bloom&#x27;s is two-dimensional: it crosses cognitive processes with kinds of knowledge. This framework does not replace that knowledge dimension. Metacognition stays as a foundational expectation, and factual, conceptual, and procedural knowledge remain part of Ground. What the framework adds is an epistemic dimension. The four questions are not kinds of knowledge; they are operations a thinker performs on any knowledge. The framework crosses the six capabilities with four epistemic questions: 1.</p>
+<p>Is this the right question? 2. How do I know? 3. Does this apply here? 4. What is the strongest argument against it?</p>
+<p>The questions are what turn each capability from a task type into a habit of mind. How they were chosen is explained in the section that follows.</p>
+<p>The grid shows what each question looks like in each capability. Bold cells mark where a question does the most work, and each capability section below develops those questions.</p>
+<h3>Capability</h3>
+<p>Right question? How do I know? Does it apply here? Strongest argument against?</p>
+<h3>Ground</h3>
+<p>What does this term really mean?</p>
+<p>Can I derive, observe, or check it myself?</p>
+<p>Do I know why the rule holds?</p>
+<p>What has been argued against it?</p>
+<h3>Question Is it well posed? What does it assume?</h3>
+<p>What evidence would answer it?</p>
+<p>Has it been answered before, and does that answer fit?</p>
+<p>What is the hardest question about this?</p>
+<p>Reason Am I explaining the right thing?</p>
+<p>Does each step rest on a stated rule? Does my model&#x27;s analogy hold for this system? Where is my weakest step? Capability Right question? How do I know? Does it apply here? Strongest argument against? Validate Was my question answered, or a different one? What is the source, and what independent check confirms it? Is this true here, not just where it came from? Can I answer the best case against my conclusion? Create Am I solving the right problem? What test will show it works? Does a borrowed solution fit this setting?</p>
+<p>What is the strongest criticism of the design?</p>
+<h3>Transfer</h3>
+<p>Is this a familiar question restated?</p>
+<p>Can I show the shared feature is present?</p>
+<p>Does the reason behind the old answer hold here?</p>
+<p>What would make the old answer fail here?</p>
+<p>The questions also mark what a student cannot hand off to AI. When asked, current AI tools can judge whether a question is well posed, flag weak evidence, compare a past case to a new one, and argue against a position. What they cannot do is take responsibility for the judgment. The student decides which question to pursue, which claims to accept, whether a past answer applies, and which position to hold, and the student answers for those decisions.</p>
+<h3>How the four questions were chosen</h3>
+<p>Each question targets a distinct point where reasoning commonly fails: • Framing: the question itself is wrong, vague, or loaded.</p>
+<p>Is this the right question?</p>
+<p>• Warrant: a claim is accepted without an adequate basis. How do I know?</p>
+<p>• Scope: a claim or method that holds in one case is carried into another where it does not. Does this apply here? • Opposition: a conclusion has not been tested against its strongest challenge. What is the strongest argument against it?</p>
+<p>Together they cover four failure points; the framework does not claim they are the only ones. None of the questions belongs to a single intellectual tradition.</p>
+<p>The four questions were adapted from cross-cultural traditions of deliberative reasoning and classical logic that developed explicit protocols for testing claims before accepting them. In classical Indian epistemology (Nyāya; the Nyāya-sūtra attributed to Akṣapāda Gautama, in Dasti &amp; Phillips, 2017; Matilal, 1998), productive inquiry begins only when genuine doubt (saṃśaya) makes a question worth investigating (Framing); every claim must be grounded in a named means of knowing (pramāṇa: direct perception/observation, inference, comparison, or testimony, with testimony treated as provisional until checked) (Warrant); a five-part inference carries a general rule to a new case only by stating the invariable relation (vyāpti, &quot;pervasion&quot;) between the reason and what it is meant to prove, showing that relation in a familiar instance (udāharaṇa), and then showing that the reason is present in the case at hand (upanaya) (Scope); and no conclusion stands until the thinker can state and answer the strongest honest version of the opposing view (pūrvapakṣa) (Opposition). In the standard example of such an inference, the hill has fire because it has smoke; wherever there is smoke there is fire, as in a kitchen; this hill has smoke; therefore it has fire. Nyāya logicians also named the hidden condition (upādhi) that can make such a rule fail when it is carried to a new case: fire produces smoke only when the fuel is wet, so &quot;wherever there is fire there is smoke&quot; does not hold. That is precisely the failure the Scope question guards against. In rabbinic pedagogy, paired study (ḥavruta) institutionalizes that same opposition as a social habit: partners study a text face-to-face with the explicit duty to press each other&#x27;s reasoning, locate the weakest step, and refine understanding through good-faith challenge rather than debate aimed at winning (Holzer &amp; Kent, 2013). In modern argumentation theory, Toulmin&#x27;s (1958) model similarly separates the warrant and its backing from the claim and the rebuttal. Stripped of technical terminology, those traditions converge on the four questions used across this lattice.</p>
+<h3>Key terms</h3>
+<h3>Term Meaning in this framework</h3>
+<h3>Understanding</h3>
+<p>Understanding comes in degrees. Strong evidence of transferable understanding exists when a student can explain an idea without the tool, say how they know it, apply it to a new case, and decline to apply it where it does not fit. Weaker evidence, such as an accurate explanation or a correct solution, shows some understanding but not that it will carry to new cases.</p>
+<h3>Capability</h3>
+<p>One of the six things students develop. Capabilities are revisited, not completed in order.</p>
+<h3>Transfer</h3>
+<p>One learner carrying what they learned into a new problem or setting. The learner moves; the evidence is that learner&#x27;s work on the new case. The framework means far transfer (a different domain or setting); near transfer (a closely similar task) belongs to Ground and Reason.</p>
+<h3>Diffusion</h3>
+<p>An idea, method, or representation spreading from one learner or group to another, as when one group adopts another&#x27;s notation. The idea moves; the evidence is the idea showing up in someone else&#x27;s work.</p>
+<h3>Artifact</h3>
+<p>Anything a student creates that persists and can be revisited, shared, or built on by others: drafts, models, notation, diagrams, wiki pages, saved AI transcripts. Talk is gone once spoken unless it is recorded; artifacts remain. Process artifacts make thinking visible to the AIassisted lens, and they are the medium through which ideas diffuse between learners. The finished product is also an artifact, but the one that reveals the least about how it was made (Bereiter, 2002; Stahl, 2006).</p>
+<h3>Term Meaning in this framework</h3>
+<h3>Record of the work</h3>
+<p>The process artifacts of a task: drafts, revision histories, shared workspaces, and saved AI transcripts. Evidence of process, not proof of understanding.</p>
+<h3>AI</h3>
+<p>Generative AI assistants that produce text, code, images, or analysis on request. AI-generated claims should be treated as provisional until appropriately checked.</p>
+<p>Transfer and diffusion work together but are not the same. Diffusion is often how a student first meets an idea; transfer is that student later using it somewhere new on their own. A classroom can show plenty of diffusion with little transfer, and the reverse.</p>
+<p>A note on usage: research on organizations often calls the spread of knowledge between people or units &quot;knowledge transfer,&quot; and the source study for this framework used the term that way (Merges, 2010). This framework keeps &quot;transfer&quot; for the learning-sciences sense and uses &quot;diffusion&quot; for spread between learners.</p>
+<p>The ultimate objective is not simply to help students produce better work. It is to help them become knowledgeable, curious, independent, adaptable, and responsible thinkers.</p>
+<h3>Foundation -GROUND</h3>
+<h3>Build Foundational Knowledge, Comprehension, and Fluency</h3>
+<h3>Essential Question: What do I know, how do I know it, and do I understand why it is so?</h3>
+<p>Ground represents the foundation upon which meaningful learning develops.</p>
+<p>Students need a working knowledge of vocabulary, facts, concepts, methods, and disciplinary principles. These foundations allow them to interpret new information and to tell reasonable conclusions from inaccurate or misleading claims. AI makes information easier to reach, but access should not be confused with knowledge. In fact, knowledge students hold in memory becomes more valuable when AI is everywhere: a student cannot question, reason about, or validate what they do not know.</p>
+<p>Questions that do the most work here: • How do I know it?</p>
+<p>Students hold much of what they know on someone&#x27;s word: the textbook&#x27;s, the teacher&#x27;s, and now AI&#x27;s, whose claims should be treated as provisional until checked. Ground asks that students also know some essential things by a means they can carry out themselves: derive the formula, make the observation, check the date against a primary source.</p>
+<p>• Do I know why the rule holds? A rule known without its reason cannot be carried to a new case, because the student cannot tell whether the reason is present there. Ground therefore includes the reasons behind principles, not only the principles. This is what later makes Transfer possible.</p>
+<p>The other two questions support these. Students test their definitions against counterexamples (is this what the term really means?), and they learn the standing debates in a field (what has been argued against it?). A student who knows only the accepted answer has no way to recognize a serious challenge to it.</p>
+<p>A student who can ask AI to explain a mathematical formula does not necessarily understand the mathematics. Similarly, retrieving information about a historical event does not show an understanding of its causes or significance.</p>
+<p>In the classroom: • Students develop conceptual understanding through instruction, investigation, reading, discussion, and practice.</p>
+<p>• Teachers identify the essential knowledge students should retain and use independently, along with the reasons that make it true.</p>
+<p>• Students explain ideas in their own words, define key terms, and test their definitions against examples and counterexamples.</p>
+<p>• Students label how they know a claim: observed, derived, compared, or accepted on someone&#x27;s word.</p>
+<p>• Learning activities emphasize understanding rather than memorization alone.</p>
+<h3>Role of AI (general):</h3>
+<p>AI can provide explanations, differentiated practice, immediate feedback, and alternative representations of difficult concepts. Its explanations should be treated as provisional until checked. They are useful and often accurate, but they are not yet the student&#x27;s own knowledge until the student can reconstruct or check them. AI should reinforce foundational learning rather than replace the intellectual work required to develop it.</p>
+<p>Evidence of growth: Students can recall, explain, and use essential concepts without relying entirely on outside help. They can say how they know what they claim, and they can explain why a principle holds, not only that it does.</p>
+<p>Example: A mathematics student can explain the difference between linear and exponential growth, recognize examples of each, and demonstrate the relationships independently. Asked how she knows a quantity is growing exponentially, she points to the constant ratio between successive values rather than to the shape of a graph an AI produced.</p>
+<h3>Generative Track -QUESTION</h3>
+<h3>Identify Meaningful Problems, Curiosities, and Directions for Inquiry</h3>
+<h3>Essential Question: What is worth investigating, and is this the right question to ask?</h3>
+<p>Questioning shifts students from mainly receiving information toward directing their own learning. It opens the generative track: before a student can create something worthwhile, they need a problem worth solving.</p>
+<p>Traditional education often hands students the questions and grades the accuracy of their answers. When AI makes answers cheap, the ability to form and judge questions becomes the scarcer skill. AI also makes one failure especially easy: a fluent, accurate answer to the wrong question.</p>
+<p>Questions that do the most work here: • Is this the right question?</p>
+<p>A question can assume something false, be too vague to answer, or ask about the wrong thing. Students examine the questions they are given, the ones they write, and the prompts they put to AI, and ask whether each is well posed.</p>
+<p>• What is the hardest question about this? A raised difficulty is a contribution, not an interruption. Some questions resist answering, and a class can leave one standing, unresolved, rather than force an answer. It may be the most valuable question in the room.</p>
+<p>The other two questions sharpen a question before it is pursued: what evidence would answer it, and has it been answered before in a way that fits this case?</p>
+<p>The ability to form a productive question requires knowledge, curiosity, creativity, and judgment. It also draws on the critical track: a student who can reason about a topic asks sharper questions, and a student who has learned to validate claims notices which questions are still open.</p>
+<p>In the classroom: • Teachers encourage students to develop, refine, and critique their own questions.</p>
+<p>• Students distinguish factual questions from analytical and investigable ones, and name the evidence that would answer each.</p>
+<p>• Students examine the assumptions inside a question, including questions posed by the teacher, the textbook, or a prompt.</p>
+<p>• Instruction connects academic content to authentic problems.</p>
+<p>• Students test their questions on peers. A question that a classmate finds confusing, trivial, or already answered is a question to revise.</p>
+<p>• Classes keep a visible list of open questions that resisted answering, and return to them.</p>
+<h3>Role of AI (general):</h3>
+<p>AI can serve as a brainstorming partner, offering possible questions or other perspectives, and it can quickly show whether a question already has a standard answer. It can offer a view on whether a question is worth asking, but the decision, and responsibility for it, stays with the student. Students remain responsible for selecting, improving, and defending their inquiry questions, and for noticing when an AI has answered a different question from the one they meant.</p>
+<p>Evidence of growth: Students independently develop meaningful questions, explain why they matter, identify what evidence would answer them, and revise a question when its assumptions fail.</p>
+<p>Example: Rather than simply researching the Industrial Revolution, students ask: How did industrialization change the economic value of human skills, and how might AI create similar changes today? When a classmate presses them, they notice that the second half assumes the two cases are alike, and they add a sub-question: What made skills lose value then, and is that cause present now?</p>
+<h3>Critical Track -REASON</h3>
+<h3>Explain, Analyze, Model, and Connect Ideas Logically</h3>
+<h3>Essential Question: How do I make sense of what I am learning, and does my reasoning hold up?</h3>
+<p>Reasoning moves students beyond identifying information toward understanding relationships, constructing explanations, and developing logical arguments. It opens the critical track, and it divides that track&#x27;s work with Validate. Reason asks whether an explanation holds together internally: does each step follow, and where is the weakest inference? Validate asks whether it survives outside testing: does the evidence support it, and what counterexample or competing explanation would defeat it?</p>
+<p>Students learn to connect ideas, analyze evidence, recognize patterns, compare alternatives, construct models, and explain why conclusions follow from particular information. This capability matters especially because AI can generate convincing explanations even when they are wrong. Students need reasoning of their own to tell whether an explanation actually makes sense.</p>
+<p>Questions that do the most work here: • How do I know the conclusion follows?</p>
+<p>A sound inference states a claim, the reason for it, a general rule with an example where it holds, how the rule applies here, and the conclusion.</p>
+<p>Fluent explanations tend to skip the middle steps. Asking students to name the general rule, and an example where it holds, exposes reasoning that sounds right but rests on nothing.</p>
+<p>• Where is my weakest step? Reasoning improves when a partner&#x27;s job is to find the weakness in it. Students who reason this way build explanations that anticipate objections, not explanations that merely sound complete.</p>
+<p>Models need the third question too. Every model is an analogy, and it holds only where the real system shares the feature that makes the model work. A strong explanation of the wrong phenomenon is still wrong, which is the first question&#x27;s concern.</p>
+<p>In the classroom: • Students explain the processes they use to reach conclusions, including the general rule each step relies on.</p>
+<p>• Teachers emphasize relationships, underlying principles, and conceptual connections.</p>
+<p>• Students compare different interpretations and approaches.</p>
+<p>• Students construct arguments, mathematical models, scientific explanations, and logical representations, and say where each model stops applying.</p>
+<p>• Students explain their reasoning to a partner whose job is to find the weakest step, then swap roles.</p>
+<p>Role of AI (general): AI can offer alternative models, competing explanations, or possible approaches to a problem, and it can be asked to find gaps in a student&#x27;s chain of reasoning. Students judge these possibilities using their own reasoning and disciplinary knowledge. An AI explanation that skips the general rule or offers no example is a prompt for the student to supply them.</p>
+<p>Evidence of growth: Students can explain not only what they concluded but why, including the assumptions, the general rules, and the limits of their reasoning. They can find the weakest inference in their own reasoning and repair it.</p>
+<p>Example: A science student analyzes environmental data, identifies possible relationships, and develops an explanatory model. Her partner asks what would have to be true for the correlation to mislead. She identifies a confounding variable, tests for it, and revises the model&#x27;s claim from cause to association.</p>
+<h3>Critical Track -VALIDATE</h3>
+<h3>Check Evidence, Test Reliability, Detect Errors, and Justify Conclusions</h3>
+<h3>Essential Question: How do I know whether this is correct?</h3>
+<p>Validate is an increasingly important intellectual skill now that sophisticated information can be generated almost instantly. Students must learn to evaluate the accuracy, credibility, assumptions, limitations, and consequences of information and ideas. That includes their own work, examined as carefully as anything produced by others or by AI.</p>
+<p>Validation is the most metacognitive of the six capabilities. It asks students to notice what they do not yet know, and to recognize the feeling that something does not add up. It is more than spotting factual errors. It involves evaluating evidence, examining methods, testing assumptions, considering alternative explanations, and understanding uncertainty.</p>
+<p>Questions that do the most work here: • How do I know this?</p>
+<p>Validation begins by asking what a claim rests on: observation, inference, comparison, or someone&#x27;s word. AI-generated claims should be treated as provisional until checked, and students often cannot inspect where they came from, so they need the scrutiny any secondhand claim needs. What is the source? How could it know? What independent check could confirm it? A student who notices a doubt has begun to validate, not failed.</p>
+<p>• Can I answer the best case against my conclusion? A student has validated a conclusion only after testing it against the strongest outside challenge (contrary evidence, a counterexample, or a competing explanation) and answering that challenge, not a weak version of it. Working in pairs whose job is to challenge each other turns this into a habit rather than an exercise.</p>
+<p>The other two questions catch common AI errors: a claim that is true where it came from but not where it is used (does this apply here?), and a confident answer to a slightly different question (was my question answered?).</p>
+<p>In the classroom: • Students verify information using reliable sources and appropriate methods, and label the means of knowing behind each claim.</p>
+<p>• Teachers introduce deliberately flawed arguments, models, or AI-generated responses for analysis.</p>
+<p>• Students identify assumptions, contradictions, and weaknesses in reasoning.</p>
+<p>• Students distinguish well-supported conclusions from plausible but unsupported claims.</p>
+<p>• Before defending a conclusion, students write the strongest case against it.</p>
+<p>• Students review one another&#x27;s work using the same standards they apply to AI output.</p>
+<p>Role of AI (general): AI can generate arguments, critiques, and competing interpretations for students to examine, and it can be asked for the strongest objection to a student&#x27;s conclusion. It can also help with verification. But because AI-generated claims are provisional until checked, confirmation must come from an independent means: a primary source, a calculation, an observation, a disciplinary method. The same applies to an AI&#x27;s explanation of how it reached an answer. That account is not a record of what happened inside the model, and it should be treated as provisional like any other AIgenerated claim.</p>
+<p>Evidence of growth: Students recognize errors and can say how they know what they claim. They explain why claims are or are not credible, state and answer the strongest objection to their conclusions, and revise when the objection wins.</p>
+<p>Example: Students examine two AI-generated historical explanations. They label each claim by how it could be known and check those claims against primary sources. They find that one explanation relies on a precedent from a different century whose conditions did not hold. They construct a more defensible interpretation, then defend it against a classmate assigned to argue the other side.</p>
+<h3>Generative Track -CREATE</h3>
+<h3>Design, Synthesize, Innovate, and Build New Solutions</h3>
+<h3>Essential Question: What can I develop using what I have learned, and how will I know it works?</h3>
+<p>Create emphasizes the ability to combine knowledge, reasoning, and judgment to produce something purposeful. It completes the generative track that began with Question: the problem a student identified becomes the thing they build in response.</p>
+<p>Students move beyond responding to existing questions and begin developing original approaches, solutions, products, interpretations, or systems. Creativity when AI is available requires more than generating an impressive final product. Students should show real control over the creative process: identifying objectives, choosing approaches, weighing alternatives, making decisions, and improving their work. A product that has not passed through Validate is a draft, not a result.</p>
+<p>Questions that do the most work here: • Am I solving the right problem?</p>
+<p>A well-made solution to a misframed problem is a failure that looks like a success. The question comes back at the start of every design.</p>
+<p>• How will I know it works? A product&#x27;s claims about itself need the same scrutiny as any other claim. Students decide in advance what observation or test would show the design succeeding or failing.</p>
+<p>Two more keep creation honest: whether a borrowed solution fits this setting, and what the strongest criticism of the design is. Students seek that criticism before release, not after.</p>
+<p>In the classroom: • Students develop products, research projects, artistic work, models, and solutions to authentic problems.</p>
+<p>• Teachers encourage experimentation, iteration, and thoughtful risk-taking.</p>
+<p>• Students collaborate across disciplines when appropriate, and divide creative work so that each contributor can explain the whole.</p>
+<p>• Students state in advance how they will test whether the product works, and then test it.</p>
+<p>• Students explain and defend the decisions they made during the creative process, including against a structured critique.</p>
+<p>Role of AI (general): AI can support prototyping, coding, drafting, modeling, research, and revision, and it can surface existing solutions to adapt. Students remain responsible for the purpose, direction, quality, and ethical implications of the work. They also decide whether a borrowed or generated solution fits the problem they actually have.</p>
+<p>Evidence of growth: Students create purposeful work and can explain the reasoning, decisions, revisions, and knowledge behind the final product, including how they know it works and how they answered the strongest criticism of it.</p>
+<p>Example: Students design an AI-supported educational application that addresses a learning problem they identified. Before building, they check whether the problem they chose is the one learners actually have. After building, they test the application with users, identify its limitations, and revise the design based on evidence. Students show that their understanding extends beyond the specific examples, assignments, and circumstances in which they first learned it. A student may complete a familiar task through memorization, repeated practice, or technological help. Transfer requires recognizing when earlier learning is relevant to a new problem, and adapting it appropriately.</p>
+<h3>Summit -TRANSFER</h3>
+<h3>Apply Learning Independently in Unfamiliar Contexts</h3>
+<p>The learning-sciences literature distinguishes near transfer (applying a skill to a closely similar task) from far transfer (applying a principle in a different domain or setting). In this framework, near transfer is largely absorbed into Ground and Reason. The Transfer capability refers to far transfer, which is harder to teach and harder to fake. Transfer across contexts is the capability; diffusion, the spread of ideas between learners (discussed under Collaboration below), is one of the main ways it is built.</p>
+<p>Questions that do the most work here: • Does the reason behind the old answer hold here?</p>
+<p>A principle carries from an old case to a new one only if the new case shares the feature that made the principle right in the first place. Surface resemblance is not enough. This test separates transfer from its two failures: missing a principle that applies because the surface looks different, and applying one that does not because the surface looks the same. Teaching transfer therefore includes teaching when not to transfer.</p>
+<p>• What would make the old answer fail here? Before applying a principle across contexts, students argue the other side.</p>
+<p>The other two questions support these. Students name the shared feature and show it is present, rather than asserting a resemblance. And they ask whether an unfamiliar problem is a familiar question restated, which is often where far transfer begins.</p>
+<p>This capability is especially important in a world where technologies, careers, and intellectual demands will keep changing.</p>
+<p>In the classroom: • Teachers introduce unfamiliar problems that require previously learned principles, along with problems that look similar but do not.</p>
+<p>• Students apply concepts across disciplines and real-world situations, naming the feature that makes each application valid.</p>
+<p>• Learning activities gradually reduce instructional scaffolding when appropriate.</p>
+<p>• Students explain how earlier learning shaped their approach to a new challenge, and argue the case that it should not have.</p>
+<h3>Role of AI (general):</h3>
+<p>AI can help students explore applications and reflect on their thinking, and it can retrieve past answers quickly. Judging whether the reason behind a past answer holds in a new case remains the student&#x27;s work. Assessments of independent transfer should include chances to show understanding without AI assistance. Students should also learn to transfer knowledge effectively while using AI in authentic, complex work.</p>
+<p>Evidence of growth: Students independently recognize relevant principles and adapt their knowledge to an unfamiliar situation. They justify why a principle applies, recognize when it does not, and reflect on the results.</p>
+<p>Example: After studying exponential growth in mathematics, students independently recognize and model a related pattern in population dynamics, finance, or the spread of information, explaining how the underlying mathematics applies. Given a case that looks exponential but is not, such as growth that slows as a resource runs out, they identify the missing condition and decline to apply the model.</p>
+<p>A prompted example: Students who had computed the results of a weighted-voting problem and, separately, worked out which weights tip a balance scale, recognized that the two problems share the same mathematical structure, and explained why (Merges, 2010). The task statements were placed side by side and asked students to compare results, so this is prompted comparison, not the unprompted far transfer this capability aims at. It shows what a well-designed bridge looks like; the goal of Transfer is for students to find such bridges without one.</p>
+<p>Why Transfer sits at the top: The highest aim is not just a sophisticated product. It is understanding that stays useful when the problem, environment, or available tools change, along with the judgment to know when it does not. &quot;Top&quot; here means the final test of independence, not the hardest step or the end of a staircase.</p>
+<h3>The Foundation Across All Capabilities</h3>
+<h3>Ethics, Intellectual Agency, Responsibility, Metacognition, and Collaboration</h3>
+<p>These are not additional capabilities. They are foundational expectations that apply throughout the entire learning process, at every tier of the lattice.</p>
+<p>Ethics: Students consider fairness, accuracy, intellectual honesty, privacy, bias, and the consequences of their decisions and technological choices. Intellectual honesty includes engaging the strongest version of a view one rejects. Students practice good-faith disagreement: they state the other side&#x27;s reasoning fairly and treat it with respect, even when they reject it.</p>
+<p>Intellectual Agency: Students develop the confidence and ability to direct their learning, question information, choose appropriate tools, and make independent judgments. Agency begins with owning the question: deciding what to ask, not only answering what is asked.</p>
+<p>Responsibility: Students take ownership of their learning, explain their decisions, acknowledge assistance, and accept accountability for the work they produce. Being responsible for a claim includes being able to say how one knows it. Work containing AI-generated claims the student cannot account for is work the student has not yet taken responsibility for.</p>
+<p>Metacognition: Students monitor their own understanding. They know what they know and do not know, notice when an explanation stops making sense, recognize when a new problem resembles one they have solved before, and judge when a tool is helping and when it is doing the thinking for them. This is Bloom&#x27;s fourth knowledge dimension, and the four questions are its working tools: Is this the right question? How do I know? Does this apply here? What is the best argument against me? A student who cannot tell the difference between understanding something and having read a fluent explanation of it will struggle at every tier. Metacognition also comes in two kinds that the framework treats differently. Self-monitoring means reading one&#x27;s own work as a careful outsider would and noticing that something does not add up; it can be taught, and a teacher can check it. Introspective self-report (&quot;I get it,&quot; &quot;I&#x27;m confused&quot;) is harder to verify, and people sometimes sense that something is wrong and then supply an explanation after the fact (Nisbett &amp; Wilson, 1977). Recent research on AI models draws the same line: a model that catches its own error by rereading what it wrote is monitoring its output, not looking inward (Brubaker, 2026; Patel &amp; Brubaker, 2026). The framework builds on self-monitoring and treats self-report as weak evidence on its own. Low reported doubt is also not the same as no doubt. Students tend to default to &quot;no questions,&quot; so reporting confusion has to cost them nothing.</p>
+<p>Collaboration: Much of the questioning, reasoning, and validating in a real classroom happens between students, not between a student and a tool. Explaining an idea to a peer, defending a question, and reviewing a classmate&#x27;s work are among the most reliable ways to surface the gap between a polished product and genuine understanding. The framework treats peer interaction as a primary setting for growth, not an add-on.</p>
+<p>Research on students solving mathematics problems together in a text-only online environment found that ideas travel: a solution, a notation, or an organizing scheme first appears in one group&#x27;s work and is later taken up and extended by another group that saw it in a shared space (Merges, 2010; Maher, Sran &amp; Yankelewitz, 2010). This is diffusion: ideas spreading between learners. It is one of the main ways transfer across contexts develops, because an idea a student takes up from a peer may be what that student later carries into a new problem on their own. It also happened entirely through typed text and drawings, without audio or video. Students now reason with AI in the same medium, but the analogy has a limit: in those studies, ideas traveled between peers who each understood something, and an AI tool is not that kind of partner. The shared medium suggests that text-based reasoning with AI can carry real thinking; it does not show that it will.</p>
+<p>Network research explains why diffusion depends on how a group is connected. Close-knit groups tend to close in on themselves, so ideas passed around inside them are largely redundant. New information usually crosses between groups through weaker ties, such as acquaintances (Granovetter, 1973). In the source study, each problem-solving room was a close-knit group, and the shared wiki acted as a weak tie between rooms: the color scheme and the notation moved between rooms through the wiki, not through direct contact between the groups (Merges, 2010).</p>
+<p>A limit applies. Weak ties spread information well, but practices that people adopt only after seeing several trusted others adopt them spread better through dense, overlapping networks (Centola &amp; Macy, 2007). Hearing about an idea through a weak tie is diffusion; it is not yet adoption, and not yet transfer. For classrooms, this argues for both kinds of structure: stable groups that build trust and reinforce new habits, and deliberate links between groups (rotating membership, jigsaw tasks, gallery walks, shared workspaces) that bring new ideas in.</p>
+<p>These expectations should appear throughout curriculum design, instruction, assessment, and classroom discussion.</p>
+<p>A student who produces sophisticated work with AI but cannot explain the work, say how they know it is accurate, or accept responsibility for its conclusions has not yet shown the full capabilities this framework describes.</p>
+<h3>Three Lenses on Student Achievement</h3>
+<p>The six capabilities describe what students develop. The three lenses describe how teachers can know it. They are the framework&#x27;s answer to the question that opened this document: how to separate the sophistication of the work from the sophistication of the thinking.</p>
+<p>The lenses are best understood as the question how do I know? turned on the teacher. For most of the history of schooling, a finished product served as evidence about the student who made it: a sophisticated essay vouched for a sophisticated writer. AI has made that evidence much less reliable.</p>
+<p>The three lenses replace it with practical ways of finding out: watching the student perform without the tool, examining how the student worked with it, and seeing whether the understanding holds up in a case the student has never met.</p>
+<p>Every capability can be observed through each lens, and a full picture of a student requires all three. All three rely on evidence that someone other than the student can observe. A student&#x27;s own account of their understanding is useful, but it is never the evidence on its own.</p>
+<p>Lens What it asks How the teacher comes to know What it reveals Independent Understanding What can the student explain, reason through, or perform without AI assistance? Direct observation of the student&#x27;s own performance Whether the foundation is real: Ground, Reason, and Validate as the student&#x27;s own</p>
+<h3>AI-Assisted Performance</h3>
+<p>What can the student accomplish when appropriately using AI, and how well does the student direct and evaluate that assistance?</p>
+<p>Inference from the record of the work</p>
+<p>Whether the student is driving the tool or being driven by it: judgment, agency, and responsibility in practice</p>
+<h3>Independent Knowledge Transfer</h3>
+<p>Can the student apply earlier learning to an unfamiliar problem without the original instructional supports?</p>
+<p>Observation of performance on a problem the student has not met Whether understanding survives a change of context: the summit of the lattice</p>
+<p>The four questions also discipline how the lenses are used: • Are we assessing the right thing?</p>
+<p>Before choosing a lens, ask whether the task calls for the capability we mean to see, or for something easier to grade.</p>
+<p>• Does one result apply beyond its task? A student who transfers well in one unit has shown transfer there. Treating that result as a general trait is an analogy that needs checking.</p>
+<p>• What is the strongest alternative reading of the evidence? Before concluding that a student does or does not understand, a teacher states the best competing explanation. A strong product may reflect skilled AI use rather than understanding; a weak independent performance may reflect anxiety or an unfamiliar format rather than a lack of understanding.</p>
+<h3>Seeing the capabilities in process, not just in product</h3>
+<p>Each lens is easier to apply when teachers look at the record of the work (chat logs, revision histories, shared workspaces, AI conversation transcripts) rather than only at the finished product. A finished product shows what was produced; a record shows an idea arriving, being questioned, being tested, and being adopted or dropped. A record is evidence of process, not proof of understanding. It shows what a student did and tells the teacher where to look, but it cannot by itself show what the student grasped.</p>
+<p>There is a tested method for reading such records. Research on online collaborative mathematics (Merges, 2010) traced how ideas moved between student groups through a shared wiki. It coded every chat entry, textbox, and drawing with an adapted version of the Interaction Analysis Model (Gunawardena, Lowe &amp; Anderson, 1997). The model&#x27;s five phases map closely onto the taxonomy&#x27;s capabilities:</p>
+<p>Interaction phase (Gunawardena et al.) What it looks like in a record</p>
+<p>Taxonomy capability 1. Sharing or comparing information Stating an observation; adding text or an image based on something seen Ground 2. Discovering dissonance or inconsistency Noticing disagreement; asking a clarifying question Question 3. Negotiating meaning, coconstructing Working out what a term or image means; proposing a new idea Reason 4. Testing the proposed synthesis Checking the new idea against prior knowledge, experience, or other sources Validate 5. Agreement and application Summarizing what was learned; a metacognitive statement; advancing the solution Create (and near transfer at most)</p>
+<p>The four questions show up in a record in recognizable forms. A clarifying question in phase 2 asks whether the question is right. A challenge to a partner&#x27;s claim in phases 3 and 4 is the strongestargument question, and a check against another source is how do I know? Phase 5 is where does this apply here? belongs: the group applied its new idea, but was the application warranted? Phase 5 captures application within the same problem, which is near transfer at most. Far transfer, and the diffusion of ideas between groups, have to be traced across problems and across groups, as the original study did.</p>
+<p>Two findings from that line of research matter here. First, the format of the task determines which phases appear. The original study found that a debate format produced almost entirely phase-1 contributions and very little testing or metacognition, so students never reached the phases this taxonomy values most. The distinction that matters is between debate aimed at understanding and debate aimed at winning. Seeking the strongest objection in order to understand is the first kind; defending an assigned side is often the second. An assignment that only asks for a product will mostly produce Ground-level evidence, however sophisticated the product looks.</p>
+<p>Second, diffusion between groups became visible only when the coding was extended to images and workspace artifacts, not just text. One group adopted another group&#x27;s use of color as an organizing scheme, and a third revised its notation after reading another group&#x27;s summary. That is a change in how they communicated, which, following Sfard (2000), is a change in how they were thinking.</p>
+<p>For the AI era, the same move applies to the student-AI transcript, with the same limit. A teacher who reads it can see whether the student asked, tested, and revised, or accepted the first fluent answer. That is process evidence, and it belongs to the AI-assisted lens. It does not establish understanding, and a student who knows the log will be read can perform questioning for the log. Understanding is established by the other two lenses: the student explains the idea without the tool, and applies it to a problem the tool never saw. The record&#x27;s job is to show the teacher where to probe with those two lenses, and to make a gap between process and understanding visible when it exists.</p>
+<p>A single assignment rarely serves all three lenses well. A unit should. Teachers can plan so that, across a sequence of tasks, each lens is applied at least once, and so that the AI-assisted and independent views can be compared for the same student. A large gap between the two is often diagnostic: it can mark the point where AI is substituting for understanding rather than extending it. Before drawing that conclusion, ask what else could explain the gap.</p>
+<p>These lenses should complement rather than replace disciplinary standards and existing assessment practices.</p>
+<h3>What This Means for Teachers</h3>
+<p>The AI-Era Learning Taxonomy does not suggest that teachers should abandon established instructional methods or bring AI into every activity. Instead, it invites teachers to ask of their own designs the same questions the framework asks of students.</p>
+<h3>1. What intellectual capability are students developing, and is that the right aim for this unit?</h3>
+<p>Identify which capabilities an activity emphasizes. A lesson may involve several, and foundational learning remains essential even when students are working on sophisticated projects. The same check applies to the teacher&#x27;s own question: an activity can be well designed for a goal that is not the one that matters most.</p>
+<h3>2. What role should AI play in developing that capability?</h3>
+<p>Decide whether AI should provide explanations, feedback, practice, alternatives, or collaborative support. There will also be situations where removing AI assistance is educationally necessary. Practices borrowed from another school, another course, or a published policy deserve a check: what made the practice work there, and is that condition present in this classroom?</p>
+<p>3. What evidence will show genuine learning, and how will I know?</p>
+<p>Apply the three lenses. Consider how students will show their understanding, reasoning, judgment, and ability to transfer knowledge, rather than relying only on the quality of a finished product. Name the way of knowing each piece of evidence provides.</p>
+<h3>4. What is the strongest case against this design?</h3>
+<p>Before teaching a unit, ask a colleague to argue against it: where students could succeed without learning, where AI could do the work, where the assessment would mislead. Departments that review units this way practice the Validate capability they ask students to develop.</p>
+<h3>From Path to Map: What a Teacher Now Needs to Know</h3>
+<p>Teachers have traditionally needed to know the path their students travel: what was taught before this course, what comes next, and how this course fits between them. That knowledge is local, and a scopeand-sequence document supplies most of it.</p>
+<p>Transfer changes what a teacher needs to know. If the goal is for students to apply learning in unfamiliar contexts, then those contexts are, by definition, mostly outside this course: in other departments, in problems students bring from outside school, and in work they do with AI tools the teacher never sees.</p>
+<p>A teacher who knows only the segment before and the segment after cannot design for transfer and may not recognize it when it happens.</p>
+<p>The knowledge required is a map rather than a path: where else does this idea live, under what names, and what does it look like there? The weighted-voting example above is a case in point. Students connected a voting problem to a balance-scale problem because the two were placed side by side. A teacher who knew the second problem existed could build that bridge; one who did not, could not.</p>
+<p>This adds a fifth question to the four above: 5.</p>
+<p>Where else does this knowledge live, and would I recognize it there?</p>
+<p>Identify the concepts in this course that recur elsewhere in the school and beyond, the names they go by in those places, and the forms they take. A map of application is a list of cases where the reason behind a principle holds. Building it means recording not only where else an idea appears, but where it genuinely applies and where it only seems to. Share that map with colleagues; a network of application is a faculty asset, not a private one. Expect students&#x27; own networks, especially those that run through AI tools, to be wider than yours, and design tasks that bring evidence of distant application back into the course.</p>
+<p>This view has a lineage. Bruner&#x27;s spiral curriculum (1960) loops the path back on itself but keeps it a single path. Perkins and Salomon&#x27;s (1992) &quot;high-road&quot; transfer depends on deliberate bridging to other contexts, which a teacher can only do to contexts they know. Siemens&#x27; connectivism (2005) argues that in a networked world, knowing where knowledge lives and how to reach it is itself a form of knowing. Whatever its standing as a theory of learning, it is a fair description of what teachers now need to know about their content. The lattice diagram makes the same argument for students; this section makes it for the people who teach them.</p>
+<h3>The Role of AI Is Discipline-Specific</h3>
+<p>The Role of AI (general) notes under each capability are deliberately generic. They describe what AI can do for learning in the abstract, not what it does in a particular subject.</p>
+<p>The TPACK framework (Mishra &amp; Koehler, 2006) makes the point that technology integration cannot be judged apart from content: what a teacher needs to know sits at the intersection of technology, pedagogy, and the discipline itself. The same holds for students. Validating an AI-generated proof in mathematics, an AI-generated source summary in history, and an AI-generated passage in English are different intellectual acts, with different standards of evidence, different failure modes, and different tools for checking.</p>
+<p>The question of how we know explains why. Disciplines differ most in how they come to know: mathematics by proof, the sciences by observation and experiment, history by weighing testimony from sources, the arts by trained perception. A discipline&#x27;s answer to how do we know? determines what validating an AI claim requires in that subject.</p>
+<p>Each department should therefore write its own version of the Role of AI note for each capability, by answering the four questions for its discipline: • What counts as a well-posed question in our discipline, and what does a fluent answer to the wrong question look like here?</p>
+<p>• How do we come to know things in our discipline, and which of those ways can students use to check AI without relying on AI? • When does a method or result from one problem genuinely carry over to another in our subject, and when does it only appear to? • What are the standing debates in our field, where is AI most likely to substitute for understanding in our subject, and how will we notice?</p>
+<p>Drafting these department-specific notes is a natural first professional-learning activity under the framework. The generic notes in this document are placeholders until that work is done.</p>
+<p>This framework and TPACK work at different levels: TPACK describes teacher knowledge, and this taxonomy describes student capability. A school can use both: TPACK to shape how faculty prepare to teach with AI, and this taxonomy to shape what students are expected to become.</p>
+<h3>Putting the Framework Into Practice</h3>
+<p>Faculty can begin by selecting one existing unit rather than attempting to redesign an entire course.</p>
+<p>Where possible, a few colleagues should start together. New teaching practices are the kind of change that spreads through clusters of colleagues who reinforce one another, not through a single announcement (Centola &amp; Macy, 2007).</p>
+<p>For that unit: 1.</p>
+<p>Identify the essential foundational knowledge students should retain, and the reasons that make it true (Ground). For each item, decide how students will come to know it: by deriving it, observing it, or weighing sources. 2. Develop at least one opportunity for students to generate their own questions, and one for them to critique a question they were given (Question). 3. Include tasks that require students to explain their reasoning to a partner whose job is to find the weakest step (Reason). 4. Introduce an opportunity to validate information, evidence, an AI-generated response, or a classmate&#x27;s work, including stating the strongest objection to a conclusion. Before students check, have them rate their confidence, then compare the rating with the result; calibration is a metacognitive skill a teacher can see (Validate). 5. Provide an opportunity for students to create, design, or improve something meaningful, with a test they set in advance (Create). 6. End with an unfamiliar task that provides evidence of independent transfer, and include one problem that looks similar but does not fit (Transfer). 7. Check that the unit as a whole applies all three lenses at least once and asks each of the four questions at least once. 8. Before teaching the unit, ask a colleague to make the strongest case against it.</p>
+<p>Not every individual lesson needs to cover all six capabilities. The framework should guide learning across a sequence of lessons, units, and experiences.</p>
+<h3>A student-facing version.</h3>
+<p>The four questions can be posted in a classroom and asked of any piece of work, by the student, a partner, or the teacher: • Am I asking the right question?</p>
+<p>• How do I know this?</p>
+<p>• Does this answer really fit this case?</p>
+<p>• What is the best argument against me? They work with or without AI. Asked of an AI response, they become the critical track in miniature.</p>
+<p>Teachers can then examine student work and discuss which activities seemed to develop deeper understanding and where students continued to struggle. The most useful comparison is between the same student&#x27;s AI-assisted work and independent work on related tasks. When the two differ, the department&#x27;s first task is to state the competing explanations before settling on one.</p>
+<p>Departments can run the discipline-specific Role of AI exercise described above in parallel, so that the second round of unit design draws on subject-level guidance rather than the generic notes in this document.</p>
+<h3>Our Long-Term Goal</h3>
+<p>The AI-Era Learning Taxonomy is a proposed framework for educational exploration and improvement, not yet an empirically validated replacement for Bloom&#x27;s Taxonomy. Like any such framework, its boundaries are somewhat fuzzy: Reason and Validate overlap, and a good question depends on reasoning. The framework earns its keep if its distinctions help teachers design and observe, not if they survive every edge case. Its value will depend on how well teachers use it to design learning, observe student growth, and investigate whether it produces stronger understanding and transfer.</p>
+<p>The objective is not to make students better users of artificial intelligence alone.</p>
+<p>It is to develop learners who have the foundational knowledge, curiosity, reasoning, judgment, creativity, and independence to thrive in a world where intelligent tools are increasingly available.</p>
+<p>Ultimately, education should prepare students not only to answer questions or produce sophisticated work. It should prepare them to ask whether they are asking the right question, to know how they know, to judge when what they have learned applies to a new case, to argue honestly against their own conclusions, and to apply what they know to problems they have never met before.</p>
+<h3>The Framework Under Its Own Questions</h3>
+<p>A framework that asks students these four questions should be able to answer them about itself.</p>
+<p>Are we asking the right question? The framework&#x27;s opening question is about assessment: how to tell the quality of the work from the quality of the thinking. That is a practical starting point, but it is narrower than the question behind it: what is worth learning when answers are cheap? A school that adopts the framework only as an assessment tool will have used part of it.</p>
+<h3>How do we know what we claim?</h3>
+<p>Most of the framework&#x27;s claims rest on argument and on prior research, much of it from before AI tools were widely available. Its evidence from student work comes mainly from one study of collaborative mathematics. The framework currently stands on inference and secondhand evidence. A pilot is meant to supply what is missing: direct observation of students learning under it.</p>
+<p>Does a past answer apply to this new case? The framework borrows findings from human collaboration and from transfer research. Whether those findings hold for students learning alongside AI is an open question, and the framework should not assume that they do. The same test applies to the four questions: they come from scholarly practice among adults, and asking them of children is an analogy that classrooms will need to test.</p>
+<h3>What is the strongest argument against it?</h3>
+<p>The framework records the best objections and keeps them: • Bloom&#x27;s already covers this.</p>
+<p>The revised taxonomy includes Evaluate, Create, and a metacognitive knowledge dimension, so the AI-Era taxonomy may be relabeling existing categories. Question and Transfer are not in Bloom&#x27;s, and the three lenses address assessment, which Bloom&#x27;s does not; but the overlap is real.</p>
+<p>• Generic thinking skills may not exist. Much cognitive research holds that critical thinking is largely domain-specific: a student who validates well in chemistry may not in history (Willingham, 2007). A capability framework risks implying otherwise. The discipline-specific notes are the framework&#x27;s answer, and they are not yet written.</p>
+<p>• Far transfer is rare and hard to observe. A long line of research finds that far transfer seldom happens spontaneously (Detterman, 1993). Placing it at the summit makes the framework&#x27;s highest goal its least measurable one.</p>
+<p>• The AI framing may date quickly. The capabilities are older than AI; the name may need to change before they do.</p>
+<p>These objections are not settled. They stay in the document because they are the questions a pilot should be designed to test.</p>
+<h3>Conclusion</h3>
+<p>Generative AI has not made Bloom&#x27;s categories wrong; it has made the inference from a student&#x27;s work to a student&#x27;s thinking unreliable by default. This paper has proposed the AI-Era Learning Taxonomy as a response, and it makes four contributions. First, it adds two capabilities Bloom&#x27;s does not name: Question, because forming a worthwhile inquiry matters more when answers are cheap, and Transfer, recast as the test of independence across contexts rather than the top of a staircase. Second, it adds an epistemic dimension, four questions about framing, warrant, scope, and opposition, which turn each capability into a habit of mind. Third, it specifies three lenses for gathering evidence of learning that does not rest on the finished product, each relying on evidence that someone other than the student can observe. Fourth, it separates transfer, a learner carrying understanding into a new case, from diffusion, the movement of ideas between learners, and draws on network research to explain how classrooms can support both.</p>
+<p>The framework is unvalidated. Its claims rest on argument, prior research, and one study of collaborative mathematics, and the strongest objections to it remain open: its overlap with Bloom&#x27;s, the domain-specificity of thinking skills, and the rarity of far transfer. The next step is a classroom pilot designed to test those objections. It should ask whether units designed with the framework differ from units designed without it, whether the gap between a student&#x27;s AI-assisted and independent work predicts later independent performance, and whether teachers can reliably tell Reason from Validate in student work. Departments&#x27; discipline-specific notes will be the first test of whether the framework can do real work in particular subjects.</p>
+<p>The aim is not better users of AI. It is learners who can ask whether they are asking the right question, say how they know, judge when what they have learned applies, and answer the strongest argument against themselves.</p>
+<h3>References</h3>
+<p>Anderson, L. W., &amp; Krathwohl, D. R. (Eds.). (2001). A taxonomy for learning, teaching, and assessing: A revision of Bloom&#x27;s taxonomy of educational objectives. Longman.</p>
+<p>Bereiter, C. (2002). Education and mind in the knowledge age. Lawrence Erlbaum Associates.</p>
+<p>Brubaker, B. (2026, November 4). New research tests whether AI models know their own thoughts. Quanta Magazine. https://www.quantamagazine.org/new-research-tests-whether-ai-models- know-their-own-thoughts-20261104/</p>
+<p>Bruner, J. S. (1960). The process of education. Harvard University Press.</p>
+<p>Centola, D., &amp; Macy, M. (2007). Complex contagions and the weakness of long ties. American Journal of Sociology, 113(3), 702-734.</p>
+<p>Dasti, M., &amp; Phillips, S. (2017). The Nyāya-sūtra: Selections with early commentaries. Hackett Publishing Company. (Original work by Akṣapāda Gautama composed ca. 2nd century CE)</p>
+<p>Detterman, D. K. (1993). The case for the prosecution: Transfer as an epiphenomenon. In D. K. Detterman &amp; R. J. Sternberg (Eds.), Transfer on trial: Intelligence, cognition, and instruction. Ablex.</p>
+<p>Granovetter, M. S. (1973). The strength of weak ties. American Journal of Sociology, 78(6), 1360-1380.</p>
+<p>Gunawardena, C. N., Lowe, C. A., &amp; Anderson, T. (1997). Analysis of a global online debate and the development of an interaction analysis model for examining social construction of knowledge in computer conferencing. Journal of Educational Computing Research, 17(4), 397-431.</p>
+<p>Holzer, E., &amp; Kent, O. (2013). A philosophy of havruta: Understanding and teaching the art of text study in pairs. Academic Studies Press.</p>
+<p>Maher, C. A., Sran, M., &amp; Yankelewitz, D. (2010). Building an inductive argument. In C. A. Maher, A. B. Powell, &amp; E. B. Uptegrove (Eds.), Combinatorics and reasoning: Representing, justifying and building isomorphisms. Springer.</p>
+<p>Matilal, B. K. (1998). The character of logic in India (J. Ganeri &amp; H. Tiwari, Eds.). State University of New York Press.</p>
+<p>Merges, K. R. (2010). Tracing knowledge transfer through a wiki in an online, synchronous environment [Doctoral dissertation, Rutgers University]. https://doi.org/10.7282/T3MP52XD</p>
+<p>Mishra, P., &amp; Koehler, M. J. (2006). Technological pedagogical content knowledge: A framework for teacher knowledge. Teachers College Record, 108(6), 1017-1054.</p>
+<p>Nisbett, R. E., &amp; Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. Psychological Review, 84(3), 231-259.</p>
+<p>Patel, S. (Host), &amp; Brubaker, B. (Guest). (2026, November 10). Do AI models know what they&#x27;re thinking about? [Audio podcast episode]. In The Quanta Podcast. Quanta Magazine. https://podcasts.apple.com/us/podcast/do-ai-models-know-what-theyre-thinking- about/id1021340531?i=1000800978770</p>
+<p>Perkins, D. N., &amp; Salomon, G. (1992). Transfer of learning. In T. Husén &amp; T. N. Postlethwaite (Eds.), International encyclopedia of education (2nd ed.). Pergamon Press.</p>
+<p>Sfard, A. (2000). Steering (dis)course between metaphors and rigor: Using focal analysis to investigate an emergence of mathematical objects. Journal for Research in Mathematics Education, 31(3), 296- 327.</p>
+<p>Siemens, G. (2005). Connectivism: A learning theory for the digital age. International Journal of Instructional Technology and Distance Learning, 2(1), 3-10.</p>
+<p>Stahl, G. (2006). Group cognition: Computer support for building collaborative knowledge. MIT Press.</p>
+<p>Toulmin, S. E. (1958). The uses of argument. Cambridge University Press.</p>
+<p>Wiggins, G., &amp; McTighe, J. (2005). Understanding by design (Expanded 2nd ed.). ASCD.</p>
+<p>Willingham, D. T. (2007). Critical thinking: Why is it so hard to teach? American Educator, 31(2), 8-19.</p>
+<p>Figure 1. The AI-Era Learning Taxonomy lattice. Ground is the foundation; Question and Create form the generative track; Reason and Validate form the critical track; Transfer sits at the summit as the test of independence across contexts, not as the hardest or final step. Five expectations apply across all capabilities.</p>
+<p>Essential Question: Can I use what I have learned when the circumstances change, and can I tell when it no longer applies?Transfer is the culminating aim of the proposed taxonomy. Both tracks lead here: the generative track supplies the habit of seeing problems and building responses, and the critical track supplies the judgment to know whether a response is sound. Transfer is what remains when the scaffolding, the familiar examples, and the tools are taken away.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
