@@ -77,6 +77,7 @@
   "y3vka_v1",
   "y7hpj_v1",
   "yzkg9_v1",
+  "z79md_v1",
   "zamb3_v1",
   "ztdj6_v1",
   "zubx7_v1"
@@ -160,6 +161,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (package_skill.py, package_skill.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "z79md_v1",
+   "title": "A Role-Aware Explainable AI Dashboard for At-Risk Student Classification: Design and Technical Evaluation on the Open University Learning Analytics Dataset",
+   "url": "https://osf.io/preprints/edarxiv/z79md_v1/",
+   "published": "2026-11-17T03:24:10.874680",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 6 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (seed_stability.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

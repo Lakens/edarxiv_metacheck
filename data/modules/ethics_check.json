@@ -77,6 +77,7 @@
   "y3vka_v1",
   "y7hpj_v1",
   "yzkg9_v1",
+  "z79md_v1",
   "zamb3_v1",
   "ztdj6_v1",
   "zubx7_v1"
@@ -330,6 +331,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "z79md_v1",
+   "title": "A Role-Aware Explainable AI Dashboard for At-Risk Student Classification: Design and Technical Evaluation on the Open University Learning Analytics Dataset",
+   "url": "https://osf.io/preprints/edarxiv/z79md_v1/",
+   "published": "2026-11-17T03:24:10.874680",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]
