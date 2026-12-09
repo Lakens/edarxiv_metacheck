@@ -201,6 +201,22 @@
      "note": "Replication, outcome: failed. Loibl, K., & Leuders, T. (2024). Can failure be made productive also in Bayesian reasoning? A conceptual replication study. Instructional Science, 53(6), 1739–1758."
     }
    ]
+  },
+  {
+   "id": "hpfj8_v1",
+   "title": "Self-Directed Language Learning: An Integrated Adaptive Method",
+   "url": "https://osf.io/preprints/edarxiv/hpfj8_v1/",
+   "published": "2026-11-17T02:39:30.095090",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "M. J. Munro and T. M. Derwing, \"Foreign accent, comprehensibility, and intelligibility in the speech of second language learners,\" Language Learning, vol. 45, no. 1, pp. 73-97, 1995. DOI: 10.1111/j.1467-1770.1995.tb00963.x",
+     "link": "https://doi.org/10.1111/lang.12451",
+     "note": "Replication, outcome: successful. Huensch, A., & Nagle, C. (2021). The Effect of Speaker Proficiency on Intelligibility, Comprehensibility, and Accentedness in L2 Spanish: A Conceptual Replication and Extension of Munro and Derwing (1995a). Language Learning, 71(3), 626–668. Portico."
+    }
+   ]
   }
  ]
 }

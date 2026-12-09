@@ -2719,7 +2719,7 @@
    ],
    "published": "2026-11-17T02:39:30.095090",
    "url": "https://osf.io/preprints/edarxiv/hpfj8_v1/",
-   "checked": "2026-12-09T07:25:08+00:00",
+   "checked": "2026-12-09T14:28:58+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "yellow",
@@ -2737,7 +2737,7 @@
     "reproducibility_check": "na",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
-    "ref_replication": "na"
+    "ref_replication": "info"
    }
   }
  ]
