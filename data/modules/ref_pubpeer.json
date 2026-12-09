@@ -69,6 +69,7 @@
   "trm7f_v2",
   "u284d_v2",
   "vcqdm_v1",
+  "vz498_v1",
   "x8ybj_v1",
   "xhf9w_v2",
   "xqf8r_v1",
@@ -288,6 +289,22 @@
      "reference": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), 100779. https://doi.org/10.1016/j.patter.2023.100779",
      "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
      "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
+    }
+   ]
+  },
+  {
+   "id": "vz498_v1",
+   "title": "Beyond the Course Shell: The Survival Conditions of Legacy Learning Management Systems in the AI Era",
+   "url": "https://osf.io/preprints/edarxiv/vz498_v1/",
+   "published": "2026-11-17T03:19:37.708425",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Shahzad, T., Mazhar, T., Tariq, M., Ahmad, W., Ouahada, K., & Hamam, H. (2025). A comprehensive review of large language models: Issues and solutions in learning environments. Discover Sustainability, 6. https://doi.org/10.1007/s43621-025-00815-8",
+     "link": "https://pubpeer.com/publications/22BC5D9693EEFBE4A1E654B5D183BE",
+     "note": "1 comment on PubPeer (by Pestalotiopsis conigena)"
     }
    ]
   }
