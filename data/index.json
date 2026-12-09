@@ -2770,6 +2770,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "wrn5b_v1",
+   "base_id": "wrn5b",
+   "version": 1,
+   "title": "Evaluating the Effectiveness of Financial Investment in New Special Schools Planned under the Medium-Term Local Education Finance Plan: A Focus on Spatial Accessibility",
+   "authors": [
+    "Geonu Choe"
+   ],
+   "published": "2026-11-17T02:29:03.002813",
+   "url": "https://osf.io/preprints/edarxiv/wrn5b_v1/",
+   "checked": "2026-12-09T15:32:42+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
