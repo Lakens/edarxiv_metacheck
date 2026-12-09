@@ -114,37 +114,13 @@
    "published": "2026-12-05T02:10:20.241594",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We classified 7 files: 2 data, 5 documentation.\n-  We found 2 tabular data files and extracted 44 columns from 2 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3). We ran automated data-quality checks on 44 columns; 5 columns have at least one potential issue (5 columns whose name contains file-illegal characters or is excessively long). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  We classified 7 files: 2 data, 5 documentation.\n-  We found 2 tabular data files and extracted 44 columns from 2 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3). We ran automated data-quality checks on 44 columns and found no issues. 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
-     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx [Cohort A - pre]",
-     "column": "SaS pilot | Anonymised questionnaire coding",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
-    },
-    {
-     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx [Cohort A - post]",
-     "column": "SaS pilot | Anonymised questionnaire coding",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
-    },
-    {
-     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx [Cohort B - pre]",
-     "column": "SaS pilot | Anonymised questionnaire coding",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
-    },
-    {
-     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx [Cohort B - post]",
-     "column": "SaS pilot | Anonymised questionnaire coding",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
-    },
-    {
-     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
-     "column": "SaS pilot | Anonymised questionnaire coding",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"|\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+     "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 4; above it is a partial label row (SaS pilot | Anonymised questionnaire coding); then a partial label row (Cohort A - pre | 31 records); then an empty row. Remove the rows above the header so the first row of the sheet is the column header — otherwise the file reads wit…"
     },
     {
      "file": "S4_SaS_Student_Questionnaire_Data_Anonymised.xlsx",
@@ -313,6 +289,12 @@
      "column": null,
      "label": "Read me",
      "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 4; above it is a partial label row (SaS pilot | Anonymised questionnaire coding); then a partial label row (Parent response codes | 29 records); then an empty row. Remove the rows above the header so the first row of the sheet is the column header — otherwise the file re…"
     },
     {
      "file": "S5_SaS_Parent_Questionnaire_Data_Anonymised.xlsx",
