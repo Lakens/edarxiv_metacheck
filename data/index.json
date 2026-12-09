@@ -2708,6 +2708,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "hpfj8_v1",
+   "base_id": "hpfj8",
+   "version": 1,
+   "title": "Self-Directed Language Learning: An Integrated Adaptive Method",
+   "authors": [
+    "That Le"
+   ],
+   "published": "2026-11-17T02:39:30.095090",
+   "url": "https://osf.io/preprints/edarxiv/hpfj8_v1/",
+   "checked": "2026-12-09T07:25:08+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
