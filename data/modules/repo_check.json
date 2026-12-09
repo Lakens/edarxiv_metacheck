@@ -69,6 +69,7 @@
   "qtvnx_v2",
   "r8x43_v2",
   "re9qc_v1",
+  "s7wxn_v1",
   "s9uf5_v1",
   "sdq2j_v1",
   "snawz_v1",
@@ -157,6 +158,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 9 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "s7wxn_v1",
+   "title": "Neural Signalling Labs: browser simulations and a read–replicate–explain assessment for teaching neural signalling to psychology students",
+   "url": "https://osf.io/preprints/edarxiv/s7wxn_v1/",
+   "published": "2026-11-17T01:50:19.468960",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://github.com/rakesh-sengupta/neural-signalling-labs (invalid or inaccessible GitHub repository).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]

@@ -3026,6 +3026,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "s7wxn_v1",
+   "base_id": "s7wxn",
+   "version": 1,
+   "title": "Neural Signalling Labs: browser simulations and a read–replicate–explain assessment for teaching neural signalling to psychology students",
+   "authors": [
+    "Rakesh Sengupta"
+   ],
+   "published": "2026-11-17T01:50:19.468960",
+   "url": "https://osf.io/preprints/edarxiv/s7wxn_v1/",
+   "checked": "2026-12-09T23:52:15+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

@@ -69,6 +69,7 @@
   "qtvnx_v2",
   "r8x43_v2",
   "re9qc_v1",
+  "s7wxn_v1",
   "s9uf5_v1",
   "sdq2j_v1",
   "snawz_v1",
@@ -2470,6 +2471,16 @@
      "detail": "9 columns are empty or have a blank header."
     }
    ]
+  },
+  {
+   "id": "s7wxn_v1",
+   "title": "Neural Signalling Labs: browser simulations and a read–replicate–explain assessment for teaching neural signalling to psychology students",
+   "url": "https://osf.io/preprints/edarxiv/s7wxn_v1/",
+   "published": "2026-11-17T01:50:19.468960",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/rakesh-sengupta/neural-signalling-labs (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
   }
  ]
 }

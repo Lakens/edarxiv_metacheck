@@ -69,6 +69,7 @@
   "qtvnx_v2",
   "r8x43_v2",
   "re9qc_v1",
+  "s7wxn_v1",
   "s9uf5_v1",
   "sdq2j_v1",
   "snawz_v1",
@@ -187,6 +188,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 6 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (seed_stability.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "s7wxn_v1",
+   "title": "Neural Signalling Labs: browser simulations and a read–replicate–explain assessment for teaching neural signalling to psychology students",
+   "url": "https://osf.io/preprints/edarxiv/s7wxn_v1/",
+   "published": "2026-11-17T01:50:19.468960",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/rakesh-sengupta/neural-signalling-labs (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
   }
  ]
