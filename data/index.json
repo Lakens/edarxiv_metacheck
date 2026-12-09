@@ -2646,6 +2646,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "ad39y_v1",
+   "base_id": "ad39y",
+   "version": 1,
+   "title": "Holistic STEM Education for Responsible Business Innovation: Applying the 6Ps Framework to IoT Cybersecurity and Business Resilience Dr Muhammad Jamro (M.Jamro@herts.ac.uk)  School of Physics, Engineering and Computer Science University of Hertfordshire, United Kingdom",
+   "authors": [
+    "Dr Muhammad Yousif Jamro"
+   ],
+   "published": "2026-11-17T02:53:10.385855",
+   "url": "https://osf.io/preprints/edarxiv/ad39y_v1/",
+   "checked": "2026-12-09T05:23:26+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
