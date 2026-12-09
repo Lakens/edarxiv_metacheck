@@ -69,6 +69,7 @@
   "trm7f_v2",
   "u284d_v2",
   "vcqdm_v1",
+  "vdb3y_v4",
   "vz498_v1",
   "x8ybj_v1",
   "xhf9w_v2",
@@ -314,6 +315,72 @@
     {
      "sentence": "Empirical biology and biodiversity studies demonstrate consistent improvements: Classroom Action Research (CAR) on ecosystems improved mastery from 25% to 87.5% (85.31% learning outcome); CAR on viruses and bacteria raised average learning scores from 70.65 (pre-cycle) to 74.7 (Cycle I) and 82.8 (Cycle II) with activity rising from 16.3 to 18.9; a quasi-experiment on biodiversity assisted by Educandy achieved a posttest score of 73 (N-Gain 0.39; Mann-Whitney p < 0.05) and 95% student activity compared to 67 (N-Gain 0.25) and 79% activity in the control group; and a synthesis of 10 biology studies reported 78%-100% Cycle II mastery across pure, mediaassisted, and game-assisted implementations.",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "vdb3y_v4",
+   "title": "A Systematic Review and Meta-Analysis of CW-FIT",
+   "url": "https://osf.io/preprints/edarxiv/vdb3y_v4/",
+   "published": "2026-11-17T02:54:29.228960",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 11 imprecise *p* values out of 22 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Rosenthal’s fail-safe N estimates the number of unpublished studies with null effects required to make the overall effect nonsignificant (i.e., p > .05).",
+     "mark": "p > .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The overall impact (i.e., group and single-case combined) of CW-FIT on student on-task behaviors was g=2.00 (SE=0.18, p<.001), while the impact on student disruptive behaviors g=-2.01 (SE=0.67, p<.05).",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For group design studies, impact of CW-FIT on student on-task behaviors was g=1.63 (SE=0.26, p<.005), while the impact on student disruptive behaviors g=-1.19 (SE=0.12, p<.05).",
+     "mark": "p<.005",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For group design studies, impact of CW-FIT on student on-task behaviors was g=1.63 (SE=0.26, p<.005), while the impact on student disruptive behaviors g=-1.19 (SE=0.12, p<.05).",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Similar to overall results, CW-FIT had the greatest overall effects on classwide behavioral outcomes (g=2.53, SE=0.26, p<.001), while the overall effect size for target student outcomes was g=1.91 (SE=0.45, p=<.01).",
+     "mark": "p=<.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The effect of CW-FIT on teacher praise was g=1.49 (SE=0.23, p<.001), while the effect of CW-FIT on teacher reprimands was g=-0.73 (SE=0.14, p<.01).",
+     "mark": "p<.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For group design studies (Table 4), the effect across teacher outcomes was g=1.67 (SE=0.30, p<.01).",
+     "mark": "p<.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The effect of CW-FIT on teacher praise was g=1.79 (SE=0.39, p<.05) in group design studies, while the effect of CW-FIT on teacher reprimands was g=-0.72 (SE=0.18, p<.05).",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The effect of CW-FIT on teacher praise was g=1.79 (SE=0.39, p<.05) in group design studies, while the effect of CW-FIT on teacher reprimands was g=-0.72 (SE=0.18, p<.05).",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "For single-case design studies (Table 5), the effect across teacher outcomes was g=0.97 (SE=0.19, p<.005).",
+     "mark": "p<.005",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The effect of CW-FIT on teacher praise was g=1.14 (SE=0.19, p<.001) in single-case design studies, while the effect of CW-FIT on teacher reprimands was g=-0.78 (SE=0.19, p<.01).",
+     "mark": "p<.01",
      "note": "imprecise"
     }
    ]

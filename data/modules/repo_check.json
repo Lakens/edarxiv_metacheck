@@ -69,6 +69,7 @@
   "trm7f_v2",
   "u284d_v2",
   "vcqdm_v1",
+  "vdb3y_v4",
   "vz498_v1",
   "x8ybj_v1",
   "xhf9w_v2",
@@ -123,6 +124,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 50 files in 1 repository.\n-  We found 1 README file and 0 repositories without READMEs.\n-  The manuscript's studies and the repository's file groups do not match.",
+   "findings": []
+  },
+  {
+   "id": "vdb3y_v4",
+   "title": "A Systematic Review and Meta-Analysis of CW-FIT",
+   "url": "https://osf.io/preprints/edarxiv/vdb3y_v4/",
+   "published": "2026-11-17T02:54:29.228960",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 file in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.",
    "findings": []
   }
  ]

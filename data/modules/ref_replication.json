@@ -69,6 +69,7 @@
   "trm7f_v2",
   "u284d_v2",
   "vcqdm_v1",
+  "vdb3y_v4",
   "vz498_v1",
   "x8ybj_v1",
   "xhf9w_v2",
@@ -162,6 +163,22 @@
      "reference": "Loibl, K., and N. Rummel. 2014. “Knowing What You Don’t Know Makes Failure Productive.” Learning and Instruction 34: 74–85. https://doi.org/10.1016/j.learninstruc.2014.08.004",
      "link": "https://doi.org/10.1007/s11251-024-09670-y",
      "note": "Replication, outcome: failed. Loibl, K., & Leuders, T. (2024). Can failure be made productive also in Bayesian reasoning? A conceptual replication study. Instructional Science, 53(6), 1739–1758."
+    }
+   ]
+  },
+  {
+   "id": "vdb3y_v4",
+   "title": "A Systematic Review and Meta-Analysis of CW-FIT",
+   "url": "https://osf.io/preprints/edarxiv/vdb3y_v4/",
+   "published": "2026-11-17T02:54:29.228960",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "*Wills, H., Kamps, D., Fleming, K., & Hansen, B. (2016). Student and teacher outcomes of the class-wide function-related intervention team efficacy trial. Exceptional Children, 83, 58-76. doi:10.1177/0014402916658658",
+     "link": "https://doi.org/10.1177/0014402918771321",
+     "note": "Replication, outcome: successful. Wills, H., Wehby, J., Caldarella, P., Kamps, D., & Swinburne Romine, R. (2018). Classroom Management That Works: A Replication Trial of the CW-FIT Program. Exceptional Children, 84(4), 437–456."
     }
    ]
   }
