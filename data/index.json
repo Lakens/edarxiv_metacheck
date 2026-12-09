@@ -2832,6 +2832,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "mbr67_v1",
+   "base_id": "mbr67",
+   "version": 1,
+   "title": "DECISÕES PEDAGÓGICAS DE AGENTES DE VOZ COM INTELIGÊNCIA ARTIFICIAL GENERATIVA: UMA ANÁLISE SULEADA DO PRAKTIKA, DO SPEAK E DO CHATGPT",
+   "authors": [
+    "Almiro Ebani de Mello Neto",
+    "Paulo Boa Sorte"
+   ],
+   "published": "2026-11-17T02:25:22.095470",
+   "url": "https://osf.io/preprints/edarxiv/mbr67_v1/",
+   "checked": "2026-12-09T17:39:05+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "na",
+    "data_check": "yellow",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

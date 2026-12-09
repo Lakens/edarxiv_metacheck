@@ -50,6 +50,7 @@
   "jt5uf_v2",
   "jv2fc_v1",
   "m2czv_v1",
+  "mbr67_v1",
   "ngrh5_v1",
   "nj7qw_v1",
   "p37be_v1",
@@ -171,6 +172,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 487 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "mbr67_v1",
+   "title": "DECISÕES PEDAGÓGICAS DE AGENTES DE VOZ COM INTELIGÊNCIA ARTIFICIAL GENERATIVA: UMA ANÁLISE SULEADA DO PRAKTIKA, DO SPEAK E DO CHATGPT",
+   "url": "https://osf.io/preprints/edarxiv/mbr67_v1/",
+   "published": "2026-11-17T02:25:22.095470",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 75 extracted data columns.",
    "findings": []
   }
  ]
