@@ -2994,6 +2994,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "bzmsf_v1",
+   "base_id": "bzmsf",
+   "version": 1,
+   "title": "Calm but Disconnected: A Mixed-Methods Feasibility Trial of Nonviolent Communication as a Prosthetic Capability for Student Belonging",
+   "authors": [
+    "Vince de Blauwe",
+    "Antonio Fidalgo"
+   ],
+   "published": "2026-11-17T01:52:19.020207",
+   "url": "https://osf.io/preprints/edarxiv/bzmsf_v1/",
+   "checked": "2026-12-09T22:47:15+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
