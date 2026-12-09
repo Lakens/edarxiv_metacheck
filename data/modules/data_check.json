@@ -791,7 +791,7 @@
    "published": "2026-11-17T02:54:06.886034",
    "report_page": true,
    "light": "red",
-   "summary": "-  We classified 9 files: 6 data, 3 documentation.\n-  We found 6 tabular data files and extracted 487 columns from 6 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 487 columns; 180 columns have at least one potential issue (109 columns whose name contains file-illegal characters or is excessively long; 33 columns with numeric values stored as text; 29 columns with inconsistent category casing; 15 columns with leading/trailing whitespace; 11 columns of free text that may contain personal detail; 2 columns with no observed values (entirely empty)). We detected demographic column for Age. 6 of 6 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  We classified 9 files: 6 data, 3 documentation.\n-  We found 6 tabular data files and extracted 487 columns from 6 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 487 columns; 184 columns have at least one potential issue (113 columns whose name contains file-illegal characters or is excessively long; 33 columns with numeric values stored as text; 29 columns with inconsistent category casing; 15 columns with leading/trailing whitespace; 11 columns of free text that may contain personal detail; 2 columns with no observed values (entirely empty)). We detected demographic column for Age. 6 of 6 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
      "file": "stmwb_states_review_screening_decisions.xlsx [all decisions of articles]",
@@ -1035,9 +1035,21 @@
     },
     {
      "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening - reasons]",
+     "column": "when?: second search - full texts",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening - reasons]",
      "column": "first search - \r\nfull texts",
      "label": "Problematic column name",
      "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening - reasons]",
+     "column": "comment: second search - full texts",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
@@ -1983,9 +1995,21 @@
     },
     {
      "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening - reasons]",
+     "column": "when?: second search - full texts",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\", \":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening - reasons]",
      "column": "first search - \r\nfull texts",
      "label": "Problematic column name",
      "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening - reasons]",
+     "column": "comment: second search - full texts",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "stmwb_states_review_screening_decisions.xlsx",
