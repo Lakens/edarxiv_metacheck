@@ -2610,6 +2610,42 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "7yv54_v3",
+   "base_id": "7yv54",
+   "version": 3,
+   "title": "Conceptualization and measurement of students’ momentary mental well-being states: A scoping review",
+   "authors": [
+    "Janne Bosma",
+    "Fakhra Jabeen",
+    "Caroline van Rooij",
+    "Nele Jacobs",
+    "Johan Lataster",
+    "Renate de Groot"
+   ],
+   "published": "2026-11-17T02:54:06.886034",
+   "url": "https://osf.io/preprints/edarxiv/7yv54_v3/",
+   "checked": "2026-12-09T04:21:30+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "red",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

@@ -16,6 +16,7 @@
   "64xd3_v1",
   "6hjka_v1",
   "6p8a2_v1",
+  "7yv54_v3",
   "87cxr_v1",
   "8ju4k_v3",
   "8t37m_v1",
@@ -843,6 +844,1499 @@
      "column": "date_registration",
      "label": "Numeric as text",
      "detail": "Column is 100% numeric but 1 value cannot be parsed: \"?\""
+    }
+   ]
+  },
+  {
+   "id": "7yv54_v3",
+   "title": "Conceptualization and measurement of students’ momentary mental well-being states: A scoping review",
+   "url": "https://osf.io/preprints/edarxiv/7yv54_v3/",
+   "published": "2026-11-17T02:54:06.886034",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 9 files: 6 data, 3 documentation.\n-  We found 6 tabular data files and extracted 487 columns from 6 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 487 columns; 180 columns have at least one potential issue (109 columns whose name contains file-illegal characters or is excessively long; 33 columns with numeric values stored as text; 29 columns with inconsistent category casing; 15 columns with leading/trailing whitespace; 11 columns of free text that may contain personal detail; 2 columns with no observed values (entirely empty)). We detected demographic column for Age. 6 of 6 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [all decisions of articles]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Substance use trajectories among urban college students: associations with symptoms of stress, anxiety, and depression before and during COVID-19/Substance Use Trajectories among Urban College Students: Associations with Symptoms of Stress, Anxiety, and Depression…"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [all decisions of articles]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [all decisions of articles]",
+     "column": "first search - \r\nabstracts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [all decisions of articles]",
+     "column": "first search - \r\nfull texts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [all decisions of articles]",
+     "column": "first search - \r\n99",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [first cleaning]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [abstract screening]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Substance use trajectories among urban college students: associations with symptoms of stress, anxiety, and depression before and during COVID-19/Substance Use Trajectories among Urban College Students: Associations with Symptoms of Stress, Anxiety, and Depression…"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [abstract screening]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [abstract screening]",
+     "column": "first search - \r\nabstracts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [full text screening]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: The Role of Academic Flow in Students' Achievement and Well-Being/THE ROLE OF ACADEMIC FLOW IN STUDENTS' ACHIEVEMENT AND WELL-BEING"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [full text screening]",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"nvt\""
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [full text screening]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [full text screening]",
+     "column": "first search - \r\nfull texts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [full text screening]",
+     "column": "first search - \r\n99",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [full text screening - reasons]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: THE ROLE OF ACADEMIC FLOW IN STUDENTS' ACHIEVEMENT AND WELL-BEING/The Role of Academic Flow in Students' Achievement and Well-Being"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [full text screening - reasons]",
+     "column": "reason \r\nexclusion",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [full text screening - reasons]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx [full text screening - reasons]",
+     "column": "first search - \r\nfull texts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_tables.xlsx",
+     "column": "Hedonic/\r\nEudaimonic",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_tables.xlsx",
+     "column": "Well-being components",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Affective states - Negative affect/Affective states - negative affect"
+    },
+    {
+     "file": "stmwb_states_review_tables.xlsx",
+     "column": "Author (year)\r\n\r\ndoi",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_tables.xlsx",
+     "column": "Example item",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 67 characters, 88% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "stmwb_states_review_tables.xlsx",
+     "column": "Nr. of \r\nprompts/day",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_tables.xlsx",
+     "column": "Number of items",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"sample 1 3 sample 2 3 sample 3 4\""
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [all decisions of articles]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Substance use trajectories among urban college students: associations with symptoms of stress, anxiety, and depression before and during COVID-19/Substance Use Trajectories among Urban College Students: Associations with Symptoms of Stress, Anxiety, and Depression…"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [all decisions of articles]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [all decisions of articles]",
+     "column": "first search - \r\nabstracts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [all decisions of articles]",
+     "column": "first search - \r\nfull texts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [all decisions of articles]",
+     "column": "first search - \r\n99",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [first cleaning]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [abstract screening]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Substance use trajectories among urban college students: associations with symptoms of stress, anxiety, and depression before and during COVID-19/Substance Use Trajectories among Urban College Students: Associations with Symptoms of Stress, Anxiety, and Depression…"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [abstract screening]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [abstract screening]",
+     "column": "first search - \r\nabstracts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: The Role of Academic Flow in Students' Achievement and Well-Being/THE ROLE OF ACADEMIC FLOW IN STUDENTS' ACHIEVEMENT AND WELL-BEING"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening]",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"nvt\""
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening]",
+     "column": "first search - \r\nfull texts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening]",
+     "column": "first search - \r\n99",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening - reasons]",
+     "column": "Cultural Stress, Daily Well-Being, and Internalizing and Externalizing Symptoms Among Hispanic College Students",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: THE ROLE OF ACADEMIC FLOW IN STUDENTS' ACHIEVEMENT AND WELL-BEING/The Role of Academic Flow in Students' Achievement and Well-Being"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening - reasons]",
+     "column": "Cultural Stress, Daily Well-Being, and Internalizing and Externalizing Symptoms Among Hispanic College Students",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 111 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx [full text screening - reasons]",
+     "column": "first search - \r\nfull texts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Author (year)\r\n\r\ndoi",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Year",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 6 values cannot be parsed: \"2018 2020\", \"2020 2020\", \"2020 2023\", \"2022 2023\", \"2025 2025\", \"n/a\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Additional materials",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"https://supp.apa.org/psycarticles/supplemental/emo0000562/EMO-2017-0393_Supplemental_Materials.docx https://osf.io/gs4jq/ https://static-content.springer.com/esm/art%3A10.1007%2Fs12671-020-01335-4/MediaObjects/12671_2020_1335_MOESM1_ESM.docx \""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "SD Age",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"2 and 1.9\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "N woman/female",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "N woman/female",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "N man/\r\nmale",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "N man/\r\nmale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Timeframe of the study",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" Fall of 2016 and winter of 2017 35 days, 1x per day, semi-random\", \" 14 days, 3x per day, semi-random\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Days",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"combination\", \"n/a\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "x per day",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 2 values cannot be parsed: \"Combination\", \"n/a\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Contingency",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Unclear/unclear"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Study design",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Observational/observational"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Study design",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Intervention (low-intensity mindfulness intervention)\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "RQ/hypothesis",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Tool used for \r\ncollecting data",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Momentary well-being \r\ncomponents",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Affective states - Positive affect Affective states - negative affect/Affective states - Positive affect Affective states - Negative affect"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Momentary well-being \r\ncomponents",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Example item",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Confident During the comparison e.g., confident Connected During the comparison e.g., connected \""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Example item",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 224 characters, 98% distinct, 34% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Evaluation of the instrument",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Emotions - engaged Yes* ICC: .231 Emotions - interested Yes* ICC: .211 Emotions - frustrated Yes* ICC: .271 Emotions - confused Yes* ICC: .252 Emotions - bored Yes* ICC: .708 Emotions - anxious Yes* ICC: .323 Emotions - depressed Yes* ICC: .625 Emotions - …"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Kolom1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 92 values are missing."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working general]",
+     "column": "Comments",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 200 characters, 100% distinct, 83% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Author (year)\r\n\r\ndoi",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Year",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 6 values cannot be parsed: \"n/a\", \"2018 2020\", \"2025 2025\", \"2020 2023\", \"2022 2023\", \"2020 2020\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Additional materials",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"https://supp.apa.org/psycarticles/supplemental/emo0000562/EMO-2017-0393_Supplemental_Materials.docx https://osf.io/gs4jq/ https://static-content.springer.com/esm/art%3A10.1007%2Fs12671-020-01335-4/MediaObjects/12671_2020_1335_MOESM1_ESM.docx \""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "SD Age",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"2 and 1.9\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "N woman/female",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "N woman/female",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "N man/\r\nmale",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "N man/\r\nmale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Timeframe of the study",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" Fall of 2016 and winter of 2017 35 days, 1x per day, semi-random\", \" 14 days, 3x per day, semi-random\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Days",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"combination\", \"n/a\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "x per day",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 2 values cannot be parsed: \"Combination\", \"n/a\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Contingency",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Unclear/unclear"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Study design",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: observational/Observational"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Study design",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Intervention (low-intensity mindfulness intervention)\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "RQ/hypothesis",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Tool used for \r\ncollecting data",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Momentary well-being \r\ncomponents",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Affective states - Positive affect Affective states - negative affect/Affective states - Positive affect Affective states - Negative affect"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Momentary well-being \r\ncomponents",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Example item",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Confident During the comparison e.g., confident Connected During the comparison e.g., connected \""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Example item",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 224 characters, 98% distinct, 34% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Evaluation of the instrument",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Emotions - engaged Yes* ICC: .231 Emotions - interested Yes* ICC: .211 Emotions - frustrated Yes* ICC: .271 Emotions - confused Yes* ICC: .252 Emotions - bored Yes* ICC: .708 Emotions - anxious Yes* ICC: .323 Emotions - depressed Yes* ICC: .625 Emotions - …"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Kolom1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 92 values are missing."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Blad6]",
+     "column": "Comments",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 200 characters, 100% distinct, 83% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Variable characteristics]",
+     "column": "Hedonic/\r\nEudaimonic",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Variable characteristics]",
+     "column": "Well-being \r\ncategory",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Variable characteristics]",
+     "column": "Well-being components",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Affective states - negative affect/Affective states - Negative affect"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Variable characteristics]",
+     "column": "Author (year)\r\n\r\ndoi",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Variable characteristics]",
+     "column": "Example item",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 62 characters, 88% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Variable characteristics]",
+     "column": "Nr. of \r\nprompts/day",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"n/a\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Variable characteristics]",
+     "column": "Nr. of \r\nprompts/day",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Variable characteristics]",
+     "column": "Number of items",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"n/a\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Hedonic/\r\nEudaimonic",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Well-being \r\ncategory",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Well-being components",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Affective states - Negative affect/Affective states - negative affect"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Author (year)\r\n\r\ndoi",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"n/a\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Nr. of \r\ninstruments\r\n/references\r\nmentioned",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 6 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Emmons, \r\n1991",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "PERMA Butler\r\nKern 2016",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Wilhelm \r\nSchoebi \r\n2007\r\nMultidimensional \r\nMood \r\nQuestionnaire",
+     "label": "Problematic column name",
+     "detail": "Column name has 10 control characters (tab/newline); a length of 65 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name lik…"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Rosenberg\r\nself-esteem\r\nscale 1965",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Diener & Emmons\r\n1984",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Das Friebel, \r\n2020",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Affective \r\ncircumplex \r\nRussell 1980",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Feldman \r\n(valence & \r\narousal, 1995)",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Kuppens et al., \r\n2010",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Schimmack \r\n2003 pleasant\r\n/unpleasant",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "PANAVA-KS \r\nSchallberger \r\n2005",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Profile of mood \r\nstates, Curran 1995",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "SWLS \r\nDiener, \r\n2000/1985\r\n/2009",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 6 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Example item",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 62 characters, 88% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Academic?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Past/present",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "Nr. of \r\nprompts/day",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "5/7 point scale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Working variables]",
+     "column": "reliability'/'internal consistency'/unclear",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Table S5]",
+     "column": "Hedonic\r\n% (n)",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Table S5]",
+     "column": "Eudaimonic\r\n% (n)",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Table S5]",
+     "column": "Total\r\n% (n)",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Other stats]",
+     "column": "Number of variables per category",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Combination/combination; unclear/Unclear"
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Other stats]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"Kolom2\", \"% of instruments\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Other stats]",
+     "column": "Kolom1...5",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 6 values cannot be parsed: \"Frequency\", \"Kolom1\", \"Average ICC\", \"ICC M =\", \"ICC hedonic M =\", \"ICC eudaimonic M =\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Other stats]",
+     "column": "...8",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"Kolom1\", \"Frequency\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Other stats]",
+     "column": "...9",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 2 values cannot be parsed: \"Kolom2\", \"% of instruments\""
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx [Other stats]",
+     "column": "...12",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 2 values cannot be parsed: \"Kolom1\", \"Frequency\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Author (year)\r\n\r\ndoi",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Year",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 6 values cannot be parsed: \"n/a\", \"2018 2020\", \"2025 2025\", \"2020 2023\", \"2022 2023\", \"2020 2020\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Additional materials",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"https://supp.apa.org/psycarticles/supplemental/emo0000562/EMO-2017-0393_Supplemental_Materials.docx https://osf.io/gs4jq/ https://static-content.springer.com/esm/art%3A10.1007%2Fs12671-020-01335-4/MediaObjects/12671_2020_1335_MOESM1_ESM.docx \""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "SD Age",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"2 and 1.9\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "N woman/female",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "N woman/female",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "N man/\r\nmale",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "N man/\r\nmale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Timeframe of the study",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" Fall of 2016 and winter of 2017 35 days, 1x per day, semi-random\", \" 14 days, 3x per day, semi-random\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Days",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"combination\", \"n/a\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "x per day",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 2 values cannot be parsed: \"Combination\", \"n/a\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Contingency",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Unclear/unclear"
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Study design",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: observational/Observational"
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Study design",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Intervention (low-intensity mindfulness intervention)\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "RQ/hypothesis",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Tool used for \r\ncollecting data",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Momentary well-being \r\ncomponents",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Affective states - Positive affect Affective states - negative affect/Affective states - Positive affect Affective states - Negative affect"
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Momentary well-being \r\ncomponents",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Example item",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Confident During the comparison e.g., confident Connected During the comparison e.g., connected \""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Example item",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 224 characters, 98% distinct, 34% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Evaluation of the instrument",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Emotions - engaged Yes* ICC: .231 Emotions - interested Yes* ICC: .211 Emotions - frustrated Yes* ICC: .271 Emotions - confused Yes* ICC: .252 Emotions - bored Yes* ICC: .708 Emotions - anxious Yes* ICC: .323 Emotions - depressed Yes* ICC: .625 Emotions - …"
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working general]",
+     "column": "Comments",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 200 characters, 100% distinct, 83% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Variable characteristics]",
+     "column": "MHC category",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: other/Other"
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Variable characteristics]",
+     "column": "Well-being components",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Affective states - negative affect/Affective states - Negative affect"
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Variable characteristics]",
+     "column": "Author (year)\r\n\r\ndoi",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Variable characteristics]",
+     "column": "Example item",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 62 characters, 88% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Variable characteristics]",
+     "column": "Nr. of \r\nprompts/day",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"n/a\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Variable characteristics]",
+     "column": "Nr. of \r\nprompts/day",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Variable characteristics]",
+     "column": "Number of items",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"n/a\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "MHC category",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: other/Other"
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Well-being components",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Affective states - negative affect/Affective states - Negative affect"
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Author (year)\r\n\r\ndoi",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"n/a\""
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Nr. of \r\ninstruments\r\n/references\r\nmentioned",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 6 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Emmons, \r\n1991",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "PERMA Butler\r\nKern 2016",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Wilhelm \r\nSchoebi \r\n2007\r\nMultidimensional \r\nMood \r\nQuestionnaire",
+     "label": "Problematic column name",
+     "detail": "Column name has 10 control characters (tab/newline); a length of 65 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name lik…"
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Rosenberg\r\nself-esteem\r\nscale 1965",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Diener & Emmons\r\n1984",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Das Friebel, \r\n2020",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Affective \r\ncircumplex \r\nRussell 1980",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Feldman \r\n(valence & \r\narousal, 1995)",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Kuppens et al., \r\n2010",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Schimmack \r\n2003 pleasant\r\n/unpleasant",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "PANAVA-KS \r\nSchallberger \r\n2005",
+     "label": "Problematic column name",
+     "detail": "Column name has 4 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Profile of mood \r\nstates, Curran 1995",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "SWLS \r\nDiener, \r\n2000/1985\r\n/2009",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 6 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Example item",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 62 characters, 88% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Academic?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Past/present",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "Nr. of \r\nprompts/day",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "5/7 point scale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx [Working variables]",
+     "column": "reliability'/'internal consistency'/unclear",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [all decisions of articles]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Substance use trajectories among urban college students: associations with symptoms of stress, anxiety, and depression before and during COVID-19/Substance Use Trajectories among Urban College Students: Associations with Symptoms of Stress, Anxiety, and Depression…"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [all decisions of articles]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [all decisions of articles]",
+     "column": "first search - \r\nabstracts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [all decisions of articles]",
+     "column": "first search - \r\nfull texts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [all decisions of articles]",
+     "column": "first search - \r\n99",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [first cleaning]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [abstract screening]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Substance use trajectories among urban college students: associations with symptoms of stress, anxiety, and depression before and during COVID-19/Substance Use Trajectories among Urban College Students: Associations with Symptoms of Stress, Anxiety, and Depression…"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [abstract screening]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [abstract screening]",
+     "column": "first search - \r\nabstracts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: The Role of Academic Flow in Students' Achievement and Well-Being/THE ROLE OF ACADEMIC FLOW IN STUDENTS' ACHIEVEMENT AND WELL-BEING"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening]",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"nvt\""
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening]",
+     "column": "when?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening]",
+     "column": "first search - \r\nfull texts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening]",
+     "column": "first search - \r\n99",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening - reasons]",
+     "column": "Cultural Stress, Daily Well-Being, and Internalizing and Externalizing Symptoms Among Hispanic College Students",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: THE ROLE OF ACADEMIC FLOW IN STUDENTS' ACHIEVEMENT AND WELL-BEING/The Role of Academic Flow in Students' Achievement and Well-Being"
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening - reasons]",
+     "column": "Cultural Stress, Daily Well-Being, and Internalizing and Externalizing Symptoms Among Hispanic College Students",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 111 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx [full text screening - reasons]",
+     "column": "first search - \r\nfull texts",
+     "label": "Problematic column name",
+     "detail": "Column name has 2 control characters (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx",
+     "column": null,
+     "label": "all decisions of articles",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx",
+     "column": null,
+     "label": "first cleaning",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx",
+     "column": null,
+     "label": "abstract screening",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx",
+     "column": null,
+     "label": "full text screening",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx",
+     "column": null,
+     "label": "full text screening - reasons",
+     "detail": "1 merged range (K6:L6) breaks the rectangular grid."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions.xlsx",
+     "column": null,
+     "label": "full text screening - reasons",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_tables.xlsx",
+     "column": null,
+     "label": "General characteristics",
+     "detail": "20 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "stmwb_states_review_tables.xlsx",
+     "column": null,
+     "label": "General characteristics",
+     "detail": "19 columns are empty or have a blank header."
+    },
+    {
+     "file": "stmwb_states_review_tables.xlsx",
+     "column": null,
+     "label": "Variable characteristics",
+     "detail": "14 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "stmwb_states_review_tables.xlsx",
+     "column": null,
+     "label": "Variable characteristics",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx",
+     "column": null,
+     "label": "all decisions of articles",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx",
+     "column": null,
+     "label": "all decisions of articles",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx",
+     "column": null,
+     "label": "first cleaning",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx",
+     "column": null,
+     "label": "abstract screening",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx",
+     "column": null,
+     "label": "full text screening",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx",
+     "column": null,
+     "label": "full text screening - reasons",
+     "detail": "1 merged range (K7:L7) breaks the rectangular grid."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx",
+     "column": null,
+     "label": "full text screening - reasons",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v2.xlsx",
+     "column": null,
+     "label": "full text screening - reasons",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "General characteristics",
+     "detail": "220 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "General characteristics",
+     "detail": "19 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "Working general",
+     "detail": "303 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "Working general",
+     "detail": "20 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "Blad6",
+     "detail": "303 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "Blad6",
+     "detail": "20 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "Variable characteristics",
+     "detail": "322 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "Variable characteristics",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "Working variables",
+     "detail": "52 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "Table S5",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "Other stats",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "Contents",
+     "detail": "40 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "General characteristics",
+     "detail": "20 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "General characteristics",
+     "detail": "19 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "Working general",
+     "detail": "34 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "Working general",
+     "detail": "19 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "Variable characteristics",
+     "detail": "13 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "Variable characteristics",
+     "detail": "25 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "Working variables",
+     "detail": "52 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "Table S3",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "Other stats",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "tables_stmwb_states_review_with_index_v3.xlsx",
+     "column": null,
+     "label": "Other stats",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx",
+     "column": null,
+     "label": "all decisions of articles",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx",
+     "column": null,
+     "label": "all decisions of articles",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx",
+     "column": null,
+     "label": "first cleaning",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx",
+     "column": null,
+     "label": "abstract screening",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx",
+     "column": null,
+     "label": "full text screening",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx",
+     "column": null,
+     "label": "full text screening - reasons",
+     "detail": "1 merged range (K7:L7) breaks the rectangular grid."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx",
+     "column": null,
+     "label": "full text screening - reasons",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "stmwb_states_review_screening_decisions_v3.xlsx",
+     "column": null,
+     "label": "full text screening - reasons",
+     "detail": "7 columns are empty or have a blank header."
     }
    ]
   }
