@@ -424,7 +424,7 @@
    ],
    "published": "2026-12-06T23:15:09.582840",
    "url": "https://osf.io/preprints/edarxiv/4u5we_v1/",
-   "checked": "2026-12-07T19:00:55+00:00",
+   "checked": "2026-12-09T10:29:35+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "green",
@@ -442,7 +442,7 @@
     "reproducibility_check": "na",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
-    "ref_replication": "na"
+    "ref_replication": "info"
    }
   },
   {

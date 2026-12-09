@@ -91,6 +91,22 @@
  ],
  "papers": [
   {
+   "id": "4u5we_v1",
+   "title": "Development of interdisciplinary computing self-efficacy",
+   "url": "https://osf.io/preprints/edarxiv/4u5we_v1/",
+   "published": "2026-12-06T23:15:09.582840",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Compeau, D. R., & Higgins, C. A. (1995). Computer Self-Efficacy: Development of a Measure and Initial Test. MIS Quarterly, 19 (2), 189-211. https://doi.org/10.2307/249688",
+     "link": "https://doi.org/10.17705/1atrr.00076",
+     "note": "Replication, outcome: mixed. Torres, C., Correia, J., Compeau, D., & Carter, M. (2022). Computer Self Efficacy: A Replication After Thirty Years. AIS Transactions on Replication Research, 8."
+    }
+   ]
+  },
+  {
    "id": "bs7ve_v4",
    "title": "How Environmental Repetition Affects learning. A meta-analysis of 22 effects from eight experimental papers",
    "url": "https://osf.io/preprints/edarxiv/bs7ve_v4/",
