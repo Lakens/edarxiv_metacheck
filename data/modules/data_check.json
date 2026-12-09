@@ -377,7 +377,7 @@
    "published": "2026-12-04T22:59:05.659488",
    "report_page": true,
    "light": "red",
-   "summary": "-  We classified 4 files: 4 data.\n-  We found 4 tabular data files and extracted 93 columns from 3 of them.\n-  We grouped the files into 1 study group (ex1).\n-  1 file read as a table but is not a usable rectangular dataset (Coding Agenda.xlsx: 75% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Coding Agenda.xlsx. We ran automated data-quality checks on 93 columns; 36 columns have at least one potential issue (19 columns with numeric values stored as text; 11 columns whose name contains file-illegal characters or is excessively long; 4 columns of free text that may contain personal detail; 2 columns with no observed values (entirely empty); 2 columns whose values look like personal information). 4 of 4 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  We classified 4 files: 4 data.\n-  We found 4 tabular data files and extracted 99 columns from 3 of them.\n-  We grouped the files into 1 study group (ex1).\n-  1 file read as a table but is not a usable rectangular dataset (Coding Agenda.xlsx: 75% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Coding Agenda.xlsx. We ran automated data-quality checks on 99 columns; 26 columns have at least one potential issue (12 columns whose name contains file-illegal characters or is excessively long; 10 columns with numeric values stored as text; 4 columns of free text that may contain personal detail; 2 columns with no observed values (entirely empty); 2 columns whose values look like personal information). 4 of 4 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
      "file": "Intercoder comparison.xlsx [Comparison]",
@@ -423,51 +423,27 @@
     },
     {
      "file": "Intercoder comparison.xlsx [Summary]",
-     "column": "Agreement between the researcher and two independent coders on the 180 sampled sentences",
-     "label": "Problematic column name",
-     "detail": "Column name has a length of 88 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+     "column": "Sentences",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \"Specific agreement\", \"Coder 2\""
     },
     {
      "file": "Intercoder comparison.xlsx [Summary]",
-     "column": "...3",
+     "column": "Agreements",
      "label": "Numeric as text",
-     "detail": "Column is 92% numeric but 3 values cannot be parsed: \"Sentences\", \"Specific agreement\", \"Coder 2\""
-    },
-    {
-     "file": "Intercoder comparison.xlsx [Summary]",
-     "column": "...4",
-     "label": "Numeric as text",
-     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"Agreements\", \"Coder 3\""
-    },
-    {
-     "file": "Intercoder comparison.xlsx [Summary]",
-     "column": "...5",
-     "label": "Numeric as text",
-     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Observed agreement\""
-    },
-    {
-     "file": "Intercoder comparison.xlsx [Summary]",
-     "column": "...6",
-     "label": "Numeric as text",
-     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Expected agreement\""
-    },
-    {
-     "file": "Intercoder comparison.xlsx [Summary]",
-     "column": "...7",
-     "label": "Numeric as text",
-     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"Kappa\""
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"Coder 3\""
     },
     {
      "file": "Intercoder comparison.xlsx [Summary]",
      "column": "...8",
      "label": "Empty column",
-     "detail": "Column is empty: all 55 values are missing."
+     "detail": "Column is empty: all 51 values are missing."
     },
     {
      "file": "Intercoder comparison.xlsx [Summary]",
      "column": "...9",
      "label": "Empty column",
-     "detail": "Column is empty: all 55 values are missing."
+     "detail": "Column is empty: all 51 values are missing."
     },
     {
      "file": "Intercoder comparison.xlsx [Summary]",
@@ -489,105 +465,81 @@
     },
     {
      "file": "Coding CAIL.xlsx [Abstract coding]",
-     "column": "...4",
-     "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Meaning unit\""
+     "column": "Extract / evidence",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "Coding CAIL.xlsx [Abstract coding]",
-     "column": "...5",
+     "column": "Extract / evidence",
      "label": "Personal info (values)",
      "detail": "Values look like personal information: email (5 values, 2%). Review before sharing."
     },
     {
      "file": "Coding CAIL.xlsx [Abstract coding]",
-     "column": "...5",
+     "column": "Extract / evidence",
      "label": "Free-text (may hold PII)",
      "detail": "Free-text column (median 208 characters, 95% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
     },
     {
-     "file": "Coding CAIL.xlsx [Full text coding]",
-     "column": "REVISED STAGE ONE: WHAT CONSTITUTES CAIL? (FINAL DATASET AFTER STEP 4 AUDIT AND EXHAUSTIVE FULL TEXT CODING)",
+     "file": "Coding CAIL.xlsx [Abstract coding]",
+     "column": "Code family / focus",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 108 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "Coding CAIL.xlsx [Full text coding]",
-     "column": "...4",
-     "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Meaning unit\""
+     "column": "Extract / evidence",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "Coding CAIL.xlsx [Full text coding]",
-     "column": "...5",
+     "column": "Extract / evidence",
      "label": "Personal info (values)",
      "detail": "Values look like personal information: email (1 value, 0%); ip_address (3 values, 0%). Review before sharing."
     },
     {
      "file": "Coding CAIL.xlsx [Full text coding]",
-     "column": "...5",
+     "column": "Extract / evidence",
      "label": "Free-text (may hold PII)",
      "detail": "Free-text column (median 184 characters, 100% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
     },
     {
      "file": "Coding CAIL.xlsx [Full text coding]",
-     "column": "...13",
-     "label": "Numeric as text",
-     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"PDF page\""
-    },
-    {
-     "file": "Coding CAIL.xlsx [Dimension Key]",
-     "column": "DIMENSION KEY: human revised code (Full text coding, column J) to CAIL dimension",
+     "column": "Code family / focus",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\":\"); a length of 80 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
-     "file": "Coding CAIL.xlsx [Dimension Key]",
-     "column": "...4",
-     "label": "Numeric as text",
-     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"Extracts\""
-    },
-    {
-     "file": "Coding CAIL.xlsx [Dimension Key]",
-     "column": "...5",
-     "label": "Numeric as text",
-     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"Documents\""
-    },
-    {
-     "file": "Coding CAIL.xlsx [First cycle summary]",
-     "column": "FIRST CYCLE SUMMARY: Step 4a decisions by source, against Table 2 of the paper",
+     "file": "Coding CAIL.xlsx [Full text coding]",
+     "column": "Match?",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\":\"); a length of 78 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "Coding CAIL.xlsx [First cycle summary]",
-     "column": "...2",
+     "column": "First cycle meaning units",
      "label": "Numeric as text",
-     "detail": "Column is 96% numeric but 2 values cannot be parsed: \"First cycle meaning units\", \"OK\""
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"OK\""
     },
     {
      "file": "Coding CAIL.xlsx [First cycle summary]",
-     "column": "...3",
+     "column": "Retained",
      "label": "Numeric as text",
-     "detail": "Column is 96% numeric but 2 values cannot be parsed: \"Retained\", \"OK\""
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"OK\""
     },
     {
      "file": "Coding CAIL.xlsx [First cycle summary]",
-     "column": "...4",
+     "column": "Non analysable",
      "label": "Numeric as text",
-     "detail": "Column is 96% numeric but 2 values cannot be parsed: \"Non analysable\", \"OK\""
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"OK\""
     },
     {
      "file": "Coding CAIL.xlsx [First cycle summary]",
-     "column": "...5",
+     "column": "Duplicate",
      "label": "Numeric as text",
-     "detail": "Column is 96% numeric but 2 values cannot be parsed: \"Duplicate\", \"OK\""
-    },
-    {
-     "file": "Coding CAIL.xlsx [First cycle summary]",
-     "column": "...6",
-     "label": "Numeric as text",
-     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Carried into Full text coding\""
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"OK\""
     },
     {
      "file": "CAIL matrix.xlsx",
