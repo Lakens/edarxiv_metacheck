@@ -2511,6 +2511,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "q2egm_v1",
+   "base_id": "q2egm",
+   "version": 1,
+   "title": "The Hourglass, Not the Ladder: High-Resolution Education for Research Formation and the Didactics of Affect",
+   "authors": [
+    "Luis Escobar L.-Dellamary"
+   ],
+   "published": "2026-11-17T03:23:07.573024",
+   "url": "https://osf.io/preprints/edarxiv/q2egm_v1/",
+   "checked": "2026-12-09T01:17:26+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
