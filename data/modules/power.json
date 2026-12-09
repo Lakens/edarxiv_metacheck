@@ -196,7 +196,7 @@
    "findings": [
     {
      "sentence": "Power: by the inverse square root rule (Kock & Hadaya, 2018), about 140 schools detect |β| ≥ .21 with 80% power. For a true β of .11 the power is about 25% two-tailed, and about 510 schools would be needed for 80%. A significant estimate at that power is likely to overstate the true effect.",
-     "note": "Not found: the sample size, the alpha level, the software."
+     "note": "Not found: the alpha level, the software."
     }
    ]
   },
