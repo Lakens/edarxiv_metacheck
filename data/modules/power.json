@@ -24,6 +24,7 @@
   "8ju4k_v3",
   "8t37m_v1",
   "8vdme_v1",
+  "8xatr_v1",
   "9j586_v1",
   "ad39y_v1",
   "b64yh_v1",
@@ -222,6 +223,25 @@
     {
      "sentence": "The CDL null admits several explanations that the design cannot separate. The first concerns the coverage of the measure: no item asks about security beyond the vetting of resources (CDL5), and authenticity is reached only as self-rated confidence in the general truthfulness of information; the null is therefore a null on the part of the construct the instrument reaches. The second is the ceiling effect: the confidence items were already answered around 4 of 5 at the first administration, and a student who becomes more aware of how hard it is to evaluate online information may report the same…",
      "note": "Not found: the sample size, the alpha level, the software."
+    }
+   ]
+  },
+  {
+   "id": "8xatr_v1",
+   "title": "The TRAIL Instrument: Development and Validation of a Diagnostic Measure of Educator Trust and Readiness for Artificial Intelligence in Learning",
+   "url": "https://osf.io/preprints/edarxiv/8xatr_v1/",
+   "published": "2026-11-17T01:58:11.088294",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Statistical power for the confirmatory model was evaluated following MacCallum et al. (1996). With 360 degrees of freedom at N = 106, the test of close fit has power of approximately .99 to reject an RMSEA of .08 against a null of .05 (α = .05), and the test of not-close fit has power of .91; power of .80 on the former would be reached at N = 59. Power to detect misfit is therefore high, because it rises with degrees of freedom as well as with sample size. The constraint imposed by this sample is on the precision of individual parameter estimates — roughly one case per free parameter — rather…",
+     "note": "Not found: the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Statistical power for the confirmatory model was evaluated following MacCallum et al. (1996). With 360 degrees of freedom at N = 106, the test of close fit has power of approximately .99 to reject an RMSEA of .08 against a null of .05 (α = .05), and the test of not-close fit has power of .91; power of .80 on the former would be reached at N = 59. Power to detect misfit is therefore high, because it rises with degrees of freedom as well as with sample size. The constraint imposed by this sample is on the precision of individual parameter estimates — roughly one case per free parameter — rather…",
+     "note": "Not found: the effect size, the effect size metric, the software."
     }
    ]
   }

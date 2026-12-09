@@ -24,6 +24,7 @@
   "8ju4k_v3",
   "8t37m_v1",
   "8vdme_v1",
+  "8xatr_v1",
   "9j586_v1",
   "ad39y_v1",
   "b64yh_v1",
@@ -517,6 +518,37 @@
     {
      "sentence": "p < .01",
      "mark": "p < .01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "8xatr_v1",
+   "title": "The TRAIL Instrument: Development and Validation of a Diagnostic Measure of Educator Trust and Readiness for Artificial Intelligence in Learning",
+   "url": "https://osf.io/preprints/edarxiv/8xatr_v1/",
+   "published": "2026-11-17T01:58:11.088294",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 59 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "All variables departed significantly from normality (Shapiro–Wilk p < .05; Tabachnick & Fidell, 2019), so group comparisons used Mann–Whitney U and Kruskal–Wallis H with Cohen’s d and eta-squared effect sizes.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Honesty requires reporting the companion result: entering all five AI-specific conditions as a block improves on the classical core for no criterion (ΔR² = .015 to .048, all p ≥ .146).",
+     "mark": "p ≥ .146",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "First, because the grouping was chosen after an initial banding returned null results, every plausible three-band split of the continuous experience variable was tested; 47 of 77 splits leaving at least 12 cases per band reached p < .05, so the effect is not an artifact of one fortunate cut, though neither is it invariant to where the cuts fall.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The fifth criterion, active-user status, was estimated by logistic regression (McFadden R² = .312): Perceived Usefulness b = 2.044 (0.589), OR = 7.72, z = 3.47, p < .001; Trust b = −0.969 (0.478), OR = 0.38, z = −2.03, p = .043; Ethical Concerns b = −0.801 (0.415), OR = 0.45, z = −1.93, p = .054; all remaining conditions p ≥ .155.",
+     "mark": "p ≥ .155",
      "note": "imprecise"
     }
    ]

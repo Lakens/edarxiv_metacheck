@@ -24,6 +24,7 @@
   "8ju4k_v3",
   "8t37m_v1",
   "8vdme_v1",
+  "8xatr_v1",
   "9j586_v1",
   "ad39y_v1",
   "b64yh_v1",
@@ -207,6 +208,22 @@
      "sentence": "En outre, les scores de l'ÉFR en condition habituelle comparés à ceux en condition structurée se sont avérés varier de manière significative (t(97) = -11,64, p < .001 ; M_diff = -14,70 ; IC 95 % : [-17,21 à -12,20] ; d = 1,18), montrant que la stabilité factorielle de l'ÉFR ne fait pas d'elle une échelle insensible aux variations de flow dans différents environnements de rédaction.",
      "mark": "t(97) = -11,64",
      "note": "The effect size d = 1,18 does not fit the test. No match under tested assumptions (paired dz, independent equal-n, independent unequal-n range, each also with Hedges' small-sample correction). Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    }
+   ]
+  },
+  {
+   "id": "8xatr_v1",
+   "title": "The TRAIL Instrument: Development and Validation of a Diagnostic Measure of Educator Trust and Readiness for Artificial Intelligence in Learning",
+   "url": "https://osf.io/preprints/edarxiv/8xatr_v1/",
+   "published": "2026-11-17T01:58:11.088294",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "The asymmetry should be read at the level of unique variance rather than raw association: the bivariate correlations with the two composites (.376 and .317) do not differ significantly (Steiger t(103) = 0.92, p = .359), since the composites themselves correlate .76.",
+     "mark": "t(103) = 0.92",
+     "note": "No effect size reported with this test."
     }
    ]
   }

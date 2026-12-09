@@ -24,6 +24,7 @@
   "8ju4k_v3",
   "8t37m_v1",
   "8vdme_v1",
+  "8xatr_v1",
   "9j586_v1",
   "ad39y_v1",
   "b64yh_v1",
@@ -264,6 +265,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 16 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "8xatr_v1",
+   "title": "The TRAIL Instrument: Development and Validation of a Diagnostic Measure of Educator Trust and Readiness for Artificial Intelligence in Learning",
+   "url": "https://osf.io/preprints/edarxiv/8xatr_v1/",
+   "published": "2026-11-17T01:58:11.088294",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 23 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

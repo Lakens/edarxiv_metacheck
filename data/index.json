@@ -2932,6 +2932,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "8xatr_v1",
+   "base_id": "8xatr",
+   "version": 1,
+   "title": "The TRAIL Instrument: Development and Validation of a Diagnostic Measure of Educator Trust and Readiness for Artificial Intelligence in Learning",
+   "authors": [
+    "Nikolas McGehee"
+   ],
+   "published": "2026-11-17T01:58:11.088294",
+   "url": "https://osf.io/preprints/edarxiv/8xatr_v1/",
+   "checked": "2026-12-09T20:46:19+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "yellow",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

@@ -24,6 +24,7 @@
   "8ju4k_v3",
   "8t37m_v1",
   "8vdme_v1",
+  "8xatr_v1",
   "9j586_v1",
   "ad39y_v1",
   "b64yh_v1",
@@ -242,6 +243,22 @@
      "reference": "LYSTER, Roy; RANTA, Leila. Corrective feedback and learner uptake: negotiation of form in communicative classrooms. Studies in Second Language Acquisition, v. 19, n. 1, p. 37- 66, 1997. DOI https://doi.org/10.1017/S0272263197001034.",
      "link": "https://doi.org/10.1177/1362168810375365",
      "note": "Replication, outcome: successful. Vásquez, C., & Harvey, J. (2010). Raising teachers’ awareness about corrective feedback through research replication. Language Teaching Research, 14(4), 421–443."
+    }
+   ]
+  },
+  {
+   "id": "8xatr_v1",
+   "title": "The TRAIL Instrument: Development and Validation of a Diagnostic Measure of Educator Trust and Readiness for Artificial Intelligence in Learning",
+   "url": "https://osf.io/preprints/edarxiv/8xatr_v1/",
+   "published": "2026-11-17T01:58:11.088294",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "L. Hu, P. M. Bentler. (1999). Cutoff criteria for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives. Structural Equation Modeling, 6(1), 1-55. https://doi.org/10.1080/10705519909540118",
+     "link": "https://doi.org/10.3200/jexe.74.3.267-288",
+     "note": "Replication, outcome: mixed. Sivo, S. A., Fan, X., Witta, E. L., & Willse, J. T. (2006). The Search for “Optimal” Cutoff Properties: Fit Index Criteria in Structural Equation Modeling. The Journal of Experimental Education, 74(3), 267–288."
     }
    ]
   }
