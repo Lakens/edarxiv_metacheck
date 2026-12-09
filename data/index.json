@@ -1759,7 +1759,7 @@
    ],
    "published": "2026-11-24T21:27:55.404749",
    "url": "https://osf.io/preprints/edarxiv/e8fs4_v1/",
-   "checked": "2026-12-08T05:41:57+00:00",
+   "checked": "2026-12-09T13:23:17+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "green",
@@ -1777,7 +1777,7 @@
     "reproducibility_check": "na",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
-    "ref_replication": "na"
+    "ref_replication": "info"
    }
   },
   {

@@ -267,10 +267,25 @@
    "published": "2026-11-24T21:27:55.404749",
    "report_page": true,
    "light": "red",
-   "summary": "We found 1 imprecise *p* value out of 14 detected *p* values.",
+   "summary": "We found 4 imprecise *p* values out of 17 detected *p* values.",
    "findings": [
     {
      "sentence": "Pre-test scores were positively associated with post-test scores, r(105) = .43, p < .01.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .01",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .01",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .01",
      "mark": "p < .01",
      "note": "imprecise"
     }
