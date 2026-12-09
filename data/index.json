@@ -2459,11 +2459,11 @@
    ],
    "published": "2026-11-17T03:27:35.787258",
    "url": "https://osf.io/preprints/edarxiv/fcb6z_v1/",
-   "checked": "2026-12-08T23:13:38+00:00",
+   "checked": "2026-12-09T14:12:44+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "yellow",
-    "power": "yellow",
+    "power": "na",
     "prereg_check": "na",
     "marginal": "na",
     "stat_check": "na",
