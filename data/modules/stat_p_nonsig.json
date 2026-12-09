@@ -75,6 +75,7 @@
   "u284d_v2",
   "vcqdm_v1",
   "vdb3y_v4",
+  "vhz74_v2",
   "vz498_v1",
   "wrn5b_v1",
   "x8ybj_v1",
@@ -250,6 +251,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "vhz74_v2",
+   "title": "Do Doctoral-Level Employees Perceive Community College Culture Differently? Evidence from Community College Career and Technical Education Divisions",
+   "url": "https://osf.io/preprints/edarxiv/vhz74_v2/",
+   "published": "2026-11-17T02:28:15.715845",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 16 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

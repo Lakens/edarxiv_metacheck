@@ -75,6 +75,7 @@
   "u284d_v2",
   "vcqdm_v1",
   "vdb3y_v4",
+  "vhz74_v2",
   "vz498_v1",
   "wrn5b_v1",
   "x8ybj_v1",
@@ -452,6 +453,67 @@
     {
      "sentence": "The effect of CW-FIT on teacher praise was g=1.14 (SE=0.19, p<.001) in single-case design studies, while the effect of CW-FIT on teacher reprimands was g=-0.78 (SE=0.19, p<.01).",
      "mark": "p<.01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "vhz74_v2",
+   "title": "Do Doctoral-Level Employees Perceive Community College Culture Differently? Evidence from Community College Career and Technical Education Divisions",
+   "url": "https://osf.io/preprints/edarxiv/vhz74_v2/",
+   "published": "2026-11-17T02:28:15.715845",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 10 imprecise *p* values out of 36 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "N = 219. p < .05.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Age, adjunct status, administrator status, and bachelor's degree attainment were not significant predictors of PSV (p > .05).",
+     "mark": "p > .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .05",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .01",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .05",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .01",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .05",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .01",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .05",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .01",
+     "mark": "p < .01",
      "note": "imprecise"
     }
    ]

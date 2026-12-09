@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-07T00:07:12.947075",
  "backfill_day": "2026-11-16",
- "backfill_sent": 71,
+ "backfill_sent": 72,
  "queue": [
-  {
-   "id": "vhz74_v2",
-   "published": "2026-11-17T02:28:15.715845",
-   "source": "older"
-  },
   {
    "id": "mbr67_v1",
    "published": "2026-11-17T02:25:22.095470",
@@ -53,6 +48,6 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-09T15:32:39+00:00",
+ "older_sent_at": "2026-12-09T16:37:09+00:00",
  "not_stored": {}
 }
