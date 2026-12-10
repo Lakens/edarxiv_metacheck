@@ -20,6 +20,7 @@
   "6m4he_v2",
   "6p8a2_v1",
   "7yv54_v3",
+  "879sp_v1",
   "87cxr_v1",
   "87z4e_v2",
   "8ju4k_v3",
@@ -384,6 +385,22 @@
      "reference": "Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the future of critical thinking. Societies, 15(1), Article 6. https://doi.org/10.3390/soc15010006",
      "link": "https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098",
      "note": "2 comments on PubPeer (by Diaporthe perseae, Sandra Grinschgl)"
+    }
+   ]
+  },
+  {
+   "id": "879sp_v1",
+   "title": "Generative AI in University Teaching: Tutor or Shortcut?",
+   "url": "https://osf.io/preprints/edarxiv/879sp_v1/",
+   "published": "2026-11-08T19:52:22.643373",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), 100779. https://doi.org/10.1016/j.patter.2023.100779",
+     "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
+     "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
     }
    ]
   }
