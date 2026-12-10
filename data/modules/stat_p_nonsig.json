@@ -35,6 +35,7 @@
   "bxt7n_v1",
   "bzmsf_v1",
   "cgyf6_v1",
+  "cm438_v1",
   "cuygs_v1",
   "cvj2k_v1",
   "dp3f6_v1",
@@ -296,6 +297,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "cm438_v1",
+   "title": "Students Learn to Use Generative AI Before Learning to Question It: Ordinal Trajectories of Academic Use and Caution from Adolescence to University",
+   "url": "https://osf.io/preprints/edarxiv/cm438_v1/",
+   "published": "2026-11-09T01:29:10.550235",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 10 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
