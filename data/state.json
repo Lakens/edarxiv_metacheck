@@ -4,11 +4,6 @@
  "backfill_sent": 79,
  "queue": [
   {
-   "id": "2zm94_v1",
-   "published": null,
-   "source": "redo"
-  },
-  {
    "id": "b35wz_v2",
    "published": "2026-11-10T21:02:09.249734",
    "source": "older"
@@ -37,10 +32,16 @@
    "id": "3wzuq_v1",
    "published": null,
    "source": "redo"
+  },
+  {
+   "id": "2zm94_v1",
+   "published": null,
+   "source": "redo"
   }
  ],
  "tries": {
-  "3wzuq_v1": 1
+  "3wzuq_v1": 1,
+  "2zm94_v1": 1
  },
  "skipped": {},
  "failed": {},
