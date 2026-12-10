@@ -3402,6 +3402,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "xcefg_v1",
+   "base_id": "xcefg",
+   "version": 1,
+   "title": "The Algebra Gate: English Learners’ Access to and Enrollment in Middle School Algebra I, 2021–22 and 2023–24",
+   "authors": [
+    "Hosna Khorsandi",
+    "Rezvan Khorsandi"
+   ],
+   "published": "2026-11-09T00:46:19.411992",
+   "url": "https://osf.io/preprints/edarxiv/xcefg_v1/",
+   "checked": "2026-12-10T16:11:51+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
