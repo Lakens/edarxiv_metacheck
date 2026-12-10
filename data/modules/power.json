@@ -88,6 +88,7 @@
   "vhz74_v2",
   "vz498_v1",
   "wrn5b_v1",
+  "x38n5_v1",
   "x8ybj_v1",
   "xhf9w_v2",
   "xk3m6_v1",
@@ -251,6 +252,16 @@
      "note": "Not found: the effect size, the effect size metric, the software."
     }
    ]
+  },
+  {
+   "id": "x38n5_v1",
+   "title": "Effect of an Artificial Intelligence-Based Online Tutor on Student Reading Growth",
+   "url": "https://osf.io/preprints/edarxiv/x38n5_v1/",
+   "published": "2026-11-10T20:41:07.246034",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "No power analyses were detected. 1 of 2 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
+   "findings": []
   }
  ]
 }

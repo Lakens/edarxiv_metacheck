@@ -88,6 +88,7 @@
   "vhz74_v2",
   "vz498_v1",
   "wrn5b_v1",
+  "x38n5_v1",
   "x8ybj_v1",
   "xhf9w_v2",
   "xk3m6_v1",
@@ -556,6 +557,27 @@
     {
      "sentence": "The fifth criterion, active-user status, was estimated by logistic regression (McFadden R² = .312): Perceived Usefulness b = 2.044 (0.589), OR = 7.72, z = 3.47, p < .001; Trust b = −0.969 (0.478), OR = 0.38, z = −2.03, p = .043; Ethical Concerns b = −0.801 (0.415), OR = 0.45, z = −1.93, p = .054; all remaining conditions p ≥ .155.",
      "mark": "p ≥ .155",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "x38n5_v1",
+   "title": "Effect of an Artificial Intelligence-Based Online Tutor on Student Reading Growth",
+   "url": "https://osf.io/preprints/edarxiv/x38n5_v1/",
+   "published": "2026-11-10T20:41:07.246034",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 10 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Planned comparisons among the three groups resulted in a moderate and significant effect on the Growth SS between the High Dosage Group and Low Dosage Group t (64) = 2.13, p < .025, g = 0.56, and a non-significant and moderate effect when comparing the High Dosage Group and the No Dosage Group t (48) = 2.30, p = .026, g = 0.65.",
+     "mark": "p < .025",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Planned comparisons among the three groups resulted in a moderate but non-significant effect between the High Dosage Group and Low Dosage Group t (39) = 1.70, p = .10, g = 0.59, and a significant and large effect when comparing the High Dosage Group and the No Dosage Group t (26) = 2.48, p < .025, g = 0.89.",
+     "mark": "p < .025",
      "note": "imprecise"
     }
    ]

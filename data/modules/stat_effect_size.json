@@ -88,6 +88,7 @@
   "vhz74_v2",
   "vz498_v1",
   "wrn5b_v1",
+  "x38n5_v1",
   "x8ybj_v1",
   "xhf9w_v2",
   "xk3m6_v1",
@@ -231,6 +232,42 @@
      "sentence": "The asymmetry should be read at the level of unique variance rather than raw association: the bivariate correlations with the two composites (.376 and .317) do not differ significantly (Steiger t(103) = 0.92, p = .359), since the composites themselves correlate .76.",
      "mark": "t(103) = 0.92",
      "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "x38n5_v1",
+   "title": "Effect of an Artificial Intelligence-Based Online Tutor on Student Reading Growth",
+   "url": "https://osf.io/preprints/edarxiv/x38n5_v1/",
+   "published": "2026-11-10T20:41:07.246034",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "As also shown in Table 2, the multilevel model resulted in a nonsignificant F (2, 90) = 1.53, p = .222 and small h2partial = .03 effect for Fall ORF SS, but a significant F (2, 90) = 3.52, p = .034 and medium h2partial = .07 effect for the Growth SS.",
+     "mark": "F(2, 90) = 1.53",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "As also shown in Table 2, the multilevel model resulted in a nonsignificant F (2, 90) = 1.53, p = .222 and small h2partial = .03 effect for Fall ORF SS, but a significant F (2, 90) = 3.52, p = .034 and medium h2partial = .07 effect for the Growth SS.",
+     "mark": "F(2, 90) = 3.52",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "As can be seen in Table 3, the mean Fall ORF SS for the High Dosage Group was lower than the Low Dosage group, but both were higher than the mean score for the No Dosage Group, which was a nonsignificant but medium effect F (2, 54) = 2.42, p = .10, h2partial = .08.",
+     "mark": "F(2, 54) = 2.42",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The multilevel model for the Growth SS resulted in a significant and large effect F (2, 54) = 4.35, p = .015, h2partial = 14.",
+     "mark": "F(2, 54) = 4.35",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Planned comparisons among the three groups resulted in a moderate but non-significant effect between the High Dosage Group and Low Dosage Group t (39) = 1.70, p = .10, g = 0.59, and a significant and large effect when comparing the High Dosage Group and the No Dosage Group t (26) = 2.48, p < .025, g = 0.89.",
+     "mark": "t(26) = 2.48",
+     "note": "The effect size g = 0.89 does not fit the test. No match under tested assumptions (paired dz, independent equal-n, independent unequal-n range, each also with Hedges' small-sample correction). Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
     }
    ]
   }

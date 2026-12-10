@@ -88,6 +88,7 @@
   "vhz74_v2",
   "vz498_v1",
   "wrn5b_v1",
+  "x38n5_v1",
   "x8ybj_v1",
   "xhf9w_v2",
   "xk3m6_v1",
@@ -103,5 +104,35 @@
   "ztdj6_v1",
   "zubx7_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "x38n5_v1",
+   "title": "Effect of an Artificial Intelligence-Based Online Tutor on Student Reading Growth",
+   "url": "https://osf.io/preprints/edarxiv/x38n5_v1/",
+   "published": "2026-11-10T20:41:07.246034",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "t (64) = 2.13, p < .025",
+     "sentence": "Planned comparisons among the three groups resulted in a moderate and significant effect on the Growth SS between the High Dosage Group and Low Dosage Group t (64) = 2.13, p < .025, g = 0.56, and a non-significant and moderate effect when comparing the High Dosage Group and the No Dosage Group t (48) = 2.30, p = .026, g = 0.65.",
+     "reported_p": 0.025,
+     "p_comp": "<",
+     "computed_p": 0.0370221044246097,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Results"
+    },
+    {
+     "test": "F (2, 54) = 4.35, p = .015",
+     "sentence": "The multilevel model for the Growth SS resulted in a significant and large effect F (2, 54) = 4.35, p = .015, h2partial = 14.",
+     "reported_p": 0.015,
+     "p_comp": "=",
+     "computed_p": 0.0177177232111776,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Results"
+    }
+   ]
+  }
+ ]
 }

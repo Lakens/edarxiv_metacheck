@@ -88,6 +88,7 @@
   "vhz74_v2",
   "vz498_v1",
   "wrn5b_v1",
+  "x38n5_v1",
   "x8ybj_v1",
   "xhf9w_v2",
   "xk3m6_v1",
@@ -282,6 +283,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 23 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "x38n5_v1",
+   "title": "Effect of an Artificial Intelligence-Based Online Tutor on Student Reading Growth",
+   "url": "https://osf.io/preprints/edarxiv/x38n5_v1/",
+   "published": "2026-11-10T20:41:07.246034",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
