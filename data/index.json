@@ -3465,6 +3465,45 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "gva2t_v1",
+   "base_id": "gva2t",
+   "version": 1,
+   "title": "Education researchers’ concerns on data and material sharing: A latent class analysis",
+   "authors": [
+    "Stephanie Estrera",
+    "Sara Hart",
+    "Allyson Hayward",
+    "Alexis Swanz",
+    "Jeffrey Shero",
+    "Brielle E. Babcock",
+    "Sean P. McCarron",
+    "Christine M White",
+    "Jessica Logan"
+   ],
+   "published": "2026-11-09T00:15:57.384459",
+   "url": "https://osf.io/preprints/edarxiv/gva2t_v1/",
+   "checked": "2026-12-10T18:14:28+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "na",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

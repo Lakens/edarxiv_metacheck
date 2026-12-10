@@ -47,6 +47,7 @@
   "et2vp_v1",
   "fcb6z_v1",
   "fs7em_v1",
+  "gva2t_v1",
   "gz7th_v1",
   "h982u_v1",
   "hb9u8_v1",
@@ -586,6 +587,32 @@
     {
      "sentence": "Planned comparisons among the three groups resulted in a moderate but non-significant effect between the High Dosage Group and Low Dosage Group t (39) = 1.70, p = .10, g = 0.59, and a significant and large effect when comparing the High Dosage Group and the No Dosage Group t (26) = 2.48, p < .025, g = 0.89.",
      "mark": "p < .025",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "gva2t_v1",
+   "title": "Education researchers’ concerns on data and material sharing: A latent class analysis",
+   "url": "https://osf.io/preprints/edarxiv/gva2t_v1/",
+   "published": "2026-11-09T00:15:57.384459",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 7 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "To address the relevance of these models, the R² for each of the distal outcome models below are reported alongside the omnibus test results in Supplemental Materials 14 and in Table 6, with R² values for statistically significant pairwise comparisons (p<.05) ranging from 0.4% to 4% for Non-Sharers.",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Statistically Significant (p < .05) Multinomial Logistic Regression Results for Data and Material Non-Sharers",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Statistically Significant (p < .05) Pairwise Comparisons for Latent Class Differences on Sharing Behaviors and Attitudes",
+     "mark": "p < .05",
      "note": "imprecise"
     }
    ]

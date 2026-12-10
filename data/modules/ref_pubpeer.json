@@ -47,6 +47,7 @@
   "et2vp_v1",
   "fcb6z_v1",
   "fs7em_v1",
+  "gva2t_v1",
   "gz7th_v1",
   "h982u_v1",
   "hb9u8_v1",
@@ -349,6 +350,22 @@
      "reference": "A. Mirhoseini et al., \"A Graph Placement Methodology for Fast Chip Design,\" Nature 594 (2021): 207-212.",
      "link": "https://pubpeer.com/publications/CF94A6B61B60CED3884318FE9F45BD",
      "note": "3 comments on PubPeer (by Appias lyncida, Elysia cornigera, Anna Goldie)"
+    }
+   ]
+  },
+  {
+   "id": "gva2t_v1",
+   "title": "Education researchers’ concerns on data and material sharing: A latent class analysis",
+   "url": "https://osf.io/preprints/edarxiv/gva2t_v1/",
+   "published": "2026-11-09T00:15:57.384459",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "M. D. Wilkinson, M. Dumontier, I. J. Aalbersberg, G. Appleton, M. Axton, A. Baak, N. Blomberg, J. Boiten, L. B. da Silba Santas, P. E. Bourne, J. Bouwman, A. J. Brookes, T. Clark, M. Crosas, I. Dillo, O. Dumon, S. Edmunds, C. T. Evelo, R. Finkers, A. … Mons Gonzalez-Beltran, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3(1), 1-9. https://doi.org/10.1038/sdata.2016.18",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
     }
    ]
   }

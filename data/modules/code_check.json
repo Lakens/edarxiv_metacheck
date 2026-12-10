@@ -47,6 +47,7 @@
   "et2vp_v1",
   "fcb6z_v1",
   "fs7em_v1",
+  "gva2t_v1",
   "gz7th_v1",
   "h982u_v1",
   "hb9u8_v1",
@@ -211,6 +212,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/rakesh-sengupta/neural-signalling-labs (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
+  },
+  {
+   "id": "gva2t_v1",
+   "title": "Education researchers’ concerns on data and material sharing: A latent class analysis",
+   "url": "https://osf.io/preprints/edarxiv/gva2t_v1/",
+   "published": "2026-11-09T00:15:57.384459",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 5 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 3_pairwise-comparisons_sharing-lca.qmd, 5_data-vizs_sharing-lca.qmd, 4_aux-demo-analyses_sharing-lca.qmd, 1_descriptives_sharing-lca.qmd, 2_clean-combined-datasets_sharing-lca.qmd.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]
