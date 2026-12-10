@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-07T00:07:12.947075",
  "backfill_day": "2026-11-08",
- "backfill_sent": 86,
+ "backfill_sent": 87,
  "queue": [
-  {
-   "id": "mqknj_v1",
-   "published": "2026-11-09T01:39:40.607004",
-   "source": "older"
-  },
   {
    "id": "cm438_v1",
    "published": "2026-11-09T01:29:10.550235",
@@ -48,7 +43,7 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-10T10:42:37+00:00",
+ "older_sent_at": "2026-12-10T12:08:34+00:00",
  "not_stored": {},
  "restarts": {}
 }

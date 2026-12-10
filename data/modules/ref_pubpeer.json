@@ -57,6 +57,7 @@
   "jv2fc_v1",
   "m2czv_v1",
   "mbr67_v1",
+  "mqknj_v1",
   "ngrh5_v1",
   "nj7qw_v1",
   "p37be_v1",
@@ -327,6 +328,22 @@
      "reference": "Shahzad, T., Mazhar, T., Tariq, M., Ahmad, W., Ouahada, K., & Hamam, H. (2025). A comprehensive review of large language models: Issues and solutions in learning environments. Discover Sustainability, 6. https://doi.org/10.1007/s43621-025-00815-8",
      "link": "https://pubpeer.com/publications/22BC5D9693EEFBE4A1E654B5D183BE",
      "note": "1 comment on PubPeer (by Pestalotiopsis conigena)"
+    }
+   ]
+  },
+  {
+   "id": "mqknj_v1",
+   "title": "AI4Design: A Human-Centred, Cross-Domain Framework for Generative AI in Digital System Design Education",
+   "url": "https://osf.io/preprints/edarxiv/mqknj_v1/",
+   "published": "2026-11-09T01:39:40.607004",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "A. Mirhoseini et al., \"A Graph Placement Methodology for Fast Chip Design,\" Nature 594 (2021): 207-212.",
+     "link": "https://pubpeer.com/publications/CF94A6B61B60CED3884318FE9F45BD",
+     "note": "3 comments on PubPeer (by Appias lyncida, Elysia cornigera, Anna Goldie)"
     }
    ]
   }
