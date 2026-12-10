@@ -58,6 +58,7 @@
   "jqaxz_v6",
   "jt5uf_v2",
   "jv2fc_v1",
+  "kjbr8_v1",
   "m2czv_v1",
   "mbr67_v1",
   "mqknj_v1",
@@ -292,6 +293,27 @@
      "reference": "Gick, M. L. and Holyoak, K. J. (1983). Schema induction and analogical transfer. Cognitive Psychology, 15(1):1-38.",
      "link": "https://doi.org/10.1098/rsos.231240",
      "note": "Replication, outcome: successful. Boyce, V., Mathur, M., & Frank, M. C. (2023). Eleven years of student replication projects provide evidence on the correlates of replicability in psychology. Royal Society Open Science, 10(11). https://doi.org/10.1098/rsos.231240 Individual report available at https://rpubs.com/Greses88/449388"
+    }
+   ]
+  },
+  {
+   "id": "kjbr8_v1",
+   "title": "Standing on the answer: Floor Grid Voting and the unevaluated practice of physical response",
+   "url": "https://osf.io/preprints/edarxiv/kjbr8_v1/",
+   "published": "2026-11-08T22:22:46.613760",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 2 replications for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Asch, S.E. (1956) 'Studies of independence and conformity: I. A minority of one against a unanimous majority', Psychological Monographs: General and Applied, 70(9), pp. 1- 70.",
+     "link": "https://doi.org/10.1371/journal.pone.0294325",
+     "note": "Replication, outcome: successful. Franzen, A., & Mader, S. (2023). The power of social influence: A replication and extension of the Asch experiment. PLOS ONE, 18(11), e0294325."
+    },
+    {
+     "reference": "Asch, S.E. (1956) 'Studies of independence and conformity: I. A minority of one against a unanimous majority', Psychological Monographs: General and Applied, 70(9), pp. 1- 70.",
+     "link": "https://doi.org/10.31820/pt.28.3.7",
+     "note": "Replication, outcome: successful. Ušto, M., Drače, S., & Hadžiahmetović, N. (2019). Replikacija Aschova efekta u Bosni i Hercegovini. Psihologijske Teme, 28(3), 589–599."
     }
    ]
   }

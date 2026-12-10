@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Standing on the answer: Floor Grid Voting and
+the unevaluated practice of physical response</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Standing on the answer: Floor Grid Voting and the unevaluated practice of physical response">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/edarxiv_metacheck/kjbr8_v1/">
+<meta property="og:image" content="https://lakens.github.io/edarxiv_metacheck/kjbr8_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Standing on the answer: Floor Grid Voting and the unevaluated practice of physical response">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Standing on the answer: Floor Grid Voting and the unevaluated practice
+of physical response
+</p>
+<p class="meta">
+2026-12-10 · Metacheck 0.5.2.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>We found 2 replications for 1 original you cited.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a commentary; a literature search; a statement that
+there are no data), so we do not expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>No evaluation of FGV is reported here; we argue that the practice is
+widespread enough, and its mechanisms plausible enough, to warrant
+one.</p>
+</blockquote>
+<blockquote>
+<p>No data were collected from human participants for this paper, so
+ethical approval was not required.</p>
+</blockquote>
+<p>Ethics statement:</p>
+<blockquote>
+<p>No data were collected from human participants for this paper, so
+ethical approval was not required.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 39 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 39 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 39 references with DOIs. We found 2 replications for 1
+original you cited.</p>
+<p>Check if you are aware of the replication studies, and cite them
+where appropriate.</p>
+<div class="dt-static-wrap"><table class="dt-static"><colgroup><col style="width:50%" /><col style="width:50%" /></colgroup><thead><tr><th>Reference</th><th>Replication</th></tr></thead><tbody><tr><td>Asch, S.E. (1956) &#39;Studies of independence and conformity: I. A minority of one against a unanimous majority&#39;, Psychological Monographs: General and Applied, 70(9), pp. 1- 70.</td><td>Franzen, A., &amp; Mader, S. (2023). The power of social influence: A replication and extension of the Asch experiment. PLOS ONE, 18(11), e0294325. <a href="https://doi.org/10.1371/journal.pone.0294325" target="_blank">doi:10.1371/journal.pone.0294325</a></td></tr><tr><td>Asch, S.E. (1956) &#39;Studies of independence and conformity: I. A minority of one against a unanimous majority&#39;, Psychological Monographs: General and Applied, 70(9), pp. 1- 70.</td><td>Ušto, M., Drače, S., &amp; Hadžiahmetović, N. (2019). Replikacija Aschova efekta u Bosni i Hercegovini. Psihologijske Teme, 28(3), 589–599. <a href="https://doi.org/10.31820/pt.28.3.7" target="_blank">doi:10.31820/pt.28.3.7</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Classroom response systems are a well-evidenced way of making synchronous teaching² active, but the answers students give through them are typically single choices on a screen or a simple hands up vote. A separate family of practices asks students to respond by moving: to a corner of the room, along a line on the floor, or onto a particular location in a space on the floor. These practices recur in a variety of literatures under at least ten different names; a search of three databases found only descriptive accounts and a few small studies, none of which isolates the effect of the physical response. This paper describes Floor Grid Voting (FGV), a structured two-axis version in which students stand on a floor grid, linked to a projected image with a matching grid laid over it, to answer questions whose two dimensions are both meaningful such as a map or a position on another graphic. Like earlier variants, FGV has students commit privately in writing before anyone moves, a step we treat as essential because visible physical responses invite conformity, and it treats the resulting distribution as a shared object for discussion led by the tutor. We set out the protocol in enough detail to replicate, give two worked examples from the earth sciences, discuss accessibility and psychological safety, and propose how the technique should be evaluated. No evaluation of FGV is reported here; we argue that the practice is widespread enough, and its mechanisms plausible enough, to warrant one.</p>
+<h3>1. Introduction</h3>
+<p>Throughout this paper terms likely to need explanation to a newly qualified teacher (or equivalent in Further or Higher Education) are explained in marked footnotes.</p>
+<p>Active learning improves student outcomes compared with transmission teaching¹, in which students passively receive instruction (Hake, 1998; Freeman et al., 2014). Classroom response systems, through which students answer a tutor&#x27;s questions during a session, produce well-evidenced modest benefits (Hunsu, Adesope and Bayly, 2016). Examples include:</p>
+<p>Hands up: simple class voting, one per student Clickers: dedicated hardware to create a software-recorded vote Mobile polling: students&#x27; own devices (BYOD)³, which take simple votes but also more complex responses A separate and much less studied family of techniques asks students to respond by moving to a place in the room. In Four Corners, each corner stands for a categorical answer. Özkaral and Keskinoğlu (2023) report a non-randomised comparison of the technique with 47 Grade 7 pupils (aged 12-13) in Turkey.</p>
+<p>In a line-up (also called a value line, human barometer or spectrum), students spread themselves between two end-points, for example strong agreement and strong disagreement with a statement (e.g. McMonagle and Savitz, 2023; Hsu, 2024). Embodied learning research suggests that movement can support understanding when it is congruent with the concept being learned rather than incidental to it (Skulmowski and Rey, 2018; Kontra et al., 2015). A line-up has a stronger claim on this mechanism than a set of corners, because distance in the room corresponds to magnitude of response. We note this as a plausible mechanism, not a demonstrated one. Two-axis versions also exist, again in practitioner literature. Keeley&#x27;s (2008) formative assessment handbook describes Human Scatterplots, in which students stand on a floor plot with their answer on the x-axis and their confidence in it on the y-axis. It also gives a paper variant in which a printed plot is passed round the class: each student initials their position, marks it again after further exploration of the question, and joins the two marks with a line. Segar (2015) describes a conference version in which participants stand where they live in relation to a projected map. The same practice appears under at least ten names across several traditions ( §2), and a search of three databases found mostly descriptive accounts. The few studies with data are small, rely on student self-report or a non-randomised comparison, and none isolates the physical response ( §2.4). This paper describes Floor Grid Voting (FGV), a structured two-axis version of the practice. Students stand on a marked floor grid, linked to a projected image, to answer a question whose two dimensions are both meaningful: for example, where on a map of a volcanic island they would build a house whilst avoiding volcanic hazards. FGV brings together four features. The first distinguishes it from the published variants; the other three it shares with them:</p>
+<p>The floor is marked as a grid whose squares correspond one-to-one with a grid overlaid on a wall-projected image. Students can translate a position on the wall image into a position on the floor precisely, and tutor and students can refer to any position unambiguously. Segar&#x27;s (2015) human spectrogram map already links standing positions to a projected map, but leaves the floor unmarked, so positions are judged by eye relative to the facilitator. The matching grid is what is new, although Strachota et al. (2026) encourage use of a gridded tiled floor for school students making human graphs without any projection.</p>
+<p>The plane can be a representation of the subject itself, such as a graph, a map, or a cross-section, rather than a chart of answer options. Human graphs already do this, with students standing at, or marking, points on axes taped to the floor (Humble, 2015; Strachota et al., 2026), and Segar&#x27;s (2015) human spectrogram map does the same with a map of where participants live.</p>
+<p>Every response is committed privately in writing before anyone moves. Kagan and Kagan&#x27;s (2009, p. 9.15) Corners has students write their choice down first so that they settle their own view rather than follow a friend. We retain it as a fixed step and ground it in the evidence on conformity⁴ ( §3.4).</p>
+<p>The resulting distribution of students is treated as a shared object for discussion led by the tutor, as in published Four Corners and line-up activities (Levine, 2010; McMonagle and Savitz, 2023; Hsu, 2024).</p>
+<p>We make three contributions. First, we synthesise a practice that has been described repeatedly under different names but never rigorously tested. From those descriptions we select the features that recur and that the literature on commitment, conformity and embodied learning gives us reason to keep. We combine them with one new feature, the matched floor and image grid, in a single protocol. This is a selective synthesis, not an exhaustive one, and the choice of features is ours, not a tested result. Second, we specify a protocol precise enough to be replicated. Third, we set out what an evaluation would need to measure. We do not claim that FGV is effective; that is an empirical question this paper is written to open. Full session plans will be given in a companion Facilitator&#x27;s Guide (Treves, in preparation).</p>
+<h3>2. Background literature</h3>
+<p>&gt;Background literature</p>
+<h3>2.1 Peer Instruction and the commitment step</h3>
+<p>Peer Instruction (Mazur, 1997) structures a lecture around conceptual questions answered in a fixed cycle: students vote individually, discuss their answers with neighbours, and vote again before the tutor explains. In classes of 117 to 246 students, Crouch and Mazur (2001) reported normalised gains⁵ on the Force Concept Inventory⁶ roughly double those of traditional teaching, and the approach has spread across disciplines (Vickrey et al., 2015). Discussion does more than transmit answers: performance on a matched follow-up question improved even in groups where no member had first answered correctly (Smith et al., 2009).</p>
+<p>The individual vote before discussion is load-bearing⁷. It makes each student reach a position of their own, and it depends on students not seeing each other&#x27;s answers first.</p>
+<p>Across 629 students, those shown the class histogram before discussion were 30% more likely to switch from a less common answer to the most common one (Perez et al., 2010).</p>
+<h3>2.2 Embodiment</h3>
+<p>Embodied cognition⁸ holds that thinking is grounded in bodily action and perception, and a growing literature applies this to learning (Macrine and Fugate, 2022). Skulmowski and Rey (2018) classify embodied learning activities by the degree of bodily engagement and by whether movement is integrated with the task or incidental to it, and argue that benefits are most likely where it is integrated. FGV is high on bodily engagement, and task-integrated⁹ when a student&#x27;s position is itself the answer.</p>
+<p>Two lines of evidence are relevant. Actions performed are recalled better than actions only read or heard, the enactment effect¹⁰ (Engelkamp and Zimmer, 1994; Madan and Singhal, 2012). And whole-body movement that maps onto a spatial concept can support understanding (Lindgren et al., 2016; §4.1). That evidence comes from movement corresponding to real space. We found no study of positions on an abstract plane¹¹, so whether movement helps there is unknown rather than shown not to ( §3.3).</p>
+<h3>2.3 One practice, many names</h3>
+<p>Responding by moving to a position appears in several traditions under different names, including human scatterplot, human graph, four corners, vote with your feet, take a stand, value line, line-up, human barometer, spectrogram and locogram (Keeley, 2008; Kagan and Kagan, 2009; Levine, 2010; Humble, 2015; Segar, 2015; Giacomucci, 2021; McMonagle and Savitz, 2023; Hsu, 2024; Facing History and Ourselves, n.d.; Royal Geographical Society, n.d.). The traditions rarely cite each other, probably partly for lack of a shared name. Keeley&#x27;s (2008) handbook of 75 formative assessment classroom techniques includes three that require students to move: Agreement Circles, Four Corners and Human Scatterplots. Keeley disclaims originality, and the Human Scatterplot is unattributed; the techniques were later adapted for mathematics (Keeley and Tobey, 2011). In cooperative learning, Kagan and Kagan (2009, pp. 9.14-9.15) present Corners and Agree-Disagree Line-Ups as classbuilding structures. The spectrogram and locogram come from Moreno&#x27;s psychodrama and sociometry (Moreno, 1941; Giacomucci, 2021). Physical positioning also appears in conference facilitation, where Segar (2015) calls it the human spectrogram and distinguishes one-dimensional from two-dimensional forms (Segar, 2013). His twodimensional forms are the closest physical precedent for FGV. In the human spectrogram map, participants stand where they live in relation to a map projected on the wall, with the facilitator standing at the venue&#x27;s position as the reference point (Segar, 2015, pp. 174-183; 2020). He has also used a second axis across the room for a non-spatial variable, such as whether a respondent plans corporate or association meetings (Segar, 2013). Both are used to connect participants rather than to teach subject content, and neither marks a grid on the floor. Science educators also have students act out orbits and molecular motion (Dorion, 2009). By contrast, we found none of these techniques described in the principal higher-education compendia of classroom techniques (Angelo and Cross, 1993; Barkley, Major and Cross, 2014; Barkley and Major, 2016), although individual highereducation accounts exist (McMonagle and Savitz, 2023; Hsu, 2024; von Bülow, 2024). Screen-based tools offer two-dimensional response without movement. Poll Everywhere&#x27;s Clickable Image (Hartwell, 2017) and Wooclap&#x27;s Find on Image (Wooclap, n.d.) let students place a pin on a projected image. Bruff (2015) had workshop groups use Clickable Image to place photographed classrooms on two labelled axes, revealing the pins when most groups had responded. Mentimeter&#x27;s 2×2 Grid (Mentimeter, n.d.) differs: students rate items the presenter has defined rather than placing themselves. Twodimensional positional response is therefore not new in itself. What has not been examined is its physical, individual, pre-committed form. 2.4 The gap We searched Scopus (2 October 2026) Web of Science (7 October 2026) ERIC (10 October 2026) each from inception, for the names listed in §2.3 and their variants, except line-up, which returned mostly irrelevant results, combined in Scopus and Web of Science with terms for an educational setting (full strings in Supplementary Table S1).</p>
+<p>The searches returned 458 records (Scopus 216, Web of Science 88, ERIC 154), or 362 after removing duplicates. Title and abstract screening retained ten, all read in full. PsycINFO was not searched, so the psychodrama and sociometry literature, where spectrograms and locograms originate, is likely to be under-represented.</p>
+<p>Most described a classroom activity without evaluating it, usually a line-up, a Four Corners vote or a human graph (e.g. Levine, 2010; Humble, 2015; Hsu, 2024; Strachota et al., 2026). Three reported self-report data from students: survey responses in which value-line debates matched structured debates on selfreported learning (McMonagle and Savitz, 2023) feedback on an online line-up, a slider between two opposing statements, where 76% of the 38 respondents felt more comfortable expressing their views than in class, which the authors attribute to anonymity (McGreevy et al., 2017) reflections describing a human graph of household wealth as more memorable than a paper graph but less precise (von Bülow, 2024) None isolates the physical response or measures learning. Apart from these and one nonrandomised comparison of Four Corners with Grade 7 pupils in Turkey, 24 taught with the technique and 23 without over five weeks, in groups formed from previous grades (Özkaral and Keskinoğlu, 2023), we found no evaluation of any physical positioning technique, and no study of a two-axis version.</p>
+<h3>3. The technique</h3>
+<p>This section is written as instructions giving a tutor enough knowledge to run FGV. The companion Facilitator&#x27;s Guide, in preparation, will add session plans, scripts and troubleshooting.</p>
+<h3>3.1 Set-up</h3>
+<p>FGV needs a flat floor area, a projector and screen, and a 4 × 4 grid marked on the floor close to the screen, so that students can look up and match their floor position to the projected image.</p>
+<p>Size. The grid should be as large as the room allows, up to 6 × 6 m (1.5 m squares). Beyond this, conversation across the grid becomes difficult. Below about 2 × 2 m (0.5 m squares), students cannot share a square without crowding. Leave about 1 m clear around the edges so students can step on and off comfortably.</p>
+<h3>Marking.</h3>
+<p>Masking tape gridlines are the easiest to read and do not trip people, but they take time to lay for each session. Flat plastic sports discs at the grid intersections are reusable and quick to place, but students need the corners explaining. Avoid string or cable, which is a trip hazard.</p>
+<p>Group size. Groups of up to about 25-30 can all stand on the grid depending on how concentrated in one or a few squares students are. For larger groups, see the team-andrunner variation in §3.5.</p>
+<h3>3.2 Linking the floor to the screen</h3>
+<p>Students must know exactly what each axis means, or they become confused and disengage. We use the convention shown in Figure 1 throughout this paper. At the start of the first FGV activity, the tutor explains the correspondence between floor grid cells (e.g. B2 on the floor in Figure 1) and screen grid cells (e.g. B2 on the screen). It helps to do this from the tutor position shown. After that, every question begins with the tutor presenting and modelling it ( §3.4, step 1).</p>
+<h3>3.3 Question design</h3>
+<p>Two independent axes. A good FGV question has two dimensions that are both meaningful and independent of each other. E.g. &quot;How much do you enjoy fieldwork?&quot; against &quot;How much fieldwork would you like in the course?&quot; fails this test because the two are closely related. A better question would be &quot;How much do you like fieldwork?&quot; against &quot;How much do you like laboratory work?&quot;</p>
+<p>How spatially real the plane is. FGV questions sit on a spectrum: Real referent¹²: the grid is a representation of the subject, such as a map or crosssection. Where the student stands is the answer in physical terms.</p>
+<p>Graph or timeline: the axes are quantities with a natural order, such as a phase diagram¹³, a plot of two variables or a timeline.</p>
+<p>Abstract: at least one axis is a judgement, such as agreement or confidence.</p>
+<p>The embodiment argument ( §2.2) is strongest at the real-referent end. At the abstract end, the case is weaker but not empty. Tversky (2019, ch. 3) argues that people reason about abstract relations with the same spatial thinking they use for physical space. Laying out an abstract question as a plane may therefore recruit spatial reasoning, rather than serving only as a lookup table. That argument applies to any spatial layout so it supports two-axis questions in general rather than the floor over a screen. We therefore recommend that tutors start from, and mainly use, questions at the grounded end. 5. Read the distribution. The tutor describes the distribution (clusters of students, gaps, outliers) without yet questioning individuals and without analysing the distribution. So if the volcano example below had all students locating in the far north of Hawai&#x27;i the tutor may comment &#x27;so no one chose to put their house south of Kohala&#x27; but not &#x27;you&#x27;ve all chosen well, you&#x27;ve located your houses by the volcano that is extinct so it&#x27;s effectively a mountain, not a volcanic lava hazard at all. Good work!&#x27;. 6. Discuss. Students talk in pairs or small groups, formed deliberately from their positions ( §6.1(c)). E.g. discuss with someone 2 squares away. Further pairing rules and examples will be given in the Facilitator&#x27;s Guide (Treves, in preparation). Committing on paper before moving is not new. Keeley&#x27;s (2008) Four Corners does it without saying why. Kagan and Kagan (2009, p. 9.15) do say why: so that students settle their own view rather than going where a friend goes. Hsu (2024) likewise gives students a minute to think before they move, and lets them change position as they hear their classmates&#x27; reasons. In the value-line debates of McMonagle and Savitz (2023), students Figure 2 • the protocol in eight steps choose a number on a seven-point scale before they stand with others who chose it. What we add is the evidence that this matters (Perez et al., 2010), and the point that on a floor, unlike with clickers, the distribution is visible while students are still choosing, so the commitment has to be a fixed step rather than an option. It guards against revision under peer observation and the slips also give a record of first and second answers without any technology.</p>
+<h3>3.4 The protocol</h3>
+<h3>3.5 Variations</h3>
+<p>Teams and runners (large groups). Divide the class into two to six teams, stationed one or two on each side of the grid except the side closest to the screen. Each team sends one or two runners onto the grid, directed by teammates at the side. There are various ways this can be organised; these will be described in the Facilitator&#x27;s Guide (Treves, in preparation).</p>
+<p>Single-axis reduction. In some questions, such as a simple line-up, only one axis is needed. When using such questions, encourage students to spread anywhere across the other axis within the grid to avoid congestion.</p>
+<h3>4. Worked examples</h3>
+<p>Both examples come from the earth sciences: one sits at the real-referent end of the spectrum in §3.3 and one in the middle. This end is where the case for a floor rather than a screen is strongest. Maps, diagrams and timelines are also common in the arts and humanities so examples do not have to be STEM based. Two further designs will be given in the Facilitator&#x27;s Guide.</p>
+<h3>4.1 Map location: a safe place to live on Hawai&#x27;i</h3>
+<p>Axes. The grid is a 4 × 4 overlay on a relief map of Hawai&#x27;i Island, coloured by height and with contours (Figure 3). Both axes are geographic. Each square covers about 40 km of the island, so the grid is deliberately coarse: students choose a zone, not an exact site. Why this format. Placing yourself on a map is congruent movement in Skulmowski and Rey&#x27;s (2018) sense: the square a student occupies is their answer, and corresponds directly to a location on the ground. Lindgren et al. (2016) found that enacting trajectories with the whole body on a floor-projected simulation produced greater learning than a desktop version of the same task. Standing on a wall projected map is an established conference icebreaker (Segar, 2015), but we know of no study of static map positioning, which is why we frame this as the case where the embodiment mechanism is most plausible, not where it is established.</p>
+<h3>Running it.</h3>
+<p>Step numbers in brackets refer to the protocol in §3.4.1. Introduce the volcanoes. Explain that Hawaiian eruptions are mostly effusive: lava flows downhill like viscous golden syrup. Show the relief map with the island&#x27;s volcanoes labelled active, dormant or extinct overlain by a grid (Figure 3). Ask where students would build a house to minimise lava-flow risk using the colours to read the island&#x27;s landscape.</p>
+<p>2. Commit. Students take a minute to decide silently and mark their chosen square on their slip.</p>
+<h3>3. Move.</h3>
+<p>Students line the edges and move on the count of three. 4. Process. Well-reasoned answers sit uphill on the extinct volcano (Kohala). The tutor walks the grid, asking students how they chose and comparing their reasoning with those criteria (steps 6-8). She then shows the original map overlain by the USGS lavaflow hazard zone map (Wright et al., 1992).</p>
+<p>What the distribution tends to show. Students usually get the answer right first time but when forced to choose a location in rows 2 to 4 only in a follow on FGV question, they adopt strategies such as furthest distance from volcano (e.g. D3) or choosing locations on the flanks of Mauna Kea (dormant). This opens up tutor-student discussion opportunities on volcanic risk avoidance.</p>
+<h3>4.2 Deep time: building a tree of life</h3>
+<p>Groups. In this exercise, students work together to produce the graphic, actively discussing their answers before producing it on the grid. Groups building the tree this way usually find it fun, as Hsu (2024) also reports for line-ups.</p>
+<p>Axes. This exercise is a variant on the well-known tree of life (ToL) evolutionary graphic (Futuyma and Kirkpatrick, 2023, ch. 2). In the ToL variant used in this exercise the y-axis is time, from 600 million years ago (Ma)¹⁴ at the grid top to the present at the bottom. The xaxis carries data: it is a confidence measure from the students&#x27; point of view of how sure they are of the dates. Full details are given in Appendix A. Students stand on the grid representing evolutionary splits, extinctions and surviving lineages, and link themselves with lengths of wool to build the tree.</p>
+<h3>Why this format.</h3>
+<p>Deep time is a real magnitude about which students have notoriously poor intuitions. Walking from deep time history to the present is an experience of scale, not a coordinate lookup. Von Bülow (2024) reports something similar for a onedimensional human graph of household wealth: some of the university students who stood at the distances the data dictated described it as more visceral and memorable than a paper graph. That is self-report from 18 students, not evidence of learning, but it is the effect this example is designed to produce. The confidence axis lets the tutor tell informed estimates apart from guesses.</p>
+<h3>Running it.</h3>
+<p>1. Model with a fictional example. Build a worked evolution tree of &quot;dragons&quot; first, revealing it one split at a time. A split is where one ancestor species splits into two new species (D4 Figure 4). A species continues down the time axis until it splits itself or goes extinct (A3). Figure 4 gives the full example. Reveal it one event at a time, oldest first (1 to 5 in the key), explaining each as it appears. The surviving groups ( 6)</p>
+<p>Treves (2026) -Standing on the answer: Floor Grid Voting (preprint) stand just beyond the bottom edge, because they are alive today.</p>
+<p>Revealing the tree in stages keeps the load of a complex diagram down, and it models the segmented build students will use themselves in step 5.3. Commit. Each student privately marks a date (y-axis) and a confidence level (x-axis) they have for their time answer for each evolutionary split and any extinctions they predict. The confidence axis may need careful explaining: 100% is the student saying they are totally sure of the time of the event in question. Conversely 0% indicates a complete guess for the same event. Other values are on a scale between these two extremes. 4. Negotiate. Students negotiate a group answer and nominate a narrator. They have to organise themselves to produce step 5 without tutor help.</p>
+<p>5. Build. One student &#x27;narrates the tree&#x27;, she directs the other students to walk on and take up positions linked to her narration, bringing their wool with them. This replaces the simultaneous move ( §3.4, step 4) and uses animated graphic good practice¹⁷ (Mayer and Moreno, 2002). 6. Debrief. The distribution tends to show that students place the human split well above the bottom edge so that it &quot;fits&quot; on the grid. At this scale it belongs within 1% of the grid height from the bottom: a few centimetres. That is the teaching point: our own lineage is a very recent twig. Setting up the grid is quick but introducing the technique to students is not, so FGV is hard to justify for a single one-hour session. It is better value when the grid is used repeatedly across sessions or in a half-day or longer session. Each question takes longer than a poll because of the commit stage, so it is best kept for topics students find particularly difficult ( §6.3). If it is properly evaluated at a later date and shown to have a high level of educational effectiveness this advice could change.</p>
+<h3>5. Practical considerations</h3>
+<p>&gt;Practical considerations</p>
+<h3>5.2 Social exposure and psychological safety</h3>
+<p>FGV is public in a way a clicker is not. A student stands in view of their peers, may end up alone in a corner of the grid, and may be asked to explain their choice aloud by the tutor.</p>
+<p>Fear of negative evaluation is a recognised source of student anxiety in active-learning science classes (Cooper, Downing and Brownell, 2018), and neurodivergent students may find unplanned public speaking especially stressful. What is needed is psychological safety¹⁸: a shared belief that it is safe to take interpersonal risks in the group (Edmondson, 1999). Leaders who invite and value contributions are associated with it (Nembhard and Edmondson, 2006).</p>
+<p>We use four mitigations: 1.</p>
+<p>The right to decline. The tutor always asks a student whether they are happy to talk before engaging them. If they decline, the tutor moves attention smoothly to someone else.</p>
+<p>2. Gradual exposure. The tutor uses a series of questions with increasing exposure and relevance to warm up the students. Details will be given in the Facilitator&#x27;s Guide.</p>
+<h3>3. Transparent pedagogy.</h3>
+<p>Following the TILT framework¹⁹ (Winkelmes et al., 2016), and approaches to reducing student resistance to active learning (Tharayil et al., 2018), the tutor explains what FGV is for, acknowledges that it can feel exposing, and invites students to raise concerns. 4. Framing the grid as a space for being wrong. Play scholars describe a &quot;magic circle²⁰&quot;: a bounded space in which different rules apply and mistakes cost less (Huizinga, 1938 (Huizinga, /1949;; Salen and Zimmerman, 2004, ch. 9; Nørgård, Toft-Nielsen and Whitton, 2017; Whitton, 2018). The tutor presents the grid in these terms and treats wrong or unusual answers as useful. The Facilitator&#x27;s Guide will give a short script for this framing, best delivered after students have tried three questions. The private commitment and simultaneous move ( §3.4) also reduce exposure, because no one is seen choosing.</p>
+<p>Finally, avoid questions where a student&#x27;s position would reveal something personal or sensitive, such as political or religious views, identity or personal circumstances. A public position cannot be taken back.</p>
+<h3>5.3 Accessibility</h3>
+<p>Physical positioning disadvantages some students in a way that note-taking in a lecture does not. We suggest three options (the Facilitator&#x27;s Guide will give more detail), in order of preference, and discuss them with the student concerned:</p>
+<p>Assisted participation. The student joins the grid with a helper or peer, for example a peer pushing another student&#x27;s wheelchair.</p>
+<p>Table-top grid. The student places a personal token on a small grid, or directs a helper to place a large marker, such as a cone, on the floor grid.</p>
+<p>Proxy. A partner stands for both of them after they agree an answer together. Whether FGV&#x27;s putative benefits survive these adaptations is unresolved. We flag it as a question for evaluation, not a solved problem.</p>
+<p>6. Discussion 6.1 What FGV may offer (a) Two meaningful dimensions in one response. A single 2D placement can capture: a location a date and a confidence an opinion and its strength</p>
+<p>Validated single-item instruments such as the Affect Grid (Russell, Weiss and Mendelsohn, 1989) show that one placement on a labelled plane can be a sound response format. When one axis is confidence, the tutor can spot confidently held errors, which are corrected most reliably once challenged (Butterfield and Metcalfe, 2001).</p>
+<h3>(b) Students generate the representation.</h3>
+<p>The distribution is a graphic the students make, such as house locations plotted on the relief map in the Hawai&#x27;i example.</p>
+<p>Generating a representation tends to support learning more than studying one supplied (Van Meter and Garner, 2005; Fiorella and Mayer, 2016). Physically formed class graphs have been described before (Kagan and Kagan, 2009, p. 9.5), but whether a collectively enacted plot shares that benefit is untested.</p>
+<p>(c) Commitment and deliberate pairing. Like Peer Instruction ( §2.1), FGV separates individual commitment from discussion, and pairing students who disagree is central to both. The grid lets the tutor form pairs by rule, from where students stood, rather than leaving them to sort themselves. McMonagle and Savitz (2023) do something similar on a seven-point line, letting the extremes argue first; a second axis gives the tutor a second rule to sort by. Whether rule-based pairing works better remains to be tested.</p>
+<p>(d) The distribution as a shared object. Everyone, tutor included, sees the whole pattern and who is where. Pins on a screen could show the same pattern, but standing in it may give students a stronger sense of owning the group&#x27;s answer (&quot;I see none of you chose Mauna Kea&quot;). This is a conjecture that needs testing.</p>
+<p>(e) Reading body language. Talking with a student a few metres away on the grid, the tutor can catch a fleeting expression of hesitation that suggests less confidence than the student&#x27;s words convey. We suspect that expressions that brief are hard to read at the distance of the back of a lecture theatre, this is supported by Smith and Schyns (2009) who found that different expressions can be recognised at different viewing distances.</p>
+<h3>6.2 How FGV compares with alternative ways of students producing graphics synchronously</h3>
+<p>Sketching and group posters. Asking students to sketch an answer individually doesn&#x27;t scale, because the tutor cannot inspect 30 sketches quickly. Group poster production partially solves this issue but invites social loafing, where individual effort drops when contributions are pooled (Latané, Williams and Harkins, 1979; Karau and Williams, 1993; in student group work, Aggarwal and O&#x27;Brien, 2008). FGV, like the line-ups Hsu (2024) describes, requires every student to take a position physically within the FGV &#x27;diagram&#x27; which may reduce the social loafing tendency and may also produce the same benefits as figure production for learning.</p>
+<p>Screen tools. Poll Everywhere&#x27;s Clickable Image (Hartwell, 2017) and similar tools collect two-dimensional responses quickly and can hide them until a reveal whilst also recording learning analytics on the question. That means they have an advantage because withholding responses until the reveal reduces conformity, the tendency to shift towards the visible majority (Asch, 1956; Perez et al., 2010). FGV addresses the same problem through the private paper commitment made before anyone moves, and adds that who chose which position is visible at once. That visibility has a cost. Students using an anonymous online line-up felt more comfortable sharing their views than in class, and the authors credit the anonymity (McGreevy et al., 2017). FGV gives up anonymity on purpose, so the visibility that lets the tutor talk to individuals also brings back the exposure a screen removes. The private commitment, warm-up sequence and right to decline ( §5.2) are there to manage that cost, not to remove it.</p>
+<p>Screen tools also involve very little embodied movement (a tap on a screen is minimal).</p>
+<p>The embodiment literature predicts that any advantage due to the physical walking across a grid students undertake in FGV should be largest for real-referent questions and smallest for abstract ones ( §2.2, §3.3). Whether this movement improves learning, and which element matters (walking, standing in a location, or being seen there) if it does improve learning, has not been separated in any study to date.</p>
+<h3>6.3 Where FGV fits in teaching</h3>
+<p>FGV involves quite slow delivery because of the multiple steps. It therefore is best used with complex thorny questions or those which have no correct answer but require thought. It fits naturally into flipped designs²¹, where students learn the theory before the session and use class time to test their knowledge and consolidate learning by considering difficult problems; Peer Instruction is commonly used the same way (Crouch and Mazur, 2001).</p>
+<h3>7. Limitations and further work</h3>
+<p>No empirical evaluation of FGV is reported here. The case made for it rests on related techniques and theory: Peer Instruction, embodied learning, psychological safety and playful learning theory. These are indirect warrants, not evidence that FGV works. The worked examples in this paper are drawn from the author&#x27;s own teaching, not from a controlled study, so they show how FGV can be run rather than proving that it improves learning. Likewise, the positive responses from people who have tried FGV in workshops should be treated as encouraging but anecdotal. Those participants chose to attend a session on an interactive technique, so they were likely already open to the idea, and their reactions were not collected or measured systematically. A fair test of FGV would need a planned evaluation with ordinary classes, ideally compared against an alternative such as clicker-based voting.</p>
+<p>We propose a staged programme: 1.</p>
+<p>Feasibility and acceptability. Can tutors run the protocol as written? How long does it take? How do students, including disabled and neurodivergent students, experience it? 2. Learning outcomes. A comparison with real cohorts, in collaboration with teaching teams who have access to them.</p>
+<p>3. Comparative studies at scale. These should include more than one discipline.</p>
+<p>For stage 2, the key design choice is the comparison condition. Comparing FGV with conventional teaching would confound too much. The informative comparison holds the protocol, the questions and the time constant, and changes only how students respond:</p>
+<p>Floor: students stand on the grid.</p>
+<p>Screen: students place a token on the same image using a clickable-image tool, similar to online versions of the line-up technique (McGreevy et al., 2017; Hsu, 2024), but in two dimensions.</p>
+<p>A difference between floor and screen would reflect two things together: moving to a position and being seen there. Separating them would need a third condition, such as a screen that shows each student&#x27;s name beside their pin; without it, the result covers both. Topics that use maps and plans are the best first test, because the embodiment argument is strongest there. Including abstract questions as a second factor would test the question-design spectrum directly.</p>
+<p>Three practical points need settling in advance. The sample size should come from a power calculation, set before data are collected. Novelty needs controlling, for example by running each condition more than once, so that the first floor session is not the only one. And timing needs checking, so that floor and screen sessions give students the same time on each question.</p>
+<p>Outcome measures should go beyond accuracy on the question: delayed retention performance on transfer questions calibration change: whether students&#x27; confidence tracks their accuracy more closely after discussion, measured as bias (mean confidence minus proportion correct; Dunlosky and Rawson, 2012) and resolution (the association between confidence and correctness, usually measured with the Goodman-Kruskal gamma correlation; Nelson, 1984) the spread of first responses in each condition, which tests whether the floor produces conformity that the pre-commitment fails to prevent</p>
+<h3>8. Conclusion</h3>
+<p>Students responding by physical position within a classroom to a tutor-generated question is a widespread, independently reinvented and unevaluated practice. FGV is a structured two-axis version, grounded where possible in real spatial referents, with a private commitment that addresses the conformity a visible response invites. We also outline a suggested use of less to more challenging FGV questions at the start of a session which we believe mitigates the psychological stress of standing in full view of your peers answering questions from your tutor. This paper provides a replicable protocol, two worked examples and suggests an experimental design for evaluating it. The technique involves no investment beyond some tape or discs and the evidence needed to judge it could be gathered by anyone with a class and a floor. Collaborators willing to work towards proving its effectiveness are welcome. Notes 1. Transmission teaching: teaching in which the tutor presents information and students mainly listen and take notes, as in a traditional lecture.</p>
+<p>2. Synchronous teaching: teaching in which tutor and students take part at the same time, in a room or live online, as opposed to recorded or self-paced (asynchronous) material.</p>
+<p>3. BYOD: &quot;bring your own device&quot;. Students answer on their own phones, tablets or laptops rather than on equipment supplied by the institution. 4. Conformity: the tendency to change an answer or opinion to match what the people around you think, especially a visible majority. 5. Normalised gain: a measure of learning from a pre-test and a post-test: the improvement a class makes divided by the most it could have improved. A gain of 0.5 means the class closed half the gap between its starting score and full marks. 6. Force Concept Inventory: a widely used multiple-choice test of basic understanding of force and motion, written so that common misconceptions appear as tempting wrong answers. 7. Load-bearing: essential to how the technique works. Take it away and the technique stops doing its job, as a building would without a load-bearing wall. 8. Embodied cognition: the view that thinking is not only in the head but is shaped by the body, its movements and the physical world around it. 9. Task-integrated: movement that is part of the task itself, so that where or how you move carries the meaning of your answer, rather than movement added on, such as standing up to stretch. 10. Enactment effect: the finding that people remember actions they have performed themselves (for example, &quot;pick up the pen&quot;) better than actions they have only read or heard about. 11. Abstract plane: a two-dimensional space whose directions stand for ideas rather than physical directions, for example one axis for agreement and the other for confidence.</p>
+<p>12. Real referent: the grid represents something real in space, such as a map or a crosssection, so a position on the grid corresponds to an actual place. Synapsids led to mammals, including humans; sauropsids led to reptiles and birds.</p>
+<p>16. Tetrapods: four-limbed animals with backbones (amphibians, reptiles, birds and mammals) and their descendants. Their closest living fish relatives are the lungfish.</p>
+<p>17. Animated graphic good practice: a principle from designing animated diagrams: build the picture up one element at a time, in a logical order and with narration, rather than showing everything at once, so viewers can follow each step.</p>
+<p>18. Psychological safety: a shared belief within a group that it is safe to take interpersonal risks, such as asking a question, admitting uncertainty or being wrong, without being embarrassed or punished.</p>
+<p>19. TILT: Transparency in Learning and Teaching, a framework in which tutors tell students the purpose of each activity, what the task involves and how success will be judged. 20. Magic circle: an idea from the study of play and games. The boundary of a game marks off a space where special rules apply and ordinary consequences are suspended, so mistakes matter less.</p>
+<p>21. Flipped design: students meet new material before the session, for example through reading or videos, and session time is used for applying it, discussing it and solving problems.</p>
+<h3>Appendix A</h3>
+<p>In this appendix, tutor notes, which explain the reasoning behind a step, are set in indented boxes headed Tutor note. The main instructions are in plain text.</p>
+<h3>A1. Building a tree of life with a segmented build</h3>
+<p>In this technique we use the grid to build a relational diagram, in which the relationships between elements are shown graphically, in this case the tree of life. The same build suits other relational diagrams, such as family trees, the development of an idea over time, or food webs. It works best where at least one axis can carry meaning, as time does here.</p>
+<h3>a. Introduction.</h3>
+<p>Tell students that they will be building a tree of life; a branching diagram of how groups of living things are related, popularised by Darwin. Their task is to estimate when four key splits in animal evolution happened, one of them the split between humans and chimpanzees. Students are given lengths of wool and scissors with which they can create &#x27;links&#x27; between the people on the grid, each of whom stands for one of three things: evolutionary splits where one species splits into two new ones extinctions lineages (lines of descent) that survive to the present day.</p>
+<p>The y-axis represents evolutionary time, from 600 million years ago (Ma) at the top of the grid to the present at the bottom, so each row of squares represents 150 million years. In a normal tree of life the horizontal axis has no meaning; it only spreads the branches out.</p>
+<p>Here the x-axis shows how confident students are that their date is right, from 0% on the left to 100% on the right. Unlike most FGV questions, students stand at a precise point rather than anywhere in a square, so the square labels are for reference only.</p>
+<h3>Tutor note</h3>
+<p>Mapping confidence lets you tell three kinds of answer apart: a lucky guess (right date, low confidence), an informed estimate (right date, high confidence) and a confident error (wrong date, high confidence). Confident errors are the most useful to discuss. Explain to students why the trick only works here: a fuller tree of life has so many branches that it needs the horizontal space just to stay readable.</p>
+<h3>b. Worked example.</h3>
+<p>Before the real task, take students through a fictional example on screen: a tree of dragons over &#x27;deep time&#x27;, the term for time measured in millions of years.</p>
+<p>You present it; students don&#x27;t build it. Imagine a group has been given the dragon events in the first column of the table below, and has estimated a date and a confidence for each:</p>
+<p>From their answers and the information they&#x27;ve been given, their task is to organise as a group to produce a &#x27;graphic&#x27; on the floor grid using their bodies and links made of wool. It should be a segmented build, so the graphic appears one student and wool &#x27;link&#x27; at a time from oldest to youngest.</p>
+<h3>Tutor note</h3>
+<p>Adopting this segmented build helps the students grasp the complex diagram as a whole because its structure is explained to them part by part (Mayer and Moreno, 2002).</p>
+<p>To introduce the build, show the dragon tree being built on screen one event at a time (Figure A1); the finished tree is Each panel shows the whole tree so far, with the newest student and wool highlighted.</p>
+<h3>Tutor note</h3>
+<p>Lengths of wool may cross, depending on the students&#x27; confidence answers. This doesn&#x27;t happen with conventional evolutionary tree diagrams because they don&#x27;t show confidence, but students should be told to disregard it: if there isn&#x27;t a person at the crossing, it isn&#x27;t an event and the crossing is meaningless.</p>
+<p>Groups of animals that haven&#x27;t gone extinct should all appear at the bottom of the grid, at the present day, because we know they&#x27;re alive. For clarity&#x27;s sake those students can stand just beyond the bottom edge, spaced out along it.</p>
+<p>Ask students to hold the wool at waist height rather than lay it on the floor, where it becomes a trip hazard. c. The problem. Now we have worked through the example, the students are given the following evolutionary splits between real groups/species of animals: birds / non-avian dinosaurs (non-avian dinosaurs are all dinosaurs other than birds) humans / chimpanzees mammal lineage / reptile lineage (synapsids / sauropsids; synapsids are mammals and their extinct relatives, sauropsids are reptiles, including birds) tetrapods / lungfish (tetrapods are four-limbed vertebrates: amphibians, reptiles, birds and mammals; lungfish are air-breathing fish, the closest living relatives of tetrapods)</p>
+<p>Inform them that the listing is alphabetical, so the order gives nothing away in terms of relative ages. Slide images of what the animals look like may help them understand the problem better and remember the exercise. They have to work out: the order of the four splits, from oldest to youngest; a date for each split; how confident they are in each date, from 0% (a complete guess) to 100% (certain).</p>
+<p>For example, 70% might mean &quot;pretty sure I&#x27;m within 50 million years&quot;; whether either branch of each split later went extinct and, if so, when, with a confidence for that date. Branches that don&#x27;t go extinct carry on to the present day.</p>
+<p>Each student first writes down their own answers privately, before any discussion. The group then agrees one answer in stages: pairs for 5 minutes, fours for 5 minutes, then the whole group for 10 minutes.</p>
+<p>Keep firmly to the times. Where members disagree, the group&#x27;s confidence should be lower to reflect it. Only then do they build the human-and-wool &#x27;graphic&#x27; on the grid.</p>
+<h3>Tutor note</h3>
+<p>This snowball (pairs, then fours, then the whole group) stops one or two confident students taking over. A group of four quiet students who have just discussed the problem for 5 minutes is probably more able to put forward their views on the problem than if all the students were left in one group to discuss. It also makes every student think about the problem, whereas one large discussion from the start invites social loafing, where some students coast while others do the work.</p>
+<p>d. Telling the story. When they have produced their answers they need to organise: a narrator, standing off the grid, who describes each event in order, oldest first; one student for each split, extinction and surviving lineage, who walks on when the narrator describes their event; wool &#x27;links&#x27; of the right length.</p>
+<p>They then &#x27;perform&#x27; the segmented build for you, the tutor.</p>
+<h3>Tutor note</h3>
+<p>The segmented build approach also ensures the group members are involved, as they need to recognise their cues to walk on. They can&#x27;t just be &#x27;put&#x27; in position by some bossy student at the start and left standing there; they need to understand their cues and where their wool links start and end.</p>
+<p>The build is likely to be messy: students haven&#x27;t practised, and it takes a lot of coordination. That is part of the exercise. Keep it fun and informal, and treat wrong answers and requests for help as chances to make a teaching point.</p>
+<p>Tell students this before they start; it sets a supportive atmosphere. e. Answers. The answers are below. The dates are approximate and still debated, which is worth pointing out to students. Split Approximate date Fate of the branches Tetrapods / lungfish ~410-420 Ma Both extant, i.e. still living (six lungfish species) Synapsids / sauropsids ~320 Ma Both extant Birds / non-avian dinosaurs ~160 Ma Non-avian dinosaurs extinct 66 Ma Humans / chimpanzees ~6-7 Ma Both extant Figure A2. The answer key from the table above, drawn on the grid as in Figure 4.</p>
+<h3>Confidence does not apply to the key, so positions across the grid are for readability only.</h3>
+<p>There are a number of teaching points that can be brought out from this exercise:</p>
+<p>In terms of deep time, the human species is very young. On a 4 m grid the human/chimpanzee split sits only about 4 cm above the bottom edge; most students will have placed it far higher.</p>
+<p>Birds are not just related to dinosaurs: strictly, a bird is a dinosaur, because birds descend from the theropods, the group of dinosaurs that includes T. rex. A sparrow looks more like a mouse than a T. rex, but it is far more closely related to T. rex. It&#x27;s only fair to point out that we have mixed groups of animals (dinosaurs) and single species (chimps and humans) and that there are intermediate steps that have been left out e.g. all the ancestors of humans and chimps between our last common ancestor (the most recent species from which both humans and chimps descend) and the mammal/reptile split.</p>
+<h3>Tutor note</h3>
+<p>This plan is an outline: tutors will need enough subject knowledge to run the debrief and answer questions. Its main purpose is to show that other relational graphics can be explored in the same way. We expect this to be enjoyable and to deepen understanding, but that is a supposition based on related research, not a tested result.</p>
+<p>Licence. This preprint is made available under a Creative Commons Attribution 4.0 International licence (CC BY 4.0).</p>
+<h3>Funding.</h3>
+<p>No specific funding was received for this work.</p>
+<h3>Data availability.</h3>
+<p>The full database search strings are given in Supplementary Table S1.</p>
+<p>Use of AI tools. Claude (Anthropic) was used for copy-editing, literature checking and drafting figures. The author takes full responsibility for the content.</p>
+<h3>Competing interests. The author declares no competing interests.</h3>
+<p>Ethics. No data were collected from human participants for this paper, so ethical approval was not required.</p>
+<h3>Declarations</h3>
+<p>Supplementary Table S1 Supplementary Table S1. Database searches for the literature gap ( §2.4). Each database was searched from inception to the date shown. In Scopus and Web of Science, Block A (names for the practice) was combined with Block B (educational setting) using AND; ERIC, which indexes only education literature, was searched with Block A alone.</p>
+<h3>Block A (names for the practice)</h3>
+<p>&quot;human scatterplot*&quot; OR &quot;human scatter plot*&quot; OR &quot;human scatter graph*&quot; OR &quot;human graph*&quot; OR &quot;four corners strategy&quot; OR &quot;four corners activity&quot; OR &quot;four corners technique&quot; OR &quot;four corners debate&quot; OR &quot;value line*&quot; OR &quot;values line*&quot; OR &quot;human barometer*&quot; OR &quot;human continuum&quot; OR &quot;human spectrum&quot; OR &quot;take a stand&quot; OR &quot;vote with your feet&quot; OR &quot;voting with your feet&quot; OR &quot;agreement circle*&quot; OR locogram* OR &quot;sociometric spectrogram&quot; OR &quot;spectrogram exercise&quot; OR &quot;physical voting&quot; OR &quot;embodied voting&quot; OR &quot;kinesthetic voting&quot; OR &quot;floor grid&quot;</p>
+<h3>Block B (educational setting)</h3>
+<p>teach* OR classroom* OR student* OR pupil* OR learner* OR lesson* OR &quot;higher education&quot; OR universit* OR undergraduate* Database Date searched Query as entered Fields searched Records Scopus 2 October 2026 TITLE-ABS-KEY( (A) AND (B) ) Title, abstract, keywords 216 Screening. The 458 records fell to 362 once duplicates were removed. Title and abstract screening retained ten, all of which were read in full ( §2.4). Database Date searched Query as entered Fields searched Records Web of Science 7 October 2026 TS=( (A) AND (B) ) Topic: title, abstract, author keywords, Keywords Plus 88 ERIC 10 October 2026 Block A alone (ERIC indexes only education literature, so Block B was not needed) All fields (searched on eric.ed.gov) 154 Total 458</p>
+<h3>References</h3>
+<p>Aggarwal, P. and O&#x27;Brien, C.L. (2008) &#x27;Social loafing on group projects&#x27;, Journal of Marketing Education, 30(3), pp. 255-264.</p>
+<p>Angelo, T.A. and Cross, K.P. (1993) Classroom Assessment Techniques. 2nd edn. San Francisco: Jossey-Bass.</p>
+<p>Asch, S.E. (1956) &#x27;Studies of independence and conformity: I. A minority of one against a unanimous majority&#x27;, Psychological Monographs: General and Applied, 70(9), pp. 1- 70.</p>
+<p>Barkley, E.F. and Major, C.H. (2016) Learning Assessment Techniques. San Francisco: Jossey-Bass.</p>
+<p>Barkley, E.F., Major, C.H. and Cross, K.P. (2014) Collaborative Learning Techniques. 2nd edn. San Francisco: Jossey-Bass.</p>
+<p>Bruff, D. (2015) &#x27;Mapping a discussion with clickable image polls&#x27;, Poll Everywhere Blog, 16 March. Available at: https://blog.polleverywhere.com/mapping-a-discussion-with- clickable-image-polls (Accessed: 9 October 2026).</p>
+<p>Butterfield, B. and Metcalfe, J. (2001) &#x27;Errors committed with high confidence are hypercorrected&#x27;, Journal of Experimental Psychology: Learning, Memory, and Cognition, 27(6), pp. 1491-1494.</p>
+<p>Treves (2026) -Standing on the answer: Floor Grid Voting (preprint)</p>
+<p>Cooper, K.M., Downing, V.R. and Brownell, S.E. (2018) &#x27;The influence of active learning practices on student anxiety in large-enrollment college science classrooms&#x27;, International Journal of STEM Education, 5, 23.</p>
+<p>Crouch, C.H. and Mazur, E. (2001) &#x27;Peer Instruction: ten years of experience and results&#x27;, American Journal of Physics, 69(9), pp. 970-977.</p>
+<p>Dorion, K.R. (2009) &#x27;Science through drama: a multiple case exploration of the characteristics of drama activities used in secondary science lessons&#x27;, International Journal of Science Education, 31(16), pp. 2247-2270.</p>
+<p>Dunlosky, J. and Rawson, K.A. (2012) &#x27;Overconfidence produces underachievement&#x27;, Learning and Instruction, 22(4), pp. 271-280.</p>
+<p>Edmondson, A. (1999) &#x27;Psychological safety and learning behavior in work teams&#x27;, Administrative Science Quarterly, 44(2), pp. 350-383.</p>
+<p>Engelkamp, J. and Zimmer, H.D. (1994) The Human Memory: A Multi-Modal Approach. Seattle: Hogrefe &amp; Huber.</p>
+<p>Facing History and Ourselves (n.d.) Barometer: Taking a Stand on Controversial Issues. Teaching strategy. Available at: https://www.facinghistory.org/resource- library/barometer-taking-stand-controversial-issues (Accessed: 9 October 2026).</p>
+<p>Fiorella, L. and Mayer, R.E. (2016) &#x27;Eight ways to promote generative learning&#x27;, Educational Psychology Review, 28(4), pp. 717-741.</p>
+<p>Freeman, S. et al. (2014) &#x27;Active learning increases student performance in science, engineering, and mathematics&#x27;, PNAS, 111(23), pp. 8410-8415.</p>
+<p>Futuyma, D.J. and Kirkpatrick, M. (2023) Evolution. 5th edn. New York: Oxford University Press (Sinauer).</p>
+<p>Giacomucci, S. (2021) Social Work, Sociometry, and Psychodrama: Experiential Approaches for Group Therapists, Community Leaders, and Social Workers. Singapore: Springer. doi: 10.1007/978-981-33-6342-7. Chapter 11 covers spectrograms, locograms and floor checks.</p>
+<p>Hake, R.R. (1998) &#x27;Interactive-engagement versus traditional methods&#x27;, American Journal of Physics, 66(1), pp. 64-74.</p>
+<p>Hartwell, C.J. (2017) &#x27;Engaging students in a synchronous distance setting: asking online questions&#x27;, Journal on Empowering Teaching Excellence, 1(1), Article 5. Available at: https://digitalcommons.usu.edu/jete/vol1/iss1/5 (Accessed: 2 November 2026).</p>
+<p>Hsu, A. (2024) &#x27;&quot;Take a Stand&quot;: engaging teacher education students in the physicality of learning&#x27;, in Baecher, L. and Portnoy, L. (eds) Playful Pedagogy in Higher Education: Research and Cases from across the Disciplines. Knowledge Studies in Higher Education, 14. Cham: Springer Nature Switzerland, pp. 57-68. doi: 10.1007/978-3-031-54956-4_6.</p>
+<p>Huizinga, J. (1938/1949) Homo Ludens. London: Routledge &amp; Kegan Paul.</p>
+<p>Treves (2026) -Standing on the answer: Floor Grid Voting (preprint) Humble, S. (2015) How to be Inventive when Teaching Primary Mathematics: Developing Outstanding Learners. Abingdon: Routledge.</p>
+<p>Hunsu, N.J., Adesope, O. and Bayly, D.J. (2016) &#x27;A meta-analysis of the effects of audience response systems (clicker-based technologies) on cognition and affect&#x27;, Computers &amp; Education, 94, pp. 102-119.</p>
+<p>Kagan, S. and Kagan, M. (2009) Kagan Cooperative Learning. San Clemente, CA: Kagan Publishing. Chapter 9, Classbuilding.</p>
+<p>Karau, S.J. and Williams, K.D. (1993) &#x27;Social loafing: a meta-analytic review and theoretical integration&#x27;, Journal of Personality and Social Psychology, 65(4), pp. 681- 706.</p>
+<p>Keeley, P. (2008) Science Formative Assessment: 75 Practical Strategies for Linking Assessment, Instruction, and Learning. Thousand Oaks, CA: Corwin/NSTA.</p>
+<p>Keeley, P. and Tobey, C.R. (2011) Mathematics Formative Assessment. Thousand Oaks, CA: Corwin/NCTM.</p>
+<p>Kontra, C. et al. (2015) &#x27;Physical experience enhances science learning&#x27;, Psychological Science, 26(6), pp. 737-749.</p>
+<p>Latané, B., Williams, K. and Harkins, S. (1979) &#x27;Many hands make light the work&#x27;, Journal of Personality and Social Psychology, 37(6), pp. 822-832.</p>
+<p>Levine, T.H. (2010) &#x27;Preparing future teachers and citizens to address controversial issues: the four corner debate&#x27;, in Heilman, E.E., Fruja Amthor, R. and Missias, M.T. (eds) Social Studies and Diversity Education: What We Do and Why We Do It. New York: Routledge, pp. 230-234. doi: 10.4324/9780203871447-67.</p>
+<p>Lindgren, R., Tscholl, M., Wang, S. and Johnson, E. (2016) &#x27;Enhancing learning and engagement through embodied interaction within a mixed reality simulation&#x27;, Computers &amp; Education, 95, pp. 174-187. doi: 10.1016/j.compedu.2016.01.001.</p>
+<p>Macrine, S.L. and Fugate, J.M.B. (eds) (2022) Movement Matters. Cambridge, MA: MIT Press.</p>
+<p>Madan, C.R. and Singhal, A. (2012) &#x27;Using actions to enhance memory&#x27;, Frontiers in Psychology, 3, 507.</p>
+<p>Mayer, R.E. and Moreno, R. (2002) &#x27;Animation as an aid to multimedia learning&#x27;, Educational Psychology Review, 14(1), pp. 87-99. doi: 10.1023/A:1013184611077.</p>
+<p>Mazur, E. (1997) Peer Instruction: A User&#x27;s Manual. Upper Saddle River, NJ: Prentice Hall. McGreevy, P.D., Tzioumis, V., Degeling, C. et al. (2017) &#x27;The use of a virtual online debating platform to facilitate student discussion of potentially polarising topics&#x27;, Animals, 7(9), 68. doi: 10.3390/ani7090068.</p>
+<p>McMonagle, R.J. and Savitz, R. (2023) &#x27;Active learning: beyond structured debates in political science pedagogy&#x27;, Journal of Political Science Education, 19(3), pp. 355-370.</p>
+<p>Treves (2026) -Standing on the answer: Floor Grid Voting (preprint) Mentimeter (n.d.) 2 by 2 grid. Mentimeter Help Center. Available at: https://help.mentimeter.com/en/articles/410474-2-by-2-grid (Accessed: 2 November 2026).</p>
+<p>Moreno, J.L. (1941) &#x27;Foundations of sociometry: an introduction&#x27;, Sociometry, 4(1), pp. 15-35. doi: 10.2307/2785363.</p>
+<p>Nembhard, I.M. and Edmondson, A.C. (2006) &#x27;Making it safe&#x27;, Journal of Organizational Behavior, 27(7), pp. 941-966.</p>
+<p>Nelson, T.O. (1984) &#x27;A comparison of current measures of the accuracy of feeling-of- knowing predictions&#x27;, Psychological Bulletin, 95(1), pp. 109-133. doi: 10.1037/0033-2909.95.1.109.</p>
+<p>Nørgård, R.T., Toft-Nielsen, C. and Whitton, N. (2017) &#x27;Playful learning in higher education: developing a signature pedagogy&#x27;, International Journal of Play, 6(3), pp. 272-282.</p>
+<p>Özkaral, T.C. and Keskinoğlu, R. (2023) &#x27;The effect of the use of the four corners strategy on the academic success of students in the 7th grade social studies lesson&#x27;, International Journal of Education Technology and Scientific Researches, 8(22), pp. 707-737. doi: 10.35826/ijetsar.586.</p>
+<p>Perez, K.E. et al. (2010) &#x27;Does displaying the class results affect student discussion during peer instruction?&#x27;, CBE-Life Sciences Education, 9(2), pp. 133-140. Royal Geographical Society (n.d.) Vote with your feet. Choose Geography activities. Available at: https://www.rgs.org/schools/resources-for-schools/choose-geography- activities/vote-with-your-feet (Accessed: 26 September 2026).</p>
+<p>Russell, J.A., Weiss, A. and Mendelsohn, G.A. (1989) &#x27;Affect Grid&#x27;, Journal of Personality and Social Psychology, 57(3), pp. 493-502.</p>
+<p>Salen, K. and Zimmerman, E. (2004) Rules of Play: Game Design Fundamentals. Cambridge, MA: MIT Press.</p>
+<p>Segar, A. (2013) &#x27;Human spectrograms-video from the FRESH Conference&#x27;, Conferences That Work, 19 January. Available at: https://www.conferencesthatwork.com/index.php/event-design/2013/01/human- spectrograms-video-from-the-fresh-conference (Accessed: 31 October 2026).</p>
+<p>Segar, A. (2015) The Power of Participation: Creating Conferences That Deliver Learning, Connection, Engagement, and Action. Segar Consulting, ch. 33, pp. 174-183.</p>
+<p>Segar, A. (2020) &#x27;How to run a human spectrogram map&#x27;, Conferences That Work, 10 February. Available at: https://www.conferencesthatwork.com/index.php/event- design/2020/02/human-spectrogram-map/ (Accessed: 31 October 2026).</p>
+<p>Skulmowski, A. and Rey, G.D. (2018) &#x27;Embodied learning: introducing a taxonomy based on bodily engagement and task integration&#x27;, Cognitive Research: Principles and Implications, 3, 6.</p>
+<p>Treves (2026) -Standing on the answer: Floor Grid Voting (preprint)</p>
+<p>Smith, F.W. and Schyns, P.G. (2009) &#x27;Smile through your fear and sadness: transmitting and identifying facial expression signals over a range of viewing distances&#x27;, Psychological Science, 20(10), pp. 1202-1208.</p>
+<p>Smith, M.K. et al. (2009) &#x27;Why peer discussion improves student performance on in- class concept questions&#x27;, Science, 323(5910), pp. 122-124.</p>
+<p>Strachota, S., López, M.A., Brizuela, B.M., Murphy Gardiner, A. and Blanton, M. (2026) &#x27;Tables to graphs and graphs to tables&#x27;, Mathematics Teacher: Learning and Teaching PK-12, 119(1), pp. 21-28. doi: 10.5951/MTLT.2025.0144.</p>
+<p>Tharayil, S., Borrego, M., Prince, M., Nguyen, K.A., Shekhar, P., Finelli, C.J. and Waters, C. (2018) &#x27;Strategies to mitigate student resistance to active learning&#x27;, International Journal of STEM Education, 5, 7.</p>
+<p>Treves, R. (in preparation) Floor Grid Voting: Facilitator&#x27;s Guide.</p>
+<p>Tversky, B. (2019) Mind in Motion: How Action Shapes Thought. New York: Basic Books.</p>
+<p>U.S. Geological Survey (2025) USGS 1 Arc Second Digital Elevation Model, 3D Elevation Program (3DEP), tiles n19w156, n20w155, n20w156, n20w157 and n21w156. Reston, VA: USGS. Available at: https://apps.nationalmap.gov/downloader (Accessed: 1 November 2026). Van Meter, P. and Garner, J. (2005) &#x27;The promise and practice of learner-generated drawing&#x27;, Educational Psychology Review, 17(4), pp. 285-325.</p>
+<p>Vickrey, T. et al. (2015) &#x27;Research-based implementation of peer instruction: a literature review&#x27;, CBE-Life Sciences Education, 14(1), es3.</p>
+<p>von Bülow, K. (2024) &#x27;Human graphs as mathematical dramatic codifications&#x27;, in Evans, T., Marmur, O., Hunter, J., Leach, G. and Jhagroo, J. (eds) Proceedings of the 47th Conference of the International Group for the Psychology of Mathematics Education, Vol. 4. Auckland: PME, pp. 193-200.</p>
+<p>Whitton, N. (2018) &#x27;Playful learning: tools, techniques, and tactics&#x27;, Research in Learning Technology, 26, 2035.</p>
+<p>Winkelmes, M.-A., Bernacki, M., Butler, J., Zochowski, M., Golanics, J. and Weavil, K.H. (2016) &#x27;A teaching intervention that increases underserved college students&#x27; success&#x27;, Peer Review, 18(1/2), pp. 31-36.</p>
+<p>Wooclap (n.d.) Find on image. Wooclap Help Center. Available at: https://docs.wooclap.com/en/articles/3849719-find-on-image (Accessed: 2 November 2026).</p>
+<p>Wright, T.L., Chun, J.Y.F., Esposo, J., Heliker, C., Hodge, J., Lockwood, J.P. and Vogt, S.M. (1992) Map showing lava-flow hazard zones, Island of Hawaii. U.S. Geological Survey Miscellaneous Field Studies Map MF-2193, scale 1:250,000.</p>
+<p>Treves (2026) -Standing on the answer: Floor Grid Voting (preprint)</p>
+<p>Figure1. How the floor grid maps onto the projected screen grid. Note that the screen grid is likely to be much smaller than the floor grid in real life.</p>
+<p>Figure 1 • floor and screen grids</p>
+<p>This is the general structure of an FGV question, shown step by step in Figure 2. We give two real examples in §4.1. Present and model. The tutor shows the question and its gridded image, then stands near each corner of the floor grid and explains what standing there would mean. This matters most when the plane is abstract, and hardly at all when it is a familiar map. 2. Think silently. Allow about a minute of individual thinking with no discussion. 3. Commit privately. Each student marks their answer on a small paper grid (a commitment slip) and keeps it. 4. Move together. Students line up around the edges of the grid. The tutor then counts to three, and the students walk to their chosen square at the same time.</p>
+<p>7. Recommit. Students may move to a new position. They are not required to, and staying put is a legitimate outcome. 8. Debrief. Tutor analyses the distribution of answers and explains what the answer is in the case of a question with a clear right and wrong; or what the range of defensible answers is if there is no particular right answer. She may discuss individual votes or movements with individual students.</p>
+<p>Figure 2. The FGV protocol in eight steps. Students are shown in black, the tutor in red. Steps 3, 4 and 8 are load-bearing; the rest can be varied. The floor makes the distribution visible while students are still choosing, which is a stronger conformity cue than the histogram Perez et al. (2010) found shifted answers after the vote. Two mechanisms in the process (steps 3 and 4) work against it. The simultaneous move (step 4) leaves no time to drift towards a crowd, and makes copying visible when it happens.</p>
+<p>Figure 3. Hawai&#x27;i Island with the 4 × 4 FGV grid overlaid. Relief shown by colours with shading to help understanding from the USGS 3DEP 1 arc-second elevation model (U.S. Geological Survey, 2025), lit from the north-west.</p>
+<p>Figure 4. The fictional dragon tree as it would appear on the floor grid.</p>
+<p>Figure4• the fictional dragon tree</p>
+<p>5.1 Room, group size and timeFGV needs clear, flat floor space and should not be attempted in a space too small for the grid. Tutors new to the technique should start with no more than about 25 students and a grid of at least 3 × 3 m. Questions likely to produce tight clusters on the grid need more space. Larger groups can use teams and runners ( §3.5).</p>
+<p>13. Phase diagram: a graph showing which state (solid, liquid or gas) a substance is in at each combination of temperature and pressure. 14. Ma: short for mega-annum, used in geology to mean &quot;millions of years ago&quot;. 66 Ma means 66 million years ago. 15. Synapsids and sauropsids: the two great branches of land animals with backbones.</p>
+<p>Figure A1. The dragon tree from Figure 4, built one event at a time from oldest to youngest.</p>
+<p>FigureA1• the dragon tree built event by event</p>
+<p>FigureA2• the answer key on the grid</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
