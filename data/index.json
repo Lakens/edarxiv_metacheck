@@ -3535,6 +3535,37 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "2pz9f_v1",
+   "base_id": "2pz9f",
+   "version": 1,
+   "title": "TANTANGAN ETIKA PENGGUNAAN KECERDASAN BUATAN DALAM DUNIA PENDIDIKAN: KETERGANTUNGAN AI DAN IMPLIKASINYA TERHADAP KEMAMPUAN BERPIKIR KRITIS",
+   "authors": [
+    "Rivaldi Pebriawan"
+   ],
+   "published": "2026-11-08T21:07:31.108104",
+   "url": "https://osf.io/preprints/edarxiv/2pz9f_v1/",
+   "checked": "2026-12-10T20:16:28+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

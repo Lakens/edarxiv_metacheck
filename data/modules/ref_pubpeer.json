@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "2arhg_v1",
+  "2pz9f_v1",
   "2tfp3_v1",
   "349rc_v1",
   "396sf_v1",
@@ -367,6 +368,22 @@
      "reference": "M. D. Wilkinson, M. Dumontier, I. J. Aalbersberg, G. Appleton, M. Axton, A. Baak, N. Blomberg, J. Boiten, L. B. da Silba Santas, P. E. Bourne, J. Bouwman, A. J. Brookes, T. Clark, M. Crosas, I. Dillo, O. Dumon, S. Edmunds, C. T. Evelo, R. Finkers, A. … Mons Gonzalez-Beltran, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3(1), 1-9. https://doi.org/10.1038/sdata.2016.18",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "2pz9f_v1",
+   "title": "TANTANGAN ETIKA PENGGUNAAN KECERDASAN BUATAN DALAM DUNIA PENDIDIKAN: KETERGANTUNGAN AI DAN IMPLIKASINYA TERHADAP KEMAMPUAN BERPIKIR KRITIS",
+   "url": "https://osf.io/preprints/edarxiv/2pz9f_v1/",
+   "published": "2026-11-08T21:07:31.108104",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Gerlich, M. (2025). AI tools in society: Impacts on cognitive offloading and the future of critical thinking. Societies, 15(1), Article 6. https://doi.org/10.3390/soc15010006",
+     "link": "https://pubpeer.com/publications/6FC2E572462EEAC7A766E3322F6098",
+     "note": "2 comments on PubPeer (by Diaporthe perseae, Sandra Grinschgl)"
     }
    ]
   }
