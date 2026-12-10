@@ -4,11 +4,6 @@
  "backfill_sent": 79,
  "queue": [
   {
-   "id": "3wzuq_v1",
-   "published": null,
-   "source": "redo"
-  },
-  {
    "id": "2zm94_v1",
    "published": null,
    "source": "redo"
@@ -37,14 +32,22 @@
    "id": "x38n5_v1",
    "published": "2026-11-10T20:41:07.246034",
    "source": "older"
+  },
+  {
+   "id": "3wzuq_v1",
+   "published": null,
+   "source": "redo"
   }
  ],
- "tries": {},
+ "tries": {
+  "3wzuq_v1": 1
+ },
  "skipped": {},
  "failed": {},
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
  "older_sent_at": "2026-12-09T23:52:12+00:00",
- "not_stored": {}
+ "not_stored": {},
+ "restarts": {}
 }
