@@ -93,6 +93,7 @@
   "trm7f_v2",
   "u284d_v2",
   "ujmxp_v1",
+  "v9wy7_v1",
   "vcqdm_v1",
   "vdb3y_v4",
   "vhz74_v2",
@@ -399,6 +400,27 @@
    "findings": [
     {
      "reference": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), 100779. https://doi.org/10.1016/j.patter.2023.100779",
+     "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
+     "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
+    }
+   ]
+  },
+  {
+   "id": "v9wy7_v1",
+   "title": "AI in K–12 Education Navigating the Challenges: Conference White Paper",
+   "url": "https://osf.io/preprints/edarxiv/v9wy7_v1/",
+   "published": "2026-11-08T19:48:52.947689",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "R. Kaliisa, K. Misiejuk, S. López-Pernas, M. Saqr. (2026). How does artificial intelligence compare to human feedback? A meta-analysis of performance, feedback perception, and learning dispositions. Educational Psychology, 46(1), 80-111. https://doi.org/10.1080/01443410.2025.2553639",
+     "link": "https://pubpeer.com/publications/4A2B174DF8232A8BC2CA25B0B6A4C9",
+     "note": "1 comment on PubPeer (by Carex juniperorum)"
+    },
+    {
+     "reference": "W. Liang, M. Yuksekgonul, Y. Mao, E. Wu, J. Zou. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), Article 100779. https://doi.org/10.1016/j.patter.2023.100779",
      "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
      "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
     }

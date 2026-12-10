@@ -93,6 +93,7 @@
   "trm7f_v2",
   "u284d_v2",
   "ujmxp_v1",
+  "v9wy7_v1",
   "vcqdm_v1",
   "vdb3y_v4",
   "vhz74_v2",
@@ -316,6 +317,22 @@
      "reference": "Asch, S.E. (1956) 'Studies of independence and conformity: I. A minority of one against a unanimous majority', Psychological Monographs: General and Applied, 70(9), pp. 1- 70.",
      "link": "https://doi.org/10.31820/pt.28.3.7",
      "note": "Replication, outcome: successful. Ušto, M., Drače, S., & Hadžiahmetović, N. (2019). Replikacija Aschova efekta u Bosni i Hercegovini. Psihologijske Teme, 28(3), 589–599."
+    }
+   ]
+  },
+  {
+   "id": "v9wy7_v1",
+   "title": "AI in K–12 Education Navigating the Challenges: Conference White Paper",
+   "url": "https://osf.io/preprints/edarxiv/v9wy7_v1/",
+   "published": "2026-11-08T19:48:52.947689",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "D. S. Yeager, V. Purdie-Vaughns, J. Garcia, N. Apfel, P. Brzustoski, A. Master, W. T. Hessert, M. E. Williams, G. L. Cohen. (2014). Breaking the cycle of mistrust: Wise interventions to provide critical feedback across the racial divide. Journal of Experimental Psychology: General, 143(2), 804-824. https://doi.org/10.1037/a0033906",
+     "link": "https://doi.org/10.1002/pits.23164",
+     "note": "Replication, outcome: failed. Troy, A., Moua, H., & Van Boekel, M. (2024). Wise feedback and trust in higher education: A quantitative and qualitative exploration of undergraduate students’ experiences with critical feedback. Psychology in the Schools, 61(6), 2424–2447. Portico."
     }
    ]
   }
