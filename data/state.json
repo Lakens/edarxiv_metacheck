@@ -24,22 +24,18 @@
    "source": "older"
   },
   {
-   "id": "3wzuq_v1",
-   "published": null,
-   "source": "redo"
-  },
-  {
    "id": "2zm94_v1",
    "published": null,
    "source": "redo"
   }
  ],
  "tries": {
-  "3wzuq_v1": 1,
   "2zm94_v1": 1
  },
  "skipped": {},
- "failed": {},
+ "failed": {
+  "3wzuq_v1": "This server has no bibr server. The GROBID server could not convert it either (Internal Server Error)."
+ },
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
