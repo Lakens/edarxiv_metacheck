@@ -3244,6 +3244,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "qgv4t_v2",
+   "base_id": "qgv4t",
+   "version": 2,
+   "title": "Artificial Co-Regulation: AI Tutors That Never Fade Capture Learners’ Regulation Instead of Transferring It",
+   "authors": [
+    "Genevive Bjorn"
+   ],
+   "published": "2026-11-09T02:36:06.392308",
+   "url": "https://osf.io/preprints/edarxiv/qgv4t_v2/",
+   "checked": "2026-12-10T10:42:48+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
