@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-07T00:07:12.947075",
  "backfill_day": "2026-11-07",
- "backfill_sent": 97,
+ "backfill_sent": 98,
  "queue": [
-  {
-   "id": "8jsfu_v1",
-   "published": "2026-11-08T19:33:09.372739",
-   "source": "older"
-  },
   {
    "id": "bsx47_v3",
    "published": "2026-11-08T19:00:30.512224",
@@ -73,7 +68,7 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-10T22:18:06+00:00",
+ "older_sent_at": "2026-12-10T23:19:14+00:00",
  "not_stored": {},
  "restarts": {}
 }

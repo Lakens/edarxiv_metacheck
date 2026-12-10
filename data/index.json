@@ -3634,6 +3634,38 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "8jsfu_v1",
+   "base_id": "8jsfu",
+   "version": 1,
+   "title": "Intercultural Communicative Competence and Critical AI Literacy: A Professional Development Framework for Teachers Working with Local, Refugee, and Migrant Students",
+   "authors": [
+    "Merih Ugurel Kamisli",
+    "Ozlem Erden-Basaran"
+   ],
+   "published": "2026-11-08T19:33:09.372739",
+   "url": "https://osf.io/preprints/edarxiv/8jsfu_v1/",
+   "checked": "2026-12-10T23:19:25+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
