@@ -19,6 +19,7 @@
   "6hjka_v1",
   "6m4he_v2",
   "6p8a2_v1",
+  "754tc_v1",
   "78bgf_v1",
   "7yv54_v3",
   "879sp_v1",
@@ -465,6 +466,27 @@
      "reference": "P. Kline, E. K. Rose, C. R. Walters. (2022). Systemic discrimination among large U. S. employers. Quarterly Journal of Economics, 137(4), 1963-2036. https://doi.org/10.1093/qje/qjac024",
      "link": "https://pubpeer.com/publications/05934C550B7750A1A3250364A7E38E",
      "note": "3 comments on PubPeer (by Psathyrella uskensis, Ara glaucogularis, Chalcides boulengeri)"
+    }
+   ]
+  },
+  {
+   "id": "754tc_v1",
+   "title": "Accountability is the gate: AI, ownership and Universal Design for Learning",
+   "url": "https://osf.io/preprints/edarxiv/754tc_v1/",
+   "published": "2026-11-08T02:12:25.453515",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Liang W, Yuksekgonul M, Mao Y, Wu E, Zou J (2023) GPT detectors are biased against non- native English writers. Patterns 4(7):100779. https://doi.org/10.1016/j.patter.2023.100779",
+     "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
+     "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
+    },
+    {
+     "reference": "Newton PM (2018) How common is commercial contract cheating in higher education and is it increasing? A systematic review. Frontiers in Education 3:67. https://doi.org/10.3389/feduc.2018.00067",
+     "link": "https://pubpeer.com/publications/26265C5AF598A0F94AD0938E3BE316",
+     "note": "1 comment on PubPeer (by Ana Paula Wasilewska-Sampaio)"
     }
    ]
   }
