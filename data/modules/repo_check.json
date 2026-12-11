@@ -35,6 +35,7 @@
   "bj546_v1",
   "bpc45_v1",
   "bs7ve_v4",
+  "bsx47_v3",
   "bxt7n_v1",
   "bzmsf_v1",
   "cgyf6_v1",
@@ -197,6 +198,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 9 files in 1 repository.\n-  The paper links to or names a repository registered at re3data.org (Databrary), which we list but cannot read.\n-  We did not check 1 linked deposit that is not this paper's own: https://osf.io/qm2uh (others' data).\n-  We found 0 README files and 1 repository without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "bsx47_v3",
+   "title": "It is a temptation to get it to do the work… Student experiences of navigating the generative AI landscape in UK higher education: A cross-institutional survey with international comparison.",
+   "url": "https://osf.io/preprints/edarxiv/bsx47_v3/",
+   "published": "2026-11-08T19:00:30.512224",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 3 files in 2 repositories.\n-  We did not check 1 linked deposit that is not this paper's own: https://bridges.monash.edu/articles/standard/Student_perspectives_on_AI_in_Higher_Education_Student_Survey/27915930 (others' data).\n-  We found 0 README files and 2 repositories without READMEs.\n-  We found 5 file naming problems to fix.",
    "findings": []
   }
  ]

@@ -35,6 +35,7 @@
   "bj546_v1",
   "bpc45_v1",
   "bs7ve_v4",
+  "bsx47_v3",
   "bxt7n_v1",
   "bzmsf_v1",
   "cgyf6_v1",
@@ -424,6 +425,22 @@
      "reference": "W. Liang, M. Yuksekgonul, Y. Mao, E. Wu, J. Zou. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), Article 100779. https://doi.org/10.1016/j.patter.2023.100779",
      "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
      "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
+    }
+   ]
+  },
+  {
+   "id": "bsx47_v3",
+   "title": "It is a temptation to get it to do the work… Student experiences of navigating the generative AI landscape in UK higher education: A cross-institutional survey with international comparison.",
+   "url": "https://osf.io/preprints/edarxiv/bsx47_v3/",
+   "published": "2026-11-08T19:00:30.512224",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Newton, P. M. (2018). How Common Is Commercial Contract Cheating in Higher Education and Is It Increasing? A Systematic Review. Frontiers in Education, 3. https://doi.org/10.3389/feduc.2018.00067",
+     "link": "https://pubpeer.com/publications/26265C5AF598A0F94AD0938E3BE316",
+     "note": "1 comment on PubPeer (by Ana Paula Wasilewska-Sampaio)"
     }
    ]
   }
