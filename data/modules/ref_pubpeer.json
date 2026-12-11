@@ -101,6 +101,7 @@
   "vcqdm_v1",
   "vdb3y_v4",
   "vhz74_v2",
+  "vnf3x_v1",
   "vz498_v1",
   "wrn5b_v1",
   "x38n5_v1",
@@ -443,6 +444,27 @@
      "reference": "Newton, P. M. (2018). How Common Is Commercial Contract Cheating in Higher Education and Is It Increasing? A Systematic Review. Frontiers in Education, 3. https://doi.org/10.3389/feduc.2018.00067",
      "link": "https://pubpeer.com/publications/26265C5AF598A0F94AD0938E3BE316",
      "note": "1 comment on PubPeer (by Ana Paula Wasilewska-Sampaio)"
+    }
+   ]
+  },
+  {
+   "id": "vnf3x_v1",
+   "title": "Professionalism, Race, and the Evidence: Separating Arbitrary Norms From Job-Relevant Standards in Community Colleges",
+   "url": "https://osf.io/preprints/edarxiv/vnf3x_v1/",
+   "published": "2026-11-08T15:55:28.605505",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "M. Bertrand, S. Mullainathan. (2004). Are Emily and Greg more employable than Lakisha and Jamal? A field experiment on labor market discrimination. American Economic Review, 94(4), 991-1013. https://doi.org/10.1257/0002828042002561",
+     "link": "https://pubpeer.com/publications/00EA5875FFDE77B63BA915F0F596C1",
+     "note": "1 comment on PubPeer (by Parmelia ernstiae)"
+    },
+    {
+     "reference": "P. Kline, E. K. Rose, C. R. Walters. (2022). Systemic discrimination among large U. S. employers. Quarterly Journal of Economics, 137(4), 1963-2036. https://doi.org/10.1093/qje/qjac024",
+     "link": "https://pubpeer.com/publications/05934C550B7750A1A3250364A7E38E",
+     "note": "3 comments on PubPeer (by Psathyrella uskensis, Ara glaucogularis, Chalcides boulengeri)"
     }
    ]
   }
