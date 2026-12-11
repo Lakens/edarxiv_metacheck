@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-07T00:07:12.947075",
  "backfill_day": "2026-11-07",
- "backfill_sent": 104,
+ "backfill_sent": 105,
  "queue": [
-  {
-   "id": "hmqpy_v1",
-   "published": "2026-11-08T01:35:48.705750",
-   "source": "older"
-  },
   {
    "id": "mj4bu_v2",
    "published": "2026-11-08T01:34:18.248678",
@@ -38,7 +33,7 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-11T06:02:11+00:00",
+ "older_sent_at": "2026-12-11T07:10:50+00:00",
  "not_stored": {},
  "restarts": {}
 }

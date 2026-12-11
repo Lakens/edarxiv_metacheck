@@ -59,6 +59,7 @@
   "h982u_v1",
   "hb9u8_v1",
   "hd6e8_v2",
+  "hmqpy_v1",
   "hpfj8_v1",
   "jekhu_v1",
   "jm6bv_v1",
@@ -163,6 +164,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 1 preregistration.",
+   "findings": []
+  },
+  {
+   "id": "hmqpy_v1",
+   "title": "Linear Equation Flexibility Test-4 (LEFT-4): Introducing and empirically validating a short measure for procedural flexibility in multinational samples",
+   "url": "https://osf.io/preprints/edarxiv/hmqpy_v1/",
+   "published": "2026-11-08T01:35:48.705750",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 7 OSF links, but no accessible registrations. 2 registration links could not be accessed (private, embargoed, or withdrawn).",
    "findings": []
   }
  ]

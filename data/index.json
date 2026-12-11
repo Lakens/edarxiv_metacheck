@@ -3857,6 +3857,42 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "hmqpy_v1",
+   "base_id": "hmqpy",
+   "version": 1,
+   "title": "Linear Equation Flexibility Test-4 (LEFT-4): Introducing and empirically validating a short measure for procedural flexibility in multinational samples",
+   "authors": [
+    "Georg Krammer",
+    "Christoph Ableitinger",
+    "Christian Dorner",
+    "Johannes Alois Tuscher",
+    "Victoria Zehetner",
+    "Jon R. Star"
+   ],
+   "published": "2026-11-08T01:35:48.705750",
+   "url": "https://osf.io/preprints/edarxiv/hmqpy_v1/",
+   "checked": "2026-12-11T07:11:04+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

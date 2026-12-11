@@ -59,6 +59,7 @@
   "h982u_v1",
   "hb9u8_v1",
   "hd6e8_v2",
+  "hmqpy_v1",
   "hpfj8_v1",
   "jekhu_v1",
   "jm6bv_v1",
@@ -233,6 +234,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 5 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 3_pairwise-comparisons_sharing-lca.qmd, 5_data-vizs_sharing-lca.qmd, 4_aux-demo-analyses_sharing-lca.qmd, 1_descriptives_sharing-lca.qmd, 2_clean-combined-datasets_sharing-lca.qmd.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "hmqpy_v1",
+   "title": "Linear Equation Flexibility Test-4 (LEFT-4): Introducing and empirically validating a short measure for procedural flexibility in multinational samples",
+   "url": "https://osf.io/preprints/edarxiv/hmqpy_v1/",
+   "published": "2026-11-08T01:35:48.705750",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

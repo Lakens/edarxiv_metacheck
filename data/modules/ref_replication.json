@@ -59,6 +59,7 @@
   "h982u_v1",
   "hb9u8_v1",
   "hd6e8_v2",
+  "hmqpy_v1",
   "hpfj8_v1",
   "jekhu_v1",
   "jm6bv_v1",
@@ -356,6 +357,22 @@
      "reference": "G. J. Duncan, C. J. Dowsett, A. Claessens, K. Magnuson, A. C. Huston, P. Klebanov, L. S. Pagani, L. Feinstein, M. Engel, J. Brooks-Gunn, H. Sexton, K. Duckworth, C. Japel. (2007). School readiness and later achievement. Developmental Psychology, 43(6), 1428-1446. https://doi.org/10.1037/0012-1649.43.6.1428",
      "link": "https://doi.org/10.1037/a0018881",
      "note": "Replication, outcome: successful. Pagani, L. S., Fitzpatrick, C., Archambault, I., & Janosz, M. (2010). School readiness and later achievement: A French Canadian replication and extension. Developmental Psychology, 46(5), 984–994."
+    }
+   ]
+  },
+  {
+   "id": "hmqpy_v1",
+   "title": "Linear Equation Flexibility Test-4 (LEFT-4): Introducing and empirically validating a short measure for procedural flexibility in multinational samples",
+   "url": "https://osf.io/preprints/edarxiv/hmqpy_v1/",
+   "published": "2026-11-08T01:35:48.705750",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Hu, L., & Bentler, P. M. (1999). Cutoff 8 for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives. Structural Equation Modeling, 6, 1-55. https://psycnet.apa.org/doi/10.1080/10705519909540118",
+     "link": "https://doi.org/10.3200/jexe.74.3.267-288",
+     "note": "Replication, outcome: mixed. Sivo, S. A., Fan, X., Witta, E. L., & Willse, J. T. (2006). The Search for “Optimal” Cutoff Properties: Fit Index Criteria in Structural Equation Modeling. The Journal of Experimental Education, 74(3), 267–288."
     }
    ]
   }
