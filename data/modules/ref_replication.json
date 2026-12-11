@@ -19,6 +19,7 @@
   "6hjka_v1",
   "6m4he_v2",
   "6p8a2_v1",
+  "78bgf_v1",
   "7yv54_v3",
   "879sp_v1",
   "87cxr_v1",
@@ -335,6 +336,22 @@
      "reference": "D. S. Yeager, V. Purdie-Vaughns, J. Garcia, N. Apfel, P. Brzustoski, A. Master, W. T. Hessert, M. E. Williams, G. L. Cohen. (2014). Breaking the cycle of mistrust: Wise interventions to provide critical feedback across the racial divide. Journal of Experimental Psychology: General, 143(2), 804-824. https://doi.org/10.1037/a0033906",
      "link": "https://doi.org/10.1002/pits.23164",
      "note": "Replication, outcome: failed. Troy, A., Moua, H., & Van Boekel, M. (2024). Wise feedback and trust in higher education: A quantitative and qualitative exploration of undergraduate students’ experiences with critical feedback. Psychology in the Schools, 61(6), 2424–2447. Portico."
+    }
+   ]
+  },
+  {
+   "id": "78bgf_v1",
+   "title": "Parent and Teacher Reports of Kindergarten Learning Behavior and Later Reading and Mathematics",
+   "url": "https://osf.io/preprints/edarxiv/78bgf_v1/",
+   "published": "2026-11-08T18:39:00.722513",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "G. J. Duncan, C. J. Dowsett, A. Claessens, K. Magnuson, A. C. Huston, P. Klebanov, L. S. Pagani, L. Feinstein, M. Engel, J. Brooks-Gunn, H. Sexton, K. Duckworth, C. Japel. (2007). School readiness and later achievement. Developmental Psychology, 43(6), 1428-1446. https://doi.org/10.1037/0012-1649.43.6.1428",
+     "link": "https://doi.org/10.1037/a0018881",
+     "note": "Replication, outcome: successful. Pagani, L. S., Fitzpatrick, C., Archambault, I., & Janosz, M. (2010). School readiness and later achievement: A French Canadian replication and extension. Developmental Psychology, 46(5), 984–994."
     }
    ]
   }
