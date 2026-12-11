@@ -69,6 +69,7 @@
   "kjbr8_v1",
   "m2czv_v1",
   "mbr67_v1",
+  "mj4bu_v2",
   "mqknj_v1",
   "ngrh5_v1",
   "nj7qw_v1",
@@ -2540,6 +2541,425 @@
      "column": "Task8cor4",
      "label": "Empty column",
      "detail": "Column is empty: all 791 values are missing."
+    }
+   ]
+  },
+  {
+   "id": "mj4bu_v2",
+   "title": "Can Pass Rates Stand In for Correctness? An Audit of Measurement Dependence and Specification Mismatch in LLM-Graded Introductory Programming Practice",
+   "url": "https://osf.io/preprints/edarxiv/mj4bu_v2/",
+   "published": "2026-11-08T01:34:18.248678",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 52 files: 34 data, 7 code, 11 documentation.\n-  We found 28 tabular data files and extracted 342 columns from 27 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (problems.csv: 75% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: problems.csv. We ran automated data-quality checks on 342 columns; 67 columns have at least one potential issue (46 columns with no observed values (entirely empty); 19 columns with leading/trailing whitespace; 3 columns with inconsistent category casing).",
+   "findings": [
+    {
+     "file": "perturb_null_set.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"現值:int 成本:int \", \"一般工時:float 基本時薪:int 加班工時:float 加班時薪:int 勞保費用:int \", \"商品總價:int 折抵金額:int discount_rate:float \", \"折扣率:float 折抵金額: int 商品總價:float \""
+    },
+    {
+     "file": "perturb_null_set.csv",
+     "column": "changed_from",
+     "label": "Empty column",
+     "detail": "Column is empty: all 94 values are missing."
+    },
+    {
+     "file": "perturb_null_set.csv",
+     "column": "changed_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 94 values are missing."
+    },
+    {
+     "file": "perturb_null_results.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"現值:int 成本:int \", \"一般工時:float 基本時薪:int 加班工時:float 加班時薪:int 勞保費用:int \", \"商品總價:int 折抵金額:int discount_rate:float \", \"折扣率:float 折抵金額: int 商品總價:float \""
+    },
+    {
+     "file": "perturb_null_results.csv",
+     "column": "changed_from",
+     "label": "Empty column",
+     "detail": "Column is empty: all 282 values are missing."
+    },
+    {
+     "file": "perturb_null_results.csv",
+     "column": "changed_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 282 values are missing."
+    },
+    {
+     "file": "perturb_set.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "32 values with leading/trailing whitespace: \"基本費:int 消耗度數:(float,int) 每度單價:float 夏季加成率:float \", \"一般工資:int 基本時薪:int 加班工時:int 加班時薪:int 勞保費用:int \", \"一般工資:int 時薪:int 加班工時:int 加班時薪:int 勞保費用:int \", \"一般工資:int 基本時薪:int 加班工時:int 加班時薪:int 勞保費:int \", \"現值:int 成本:int \", \"商品總價:int 折扣率:float 折抵金額:float \", \"基本費:in…"
+    },
+    {
+     "file": "human_codes_distinct_answers.csv",
+     "column": "returns",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 基礎代謝率:float/基礎代謝率:Float"
+    },
+    {
+     "file": "data/perturb_results.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "32 values with leading/trailing whitespace: \"基本費:int 消耗度數:(float,int) 每度單價:float 夏季加成率:float \", \"一般工資:int 基本時薪:int 加班工時:int 加班時薪:int 勞保費用:int \", \"一般工資:int 時薪:int 加班工時:int 加班時薪:int 勞保費用:int \", \"一般工資:int 基本時薪:int 加班工時:int 加班時薪:int 勞保費:int \", \"現值:int 成本:int \", \"商品總價:int 折扣率:float 折抵金額:float \", \"基本費:in…"
+    },
+    {
+     "file": "submissions.csv",
+     "column": "purpose",
+     "label": "Whitespace",
+     "detail": "10 values with leading/trailing whitespace: \"計算車費 \", \"計算費用 \", \"線上購物總價 \", \"計算總價 \", \"計算購物總價 \", \"計算基礎代謝率 \", \"計算兼職薪資 \", \"計算投資報酬率 \", \"計算訓練總時數 \", \"個人資料更新 \""
+    },
+    {
+     "file": "submissions.csv",
+     "column": "args",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 使用者id/使用者ID"
+    },
+    {
+     "file": "submissions.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "131 values with leading/trailing whitespace: \"起跳費:int 行駛距離:float 是否為尖峰時段:bool 尖峰加成倍率:float 距離單價:int \", \"起跳費:int 行駛距離:float 距離單價:int 加成倍率:float \", \"固定費用:int 行駛距離:float 搭乘時段:bool 正常時刻倍率:float 尖峰時刻倍率:float \", \"商品原價總和:int discount_coupon=:int 會員折扣:float \", \"起跳費:int 尖峰加倍率:bool 距離單價:int \", \"是否在尖峰時段:bool …"
+    },
+    {
+     "file": "submissions.csv",
+     "column": "returns",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: True/False/true/false"
+    },
+    {
+     "file": "perturb_null_summary.txt",
+     "column": "runs 3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "perturb_null_summary.txt",
+     "column": "seed 20260927",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "perturb_null_summary.txt",
+     "column": "variants 94",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "perturb_null_summary.txt",
+     "column": "bases 47",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini31pro/perturb_summary.txt",
+     "column": "model gemini-3.1-pro-preview",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini31pro/perturb_summary.txt",
+     "column": "thinking_budget 128",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini31pro/perturb_summary.txt",
+     "column": "runs 3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini31pro/perturb_summary.txt",
+     "column": "seed 20260927",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini31pro/perturb_summary.txt",
+     "column": "variants 580",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini31pro/perturb_summary.txt",
+     "column": "bases 170",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini31pro/perturb_results.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "32 values with leading/trailing whitespace: \"基本費:int 消耗度數:(float,int) 每度單價:float 夏季加成率:float \", \"一般工資:int 基本時薪:int 加班工時:int 加班時薪:int 勞保費用:int \", \"一般工資:int 時薪:int 加班工時:int 加班時薪:int 勞保費用:int \", \"一般工資:int 基本時薪:int 加班工時:int 加班時薪:int 勞保費:int \", \"現值:int 成本:int \", \"商品總價:int 折扣率:float 折抵金額:float \", \"基本費:in…"
+    },
+    {
+     "file": "data/gemini/perturb_gemini38flash/perturb_summary.txt",
+     "column": "model gemini-3.8-flash",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini38flash/perturb_summary.txt",
+     "column": "thinking_budget 0",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini38flash/perturb_summary.txt",
+     "column": "runs 3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini38flash/perturb_summary.txt",
+     "column": "seed 20260927",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini38flash/perturb_summary.txt",
+     "column": "variants 580",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini38flash/perturb_summary.txt",
+     "column": "bases 170",
+     "label": "Empty column",
+     "detail": "Column is empty: all 15 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_gemini38flash/perturb_results.csv",
+     "column": "raw",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" [通過] ---SPLIT--- \", \" [通過] ---SPLIT---\""
+    },
+    {
+     "file": "data/gemini/perturb_gemini38flash/perturb_results.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "32 values with leading/trailing whitespace: \"基本費:int 消耗度數:(float,int) 每度單價:float 夏季加成率:float \", \"一般工資:int 基本時薪:int 加班工時:int 加班時薪:int 勞保費用:int \", \"一般工資:int 時薪:int 加班工時:int 加班時薪:int 勞保費用:int \", \"一般工資:int 基本時薪:int 加班工時:int 加班時薪:int 勞保費:int \", \"現值:int 成本:int \", \"商品總價:int 折扣率:float 折抵金額:float \", \"基本費:in…"
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini31pro/perturb_summary.txt",
+     "column": "model gemini-3.1-pro-preview",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini31pro/perturb_summary.txt",
+     "column": "thinking_budget 128",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini31pro/perturb_summary.txt",
+     "column": "runs 3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini31pro/perturb_summary.txt",
+     "column": "seed 20260927",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini31pro/perturb_summary.txt",
+     "column": "variants 94",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini31pro/perturb_summary.txt",
+     "column": "bases 47",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini31pro/perturb_results.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"現值:int 成本:int \", \"一般工時:float 基本時薪:int 加班工時:float 加班時薪:int 勞保費用:int \", \"商品總價:int 折抵金額:int discount_rate:float \", \"折扣率:float 折抵金額: int 商品總價:float \""
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini31pro/perturb_results.csv",
+     "column": "changed_from",
+     "label": "Empty column",
+     "detail": "Column is empty: all 282 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini31pro/perturb_results.csv",
+     "column": "changed_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 282 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini38flash/perturb_results.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"現值:int 成本:int \", \"一般工時:float 基本時薪:int 加班工時:float 加班時薪:int 勞保費用:int \", \"商品總價:int 折抵金額:int discount_rate:float \", \"折扣率:float 折抵金額: int 商品總價:float \""
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini38flash/perturb_results.csv",
+     "column": "changed_from",
+     "label": "Empty column",
+     "detail": "Column is empty: all 282 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini38flash/perturb_results.csv",
+     "column": "changed_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 282 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini38flash/perturb_summary.txt",
+     "column": "model gemini-3.8-flash",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini38flash/perturb_summary.txt",
+     "column": "thinking_budget 0",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini38flash/perturb_summary.txt",
+     "column": "runs 3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini38flash/perturb_summary.txt",
+     "column": "seed 20260927",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini38flash/perturb_summary.txt",
+     "column": "variants 94",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/perturb_null_gemini38flash/perturb_summary.txt",
+     "column": "bases 47",
+     "label": "Empty column",
+     "detail": "Column is empty: all 9 values are missing."
+    },
+    {
+     "file": "data/gemini/rejudge_gemini31pro/rejudge_by_serno.csv",
+     "column": "purpose",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"計算基礎代謝率 \", \"計算兼職薪資 \", \"計算投資報酬率 \""
+    },
+    {
+     "file": "data/gemini/rejudge_gemini31pro/rejudge_by_serno.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "48 values with leading/trailing whitespace: \"體重:float 身高:float 年齡:float \", \"體重:float 身高:float 年齡: float 基礎代謝率:float \", \"體重:float 身高:float 體重:float \", \"體重:float 身高:float 年齡:int \", \"基本費:int 消耗度數:float 每度單價:float 夏季加成率:float \", \"基本費:int 消耗度數:float 每度單價:int 夏季加成率:float \", \"基本費:int 消耗度數:float 每度單價:float…"
+    },
+    {
+     "file": "data/gemini/rejudge_gemini31pro/rejudge_summary.txt",
+     "column": "seeds [20260927",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "data/gemini/rejudge_gemini31pro/rejudge_summary.txt",
+     "column": "20260927",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "data/gemini/rejudge_gemini31pro/rejudge_summary.txt",
+     "column": "20260927]",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "data/gemini/rejudge_gemini31pro/rejudge_summary.txt",
+     "column": "unique answers 576",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "data/gemini/rejudge_gemini31pro/rejudge_summary.txt",
+     "column": "answers 899",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "data/gemini/rejudge_gemini31pro/rejudge_unique.csv",
+     "column": "purpose",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"計算基礎代謝率 \", \"計算投資報酬率 \", \"計算兼職薪資 \""
+    },
+    {
+     "file": "data/gemini/rejudge_gemini31pro/rejudge_unique.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "48 values with leading/trailing whitespace: \"折扣率:float 折抵金額: int \", \"基本費:int 消耗度數:float 每度單價:float 夏季加成率:float \", \"體重:float 身高:float 年齡: float 基礎代謝率:float \", \"一般工資:int 基本時薪:int 加班工時:float 加班時薪:int 勞保費用:int \", \" 商品總價:int 折扣率:float 折抵金額:int\", \"基本費:int 消耗度數: float 每度單價:int 夏季加成率:float \", \"當前價值:int 投資成…"
+    },
+    {
+     "file": "data/gemini/rejudge_gemini38flash/rejudge_unique.csv",
+     "column": "purpose",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"計算基礎代謝率 \", \"計算投資報酬率 \", \"計算兼職薪資 \""
+    },
+    {
+     "file": "data/gemini/rejudge_gemini38flash/rejudge_unique.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "48 values with leading/trailing whitespace: \"折扣率:float 折抵金額: int \", \"基本費:int 消耗度數:float 每度單價:float 夏季加成率:float \", \"體重:float 身高:float 年齡: float 基礎代謝率:float \", \"一般工資:int 基本時薪:int 加班工時:float 加班時薪:int 勞保費用:int \", \" 商品總價:int 折扣率:float 折抵金額:int\", \"基本費:int 消耗度數: float 每度單價:int 夏季加成率:float \", \"當前價值:int 投資成…"
+    },
+    {
+     "file": "data/gemini/rejudge_gemini38flash/rejudge_by_serno.csv",
+     "column": "purpose",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"計算基礎代謝率 \", \"計算兼職薪資 \", \"計算投資報酬率 \""
+    },
+    {
+     "file": "data/gemini/rejudge_gemini38flash/rejudge_by_serno.csv",
+     "column": "args",
+     "label": "Whitespace",
+     "detail": "48 values with leading/trailing whitespace: \"體重:float 身高:float 年齡:float \", \"體重:float 身高:float 年齡: float 基礎代謝率:float \", \"體重:float 身高:float 體重:float \", \"體重:float 身高:float 年齡:int \", \"基本費:int 消耗度數:float 每度單價:float 夏季加成率:float \", \"基本費:int 消耗度數:float 每度單價:int 夏季加成率:float \", \"基本費:int 消耗度數:float 每度單價:float…"
+    },
+    {
+     "file": "data/gemini/rejudge_gemini38flash/rejudge_summary.txt",
+     "column": "seeds [20260927",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "data/gemini/rejudge_gemini38flash/rejudge_summary.txt",
+     "column": "20260927",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "data/gemini/rejudge_gemini38flash/rejudge_summary.txt",
+     "column": "20260927]",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "data/gemini/rejudge_gemini38flash/rejudge_summary.txt",
+     "column": "unique answers 576",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "data/gemini/rejudge_gemini38flash/rejudge_summary.txt",
+     "column": "answers 899",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
     }
    ]
   }

@@ -69,6 +69,7 @@
   "kjbr8_v1",
   "m2czv_v1",
   "mbr67_v1",
+  "mj4bu_v2",
   "mqknj_v1",
   "ngrh5_v1",
   "nj7qw_v1",
@@ -478,6 +479,51 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "mj4bu_v2",
+   "title": "Can Pass Rates Stand In for Correctness? An Audit of Measurement Dependence and Specification Mismatch in LLM-Graded Introductory Programming Practice",
+   "url": "https://osf.io/preprints/edarxiv/mj4bu_v2/",
+   "published": "2026-11-08T01:34:18.248678",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "perturb.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "perturb.py: error: the following arguments are required: dump, variants",
+     "missing_files": null
+    },
+    {
+     "file": "rejudge.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "rejudge.py: error: the following arguments are required: dump",
+     "missing_files": null
+    },
+    {
+     "file": "coding_app.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '配對編碼表_v2.xlsx'",
+     "missing_files": "判例.md"
+    },
+    {
+     "file": "coding_app_line2.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "TypeError: expected str, bytes or os.PathLike object, not NoneType",
+     "missing_files": "判例.md"
+    },
+    {
+     "file": "check_thinking.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: cannot import name 'genai' from 'google' (unknown location)",
+     "missing_files": null
+    }
+   ],
+   "scripts": 7
   }
  ]
 }
