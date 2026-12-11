@@ -107,6 +107,7 @@
   "vhz74_v2",
   "vnf3x_v1",
   "vz498_v1",
+  "wktcr_v1",
   "wrn5b_v1",
   "x38n5_v1",
   "x8ybj_v1",
@@ -225,6 +226,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  The OSF project https://osf.io/mupz3 is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 20 files in 2 repositories.\n-  We found 1 README file and 1 repository without READMEs.\n-  We found 6 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "wktcr_v1",
+   "title": "AI, Lesson Planning, and Avoiding Geographical Mediocrity",
+   "url": "https://osf.io/preprints/edarxiv/wktcr_v1/",
+   "published": "2026-11-08T00:41:27.529634",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  The OSF project https://osf.io/3awyj is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 2 files in 2 repositories. The paper cites https://doi.org/10.5281/zenodo.17823628 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 0 README files and 2 repositories without READMEs.\n-  We found 3 file naming problems to fix.",
    "findings": []
   }
  ]
