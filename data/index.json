@@ -1,6 +1,37 @@
 {
  "papers": [
   {
+   "id": "7axgj_v1",
+   "base_id": "7axgj",
+   "version": 1,
+   "title": "The Impact of Multigrade Classes on the Academic Achievement of Grade 3 Students in Ontario Elementary Schools",
+   "authors": [
+    "Gino Santarossa"
+   ],
+   "published": "2026-12-14T07:22:22.798129",
+   "url": "https://osf.io/preprints/edarxiv/7axgj_v1/",
+   "checked": "2026-12-14T07:27:34+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "y7hpj_v1",
    "base_id": "y7hpj",
    "version": 1,

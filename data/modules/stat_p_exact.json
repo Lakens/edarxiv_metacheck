@@ -23,6 +23,7 @@
   "6w4vu_v1",
   "754tc_v1",
   "78bgf_v1",
+  "7axgj_v1",
   "7yv54_v3",
   "879sp_v1",
   "87cxr_v1",
@@ -130,6 +131,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "7axgj_v1",
+   "title": "The Impact of Multigrade Classes on the Academic Achievement of Grade 3 Students in Ontario Elementary Schools",
+   "url": "https://osf.io/preprints/edarxiv/7axgj_v1/",
+   "published": "2026-12-14T07:22:22.798129",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 1 detected *p* value.",
+   "findings": [
+    {
+     "sentence": "Moreover, the instrument employed to predict MGC enrollment, as defined in equation ( 1), is statistically significant (p <0.01) across all first-stage regressions.",
+     "mark": "p <0.01",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "349rc_v1",
    "title": "Stealth Assessments in Technology-Rich Learning Environments: A Systematic Review of Implementation, Modeling, and Psychometric Quality",

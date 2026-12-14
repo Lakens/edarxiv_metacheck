@@ -1,8 +1,24 @@
 {
- "newest": "2026-12-07T00:07:12.947075",
+ "newest": "2026-12-14T07:22:22.798129",
  "backfill_day": "2026-11-07",
  "backfill_sent": 109,
- "queue": [],
+ "queue": [
+  {
+   "id": "472dj_v1",
+   "published": "2026-12-14T07:21:11.528183",
+   "source": "new"
+  },
+  {
+   "id": "h24ne_v1",
+   "published": "2026-12-14T07:20:12.246160",
+   "source": "new"
+  },
+  {
+   "id": "7fgws_v1",
+   "published": "2026-12-14T07:19:12.302948",
+   "source": "new"
+  }
+ ],
  "tries": {},
  "skipped": {},
  "failed": {
