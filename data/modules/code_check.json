@@ -93,6 +93,7 @@
   "r4b7h_v1",
   "r8x43_v2",
   "re9qc_v1",
+  "rwj84_v1",
   "s7wxn_v1",
   "s9uf5_v1",
   "sdq2j_v1",
@@ -133,6 +134,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "rwj84_v1",
+   "title": "Are Large Language Models Method Actors? Adding Flair, Lesson Adherence and Adaptive Repertoire to Automated Pedagogy",
+   "url": "https://osf.io/preprints/edarxiv/rwj84_v1/",
+   "published": "2026-12-14T07:30:26.781740",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  Repository https://doi.org/10.5281/zenodo.24380592 holds 309230 files, exceeding the 100000-file cap: skipped entirely (not size-capped, file-count-capped). Raise `max_files_per_repo` to include it.",
+   "findings": []
+  },
   {
    "id": "et2vp_v1",
    "title": "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012",

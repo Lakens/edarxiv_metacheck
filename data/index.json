@@ -1,6 +1,37 @@
 {
  "papers": [
   {
+   "id": "rwj84_v1",
+   "base_id": "rwj84",
+   "version": 1,
+   "title": "Are Large Language Models Method Actors? Adding Flair, Lesson Adherence and Adaptive Repertoire to Automated Pedagogy",
+   "authors": [
+    "Liam Magee"
+   ],
+   "published": "2026-12-14T07:30:26.781740",
+   "url": "https://osf.io/preprints/edarxiv/rwj84_v1/",
+   "checked": "2026-12-14T07:50:49+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "7axgj_v1",
    "base_id": "7axgj",
    "version": 1,

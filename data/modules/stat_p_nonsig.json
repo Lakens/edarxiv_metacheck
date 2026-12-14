@@ -93,6 +93,7 @@
   "r4b7h_v1",
   "r8x43_v2",
   "re9qc_v1",
+  "rwj84_v1",
   "s7wxn_v1",
   "s9uf5_v1",
   "sdq2j_v1",
@@ -133,6 +134,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "rwj84_v1",
+   "title": "Are Large Language Models Method Actors? Adding Flair, Lesson Adherence and Adaptive Repertoire to Automated Pedagogy",
+   "url": "https://osf.io/preprints/edarxiv/rwj84_v1/",
+   "published": "2026-12-14T07:30:26.781740",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 84 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "et2vp_v1",
    "title": "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012",

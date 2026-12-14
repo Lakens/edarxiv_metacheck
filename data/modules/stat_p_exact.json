@@ -93,6 +93,7 @@
   "r4b7h_v1",
   "r8x43_v2",
   "re9qc_v1",
+  "rwj84_v1",
   "s7wxn_v1",
   "s9uf5_v1",
   "sdq2j_v1",
@@ -133,6 +134,52 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "rwj84_v1",
+   "title": "Are Large Language Models Method Actors? Adding Flair, Lesson Adherence and Adaptive Repertoire to Automated Pedagogy",
+   "url": "https://osf.io/preprints/edarxiv/rwj84_v1/",
+   "published": "2026-12-14T07:30:26.781740",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 7 imprecise *p* values out of 179 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "The test is a one-sided Cochran-Mantel-Haenszel (CMH) test, which compares two arms' rates within each learner type and combines the strata, at p < 0.05, in its normal approximation without continuity correction.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In this paper a result is significant when its one-sided test gives p < 0.05, and not significant otherwise.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Fixed before the first call: the primary measure is the drama reader, and DM passes when the pairs preferring it outnumber those preferring D0 by a one-sided sign test, p < 0.05; G1, G2 and G3 each no more than 2 above D0; wrong final statements no more than 2 above D0.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Fixed before the first call: the counted measure, a one-sided CMH test by learner type, R against A, p < 0.05, and each guard in R within 2 of A. The drama reader was reported beside the result, outside the pass rule and with no test fixed for it.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Among about a dozen counts per model reported beside the fixed test, three others differ at p < 0.05: Sol's first replies under any disruptive strategy (27 of 27 against 23 of 28, p = 0.028), Sonnet's later replies under a disruptive strategy (25 of 39 against 16 of 39, p = 0.035), and Sonnet's later replies under the disruptive strategies other than sarcasm (22 of 34 against 12 of 34, p = 0.014).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "One final test per model followed, with one rule added beforehand: pooled over the 60 pairs the hardwired rule is not preferred at p < 0.05, and with the bored learner the learned draw is preferred in at least 3 of the 15 pairs.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Significant means one-sided p < 0.05; no correction for multiple comparisons.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "7axgj_v1",
    "title": "The Impact of Multigrade Classes on the Academic Achievement of Grade 3 Students in Ontario Elementary Schools",

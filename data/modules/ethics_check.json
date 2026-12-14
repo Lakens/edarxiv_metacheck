@@ -93,6 +93,7 @@
   "r4b7h_v1",
   "r8x43_v2",
   "re9qc_v1",
+  "rwj84_v1",
   "s7wxn_v1",
   "s9uf5_v1",
   "sdq2j_v1",
@@ -133,6 +134,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "rwj84_v1",
+   "title": "Are Large Language Models Method Actors? Adding Flair, Lesson Adherence and Adaptive Repertoire to Automated Pedagogy",
+   "url": "https://osf.io/preprints/edarxiv/rwj84_v1/",
+   "published": "2026-12-14T07:30:26.781740",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
   {
    "id": "zamb3_v1",
    "title": "Nine Structural Inadequacies of the Current Education Model in the AI Era",
