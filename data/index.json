@@ -63,6 +63,37 @@
    }
   },
   {
+   "id": "h24ne_v1",
+   "base_id": "h24ne",
+   "version": 1,
+   "title": "Purposeful Course Design: Integrating Course Alignment, Design for Learning, and Design for Flourishing",
+   "authors": [
+    "Liesl Wuest"
+   ],
+   "published": "2026-12-14T07:20:12.246160",
+   "url": "https://osf.io/preprints/edarxiv/h24ne_v1/",
+   "checked": "2026-12-14T07:31:39+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "y7hpj_v1",
    "base_id": "y7hpj",
    "version": 1,
