@@ -33,6 +33,37 @@
    }
   },
   {
+   "id": "afecy_v1",
+   "base_id": "afecy",
+   "version": 1,
+   "title": "From School Language Policy to Classroom Belonging: A Policy to Belonging Framework for the Literacy Education of Newly Arrived Multilingual Learners",
+   "authors": [
+    "Kiran Waqar"
+   ],
+   "published": "2026-12-14T07:32:38.085236",
+   "url": "https://osf.io/preprints/edarxiv/afecy_v1/",
+   "checked": "2026-12-14T07:58:39+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "rwj84_v1",
    "base_id": "rwj84",
    "version": 1,
