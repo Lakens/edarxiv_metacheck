@@ -25,6 +25,7 @@
   "754tc_v1",
   "78bgf_v1",
   "7axgj_v1",
+  "7fgws_v1",
   "7yv54_v3",
   "879sp_v1",
   "87cxr_v1",
@@ -145,6 +146,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 84 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "7fgws_v1",
+   "title": "Beta-Testing Childhood: A Systematic Audit of AI Governance Readiness and Cognitive Effort Displacement in International K-12 Education",
+   "url": "https://osf.io/preprints/edarxiv/7fgws_v1/",
+   "published": "2026-12-14T07:19:12.302948",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {
