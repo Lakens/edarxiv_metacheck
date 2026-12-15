@@ -91,6 +91,7 @@
   "p37be_v1",
   "p7u2f_v1",
   "p9g2m_v1",
+  "pcn9d_v1",
   "pg2jc_v1",
   "pg8j4_v1",
   "pmbwu_v1",
@@ -151,6 +152,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "pcn9d_v1",
+   "title": "Academic Suicide: Scenarios of Doctoral Student Attrition in Russia",
+   "url": "https://osf.io/preprints/edarxiv/pcn9d_v1/",
+   "published": "2026-12-15T07:30:04.816921",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
   {
    "id": "c5spr_v1",
    "title": "What LLMs Can and Cannot Do in Education? A Systematic Survey of Capabilities and Evaluations",
