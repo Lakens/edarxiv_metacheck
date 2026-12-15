@@ -2,13 +2,7 @@
  "newest": "2026-12-15T01:36:08.615658",
  "backfill_day": "2026-11-07",
  "backfill_sent": 109,
- "queue": [
-  {
-   "id": "tr9fy_v1",
-   "published": "2026-12-15T01:28:33.695049",
-   "source": "new"
-  }
- ],
+ "queue": [],
  "tries": {},
  "skipped": {},
  "failed": {
