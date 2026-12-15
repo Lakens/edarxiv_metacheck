@@ -52,6 +52,7 @@
   "bsx47_v3",
   "bxt7n_v1",
   "bzmsf_v1",
+  "c5spr_v1",
   "cgyf6_v1",
   "cm438_v1",
   "cuygs_v1",
@@ -150,6 +151,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "c5spr_v1",
+   "title": "What LLMs Can and Cannot Do in Education? A Systematic Survey of Capabilities and Evaluations",
+   "url": "https://osf.io/preprints/edarxiv/c5spr_v1/",
+   "published": "2026-12-15T07:17:05.516758",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
   {
    "id": "z2d89_v1",
    "title": "Defining habilitation provision through the development of proposed professional practice standards",
