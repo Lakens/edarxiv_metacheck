@@ -1,8 +1,19 @@
 {
- "newest": "2026-12-15T01:59:08.015452",
+ "newest": "2026-12-15T02:25:43.372692",
  "backfill_day": "2026-11-07",
  "backfill_sent": 109,
- "queue": [],
+ "queue": [
+  {
+   "id": "z2d89_v1",
+   "published": "2026-12-15T02:23:22.358539",
+   "source": "new"
+  },
+  {
+   "id": "tmqdx_v1",
+   "published": "2026-12-15T02:22:25.574868",
+   "source": "new"
+  }
+ ],
  "tries": {},
  "skipped": {},
  "failed": {
