@@ -33,6 +33,38 @@
    }
   },
   {
+   "id": "z2d89_v1",
+   "base_id": "z2d89",
+   "version": 1,
+   "title": "Defining habilitation provision through the development of proposed professional practice standards",
+   "authors": [
+    "Jessica Hayton"
+   ],
+   "published": "2026-12-15T02:23:22.358539",
+   "url": "https://osf.io/preprints/edarxiv/z2d89_v1/",
+   "checked": "2026-12-15T02:34:08+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "e7qra_v1",
    "base_id": "e7qra",
    "version": 1,
