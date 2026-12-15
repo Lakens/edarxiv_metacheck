@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "e7qra_v1",
+   "base_id": "e7qra",
+   "version": 1,
+   "title": "Keeping Intelligence Close: A Short Systematic Review of Blockchain- Governed Local AI for Sovereign School Data",
+   "authors": [
+    "Estadi Ng"
+   ],
+   "published": "2026-12-15T01:59:08.015452",
+   "url": "https://osf.io/preprints/edarxiv/e7qra_v1/",
+   "checked": "2026-12-15T02:06:31+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "8t6hd_v1",
    "base_id": "8t6hd",
    "version": 1,

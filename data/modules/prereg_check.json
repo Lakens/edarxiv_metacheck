@@ -57,6 +57,7 @@
   "dp3f6_v1",
   "dpb6x_v1",
   "dw6nm_v1",
+  "e7qra_v1",
   "e8fs4_v1",
   "ehmcu_v1",
   "ek6mq_v1",
@@ -144,6 +145,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "e7qra_v1",
+   "title": "Keeping Intelligence Close: A Short Systematic Review of Blockchain- Governed Local AI for Sovereign School Data",
+   "url": "https://osf.io/preprints/edarxiv/e7qra_v1/",
+   "published": "2026-12-15T01:59:08.015452",
+   "report_page": true,
+   "light": "info",
+   "summary": "No preregistration links were found.",
+   "findings": []
+  },
   {
    "id": "5gwbh_v1",
    "title": "From Academic Risk Identification to Intervention: A Systematic Review of Institutional Responses in Higher Education",
