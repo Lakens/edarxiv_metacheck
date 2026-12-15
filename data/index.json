@@ -162,6 +162,38 @@
    }
   },
   {
+   "id": "xhk5m_v1",
+   "base_id": "xhk5m",
+   "version": 1,
+   "title": "What Comes Home from a School Visit? Alfred Schutz and the Use of Foreign Examples in Education Policy",
+   "authors": [
+    "Shiyun Zhang Isabelle"
+   ],
+   "published": "2026-12-15T17:30:41.038164",
+   "url": "https://osf.io/preprints/edarxiv/xhk5m_v1/",
+   "checked": "2026-12-15T20:19:49+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "pgeyh_v1",
    "base_id": "pgeyh",
    "version": 1,
