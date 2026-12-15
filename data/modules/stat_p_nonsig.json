@@ -38,6 +38,7 @@
   "8vdme_v2",
   "8xatr_v1",
   "9j586_v1",
+  "9zn3v_v1",
   "ad39y_v1",
   "afecy_v1",
   "b35wz_v2",
@@ -140,6 +141,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "9zn3v_v1",
+   "title": "Learning how AI systems work through low-code AI agent design: Epistemic agency and knowledge integration among undergraduates",
+   "url": "https://osf.io/preprints/edarxiv/9zn3v_v1/",
+   "published": "2026-12-15T01:34:35.411834",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 8 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "rwj84_v1",
    "title": "Are Large Language Models Method Actors? Adding Flair, Lesson Adherence and Adaptive Repertoire to Automated Pedagogy",
