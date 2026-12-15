@@ -1,6 +1,41 @@
 {
  "papers": [
   {
+   "id": "2bjwe_v1",
+   "base_id": "2bjwe",
+   "version": 1,
+   "title": "TuCupo: An Open-Source Tool that Helps Families Understand Their School Admission Chances in Chile",
+   "authors": [
+    "Clara Strasser Ceballos",
+    "Julia Stoyanovich",
+    "Reetahan Mukhopadhyay",
+    "Augustin Plantureux"
+   ],
+   "published": "2026-12-15T02:52:08.963925",
+   "url": "https://osf.io/preprints/edarxiv/2bjwe_v1/",
+   "checked": "2026-12-15T02:57:13+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "7zasy_v3",
    "base_id": "7zasy",
    "version": 3,
