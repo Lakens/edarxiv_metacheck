@@ -2,13 +2,7 @@
  "newest": "2026-12-15T02:25:43.372692",
  "backfill_day": "2026-11-07",
  "backfill_sent": 109,
- "queue": [
-  {
-   "id": "tmqdx_v1",
-   "published": "2026-12-15T02:22:25.574868",
-   "source": "new"
-  }
- ],
+ "queue": [],
  "tries": {},
  "skipped": {},
  "failed": {
