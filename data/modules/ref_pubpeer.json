@@ -17,6 +17,7 @@
   "5cfha_v2",
   "5g83f_v2",
   "5gwbh_v1",
+  "5xwg9_v1",
   "628kb_v1",
   "64xd3_v1",
   "6hjka_v1",
@@ -152,6 +153,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "5xwg9_v1",
+   "title": "A Biaxial Model of Digital Engagement and Critical-Epistemic Posture in University Students. A theoretical-model contribution for educational research and the psychology of education",
+   "url": "https://osf.io/preprints/edarxiv/5xwg9_v1/",
+   "published": "2026-12-15T07:16:00.667401",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Pennycook, G., & Rand, D. G. (2021). The Psychology of Fake News. Trends in Cognitive Sciences, 25(5), 388-402.",
+     "link": "https://pubpeer.com/publications/10B8DC01EF9758B4F3CA1778C1A98A",
+     "note": "2 comments on PubPeer (by Potamogeton suboblongus, Acarospora rugulosa)"
+    }
+   ]
+  },
   {
    "id": "et2vp_v1",
    "title": "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012",

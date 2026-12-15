@@ -71,6 +71,38 @@
    }
   },
   {
+   "id": "5xwg9_v1",
+   "base_id": "5xwg9",
+   "version": 1,
+   "title": "A Biaxial Model of Digital Engagement and Critical-Epistemic Posture in University Students. A theoretical-model contribution for educational research and the psychology of education",
+   "authors": [
+    "Joseph Benny"
+   ],
+   "published": "2026-12-15T07:16:00.667401",
+   "url": "https://osf.io/preprints/edarxiv/5xwg9_v1/",
+   "checked": "2026-12-15T07:37:03+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "2bjwe_v1",
    "base_id": "2bjwe",
    "version": 1,
