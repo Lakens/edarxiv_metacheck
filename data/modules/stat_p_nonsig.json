@@ -95,6 +95,7 @@
   "pcn9d_v1",
   "pg2jc_v1",
   "pg8j4_v1",
+  "pgeyh_v1",
   "pmbwu_v1",
   "pvs3q_v1",
   "q2egm_v1",
@@ -153,6 +154,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "pgeyh_v1",
+   "title": "Sleep and Physical Activity as Daily Context Factors of Students’ Expectancy and Value Beliefs",
+   "url": "https://osf.io/preprints/edarxiv/pgeyh_v1/",
+   "published": "2026-12-15T17:12:59.322076",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "c5spr_v1",
    "title": "What LLMs Can and Cannot Do in Education? A Systematic Survey of Capabilities and Evaluations",
