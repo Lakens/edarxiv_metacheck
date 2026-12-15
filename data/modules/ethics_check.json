@@ -69,6 +69,7 @@
   "f9zte_v1",
   "fcb6z_v1",
   "fs7em_v1",
+  "fwzq7_v1",
   "gva2t_v1",
   "gz7th_v1",
   "h24ne_v1",
@@ -154,6 +155,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "fwzq7_v1",
+   "title": "What Teachers Would Expect from a Pedagogical Agent System Working at a Classroom Level: A Focus Group Study",
+   "url": "https://osf.io/preprints/edarxiv/fwzq7_v1/",
+   "published": "2026-12-15T17:44:50.300965",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
   {
    "id": "pcn9d_v1",
    "title": "Academic Suicide: Scenarios of Doctoral Student Attrition in Russia",
