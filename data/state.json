@@ -2,13 +2,7 @@
  "newest": "2026-12-15T17:44:50.300965",
  "backfill_day": "2026-11-07",
  "backfill_sent": 109,
- "queue": [
-  {
-   "id": "xqdg8_v1",
-   "published": "2026-12-15T17:20:55.671144",
-   "source": "new"
-  }
- ],
+ "queue": [],
  "tries": {},
  "skipped": {},
  "failed": {
