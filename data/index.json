@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "8t6hd_v1",
+   "base_id": "8t6hd",
+   "version": 1,
+   "title": "Approaching Faculty Professional Development for Generative AI in Higher Education: A Targeted Narrative Review",
+   "authors": [
+    "Felicia Ang"
+   ],
+   "published": "2026-12-15T01:54:24.657508",
+   "url": "https://osf.io/preprints/edarxiv/8t6hd_v1/",
+   "checked": "2026-12-15T01:55:31+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "5g83f_v2",
    "base_id": "5g83f",
    "version": 2,
