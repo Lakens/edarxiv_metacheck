@@ -1,8 +1,24 @@
 {
- "newest": "2026-12-16T03:30:43.309156",
+ "newest": "2026-12-16T04:26:47.573849",
  "backfill_day": "2026-11-07",
  "backfill_sent": 109,
- "queue": [],
+ "queue": [
+  {
+   "id": "hu49z_v1",
+   "published": "2026-12-16T04:26:47.573849",
+   "source": "new"
+  },
+  {
+   "id": "qh8gv_v1",
+   "published": "2026-12-16T04:19:23.867080",
+   "source": "new"
+  },
+  {
+   "id": "v47jz_v1",
+   "published": "2026-12-16T04:17:54.868227",
+   "source": "new"
+  }
+ ],
  "tries": {},
  "skipped": {},
  "failed": {
