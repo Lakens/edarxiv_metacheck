@@ -81,6 +81,7 @@
   "hd6e8_v2",
   "hmqpy_v1",
   "hpfj8_v1",
+  "hu49z_v1",
   "jekhu_v1",
   "jm6bv_v1",
   "jqaxz_v6",
@@ -162,6 +163,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "hu49z_v1",
+   "title": "Autorégulation par la demande d’aide dans des contextes de formation professionnelle et préprofessionnelle : l’importance des croyances sur la discipline",
+   "url": "https://osf.io/preprints/edarxiv/hu49z_v1/",
+   "published": "2026-12-16T04:26:47.573849",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
   {
    "id": "zguke_v2",
    "title": "Pro não é noob: Introduzindo conceitos de jogos digitais na mesa de trabalho docente",

@@ -81,6 +81,7 @@
   "hd6e8_v2",
   "hmqpy_v1",
   "hpfj8_v1",
+  "hu49z_v1",
   "jekhu_v1",
   "jm6bv_v1",
   "jqaxz_v6",
@@ -162,6 +163,27 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "hu49z_v1",
+   "title": "Autorégulation par la demande d’aide dans des contextes de formation professionnelle et préprofessionnelle : l’importance des croyances sur la discipline",
+   "url": "https://osf.io/preprints/edarxiv/hu49z_v1/",
+   "published": "2026-12-16T04:26:47.573849",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 9 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Les scores factoriels ont été calculé par la méthode \"régression\" dans SPSS (moyenne de 0 pour tous les scores). r ≥ |.12|, p < .05 ; r ≥ |.16|, p < .01 ; r ≥ |.20|, p < .001.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Les scores factoriels ont été calculé par la méthode \"régression\" dans SPSS (moyenne de 0 pour tous les scores). r ≥ |.12|, p < .05 ; r ≥ |.16|, p < .01 ; r ≥ |.20|, p < .001.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "pgeyh_v1",
    "title": "Sleep and Physical Activity as Daily Context Factors of Students’ Expectancy and Value Beliefs",
