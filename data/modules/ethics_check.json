@@ -130,6 +130,7 @@
   "u284d_v2",
   "uh9sw_v1",
   "ujmxp_v1",
+  "ujsa6_v1",
   "v47jz_v1",
   "v9wy7_v1",
   "vcqdm_v1",
@@ -165,6 +166,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "ujsa6_v1",
+   "title": "Institutional Concentration of Academic Stream Participation in Bangladesh Secondary Education: Evidence from Nine Education Boards between 2022 and 2025",
+   "url": "https://osf.io/preprints/edarxiv/ujsa6_v1/",
+   "published": "2026-12-16T23:04:48.478387",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
   {
    "id": "hu49z_v1",
    "title": "Autorégulation par la demande d’aide dans des contextes de formation professionnelle et préprofessionnelle : l’importance des croyances sur la discipline",
