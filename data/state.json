@@ -2,13 +2,7 @@
  "newest": "2026-12-16T04:26:47.573849",
  "backfill_day": "2026-11-07",
  "backfill_sent": 109,
- "queue": [
-  {
-   "id": "v47jz_v1",
-   "published": "2026-12-16T04:17:54.868227",
-   "source": "new"
-  }
- ],
+ "queue": [],
  "tries": {},
  "skipped": {},
  "failed": {
