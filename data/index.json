@@ -1057,7 +1057,7 @@
    ],
    "published": "2026-12-14T07:21:11.528183",
    "url": "https://osf.io/preprints/edarxiv/472dj_v1/",
-   "checked": "2026-12-14T07:29:13+00:00",
+   "checked": "2026-12-16T17:12:12+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "na",
@@ -1072,6 +1072,7 @@
     "code_check": "na",
     "data_check": "na",
     "codebook_check": "na",
+    "scale_check": "na",
     "reproducibility_check": "na",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
