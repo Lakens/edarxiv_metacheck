@@ -54,6 +54,7 @@
   "bpc45_v1",
   "bs7ve_v4",
   "bsx47_v3",
+  "bu4m6_v1",
   "bxt7n_v1",
   "bzmsf_v1",
   "c5spr_v1",
@@ -168,6 +169,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "bu4m6_v1",
+   "title": "Des effets d’un enseignement de stratégies d’autorégulation de l’apprentissage en rédaction en anglais langue étrangère",
+   "url": "https://osf.io/preprints/edarxiv/bu4m6_v1/",
+   "published": "2026-12-16T23:23:52.064191",
+   "report_page": true,
+   "light": "red",
+   "summary": "All effect sizes were reported, but some appear inconsistent with the test statistic. This can be because the effect size is not clearly labeled (e.g., d, instead of d_rm), because the effect sizes is not reported with enough precisions (e.g., 0.3 instead of 0.32), or because the effect size is incorrectly reported.",
+   "findings": [
+    {
+     "sentence": "Une différence significative est observée dans la mobilisation des stratégies d'autorégulation: F(1,34) = 3.909, p = .006, η² p = .213.",
+     "mark": "F(1,34) = 3.909",
+     "note": "The effect size η² p = .213 does not fit the test. No match under partial eta-squared formula from F and dfs. Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    }
+   ]
+  },
   {
    "id": "snawz_v1",
    "title": "Knowledge Tracing in Open-ended GenAI Conversational Assessments",

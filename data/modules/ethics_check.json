@@ -54,6 +54,7 @@
   "bpc45_v1",
   "bs7ve_v4",
   "bsx47_v3",
+  "bu4m6_v1",
   "bxt7n_v1",
   "bzmsf_v1",
   "c5spr_v1",
@@ -168,6 +169,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "bu4m6_v1",
+   "title": "Des effets d’un enseignement de stratégies d’autorégulation de l’apprentissage en rédaction en anglais langue étrangère",
+   "url": "https://osf.io/preprints/edarxiv/bu4m6_v1/",
+   "published": "2026-12-16T23:23:52.064191",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
   {
    "id": "e6xpf_v1",
    "title": "AI Apps Extend Elite Enrichment Experiences to All",

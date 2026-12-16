@@ -54,6 +54,7 @@
   "bpc45_v1",
   "bs7ve_v4",
   "bsx47_v3",
+  "bu4m6_v1",
   "bxt7n_v1",
   "bzmsf_v1",
   "c5spr_v1",
@@ -168,6 +169,55 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "bu4m6_v1",
+   "title": "Des effets d’un enseignement de stratégies d’autorégulation de l’apprentissage en rédaction en anglais langue étrangère",
+   "url": "https://osf.io/preprints/edarxiv/bu4m6_v1/",
+   "published": "2026-12-16T23:23:52.064191",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "F(1,34) = 3.909, p = .006",
+     "sentence": "Une différence significative est observée dans la mobilisation des stratégies d'autorégulation: F(1,34) = 3.909, p = .006, η² p = .213.",
+     "reported_p": 0.006,
+     "p_comp": "=",
+     "computed_p": 0.0561825172251651,
+     "decision_error": true,
+     "one_tailed_in_text": false,
+     "section": "Stratégies d'autorégulation"
+    },
+    {
+     "test": "F(1,34) = 0.458, p = .504",
+     "sentence": "En contraste, concernant la motivation stratégique, aucune différence statistiquement significative n'est observée pour l'utilité perçue des stratégies d'autorégulation (F(1,34) = 0.458, p = .504, η² p = .014), le sentiment d'efficacité personnelle pour l'application des stratégies d'autorégulation (F(1,34) = 1.745, p = .196, η² p = .053) et le coût perçu des stratégies d'autorégulation (F(1,34) =…",
+     "reported_p": 0.504,
+     "p_comp": "=",
+     "computed_p": 0.503138751707311,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Stratégies d'autorégulation"
+    },
+    {
+     "test": "F(1,34) = 1.745, p = .196",
+     "sentence": "…pour l'utilité perçue des stratégies d'autorégulation (F(1,34) = 0.458, p = .504, η² p = .014), le sentiment d'efficacité personnelle pour l'application des stratégies d'autorégulation (F(1,34) = 1.745, p = .196, η² p = .053) et le coût perçu des stratégies d'autorégulation (F(1,34) = 0.512, p = .480, η² p = .016).",
+     "reported_p": 0.196,
+     "p_comp": "=",
+     "computed_p": 0.195328649875035,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Stratégies d'autorégulation"
+    },
+    {
+     "test": "F(1,34) = 0.512, p = .480",
+     "sentence": "….014), le sentiment d'efficacité personnelle pour l'application des stratégies d'autorégulation (F(1,34) = 1.745, p = .196, η² p = .053) et le coût perçu des stratégies d'autorégulation (F(1,34) = 0.512, p = .480, η² p = .016).",
+     "reported_p": 0.48,
+     "p_comp": "=",
+     "computed_p": 0.479159802330136,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Stratégies d'autorégulation"
+    }
+   ]
+  },
   {
    "id": "x38n5_v1",
    "title": "Effect of an Artificial Intelligence-Based Online Tutor on Student Reading Growth",

@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "bu4m6_v1",
+   "base_id": "bu4m6",
+   "version": 1,
+   "title": "Des effets d’un enseignement de stratégies d’autorégulation de l’apprentissage en rédaction en anglais langue étrangère",
+   "authors": [
+    "Jean-Louis Berger"
+   ],
+   "published": "2026-12-16T23:23:52.064191",
+   "url": "https://osf.io/preprints/edarxiv/bu4m6_v1/",
+   "checked": "2026-12-16T23:35:42+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "red",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "red",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "e6xpf_v1",
    "base_id": "e6xpf",
    "version": 1,
