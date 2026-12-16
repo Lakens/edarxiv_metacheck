@@ -1089,7 +1089,7 @@
    ],
    "published": "2026-12-14T07:20:12.246160",
    "url": "https://osf.io/preprints/edarxiv/h24ne_v1/",
-   "checked": "2026-12-14T07:31:39+00:00",
+   "checked": "2026-12-16T17:40:33+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "green",
@@ -1104,6 +1104,7 @@
     "code_check": "na",
     "data_check": "na",
     "codebook_check": "na",
+    "scale_check": "na",
     "reproducibility_check": "na",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
