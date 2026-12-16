@@ -961,7 +961,7 @@
    ],
    "published": "2026-12-14T07:31:51.610155",
    "url": "https://osf.io/preprints/edarxiv/vkg3n_v2/",
-   "checked": "2026-12-14T08:00:22+00:00",
+   "checked": "2026-12-16T16:08:16+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "yellow",
@@ -976,6 +976,7 @@
     "code_check": "na",
     "data_check": "na",
     "codebook_check": "na",
+    "scale_check": "na",
     "reproducibility_check": "na",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
