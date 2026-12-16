@@ -183,7 +183,7 @@
      "file": "x_s3_bridge_explore.R",
      "outcome": "errored",
      "reason": "file",
-     "message": "Error: 'data/raw/pisa2012/user_sav/US_PISA_2012_STSCH.sav' does not exist in current working directory ('/sandbox').",
+     "message": "Error in `read_sav()`: ! 'data/raw/pisa2012/user_sav/US_PISA_2012_STSCH.sav' does not exist.",
      "missing_files": "b_res_fiml.csv"
     },
     {
