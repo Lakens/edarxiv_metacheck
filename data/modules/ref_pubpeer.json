@@ -21,6 +21,7 @@
   "5xwg9_v1",
   "628kb_v1",
   "64xd3_v1",
+  "69kpx_v1",
   "6hjka_v1",
   "6m4he_v2",
   "6p8a2_v1",
@@ -167,6 +168,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "69kpx_v1",
+   "title": "Between Policy and Practice: The Role of Administrative Staff in DEI Implementation",
+   "url": "https://osf.io/preprints/edarxiv/69kpx_v1/",
+   "published": "2026-12-16T23:05:43.521740",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Vega, B. E. (2025). Burdened and fatigued: the hidden costs of supporting undocumented students in postsecondary contexts. Frontiers in Public Health, 13.",
+     "link": "https://pubpeer.com/publications/C8A69ECECA85B5730026390FD0D65F",
+     "note": "2 comments on PubPeer (by Dendrographa conformis, Frontiers)"
+    }
+   ]
+  },
   {
    "id": "5xwg9_v1",
    "title": "A Biaxial Model of Digital Engagement and Critical-Epistemic Posture in University Students. A theoretical-model contribution for educational research and the psychology of education",
