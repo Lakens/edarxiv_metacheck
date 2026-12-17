@@ -4,11 +4,6 @@
  "backfill_sent": 109,
  "queue": [
   {
-   "id": "snvr4_v1",
-   "published": "2026-12-04T22:46:07.933495",
-   "source": "rerun"
-  },
-  {
    "id": "re9qc_v1",
    "published": "2026-12-04T22:45:43.872748",
    "source": "rerun"
