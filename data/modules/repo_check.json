@@ -207,7 +207,7 @@
    "published": "2026-12-04T22:59:05.659488",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  The OSF project https://osf.io/emr32 is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 4 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 4 file naming problems to fix.",
+   "summary": "-  The OSF project https://osf.io/emr32 is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 5 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 5 file naming problems to fix.",
    "findings": []
   },
   {
