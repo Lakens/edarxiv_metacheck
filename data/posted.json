@@ -403,6 +403,58 @@
     "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4t3wnnsxx2n",
     "at": "2026-12-16T23:17:07+00:00"
    }
+  },
+  "e6xpf_v1": {
+   "mastodon": {
+    "id": "117798738316088383",
+    "url": "https://mastodon.social/@metacheck/117798738316088383",
+    "at": "2026-12-17T00:08:20+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4t6shlt7x2o",
+    "cid": "bafyreici67enfmkjc5glmr5gi5k46d4qkzoh5uq725uapirogqc5ju2cni",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4t6shlt7x2o",
+    "at": "2026-12-17T00:08:28+00:00"
+   }
+  },
+  "69kpx_v1": {
+   "mastodon": {
+    "id": "117798738468938047",
+    "url": "https://mastodon.social/@metacheck/117798738468938047",
+    "at": "2026-12-17T00:08:22+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4t6sk6aww2x",
+    "cid": "bafyreia5zkgy5w7gm72fshjdmuxcusrkp4fd4y73vvbf3icmmzklo2akry",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4t6sk6aww2x",
+    "at": "2026-12-17T00:08:30+00:00"
+   }
+  },
+  "bu4m6_v1": {
+   "mastodon": {
+    "id": "117798738578313498",
+    "url": "https://mastodon.social/@metacheck/117798738578313498",
+    "at": "2026-12-17T00:08:23+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4t6smfbfa2a",
+    "cid": "bafyreifxydjpmqve5mjyvhmlq6jknlycheu7kbt6amlogm4dbtcturzj6e",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4t6smfbfa2a",
+    "at": "2026-12-17T00:08:33+00:00"
+   }
+  },
+  "e5ka3_v1": {
+   "mastodon": {
+    "id": "117798738668637317",
+    "url": "https://mastodon.social/@metacheck/117798738668637317",
+    "at": "2026-12-17T00:08:25+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4t6solgiz2e",
+    "cid": "bafyreiflyar75iye6lang5yef2qjcivy3stq6dfjpqmggdhafbssscih44",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4t6solgiz2e",
+    "at": "2026-12-17T00:08:35+00:00"
+   }
   }
  },
  "mastodon_problem": null,
