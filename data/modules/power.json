@@ -231,13 +231,8 @@
    "published": "2026-12-06T23:04:28.997428",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 1 potential power analysis.",
-   "findings": [
-    {
-     "sentence": "A design in which whole classes are randomly assigned to static or varied conditions, across units of different lengths, would test H1 through H4 together, with delayed tests given both within the original classroom and in a new setting. Such studies should measure attention allocation using eye-tracking, pupillometry, and EEG. Using the pooled final-test estimate of g = 0.32, a two-group comparison at 80% power and α = .05 requires 155 students per condition, or 274 if the true effect is the 0.24 found without the smallest experiment. Because students within a class resemble one another, the…",
-     "note": "Not found: the software."
-    }
-   ]
+   "summary": "No power analyses were detected. 1 of 2 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
+   "findings": []
   },
   {
    "id": "dpb6x_v1",
