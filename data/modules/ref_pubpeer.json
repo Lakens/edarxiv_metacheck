@@ -331,8 +331,13 @@
    "published": "2026-12-05T01:41:00.059760",
    "report_page": true,
    "light": "info",
-   "summary": "You cited 2 references with comments in PubPeer.",
+   "summary": "You cited 3 references with comments in PubPeer.",
    "findings": [
+    {
+     "reference": "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., Mariman, R. (2025). Gen- erative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122 (26), e2422633122, https://doi.org/10.1073/pnas.2422633122",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    },
     {
      "reference": "Elkhatat, A.M., Elsaid, K., Almeer, S. (2023). Evaluating the efficacy of ai content detection tools in differentiating between human and ai-generated text. Inter- national Journal for Educational Integrity, 19 (1), 17, https://doi.org/10.1007/s40979-023-00140-5",
      "link": "https://pubpeer.com/publications/758840EA9ECE81099FC9AB32BEF055",
