@@ -2093,7 +2093,7 @@
    ],
    "published": "2026-12-05T02:18:52.171758",
    "url": "https://osf.io/preprints/edarxiv/6p8a2_v1/",
-   "checked": "2026-12-09T11:39:33+00:00",
+   "checked": "2026-12-17T01:13:48+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "yellow",
@@ -2104,12 +2104,13 @@
     "stat_p_exact": "na",
     "stat_p_nonsig": "na",
     "stat_effect_size": "na",
-    "codebook_check": "na",
     "repo_check": "na",
     "code_check": "na",
     "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
     "reproducibility_check": "na",
-    "ref_pubpeer": "na",
+    "ref_pubpeer": "info",
     "ref_retraction": "na",
     "ref_replication": "na"
    }
