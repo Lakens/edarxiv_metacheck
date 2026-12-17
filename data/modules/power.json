@@ -235,21 +235,6 @@
    "findings": []
   },
   {
-   "id": "dpb6x_v1",
-   "title": "Prerequisite-Constrained Learning Pathway Selection for Time-Constrained Personalized Learning: A Computational Study of Feasible Decoding and Certified Optimality Gaps",
-   "url": "https://osf.io/preprints/edarxiv/dpb6x_v1/",
-   "published": "2026-12-05T01:40:14.995351",
-   "report_page": true,
-   "light": "yellow",
-   "summary": "We detected 1 potential power analysis.",
-   "findings": [
-    {
-     "sentence": "TABLE V Staged Validation Agenda from Computational Benchmark to Educational Deployment Stage Design and data Primary outcomes Requirements 1. Real-curriculum benchmark Catalog-based pilot completed (Section VII: MIT EECS subjects, declared units, degree-coverage benefits); extension to learner-trace corpora such as the Junyi Academy exercise corpus or MOOCCube, with observed median time-on-task and outcome-based or instructor-assigned benefits Optimality gaps of all five methods; runtime; sensitivity to duration and benefit operationalizations Dataset license and field verification; no learn…",
-     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
-    }
-   ]
-  },
-  {
    "id": "xt5dm_v1",
    "title": "Lesson Perceptions and Momentary Motivation in Secondary School: Within-Student and Between-Student Associations",
    "url": "https://osf.io/preprints/edarxiv/xt5dm_v1/",
