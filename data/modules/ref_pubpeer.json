@@ -463,6 +463,22 @@
    ]
   },
   {
+   "id": "jt5uf_v2",
+   "title": "Learning-consequential assessment: making learning count when students use generative AI",
+   "url": "https://osf.io/preprints/edarxiv/jt5uf_v2/",
+   "published": "2026-11-17T15:32:31.999990",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Bastani, H., O. Bastani, A. Sungu, H. Ge, Ö. Kabakcı, and R. Mariman. 2025. “Generative AI without Guardrails Can Harm Learning: Evidence from High School Mathematics.” Proceedings of the National Academy of Sciences 122 (26): e2422633122. https://doi.org/10.1073/pnas.2422633122",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    }
+   ]
+  },
+  {
    "id": "cuygs_v1",
    "title": "The Cost of Learning Judgment: Retrieval–Judgment Structure and Adolescent Learning Motivation in AI-Age China",
    "url": "https://osf.io/preprints/edarxiv/cuygs_v1/",
@@ -506,8 +522,13 @@
    "published": "2026-11-17T03:19:37.708425",
    "report_page": true,
    "light": "info",
-   "summary": "You cited 1 reference with comments in PubPeer.",
+   "summary": "You cited 2 references with comments in PubPeer.",
    "findings": [
+    {
+     "reference": "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), Article e2422633122. https://doi.org/10.1073/pnas.2422633122",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    },
     {
      "reference": "Shahzad, T., Mazhar, T., Tariq, M., Ahmad, W., Ouahada, K., & Hamam, H. (2025). A comprehensive review of large language models: Issues and solutions in learning environments. Discover Sustainability, 6. https://doi.org/10.1007/s43621-025-00815-8",
      "link": "https://pubpeer.com/publications/22BC5D9693EEFBE4A1E654B5D183BE",

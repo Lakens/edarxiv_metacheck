@@ -169,5 +169,16 @@
   "ztdj6_v1",
   "zubx7_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "hmqpy_v1",
+   "title": "Linear Equation Flexibility Test-4 (LEFT-4): Introducing and empirically validating a short measure for procedural flexibility in multinational samples",
+   "url": "https://osf.io/preprints/edarxiv/hmqpy_v1/",
+   "published": "2026-11-08T01:35:48.705750",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 7 sets of columns that we could not name.",
+   "findings": []
+  }
+ ]
 }

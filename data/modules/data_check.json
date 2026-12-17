@@ -2267,13 +2267,19 @@
      "file": "tables_momentary_stmwb_review_v2.xlsx",
      "column": null,
      "label": "Table S5",
-     "detail": "4 columns are empty or have a blank header."
+     "detail": "8 columns are empty or have a blank header."
     },
     {
      "file": "tables_momentary_stmwb_review_v2.xlsx",
      "column": null,
      "label": "Other stats",
      "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "tables_momentary_stmwb_review_v2.xlsx",
+     "column": null,
+     "label": "Graph compare increase",
+     "detail": "2 columns are empty or have a blank header."
     },
     {
      "file": "tables_stmwb_states_review_with_index_v3.xlsx",
@@ -2327,7 +2333,7 @@
      "file": "tables_stmwb_states_review_with_index_v3.xlsx",
      "column": null,
      "label": "Table S3",
-     "detail": "4 columns are empty or have a blank header."
+     "detail": "7 columns are empty or have a blank header."
     },
     {
      "file": "tables_stmwb_states_review_with_index_v3.xlsx",
@@ -2507,6 +2513,12 @@
      "column": null,
      "label": "Matriz (síntese)",
      "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "02_Auditoria_Documental.xlsx",
+     "column": null,
+     "label": "Codificação",
+     "detail": "2 columns are empty or have a blank header."
     },
     {
      "file": "05_Registro_Codificacao_Sessoes.xlsx",
