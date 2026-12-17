@@ -467,7 +467,7 @@
    "published": "2026-12-04T22:59:05.659488",
    "report_page": true,
    "light": "red",
-   "summary": "-  1 file could not be downloaded, so the checks did not see it.\n-  We classified 5 files: 5 data.\n-  We found 5 tabular data files and extracted 99 columns from 3 of them.\n-  We grouped the files into 1 study group (ex1).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  1 file read as a table but is not a usable rectangular dataset (Coding Agenda.xlsx: 75% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Coding Agenda.xlsx. We ran automated data-quality checks on 99 columns; 26 columns have at least one potential issue (12 columns whose name contains file-illegal characters or is excessively long; 10 columns with numeric values stored as text; 4 columns of free text that may contain personal detail; 2 columns with no observed values (entirely empty); 2 columns whose values look like personal information). 4 of 4 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  We classified 5 files: 5 data.\n-  We found 5 tabular data files and extracted 127 columns from 4 of them.\n-  We grouped the files into 1 study group (ex1).\n-  1 file read as a table but is not a usable rectangular dataset (Coding Agenda.xlsx: 75% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Coding Agenda.xlsx. We ran automated data-quality checks on 127 columns; 38 columns have at least one potential issue (21 columns with numeric values stored as text; 12 columns whose name contains file-illegal characters or is excessively long; 5 columns of free text that may contain personal detail; 3 columns whose values look like personal information; 2 columns with no observed values (entirely empty)). 5 of 5 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
      "file": "Intercoder comparison.xlsx [Comparison]",
@@ -650,6 +650,84 @@
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
+     "file": "AI use record.xlsx [Extracts]",
+     "column": "Extract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%); ip_address (3 values, 0%). Review before sharing."
+    },
+    {
+     "file": "AI use record.xlsx [Extracts]",
+     "column": "Extract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 184 characters, 100% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "3492",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"Extracts\", \"D1 Epistemic Criticality\""
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 2 values cannot be parsed: \"Changed by researcher\", \"D2 Cognitive Stewardship\""
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "...4",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 2 values cannot be parsed: \"Share changed\", \"D3 Sociotechnical Critique\""
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "...5",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"D4 Ethical and Situated Judgement\""
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "...6",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"D5 Critical Engagement and Action\""
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "...7",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"Needs researcher review\""
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "...8",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"Not a dimension\""
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "...9",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"Not a dimension (boundary, RQ1)\""
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "...10",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"Not a dimension (implications)\""
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "...11",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"Uncoded\""
+    },
+    {
+     "file": "AI use record.xlsx [Summary]",
+     "column": "...12",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"Total\""
+    },
+    {
      "file": "Intercoder comparison.xlsx",
      "column": null,
      "label": "Comparison",
@@ -786,6 +864,42 @@
      "column": null,
      "label": "Matrix",
      "detail": "23 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "AI use record.xlsx",
+     "column": null,
+     "label": "Extracts",
+     "detail": "13 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "AI use record.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "24 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "AI use record.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "AI use record.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "10 columns are empty or have a blank header."
+    },
+    {
+     "file": "AI use record.xlsx",
+     "column": null,
+     "label": "Dimension key",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "AI use record.xlsx",
+     "column": null,
+     "label": "Sources",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
     }
    ]
   },
