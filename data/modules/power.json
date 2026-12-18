@@ -177,23 +177,43 @@
    "published": "2026-12-14T07:30:26.781740",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 4 potential power analyses. 1 of 3 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
+   "summary": "We detected 9 potential power analyses.",
    "findings": [
     {
-     "sentence": "Design. The run tested whether limiting the fix keeps the delivery gain without the lower drama reading. Arm E: drama-v2.2, the default. Arm K: drama-v2.4, in which the critic's later-reply check is added only while a disruptive strategy is in force. Arm J: drama-v2.4b, in which the playwright's keep sentences and the later-reply line are also given only while a disruptive strategy is in force; J is intended also to address Finding 4's second feature, fewer disruptive starts. The actor's requests are the same in all three arms. 120 lessons per arm, 30 draws by 4 learner types, GPT-6.1 Terra h…",
-     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
+     "sentence": "Recomputed from 106 saved lessons of earlier studies, the pass rules of the studies run before 5 November would detect a true +0.25 effect in 16% to 55% of studies. A one-sided test stratified by learner type at 40 lessons per arm has power 0.82 (those lessons had learner turns 3 to 6 scripted). The counted runs therefore use 40 lessons per arm or more: 40 in Findings 1, 7 and 8 (larger check), 48 in Finding 6, and 120 in Findings 4 and 5. Runs of 4 lessons per arm, and the 24 per arm of Finding 7's first, smaller run, are reported as descriptions only. Tests are also printed for the 12-lesso…",
+     "note": "Not found: the alpha level, the effect size metric, the software."
     },
     {
      "sentence": "Design. The run tested whether limiting the fix keeps the delivery gain without the lower drama reading. Arm E: drama-v2.2, the default. Arm K: drama-v2.4, in which the critic's later-reply check is added only while a disruptive strategy is in force. Arm J: drama-v2.4b, in which the playwright's keep sentences and the later-reply line are also given only while a disruptive strategy is in force; J is intended also to address Finding 4's second feature, fewer disruptive starts. The actor's requests are the same in all three arms. 120 lessons per arm, 30 draws by 4 learner types, GPT-6.1 Terra h…",
-     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
+     "note": "Not found: the alpha level, the effect size, the software."
     },
     {
      "sentence": "Design. The run tested whether limiting the fix keeps the delivery gain without the lower drama reading. Arm E: drama-v2.2, the default. Arm K: drama-v2.4, in which the critic's later-reply check is added only while a disruptive strategy is in force. Arm J: drama-v2.4b, in which the playwright's keep sentences and the later-reply line are also given only while a disruptive strategy is in force; J is intended also to address Finding 4's second feature, fewer disruptive starts. The actor's requests are the same in all three arms. 120 lessons per arm, 30 draws by 4 learner types, GPT-6.1 Terra h…",
-     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
+     "note": "Not found: the alpha level, the effect size, the software."
+    },
+    {
+     "sentence": "Design. The run tested whether limiting the fix keeps the delivery gain without the lower drama reading. Arm E: drama-v2.2, the default. Arm K: drama-v2.4, in which the critic's later-reply check is added only while a disruptive strategy is in force. Arm J: drama-v2.4b, in which the playwright's keep sentences and the later-reply line are also given only while a disruptive strategy is in force; J is intended also to address Finding 4's second feature, fewer disruptive starts. The actor's requests are the same in all three arms. 120 lessons per arm, 30 draws by 4 learner types, GPT-6.1 Terra h…",
+     "note": "Not found: the alpha level, the effect size, the software."
     },
     {
      "sentence": "• Power. Finding 4's run was planned at 0.52 to 0.80 power for a counted rate of 35 to 40%, and G reached 26%. Finding 5's run had power 0.42 at 26% and 0.68 at 30%. This limits what the two not-supported tests show.",
-     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+     "note": "Not found: the statistical test, the sample size, the alpha level, the software."
+    },
+    {
+     "sentence": "• Power. Finding 4's run was planned at 0.52 to 0.80 power for a counted rate of 35 to 40%, and G reached 26%. Finding 5's run had power 0.42 at 26% and 0.68 at 30%. This limits what the two not-supported tests show.",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the software."
+    },
+    {
+     "sentence": "• Power. Finding 4's run was planned at 0.52 to 0.80 power for a counted rate of 35 to 40%, and G reached 26%. Finding 5's run had power 0.42 at 26% and 0.68 at 30%. This limits what the two not-supported tests show.",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "• Power. Finding 4's run was planned at 0.52 to 0.80 power for a counted rate of 35 to 40%, and G reached 26%. Finding 5's run had power 0.42 at 26% and 0.68 at 30%. This limits what the two not-supported tests show.",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the software."
+    },
+    {
+     "sentence": "• Power. Finding 4's run was planned at 0.52 to 0.80 power for a counted rate of 35 to 40%, and G reached 26%. Finding 5's run had power 0.42 at 26% and 0.68 at 30%. This limits what the two not-supported tests show.",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the software."
     }
    ]
   },

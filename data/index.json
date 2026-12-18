@@ -1154,26 +1154,26 @@
    ],
    "published": "2026-12-14T07:30:26.781740",
    "url": "https://osf.io/preprints/edarxiv/rwj84_v1/",
-   "checked": "2026-12-16T17:06:27+00:00",
+   "checked": "2026-12-18T01:10:59+00:00",
    "report_page": true,
    "lights": {
-    "ethics_check": "yellow",
     "power": "yellow",
-    "prereg_check": "na",
     "marginal": "na",
+    "prereg_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na",
     "stat_check": "na",
     "stat_p_exact": "red",
     "stat_p_nonsig": "yellow",
     "stat_effect_size": "na",
+    "ethics_check": "yellow",
     "repo_check": "yellow",
     "code_check": "yellow",
     "data_check": "yellow",
     "codebook_check": "yellow",
     "scale_check": "na",
-    "reproducibility_check": "yellow",
-    "ref_pubpeer": "na",
-    "ref_retraction": "na",
-    "ref_replication": "na"
+    "reproducibility_check": "yellow"
    }
   },
   {
