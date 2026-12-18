@@ -204,23 +204,35 @@
    "published": "2026-12-06T23:59:55.880780",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 4 potential power analyses.",
+   "summary": "We detected 7 potential power analyses. 1 of 13 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
    "findings": [
     {
      "sentence": "Results. The within-school SES gap was 16.4 PISA points per SD of SES. One SD more ICT resources was associated with a change of 0.5 points in this gap 95% CI 3.4 to 2.4; onesided p = .64, so the pre-specified hypothesis was not supported. In post hoc analyses, the interval excluded the smallest moderation the design had 80% power to detect 4.3 points), and γ11 was statistically equivalent to zero at bounds of 17.6% of the SES slope or wider. The null held across 14 sensitivity analyses, including students whose digital reading was measured rather than imputed, although that interval wa…",
-     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+     "note": "Not found: the sample size, the alpha level, the software."
     },
     {
-     "sentence": "Power. A Monte Carlo simulation in Mplus 1,000 replications per cell; the 139 observed school sizes; assumed population values; no outcome data) gave the minimum detectable γ11, the smallest value with 80% power under H1ʼs rule: 0.048 SD 0.0440.053 across 12 design variants; Arend & Schäfer, 2019; Mathieu et al., 2012. That is about 4.3 PISA points for digital reading (outcome SD 89.0. The minimum detectable Δ for H2 was about 0.0280.034 SD, interpolated between the simulated values Δ  0.02 and 0.04. Equivalence (post hoc; deviation 8. The minimum detectable effect is a power benchmar…",
-     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric."
+     "sentence": "Interpreting a null result. Two things that bear on a null result were fixed before any model was fitted: the decision rule for H1 and the smallest moderation the design could detect with 80% power. Three further tools were added after the results were known. The first is an equivalence test, which asks not whether an effect differs from zero but whether it is smaller than a bound that matters; it is carried out as two one-sided tests TOST; Schuirmann, 1987; Lakens, 2017. The second is a 10% inflation of the standard error. The third is Mayoʼs 2018 severity reasoning. All three are report…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Two features of the pre-specified design carry this interpretation: the decision rule set before any model was fitted, and the power simulation, which fixed in advance the smallest moderation the design would detect with 80% power 0.048 SD; Arend & Schäfer, 2019. One post hoc analysis adds to it: the equivalence test, which bounds the estimate in both directions Lakens, 2017. On this interpretation, a moderation of at least 0.048 SD would very probably have produced a larger estimate than the one observed (severity .999, or .998 with the SE inflated by 10%. An amplifying moderation large…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the software."
     },
     {
      "sentence": "Figure 4. γ11 in the H1 cell (digital reading  ICT resources) under the primary model B2, the 14 sensitivity runs and the S3 reference run (labels as in TableS2, with 95% CIs (points). The shaded band, MDE, runs from minus to plus the minimum detectable effect MDE  4.3 points, the smallest γ11 the design had 80% power to detect); it is a power benchmark, not an equivalence region. S3 and S10 use specifications chosen after the H1 result (deviations 3 and 4.",
-     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+     "note": "Not found: the statistical test, the sample size, the alpha level, the software."
     },
     {
      "sentence": "Indirect effects. These estimates are exploratory. Part of the SES gradient is statistically accounted for by opportunity to learn, mostly between schools. This is a decomposition of observational associations, not evidence of mediation, and OTL is a mathematics self-report used as a proxy for reading. The indirect effect of SES via OTL was 3.67 points per SD of student SES within schools SE 0.72 and 54.7 points per SD of school-mean SES between schools SE 14.6. S2, with 95% CIs (points). The shaded band, MDE, runs from minus to plus the minimum detectable effect MDE  4.3 points, the …",
-     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+     "note": "Not found: the statistical test, the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Figure3. γ11 for six outcomes × two ICT measures, in outcome SD units, with 95% CIs. The shaded band, MDE, runs from minus to plus the minimum detectable effect MDE  0.048 SD, the smallest γ11 the design had 80% power to detect); it is a power benchmark for H1, not an equivalence region. The H1 cell (digital reading  ICT resources) is marked; the other 11 cells are exploratory. One interval (problem solving  ICT use) reaches 0.051 SD, past the band.",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the software."
+    },
+    {
+     "sentence": "H1 is supported only if z = γ11 / SE  1.96, a one-sided test at α = .025. The plan first set onesided α = .05; the authors changed it before the freeze, because the power simulation found the standard error of γ11 in B2 slightly too small (two-sided rejection at γ11  0 in 7.07.7% of replications instead of 5%; 95% coverage 9293%. Under the z  1.96 rule the simulated falsepositive rate is .035.039. The reported p-values and CIs use the t distribution with Barnard-Rubin degrees of freedom; for H1 the z and t versions give the same verdict.",
+     "note": "Not found: the sample size, the power, the effect size, the effect size metric, the software."
     }
    ]
   },
