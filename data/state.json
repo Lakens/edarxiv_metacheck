@@ -2,19 +2,12 @@
  "newest": "2026-12-16T23:23:52.064191",
  "backfill_day": "2026-11-07",
  "backfill_sent": 109,
- "queue": [
-  {
-   "id": "2zm94_v1",
-   "published": null,
-   "source": "redo"
-  }
- ],
- "tries": {
-  "2zm94_v1": 1
- },
+ "queue": [],
+ "tries": {},
  "skipped": {},
  "failed": {
-  "3wzuq_v1": "This server has no bibr server. The GROBID server could not convert it either (Internal Server Error)."
+  "3wzuq_v1": "This server has no bibr server. The GROBID server could not convert it either (Internal Server Error).",
+  "2zm94_v1": "The job took longer than 70 minutes and was stopped. Its last step was: Running the code of the paper's repository in the sandbox (step 17 of 17)."
  },
  "rerun_failed": {},
  "again": {},
