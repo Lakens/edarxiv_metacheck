@@ -132,6 +132,7 @@
   "snvr4_v1",
   "stpr9_v1",
   "t4xeb_v1",
+  "t769k_v1",
   "tcdhp_v1",
   "tga4f_v1",
   "tmqdx_v1",
@@ -177,6 +178,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "t769k_v1",
+   "title": "From Information Scarcity to Friction Scarcity: The Educator’s Role in Higher Education in the Age of Generative AI",
+   "url": "https://osf.io/preprints/edarxiv/t769k_v1/",
+   "published": "2026-12-21T18:28:38.981149",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122 (26), e2422633122. https://doi.org/10.1073/pnas.2422633122",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    }
+   ]
+  },
   {
    "id": "69kpx_v1",
    "title": "Between Policy and Practice: The Role of Administrative Staff in DEI Implementation",

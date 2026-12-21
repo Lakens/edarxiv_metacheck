@@ -2,13 +2,7 @@
  "newest": "2026-12-21T18:43:46.056912",
  "backfill_day": "2026-11-07",
  "backfill_sent": 109,
- "queue": [
-  {
-   "id": "t769k_v1",
-   "published": "2026-12-21T18:28:38.981149",
-   "source": "new"
-  }
- ],
+ "queue": [],
  "tries": {},
  "skipped": {},
  "failed": {
