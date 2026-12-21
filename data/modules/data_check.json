@@ -11,6 +11,7 @@
   "349rc_v1",
   "396sf_v1",
   "3e95a_v1",
+  "3jtwc_v1",
   "3utak_v1",
   "472dj_v1",
   "4tcsu_v1",
@@ -179,6 +180,3527 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "3jtwc_v1",
+   "title": "How many large language models does title–abstract screening need in education? Stages E1 and E2 of a registered transfer test",
+   "url": "https://osf.io/preprints/edarxiv/3jtwc_v1/",
+   "published": "2026-12-21T21:08:49.853474",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 26449 files: 25713 data, 209 code, 455 documentation, 9 materials, 18 output, 45 unknown.\n-  We found 327 tabular data files and extracted 2476 columns from 139 of them.\n-  104 data files were not read. They belong to 3 groups of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 11 study groups (ex1, ex10, ex2, ex3, ex4, ex5, ex6, ex7, ex8, ex9, pilot1), plus 7 collection-level files (README/ro-crate metadata).\n-  52 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  Repository https://doi.org/10.34894/DDCVCV exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 22788 members omitted. Raise `max_download_size` to include more.\n\nRepository https://doi.org/10.34894/DDCVCV exceeds the 500 MB per-repository budget: downloaded the smallest files up to the cap, 48 files omitted. Raise `max_download_size` to include more.\n-  32 files read as a table but are not a usable rectangular dataset (other_sources.csv: 83% of columns are free text, not variables; abstract screening, not relevant 2.txt: 100% of columns are free text, not variables; abstract screening, not relevant 1.txt: 100% of columns are free text, not variables; abstract screening, not relevant 3.txt: the file has no data rows or columns; abstract screening, relevant 1.txt: 100% of columns are free text, not variables; abstract screening, relevant 2.txt: 100% of columns are free text, not variables; Title, Abstract Screening.xlsx: 58% of columns are free text and 58% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; papers_original.txt: the file has no data rows or columns; E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Cinquin_2018/CITATION.txt: the file has no data rows or columns; E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Cinquin_2018/CITATION_collection.txt: the file has no data rows or columns; E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Oliveira_2021/CITATION.txt: the file has no data rows or columns; E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Oliveira_2021/CITATION_collection.txt: the file has no data rows or columns; E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Ward_2020/CITATION.txt: the file has no data rows or columns; E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Ward_2020/CITATION_collection.txt: the file has no data rows or columns; ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/EXCLUDED_FILES.txt: 100% of columns are free text, not variables; debate_pedido.txt: 100% of columns are free text, not variables; debate_sistema.txt: the file has no data rows or columns; especialista_sistema.txt: 100% of columns are free text, not variables; rol_R1.txt: 100% of columns are free text, not variables; rol_R2.txt: 100% of columns are free text, not variables; rol_R3.txt: 100% of columns are free text, not variables; rol_R4.txt: 100% of columns are free text, not variables; rol_R5.txt: 100% of columns are free text, not variables; rol_R6.txt: 100% of columns are free text, not variables; ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/docs/12_replication3_sealed_not_analysed/SELLO_PREVIO.txt: 100% of columns are free text, not variables; ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/docs/7_reviews2026/SELLO_PREVIO.txt: 100% of columns are free text, not variables; SELLO_REVOTO.txt: 100% of columns are free text, not variables; SELLO_REVOTO_PROSP.txt: 100% of columns are free text, not variables; SELLO_METODOS.txt: 100% of columns are free text, not variables; ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/prompts/mode_instruction_2d1d31ff9c82.txt: the file has no data rows or columns; ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/prompts/system_prompt_84937d1f86b2.txt: 100% of columns are free text, not variables; ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/prompts/user_instruction_abd6f01ba9f9.txt: 50% of columns are free text and 50% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: other_sources.csv, abstract screening, not relevant 2.txt, abstract screening, not relevant 1.txt, abstract screening, not relevant 3.txt, abstract screening, relevant 1.txt, abstract screening, relevant 2.txt, Title, Abstract Screening.xlsx, papers_original.txt, E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Cinquin_2018/CITATION.txt, E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Cinquin_2018/CITATION_collection.txt, E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Oliveira_2021/CITATION.txt, E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Oliveira_2021/CITATION_collection.txt, E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Ward_2020/CITATION.txt, E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Ward_2020/CITATION_collection.txt, ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/EXCLUDED_FILES.txt, debate_pedido.txt, debate_sistema.txt, especialista_sistema.txt, rol_R1.txt, rol_R2.txt, rol_R3.txt, rol_R4.txt, rol_R5.txt, rol_R6.txt, ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/docs/12_replication3_sealed_not_analysed/SELLO_PREVIO.txt, ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/docs/7_reviews2026/SELLO_PREVIO.txt, SELLO_REVOTO.txt, SELLO_REVOTO_PROSP.txt, SELLO_METODOS.txt, ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/prompts/mode_instruction_2d1d31ff9c82.txt, ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/prompts/system_prompt_84937d1f86b2.txt, ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/prompts/user_instruction_abd6f01ba9f9.txt. We ran automated data-quality checks on 2476 columns; 470 columns have at least one potential issue (169 columns with no observed values (entirely empty); 100 columns with inconsistent category casing; 84 columns of free text that may contain personal detail; 64 columns whose values look like personal information; 57 columns with numeric values stored as text; 33 columns with leading/trailing whitespace; 27 columns whose name suggests personal information; 23 columns whose name contains file-illegal characters or is excessively long; 1 column with values in a legacy (non-UTF-8) encoding). We detected demographic columns for Gender, Race. 18 of 79 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "01_Anmarkrud et al. (2022).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: The Redundancy Principle in Multimedia Learning/The redundancy principle in multimedia learning"
+    },
+    {
+     "file": "01_Anmarkrud et al. (2022).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1384 characters, 100% distinct, 45% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "01_Anmarkrud et al. (2022).csv",
+     "column": "url",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (5 values, 0%). Review before sharing."
+    },
+    {
+     "file": "04_Endedijk et al. (2022).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Preschool Teacher Support through Class-Wide Intervention: A Description of Field-Initiated Training and Evaluation/Preschool teacher support through class-wide intervention: A description of field-initiated training and evaluation; Associations among Children's S…"
+    },
+    {
+     "file": "04_Endedijk et al. (2022).csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "04_Endedijk et al. (2022).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1226 characters, 100% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "04_Endedijk et al. (2022).csv",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4210 values are missing."
+    },
+    {
+     "file": "04_Endedijk et al. (2022).csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: he, A W/He, A W"
+    },
+    {
+     "file": "04_Endedijk et al. (2022).csv",
+     "column": "url",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1108/ijem-08-2019-0304/10.1108/IJEM-08-2019-0304; 10.1017/s0954579418001499/10.1017/S0954579418001499"
+    },
+    {
+     "file": "04_Endedijk et al. (2022).csv",
+     "column": "url",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "05_Filges et al. (2018).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Class Size, Teacher Hours and Educational Attainment/Class size, teacher hours and educational attainment; Three Years in a Small Class/Three years in a small class; Long-term effects of class size/Long-Term Effects of Class Size; The Effects of Class Size on Stud…"
+    },
+    {
+     "file": "05_Filges et al. (2018).csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "05_Filges et al. (2018).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1145 characters, 100% distinct, 22% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "05_Filges et al. (2018).csv",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7646 values are missing."
+    },
+    {
+     "file": "05_Filges et al. (2018).csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Fredriksson Peter; Öckert Björn; Oosterbeek Hessel/Fredriksson Peter; Öckert Björn; OOsterbeek Hessel; Burns Robert B; Mason Dewayne A/Burns Robert B; Mason DeWayne A; Eddison Steve/EDDISON STEVE; Huang Shwu Yong; Waxman Hersholt C/Huang Shwu yong; Waxman Hersholt…"
+    },
+    {
+     "file": "05_Filges et al. (2018).csv",
+     "column": "url",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (415 values, 6%); ip_address (75 values, 1%). Review before sharing."
+    },
+    {
+     "file": "06_Filges et al. (2022).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Theoretical foundations of service-learning in nursing education./Theoretical Foundations of Service-Learning in Nursing Education.; Service learning and portfolios: enhancing the scholarship of integration and application./Service Learning and Portfolios: Enhanci…"
+    },
+    {
+     "file": "06_Filges et al. (2022).csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (24 values, 0%). Review before sharing."
+    },
+    {
+     "file": "06_Filges et al. (2022).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1078 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "06_Filges et al. (2022).csv",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6216 values are missing."
+    },
+    {
+     "file": "06_Filges et al. (2022).csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: BROWN MARGARET A/Brown Margaret A; Boyte Harry C/BOYTE HARRY C; Fowler Debra L/FOWLER DEBRA L; Hoover Eric/HOOVER ERIC; Kielsmeier James C/KIELSMEIER JAMES C; KLEIN JENNIFER D/Klein Jennifer D; LONG TRACEY/Long Tracey; OKAZAKI Hiroki/Okazaki Hiroki; Scarfo Bob/SCA…"
+    },
+    {
+     "file": "06_Filges et al. (2022).csv",
+     "column": "url",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (280 values, 5%); ip_address (3 values, 0%). Review before sharing."
+    },
+    {
+     "file": "07_Fong et al. (2021).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Differences between EDPSY 100 and non-EDPSY 100 students on study skills as measured by the Learning and Study Strategies Inventory (LASSI)/Differences between EDPSY 100 and non-EDPSY 100 students on study skills as measured by the learning and study strategies in…"
+    },
+    {
+     "file": "07_Fong et al. (2021).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1917 characters, 100% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "07_Fong et al. (2021).csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hitrik, Michael; Krupchyk, Katsiaryna; Ola, Petri; PÄIvÄRinta, Lassi/Hitrik, Michael; Krupchyk, Katsiaryna; Ola, Petri; Päivärinta, Lassi"
+    },
+    {
+     "file": "07_Fong et al. (2021).csv",
+     "column": "url",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (31 values, 1%). Review before sharing."
+    },
+    {
+     "file": "09_Jaeger-Dengler-Harles et al. (2020).csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (3 values, 0%). Review before sharing."
+    },
+    {
+     "file": "09_Jaeger-Dengler-Harles et al. (2020).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1578 characters, 100% distinct, 37% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "09_Jaeger-Dengler-Harles et al. (2020).csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: LEHNERT, T.; HEUCHERT, M.; HUSSAIN, K.; KÖNIG, H.-H./Lehnert, T.; Heuchert, M.; Hussain, K.; König, H.-H."
+    },
+    {
+     "file": "09_Jaeger-Dengler-Harles et al. (2020).csv",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"2019(2020)\""
+    },
+    {
+     "file": "13_Noetel et al. (2022).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ADHD Rehabilitation through Video Gaming: A Systematic Review Using PRISMA Guidelines of the Current Findings and the Associated Risk of Bias/ADHD rehabilitation through video gaming: A systematic review using PRISMA guidelines of the current findings and the asso…"
+    },
+    {
+     "file": "13_Noetel et al. (2022).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1408 characters, 100% distinct, 44% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "13_Noetel et al. (2022).csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Van Blankenstein FM and Dolmans DH and Van der Vleuten CP and Schmidt HG/van Blankenstein FM and Dolmans DH and van der Vleuten CP and Schmidt HG; Willaert W and Van De Putte D and Van Renterghem K and Van Nieuwenhove Y and Ceelen W and Pattyn P/Willaert W and Van…"
+    },
+    {
+     "file": "13_Noetel et al. (2022).csv",
+     "column": "year",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1153 values are missing."
+    },
+    {
+     "file": "13_Noetel et al. (2022).csv",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1153 values are missing."
+    },
+    {
+     "file": "14_Pico & Woods (2023).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1462 characters, 100% distinct, 23% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "14_Pico & Woods (2023).csv",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 30 values are missing."
+    },
+    {
+     "file": "15_Roberts et al. (2022).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Systematic review of the check-in, check-out intervention for students at risk for emotional and behavioral disorders/Systematic review of the Check-in, Check-out intervention for students at risk for emotional and behavioral disorders; Using context as an assist …"
+    },
+    {
+     "file": "15_Roberts et al. (2022).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1123 characters, 100% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "15_Roberts et al. (2022).csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: van Staden, Annalene/Van Staden, Annalene; Shuval, Kerem; Pillsbury, Charles A.; Cavanaugh, Brenda; McGruder, La'Rie; McKinney, Christy M.; Massey, Zohar; Groce, Nora E./Shuval, Kerem; Pillsbury, Charles A.; Cavanaugh, Brenda; McGruder, La'rie; McKinney, Christy M…"
+    },
+    {
+     "file": "16_Rowan et al. (2021).csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "16_Rowan et al. (2021).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1212 characters, 100% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "19_Tarantino et al. (2022).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Inclusion of Children with Special Needs in Early Childhood Education: What Teacher Characteristics Matter/Inclusion of children with special needs in early childhood education: What teacher characteristics matter; Stories about Physical Education from Young Peopl…"
+    },
+    {
+     "file": "19_Tarantino et al. (2022).csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "19_Tarantino et al. (2022).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1451 characters, 100% distinct, 25% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "21_Theobald (2021).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Erfolgreich Lernen : Effiziente Lern- und Arbeitsstrategien für Schule, Studium und Beruf/Erfolgreich lernen : Effiziente Lern- und Arbeitsstrategien für Schule, Studium und Beruf"
+    },
+    {
+     "file": "21_Theobald (2021).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1344 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "21_Theobald (2021).csv",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 518 values are missing."
+    },
+    {
+     "file": "21_Theobald (2021).csv",
+     "column": "author",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Leutner, Detlev; Leopold, Claudia; Den Elzen-Rump, Viola/Leutner, Detlev; Leopold, Claudia; den Elzen-Rump, Viola"
+    },
+    {
+     "file": "22_Turan & De Smedt (2022).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1180 characters, 100% distinct, 34% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "22_Turan & De Smedt (2022).csv",
+     "column": "url",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "25_Xu et al. (2022).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Post graduate students insights into understanding intercultural communication in global workplaces/Post Graduate Students Insights into Understanding Intercultural Communication in Global Workplaces"
+    },
+    {
+     "file": "25_Xu et al. (2022).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1173 characters, 100% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "25_Xu et al. (2022).csv",
+     "column": "DOI",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (10 values, 0%). Review before sharing."
+    },
+    {
+     "file": "25_Xu et al. (2022).csv",
+     "column": "url",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (38 values, 1%). Review before sharing."
+    },
+    {
+     "file": "26_Ziernwald, et al. (2023).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1463 characters, 100% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "27_Zinsser et al. (2022).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1435 characters, 100% distinct, 40% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "27_Zinsser et al. (2022).csv",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"2002-01\""
+    },
+    {
+     "file": "08_Fütterer et al., (2023).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Assessing the correlation between VST, perception for the ability of reading comprehension and practical reading comprehension performance/ASSESSING THE CORRELATION BETWEEN VST, PERCEPTION FOR THE ABILITY OF READING COMPREHENSION AND PRACTICAL READING COMPREHENSIO…"
+    },
+    {
+     "file": "08_Fütterer et al., (2023).csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Comparison of Self-Assessment and Teacher Assessment on Students’ Ability in Expressing Intentions in Writing Based on the CSE \", \"Digital Competence of Early Childhood Education Teachers: Attitude, Knowledge and Use of ICT \""
+    },
+    {
+     "file": "08_Fütterer et al., (2023).csv",
+     "column": "abstract",
+     "label": "Whitespace",
+     "detail": "154 values with leading/trailing whitespace: \"The present day’s teacher faces the necessity to understand governmental education policy in the frame of world – wide and European issues. The function of the teacher as the knowledge evaluator is not satisfactory any more. Teacher’s work, which was un…"
+    },
+    {
+     "file": "08_Fütterer et al., (2023).csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "08_Fütterer et al., (2023).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1366 characters, 100% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "08_Fütterer et al., (2023).csv",
+     "column": "authors",
+     "label": "Whitespace",
+     "detail": "142 values with leading/trailing whitespace: \" Vida Blagojević, Mirjam; Dumančić, Dino\", \"S. Kudinov Stanislav; В. Mikhailova Olga; S. Kudinov Vladislav; M. Imomberdieva Nilufar \", \"Marcos Cabezas-González, Sonia Casillas-Martín and Francisco José García-Peñalvo \", \"Antonio Rodríguez Fuentes and Jo…"
+    },
+    {
+     "file": "08_Fütterer et al., (2023).csv",
+     "column": "DOI",
+     "label": "Whitespace",
+     "detail": "9 values with leading/trailing whitespace: \"10.1080/01690965.2013.801503 \", \"10.25236/FER.2021.040817 \", \"10.26803/ijlter.20.2.3 \", \"10.21203/rs.3.rs-544230/v1 \", \"10.1111/flan.12499 \", \"10.5281/zenodo.4308501 \", \"10.1108/JEDT-06-2020-0232 \", \"10.1002/9781119423492.ch47 \", \"10.1108/IJPL-02-2020-001…"
+    },
+    {
+     "file": "03_Capparozza et al., (2023).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Self-Directed Online Learning: A Theoretical Model for Understanding Elementary Teachers' Online Learning Experiences/Self-directed online learning: A theoretical model for understanding elementary teachers' online learning experiences; Introducing Online Training…"
+    },
+    {
+     "file": "03_Capparozza et al., (2023).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1262 characters, 100% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "03_Capparozza et al., (2023).csv",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2613 values are missing."
+    },
+    {
+     "file": "03_Capparozza et al., (2023).csv",
+     "column": "authors",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Stasinakis & Kalogiannnakis \""
+    },
+    {
+     "file": "20_Täschner et al. (2023).csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Connecting language proficiency to teaching ability: A meta-analysis/Connecting Language Proficiency to Teaching Ability: A Meta-Analysis; Impact of the Good Behavior Game on special education teachers/Impact of the Good Behavior Game on Special Education Teachers…"
+    },
+    {
+     "file": "20_Täschner et al. (2023).csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1285 characters, 100% distinct, 34% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "20_Täschner et al. (2023).csv",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4082 values are missing."
+    },
+    {
+     "file": "20_Täschner et al. (2023).csv",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 65 values cannot be parsed: \"1993/02/01\", \"1989/01/01\", \"2000/01/01\", \"2003/01/01\", \"1996/01/01\", \"1991/01/01\", \"2001/07/01\", \"1998/04/01\", \"2002/12/01\", \"1997/03/01\""
+    },
+    {
+     "file": "20_Täschner et al. (2023).csv",
+     "column": "url",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.21248/QfI.10/10.21248/qfi.10"
+    },
+    {
+     "file": "df_screened.rds",
+     "column": "Email.Addresses",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: christine.parsons@clin.au.dk/Christine.parsons@clin.au.dk; jake.linardon@deakin.edu.au/Jake.linardon@deakin.edu.au"
+    },
+    {
+     "file": "df_screened.rds",
+     "column": "Email.Addresses",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (580 values, 100%). Review before sharing."
+    },
+    {
+     "file": "df_screened.rds",
+     "column": "Email.Addresses",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "df_screened.rds",
+     "column": "inclusion",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 4 values cannot be parsed: \"requested_rg\", \"requested\", \"requested_mail\", \"no access\""
+    },
+    {
+     "file": "df_screened.rds",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1497 characters, 99% distinct, 68% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "df_screened.rds",
+     "column": "Addresses",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 269 characters, 99% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "df_screened.rds",
+     "column": "ORCIDs",
+     "label": "Whitespace",
+     "detail": "5 values with leading/trailing whitespace: \"Smith, Leann/0000-0001-8144-1016; \", \"Gan, Ruochen/0000-0001-5077-8708; \", \"Ahn, Soyeon/0000-0003-2581-306X; \", \"Huang, Xiaoqi/0000-0001-8686-5010; Gong, Qiyong/0000-0002-5912-4871; \", \"Guo, Jiesi/0000-0003-2102-803X; \""
+    },
+    {
+     "file": "df_screened.rds",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 5 values cannot be parsed: \"7-8\", \"3-4\", \"11-12\", \"5-6\", \"10-11\""
+    },
+    {
+     "file": "unscreened.rds",
+     "column": "Email.Addresses",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Benjamin.katz@mail.huji.ac.il/benjamin.katz@mail.huji.ac.il"
+    },
+    {
+     "file": "unscreened.rds",
+     "column": "Email.Addresses",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (588 values, 100%). Review before sharing."
+    },
+    {
+     "file": "unscreened.rds",
+     "column": "Email.Addresses",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "unscreened.rds",
+     "column": "inclusion",
+     "label": "Empty column",
+     "detail": "Column is empty: all 592 values are missing."
+    },
+    {
+     "file": "unscreened.rds",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1588 characters, 96% distinct, 71% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "unscreened.rds",
+     "column": "Addresses",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 340 characters, 96% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "unscreened.rds",
+     "column": "ORCIDs",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Lu, Li/0000-0002-0060-1725; \", \"Nieto, Ines/0000-0001-8902-3791; Vazquez, Carmelo/0000-0003-1796-2161; \", \"Huang, Xiaoqi/0000-0001-8686-5010; Gong, Qiyong/0000-0002-5912-4871; \""
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "Email.Addresses",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: christine.parsons@clin.au.dk/Christine.parsons@clin.au.dk; jake.linardon@deakin.edu.au/Jake.linardon@deakin.edu.au"
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "Email.Addresses",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (502 values, 100%). Review before sharing."
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "Email.Addresses",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "inclusion",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 4 values cannot be parsed: \"requested_rg\", \"requested\", \"requested_mail\", \"no access\""
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1487 characters, 100% distinct, 70% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "Addresses",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 271 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "Email.Addresses.1",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: christine.parsons@clin.au.dk/Christine.parsons@clin.au.dk; jake.linardon@deakin.edu.au/Jake.linardon@deakin.edu.au"
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "Email.Addresses.1",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (502 values, 100%). Review before sharing."
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "Email.Addresses.1",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "ORCIDs",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Smith, Leann/0000-0001-8144-1016; \", \"Gan, Ruochen/0000-0001-5077-8708; \", \"Ahn, Soyeon/0000-0003-2581-306X; \", \"Guo, Jiesi/0000-0003-2102-803X; \""
+    },
+    {
+     "file": "df_screenedStudies.RDS",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 5 values cannot be parsed: \"7-8\", \"3-4\", \"11-12\", \"5-6\", \"10-11\""
+    },
+    {
+     "file": "df_EligibleStudies.rds",
+     "column": "Email.Addresses",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: christine.parsons@clin.au.dk/Christine.parsons@clin.au.dk"
+    },
+    {
+     "file": "df_EligibleStudies.rds",
+     "column": "Email.Addresses",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (178 values, 100%). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.rds",
+     "column": "Email.Addresses",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.rds",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"11-12\", \"10-11\""
+    },
+    {
+     "file": "df_EligibleStudies.rds",
+     "column": "last_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: lastname). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.rds",
+     "column": "first_name_first_author",
+     "label": "Whitespace",
+     "detail": "173 values with leading/trailing whitespace: \" Justin P.\", \" Damien\", \" Kevin A.\", \" Anne-Kathrin\", \" Gabrielle A.\", \" Arnault-Quentin\", \" Nicole S. J.\", \" Hyeseong\", \" Sofia\", \" Nathanael L.\""
+    },
+    {
+     "file": "df_EligibleStudies.rds",
+     "column": "first_name_first_author",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.rds",
+     "column": "initials",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: initials). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.rds",
+     "column": "first_name",
+     "label": "Whitespace",
+     "detail": "131 values with leading/trailing whitespace: \" Justin P.\", \" Damien\", \" Kevin A.\", \" Anne-Kathrin\", \" Gabrielle A.\", \" Nicole S. J.\", \" Hyeseong\", \" Jingxian\", \" Inchul\", \" Kristen\""
+    },
+    {
+     "file": "df_EligibleStudies.rds",
+     "column": "first_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.xlsx",
+     "column": "Email.Addresses",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: christine.parsons@clin.au.dk/Christine.parsons@clin.au.dk"
+    },
+    {
+     "file": "df_EligibleStudies.xlsx",
+     "column": "Email.Addresses",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (178 values, 100%). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.xlsx",
+     "column": "Email.Addresses",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.xlsx",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"11-12\", \"10-11\""
+    },
+    {
+     "file": "df_EligibleStudies.xlsx",
+     "column": "last_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: lastname). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.xlsx",
+     "column": "first_name_first_author",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.xlsx",
+     "column": "initials",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: initials). Review before sharing."
+    },
+    {
+     "file": "df_EligibleStudies.xlsx",
+     "column": "first_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "df_receivedANDeligible.csv",
+     "column": "Email.Addresses",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (20 values, 100%). Review before sharing."
+    },
+    {
+     "file": "df_receivedANDeligible.csv",
+     "column": "Email.Addresses",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "df_receivedANDeligible.csv",
+     "column": "Reprint.Addresses",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 112 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "df_receivedANDeligible.csv",
+     "column": "last_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: lastname). Review before sharing."
+    },
+    {
+     "file": "df_receivedANDeligible.csv",
+     "column": "first_name_first_author",
+     "label": "Whitespace",
+     "detail": "21 values with leading/trailing whitespace: \" Arnault-Quentin\", \" Kristen\", \" Gabriela K.\", \" Nils Karl\", \" Colby\", \" Bianca A.\", \" Wing\", \" L. E.\", \" Richard T.\", \" Xin\""
+    },
+    {
+     "file": "df_receivedANDeligible.csv",
+     "column": "first_name_first_author",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "df_receivedANDeligible.csv",
+     "column": "initials",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: initials). Review before sharing."
+    },
+    {
+     "file": "df_receivedANDeligible.csv",
+     "column": "first_name",
+     "label": "Whitespace",
+     "detail": "20 values with leading/trailing whitespace: \" Kristen\", \" Gabriela K.\", \" Nils Karl\", \" Colby\", \" Bianca A.\", \" Wing\", \" L. E.\", \" Richard T.\", \" Xin\", \" Teresa M.\""
+    },
+    {
+     "file": "df_receivedANDeligible.csv",
+     "column": "first_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "df_receivedANDeligible.csv",
+     "column": "status_reg",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "05_Anova_tables.xlsx [sensitivity]",
+     "column": "ges",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"<.001\""
+    },
+    {
+     "file": "05_Anova_tables.xlsx [specificity]",
+     "column": "ges",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"<.001\""
+    },
+    {
+     "file": "05_Anova_tables.xlsx [cost]",
+     "column": "ges",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \"<.001\""
+    },
+    {
+     "file": "selection_of_metaanalysis_01252023.xlsx",
+     "column": "Most recent JIF",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "selection_of_metaanalysis_01162023.xlsx",
+     "column": "Most recent JIF",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Book Authors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Book Editors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Book Group Authors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Book Author Full Names",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Book Series Title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Book Series Subtitle",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Conference Title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Conference Date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Conference Location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Conference Sponsor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Conference Host",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1460 characters, 100% distinct, 71% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Email Addresses",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (201 values, 100%). Review before sharing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Email Addresses",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Funding Text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 246 characters, 100% distinct, 16% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Cited References",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Publisher Address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"10-11\""
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Part Number",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Supplement",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Meeting Abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Article Number",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 8 values cannot be parsed: \"e12895\", \"e13298\", \"e13141\", \"e12897\", \"e13096\", \"e13310\", \"e13192\", \"e13244\""
+    },
+    {
+     "file": "literature_search_01252023.xlsx",
+     "column": "Book DOI",
+     "label": "Empty column",
+     "detail": "Column is empty: all 203 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Book Authors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Book Editors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Book Group Authors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Book Author Full Names",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Book Series Title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Book Series Subtitle",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Conference Title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Conference Date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Conference Location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Conference Sponsor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Conference Host",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1513 characters, 100% distinct, 69% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Addresses",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 290 characters, 99% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Email Addresses",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (124 values, 100%). Review before sharing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Email Addresses",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Funding Text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 193 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Cited References",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Publisher Address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Part Number",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Supplement",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Meeting Abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01292023.xlsx",
+     "column": "Book DOI",
+     "label": "Empty column",
+     "detail": "Column is empty: all 124 values are missing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Book Authors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 788 values are missing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Book Group Authors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 788 values are missing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Book Author Full Names",
+     "label": "Empty column",
+     "detail": "Column is empty: all 788 values are missing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Book Series Subtitle",
+     "label": "Empty column",
+     "detail": "Column is empty: all 788 values are missing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Conference Host",
+     "label": "Empty column",
+     "detail": "Column is empty: all 788 values are missing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1602 characters, 100% distinct, 68% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Addresses",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 313 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Email Addresses",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: christine.parsons@clin.au.dk/Christine.parsons@clin.au.dk; Benjamin.katz@mail.huji.ac.il/benjamin.katz@mail.huji.ac.il"
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Email Addresses",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (784 values, 100%). Review before sharing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Email Addresses",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Funding Orgs",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Canada Research Chairs Program/Canada Research Chairs program"
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Funding Name Preferred",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Canada Research Chairs Program(Canada Research Chairs)/Canada Research Chairs program(Canada Research Chairs)"
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Funding Text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 309 characters, 99% distinct, 21% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Cited References",
+     "label": "Empty column",
+     "detail": "Column is empty: all 788 values are missing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Publisher Address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 788 values are missing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 4 values cannot be parsed: \"3-4\", \"11-12\", \"7-8\", \"5-6\""
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Meeting Abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 788 values are missing."
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Start Page",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 8 values cannot be parsed: \"E383\", \"E38\", \"E332\", \"E691\", \"S207\", \"E528\", \"E20\", \"E27\""
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "End Page",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 9 values cannot be parsed: \"E399\", \"E42\", \"E347\", \"E715\", \"S233\", \"E544\", \"+\", \"E38\", \"E37\""
+    },
+    {
+     "file": "literature_search_01182023.xlsx",
+     "column": "Book DOI",
+     "label": "Empty column",
+     "detail": "Column is empty: all 788 values are missing."
+    },
+    {
+     "file": "selection_of_metaanalysis_01292023.xlsx",
+     "column": "Most recent JIF",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Castro-Alonso_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (6 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Castro-Alonso_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1418 characters, 100% distinct, 60% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Castro-Alonso_et_al_2021 .csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Shafie-Khah, M./Shafie-khah, M."
+    },
+    {
+     "file": "Dailey_and_Bergelson_2022 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1473 characters, 100% distinct, 36% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "EstevezCores_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Introduction: Stress and burnout are highly prevalent among medical doctors, and are associated with negative consequences for doctors, patients, and organizations. The purpose of the current study was to examine the effectiveness of a mindfulness training…"
+    },
+    {
+     "file": "EstevezCores_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1462 characters, 99% distinct, 36% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Hall_et_al_2023 .csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Implicit and explicit attitudes of educators toward the emotional disturbance label/Implicit and Explicit Attitudes of Educators toward the Emotional Disturbance Label; Non-mainstream American English and first grade children's language and reading skills growth/N…"
+    },
+    {
+     "file": "Hall_et_al_2023 .csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Review of EEG on DVD -- Adult: An interactive reading session \", \"ERIC Clearinghouse and Support Contractor Publications, 1996. An Annotated Bibliography of Digests, Information Analysis Products, and Other Major Publications of the ERIC Clearinghouses an…"
+    },
+    {
+     "file": "Hall_et_al_2023 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Hall_et_al_2023 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1338 characters, 100% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Hall_et_al_2023 .csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Sperling, Anne J.; Lu, Zhong-Lin; Manis, Franklin R.; Seidenberg, Mark S./Sperling, Anne J.; Lu, Zhong-lin; Manis, Franklin R.; Seidenberg, Mark S.; Van den Bos, Kees P./van den Bos, Kees P.; Messbauer, Vera C. S.; De Jong, Peter F./Messbauer, Vera C. S.; de Jong,…"
+    },
+    {
+     "file": "Endendijk_et_al_2020 .csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Sexual beginners: Accounting for first sexual intercourse in Italian young people's heterosexual biographies./Sexual Beginners: Accounting for First Sexual Intercourse in Italian Young People's Heterosexual Biographies."
+    },
+    {
+     "file": "Endendijk_et_al_2020 .csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "10 values with leading/trailing whitespace: \"A double standard for \", \"Women as sexual \", \"Cultural script of North African Jewish women: The making of an \", \"The Sexual Lives of Muslim Girls in the \", \"Maintaining a \", \"Power, Romance, and the \", \"Applying double standards to \", \"A meta-analysis o…"
+    },
+    {
+     "file": "Endendijk_et_al_2020 .csv",
+     "column": "abstract",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Obtained survey data regarding attitudes and behavior in the areas of sex role and courtship from 2230 male and female undergraduates in England, Germany, Norway, Canada, and the United States. Comparisons by country indicate: (a) European Ss show a greate…"
+    },
+    {
+     "file": "Endendijk_et_al_2020 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Endendijk_et_al_2020 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1229 characters, 100% distinct, 30% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Alden_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (3 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Alden_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1704 characters, 99% distinct, 49% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Alden_et_al_2021 .csv",
+     "column": "doi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1486 values are missing."
+    },
+    {
+     "file": "Khazanov_et_al_2022 .csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: How do people who receive assertive community treatment experience this service?/How do People Who Receive Assertive Community Treatment Experience this Service?"
+    },
+    {
+     "file": "Khazanov_et_al_2022 .csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"How do Trends for Behavioral Health Inpatient Care Differ from Medical Inpatient Care in U.S. Community Hospitals? \""
+    },
+    {
+     "file": "Khazanov_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1459 characters, 100% distinct, 32% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "BottemaBeutel_et_al_2021 .csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Acupuncture for children with autism spectrum disorders: a systematic review of randomized clinical trials./Acupuncture for Children with Autism Spectrum Disorders: A Systematic Review of Randomized Clinical Trials.; Dream content analysis in persons with an autis…"
+    },
+    {
+     "file": "BottemaBeutel_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Whitespace",
+     "detail": "5867 values with leading/trailing whitespace: \"Discrete trial instruction (DTI) was used to teach functional skills to three children with Angelman syndrome, a neurogenetic disorder that overlaps with autism and is associated with severe cognitive, speech, and motor impairments. Children received i…"
+    },
+    {
+     "file": "BottemaBeutel_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (8 values, 0%); ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "BottemaBeutel_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1245 characters, 93% distinct, 30% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "BottemaBeutel_et_al_2021 .csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: McGHAN, ANNA C. and LERMAN, DOROTHEA C. /McGhan, Anna C. and Lerman, Dorothea C. ; Doughty, Adam H. and Hopkins, Michelle N. /DOUGHTY, ADAM H. and HOPKINS, MICHELLE N. ; Amatachaya, Anuwat and Auvichayapat, Narong and Patjanasoontorn, Niramol and Suphakunpinyo, Ch…"
+    },
+    {
+     "file": "BottemaBeutel_et_al_2021 .csv",
+     "column": "authors",
+     "label": "Whitespace",
+     "detail": "5827 values with leading/trailing whitespace: \"Summers J and Szatmari P \", \"Marzinzik, Frank and Wahl, Michael and Krüger, Doris and Gentschow, Laura and Colla, Michael and Klostermann, Fabian \", \"Heussler, Helen S. \", \"Ghanizadeh, Ahmad \", \"Limoges, Élyse1,2 and Bolduc, Christianne1,2 and Berthiau…"
+    },
+    {
+     "file": "BottemaBeutel_et_al_2021 .csv",
+     "column": "authors",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (295 values, 5%). Review before sharing."
+    },
+    {
+     "file": "Simonsmeier_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Simonsmeier_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1204 characters, 100% distinct, 32% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Simonsmeier_et_al_2022 .csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Zhang, Li-Fang/Zhang, Li-fang; Tsai, Shu-chiao/Tsai, Shu-Chiao; van Rooij, Shahron Williams/Van Rooij, Shahron Williams; Bakker, Marjoke van den Heuvel-Panhuizen, Marja Robitzsch, Alexander/Bakker, Marjoke Van den Heuvel-Panhuizen, Marja Robitzsch, Alexander; Chan…"
+    },
+    {
+     "file": "Hsieh_et_al_2022 .csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Implicit and explicit interethnic attitudes and ethnic discrimination in hiring/Implicit and Explicit Interethnic Attitudes and Ethnic Discrimination in Hiring"
+    },
+    {
+     "file": "Hsieh_et_al_2022 .csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Hsieh_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (29 values, 1%). Review before sharing."
+    },
+    {
+     "file": "Hsieh_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1329 characters, 100% distinct, 50% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Hsieh_et_al_2022 .csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Blommaert, Lieselotte; van Tubergen, Frank; Coenders, Marcel/Blommaert, Lieselotte; Van Tubergen, Frank; Coenders, Marcel"
+    },
+    {
+     "file": "Liu_et_al_2020 .csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Describing the mental health profile of first responders: A systematic review \""
+    },
+    {
+     "file": "Liu_et_al_2020 .csv",
+     "column": "abstract",
+     "label": "Whitespace",
+     "detail": "96 values with leading/trailing whitespace: \"This review will discuss the role of childhood trauma in bipolar disorders. Relevant studies were identified via Medline (PubMed) and PsycINFO databases published up to and including July 2015. This review contributes to a new understanding of the negati…"
+    },
+    {
+     "file": "Liu_et_al_2020 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%); ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Liu_et_al_2020 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1797 characters, 100% distinct, 44% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Leijten_et_al_2021 .csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Common factor mechanisms in clinical practice and their relationship with outcome./Common Factor Mechanisms in Clinical Practice and Their Relationship with Outcome.; Key elements of a family intervention for schizophrenia: A qualitative analysis of an rct./Key El…"
+    },
+    {
+     "file": "Leijten_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (5 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Leijten_et_al_2021 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1296 characters, 100% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Leijten_et_al_2021 .csv",
+     "column": "doi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4382 values are missing."
+    },
+    {
+     "file": "Ober_et_al_2020 .csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Are working memory and behavioral attention equally important for both reading and listening comprehension? A developmental comparison/Are Working Memory and Behavioral Attention Equally Important for Both Reading and Listening Comprehension? A Developmental Compa…"
+    },
+    {
+     "file": "Ober_et_al_2020 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1189 characters, 90% distinct, 40% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Ober_et_al_2020 .csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Floyd, Randy G.; Bergeron, Renee; Alfonso, Vincent C./FLOYD, RANDY G.; BERGERON, RENEE; ALFONSO, VINCENT C.; Chrysochoou, Elisavet; Bablekou, Zoe; Tsigilis, Nikolaos/CHRYSOCHOOU, ELISAVET; BABLEKOU, ZOE; TSIGILIS, NIKOLAOS; PINEDA, DAVID A.; MERCHAN, VILMA/Pineda,…"
+    },
+    {
+     "file": "Vermillet_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (3 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Vermillet_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1171 characters, 100% distinct, 30% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Tang_et_al_2022 .csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A Semantics-Based Exploratory Game to Enrich School Classes with Relevant Historical Facts/A semantics-based exploratory game to enrich school classes with relevant historical facts; Positive Effects of Animals for Psychosocially Vulnerable People: A Turning Point…"
+    },
+    {
+     "file": "Tang_et_al_2022 .csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Review of Deciphering the cosmic number: The strange friendship of Wolfgang Pauli and Carl Jung \""
+    },
+    {
+     "file": "Tang_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (6 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Tang_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1240 characters, 100% distinct, 41% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Zaneva_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (10 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Zaneva_et_al_2022 .csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1607 characters, 100% distinct, 40% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "OriginalScreeningDecisions.csv",
+     "column": "(internal) id",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"citations that are not yet labeled by anyone\""
+    },
+    {
+     "file": "OriginalScreeningDecisions.csv",
+     "column": "keywords",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Asperger's syndrome,Self-efficacy/ASPERGER'S syndrome,SELF-efficacy; Autism in children,Symbolic play,Child development,Developmental disabilities,Behavioral assessment of children,Play groups,Mothers,Child psychology,Clinical trials/AUTISM in children,SYMBOLIC pl…"
+    },
+    {
+     "file": "OriginalScreeningDecisions.csv",
+     "column": "abstract",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Purpose: This randomized group experiment compared the efficacy of 2 communication interventions (Responsive Education and Prelinguistic Milieu Teaching [RPMT] and the Picture Exchange Communication System [PECS]) on spoken communication in 36 preschoolers with au…"
+    },
+    {
+     "file": "OriginalScreeningDecisions.csv",
+     "column": "abstract",
+     "label": "Whitespace",
+     "detail": "6823 values with leading/trailing whitespace: \"Discrete trial instruction (DTI) was used to teach functional skills to three children with Angelman syndrome, a neurogenetic disorder that overlaps with autism and is associated with severe cognitive, speech, and motor impairments. Children received i…"
+    },
+    {
+     "file": "OriginalScreeningDecisions.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (8 values, 0%); ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "OriginalScreeningDecisions.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A comprehensive systematic review and meta-analysis of pharmacological and dietary supplement interventions in paediatric autism: Moderators of treatment response and recommendations for future research./A comprehensive systematic review and meta-analysis of pharm…"
+    },
+    {
+     "file": "OriginalScreeningDecisions.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: J AUTISM DEV DISORD/J Autism Dev Disord; J Am Acad Child Adolesc Psychiatry/J AM ACAD CHILD ADOLESC PSYCHIATRY; AUTISM/Autism; RES DEV DISABIL/Res Dev Disabil; Child Care Health Dev/CHILD CARE HEALTH DEV; AM J OCCUP THER/Am J Occup Ther; AM J PSYCHIATRY/Am J Psych…"
+    },
+    {
+     "file": "OriginalScreeningDecisions.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Edens, Anna C. and Lyons, Michael J. and Duron, Reyna M. and Dupont, Barbara R. and Holden, Kenton R. /EDENS, ANNA C. and LYONS, MICHAEL J. and DURON, REYNA M. and DUPONT, BARBARA R. and HOLDEN, KENTON R. ; Masi, A. and Lampit, A. and DeMayo, M. M. and Glozier, N.…"
+    },
+    {
+     "file": "OriginalScreeningDecisions.csv",
+     "column": "authors",
+     "label": "Whitespace",
+     "detail": "6904 values with leading/trailing whitespace: \"Summers J and Szatmari P \", \"Marzinzik, Frank and Wahl, Michael and Krüger, Doris and Gentschow, Laura and Colla, Michael and Klostermann, Fabian \", \"Heussler, Helen S. \", \"Ghanizadeh, Ahmad \", \"Limoges, Élyse1,2 and Bolduc, Christianne1,2 and Berthiau…"
+    },
+    {
+     "file": "OriginalScreeningDecisions.csv",
+     "column": "authors",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (403 values, 4%). Review before sharing."
+    },
+    {
+     "file": "EndNote_AbstractOK.txt",
+     "column": "H. B. (2017). Anthropomorphism - matters or not? On agent modality and its implications for teaching English idioms and design decisions. Computer Assisted Language Learning",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 173 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "EndNote_AbstractOK.txt",
+     "column": "149-172. https://doi.org/10.1080/09588221.2017.1284132",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "xml",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "records",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "record",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "foreign-keys",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "contributors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "authors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "author",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "titles",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "secondary-title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "short-title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "periodical",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "full-title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "pages",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "volume",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "style...52",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 3 values cannot be parsed: \"17-18\", \"E99D\", \"15-16\""
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "number",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "style...57",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 2 values cannot be parsed: \"1-2\", \"3-4\""
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "dates",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "year",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "pub-dates",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "isbn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "accession-num",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "abstract_final",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1342 characters, 100% distinct, 50% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "urls",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "related-urls",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "electronic-resource-num",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "remote-database-name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "language",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "auth-address",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "auth-address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "style...116",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (3 values, 100%). Review before sharing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "keyword",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "style...122",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: students/Students; technology/Technology"
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": "custom7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 701 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.txt",
+     "column": "M. A. (2017). What Teacher Knowledge Matters in Effectively Developing Critical Thinkers in the 21 st Century Curriculum? Thinking Skills and Creativity",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 152 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "EndNote_ALL.txt",
+     "column": "79-90. https://doi.org/10.1016/j.tsc.2016.10.011",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "xml",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "records",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "record",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "foreign-keys",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "contributors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "authors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "author...19",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "authors_final",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: di Bernardo, M./Di Bernardo, M.; de Sevin, E./De Sevin, E.; Shafie-Khah, M./Shafie-khah, M."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "secondary-authors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "author...25",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "titles",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "secondary-title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "short-title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "tertiary-title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "periodical",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "full-title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "pages",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "volume",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "style...63",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 6 values cannot be parsed: \"17-18\", \"31-32\", \"E99D\", \"15-16\", \"E98D\", \"22-23\""
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "dates",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "year",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "pub-dates",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "isbn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "accession-num",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "abstract_final",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (6 values, 0%). Review before sharing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "abstract_final",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1417 characters, 100% distinct, 60% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "urls",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "related-urls",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "electronic-resource-num",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "remote-database-name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "language",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "number",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "style...122",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 7 values cannot be parsed: \"1-2\", \"3-4\", \"2-3\", \"E1\", \"7-8\", \"1-3\", \"13-14\""
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "custom7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "auth-address",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "auth-address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "style...132",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (10 values, 34%). Review before sharing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "keyword",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6535 values are missing."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": "style...138",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: students/Students; technology/Technology; self-concept/Self-Concept; perception/Perception; social interaction/Social Interaction; virtual reality/Virtual Reality; intersubjectivity/Intersubjectivity; Theory of Mind/theory of mind; agency/Agency; social cognition/…"
+    },
+    {
+     "file": "hr_forward.csv",
+     "column": "FINAL_DECISION",
+     "label": "Empty column",
+     "detail": "Column is empty: all 300 values are missing."
+    },
+    {
+     "file": "hr_forward.csv",
+     "column": "JOURNAL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Applied Psycholinguistics/Applied psycholinguistics; Early childhood research quarterly/Early Childhood Research Quarterly; Developmental science/Developmental Science; American sociological review/American Sociological Review; Child development/Child Development;…"
+    },
+    {
+     "file": "psycinfo1.csv",
+     "column": "REASON",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: no SES comparisons/no seS comparisons"
+    },
+    {
+     "file": "psycinfo1.csv",
+     "column": "TITLE",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Phonological awareness training for struggling readers in Grade 1 French immersion/Phonological Awareness training for struggling readers in grade 1 French Immersion; Teacher training in a proactive classroom management approach for students with Autism Spectrum D…"
+    },
+    {
+     "file": "psycinfo1.csv",
+     "column": "ABSTRACT",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1472 characters, 100% distinct, 36% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "psycinfo1.csv",
+     "column": "NOTES",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5000 values are missing."
+    },
+    {
+     "file": "gscholar1.csv",
+     "column": "TITLE",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Communicative Function use of preschoolers and mothers from differing racial and socioeconomic groups/Communicative function use of preschoolers and mothers from differing racial and socioeconomic groups; Maternal postpartum depressive symptoms predict delay in no…"
+    },
+    {
+     "file": "gscholar1.csv",
+     "column": "BOOKTITLE",
+     "label": "Empty column",
+     "detail": "Column is empty: all 502 values are missing."
+    },
+    {
+     "file": "gscholar1.csv",
+     "column": "JOURNAL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Developmental science/Developmental Science; Early childhood …/Early Childhood …; Journal of Applied Developmental Psychology/Journal of applied developmental psychology; Journal of Applied …/Journal of applied …; … parents of children …/… Parents of Children …; H…"
+    },
+    {
+     "file": "gscholar1.csv",
+     "column": "ABSTRACT",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "gscholar1.csv",
+     "column": "ABSTRACT",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 282 characters, 88% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "gscholar1.csv",
+     "column": "NOTES",
+     "label": "Empty column",
+     "detail": "Column is empty: all 502 values are missing."
+    },
+    {
+     "file": "psycinfo2.csv",
+     "column": "BOOKTITLE",
+     "label": "Empty column",
+     "detail": "Column is empty: all 29 values are missing."
+    },
+    {
+     "file": "psycinfo2.csv",
+     "column": "ABSTRACT",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1459 characters, 100% distinct, 55% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "gscholar2.csv",
+     "column": "BOOKTITLE",
+     "label": "Empty column",
+     "detail": "Column is empty: all 502 values are missing."
+    },
+    {
+     "file": "gscholar2.csv",
+     "column": "JOURNAL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: American educator/American Educator; Pattern Recognition/Pattern recognition; Early Childhood …/Early childhood …; The Reading Teacher/The reading teacher; Age/age"
+    },
+    {
+     "file": "gscholar2.csv",
+     "column": "ABSTRACT",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Skip to main content …/Skip to Main Content …"
+    },
+    {
+     "file": "gscholar2.csv",
+     "column": "ABSTRACT",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (5 values, 1%). Review before sharing."
+    },
+    {
+     "file": "gscholar2.csv",
+     "column": "ABSTRACT",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 258 characters, 96% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "gscholar2.csv",
+     "column": "NOTES",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ABSTRACTS '18]",
+     "column": "Abstract",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Introduction: Stress and burnout are highly prevalent among medical doctors, and are associated with negative consequences for doctors, patients, and organizations. The purpose of the current study was to examine the effectiveness of a mindfulness training…"
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ABSTRACTS '18]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1462 characters, 99% distinct, 36% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ABSTRACTS '20]",
+     "column": "Abstract",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Introduction: Stress and burnout are highly prevalent among medical doctors, and are associated with negative consequences for doctors, patients, and organizations. The purpose of the current study was to examine the effectiveness of a mindfulness training…"
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ABSTRACTS '20]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1462 characters, 99% distinct, 36% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ABSTRACTS '20 NODUPL]",
+     "column": "Abstract",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Introduction: Stress and burnout are highly prevalent among medical doctors, and are associated with negative consequences for doctors, patients, and organizations. The purpose of the current study was to examine the effectiveness of a mindfulness training…"
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ABSTRACTS '20 NODUPL]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1460 characters, 99% distinct, 36% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [FULLTEXT20]",
+     "column": "Reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Outcome variables not included./OUtcome variables not included."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Sheet2]",
+     "column": "Alexander, Gina K.; Rollins, Kari; Walker, Danielle; Wong, Lily; Pennings, Jacquelyn",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 84 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Sheet2]",
+     "column": "...2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48 values are missing."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ANALYZED]",
+     "column": "Number in Control group",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"90/ 88 for depersonalization\""
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ANALYZED]",
+     "column": "Population",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Teachers/teachers"
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ANALYZED]",
+     "column": "Follow-up score?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ANALYZED]",
+     "column": "Account of all patients S",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"1?\""
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Database]",
+     "column": "Link to paper on internet",
+     "label": "Empty column",
+     "detail": "Column is empty: all 52 values are missing."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Database]",
+     "column": "Number in Control group",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"90/ 88 for depersonalization\""
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Database]",
+     "column": "MBI",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: X/x"
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Database]",
+     "column": "Population",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Teachers/teachers"
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Database]",
+     "column": "2015/2018",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Database]",
+     "column": "Follow-up score?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Database]",
+     "column": "Randomization",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"2?\""
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Database]",
+     "column": "Blinding",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"1?\""
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Database]",
+     "column": "Account of all patients",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"1?\""
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [Database]",
+     "column": "...31",
+     "label": "Empty column",
+     "detail": "Column is empty: all 52 values are missing."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx [ARCHIVEABSTRACTS20]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1463 characters, 99% distinct, 36% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "RRQ meta data for secondary analysis final.xlsx",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Introduction to the Special Issue/Introduction to the special issue; Mental health and aging: Current trends and future directions/Mental Health and Aging: Current Trends and Future Directions; From the editors/From the Editors; An approach to post-traumatic stres…"
+    },
+    {
+     "file": "RRQ meta data for secondary analysis final.xlsx",
+     "column": "Authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Sperling, Anne J.; Lu, Zhong-Lin; Manis, Franklin R.; Seidenberg, Mark S./Sperling, Anne J.; Lu, Zhong-lin; Manis, Franklin R.; Seidenberg, Mark S.; Van den Bos, Kees P./van den Bos, Kees P.; Messbauer, Vera C. S.; De Jong, Peter F./Messbauer, Vera C. S.; de Jong,…"
+    },
+    {
+     "file": "RRQ meta data for secondary analysis final.xlsx",
+     "column": "Abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "RRQ meta data for secondary analysis final.xlsx",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1335 characters, 100% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "RRQ meta data for secondary analysis final.xlsx",
+     "column": "Journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: TEACHING Exceptional Children/Teaching Exceptional Children; Zero to Three/ZERO TO THREE"
+    },
+    {
+     "file": "RRQ meta data for secondary analysis final.xlsx",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 22 values cannot be parsed: \"36A\", \"37A\", \"35A\", \"44A\", \"45A\", \"47A\", \"128B\", \"121B\", \"153B\", \"52A\""
+    },
+    {
+     "file": "RRQ meta data for secondary analysis final.xlsx",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 78 values cannot be parsed: \"1-A\", \"4-A\", \"2-A\", \"3, Pt 2\", \"6-A\", \"11-B\", \"6-B\", \"9-A\", \"10-B\", \"3-B\""
+    },
+    {
+     "file": "RRQ meta data for secondary analysis final.xlsx",
+     "column": "Study",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: LaCava 2007/Lacava 2007; Fitzgerald 2010/FitzGerald 2010; deGroot 2015/DeGroot 2015; Mccarthy 1995/McCarthy 1995"
+    },
+    {
+     "file": "Leijten_2021_CPS_scoping review_full text examined.csv",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 4 values cannot be parsed: \"(2014\", \"New\", \"(2017\", \"Washington,\""
+    },
+    {
+     "file": "articles.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Bad Blood revisited: Attachment and psychoanalysis, 2015./Bad blood revisited: Attachment and psychoanalysis, 2015.; Common factor mechanisms in clinical practice and their relationship with outcome./Common Factor Mechanisms in Clinical Practice and Their Relation…"
+    },
+    {
+     "file": "articles.csv",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 67 values cannot be parsed: \"New\", \"Needham\", \"(2014\", \"(1989\", \"Thousand\", \"Wiley\", \"(2017\", \"(2010\", \"Lanham,\", \"Washington,\""
+    },
+    {
+     "file": "articles.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Diseases of the Nervous System/Diseases of the nervous system; British Journal of Addiction/British journal of addiction; Substance Use & Misuse/Substance use & misuse; Early Intervention in Psychiatry/Early intervention in psychiatry; Psychiatric rehabilitation j…"
+    },
+    {
+     "file": "articles.csv",
+     "column": "issn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6406 values are missing."
+    },
+    {
+     "file": "articles.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Macdonald, James and Morley, Ian/MacDonald, James and Morley, Ian; Spijker, J. and Meeuwissen, J. A. C. and Aalbers, S. and Van Avendonk, M. and Van Bon, M. and Huson, A. and Van Der Lande, J. and Oudijk, M. and Bockting, C. and Ruhe, H. G./Spijker, J. and Meeuwis…"
+    },
+    {
+     "file": "articles.csv",
+     "column": "language",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6406 values are missing."
+    },
+    {
+     "file": "articles.csv",
+     "column": "location",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Betancourt, Theresa S.: Theresa_Betancourt@harvard.edu/Betancourt, Theresa S.: theresa_betancourt@harvard.edu; de Haan, Erik: Erik.Dehaan@ashridge.org.uk/de Haan, Erik: erik.dehaan@ashridge.org.uk; Hamblen, Jessica L.: Jessica.Hamblen@dartmouth.edu/Hamblen, Jessic…"
+    },
+    {
+     "file": "articles.csv",
+     "column": "location",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2213 values, 64%). Review before sharing."
+    },
+    {
+     "file": "articles.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (5 values, 0%). Review before sharing."
+    },
+    {
+     "file": "articles.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1290 characters, 100% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "articles.csv",
+     "column": "doi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6406 values are missing."
+    },
+    {
+     "file": "articles.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6406 values are missing."
+    },
+    {
+     "file": "articles.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6406 values are missing."
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": "month",
+     "label": "Empty column",
+     "detail": "Column is empty: all 214 values are missing."
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": "day",
+     "label": "Empty column",
+     "detail": "Column is empty: all 214 values are missing."
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 59 characters, 99% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": "language",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: eng/Eng"
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 214 values are missing."
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": "location",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (65 values, 57%). Review before sharing."
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": "location",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 222 characters, 99% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1424 characters, 100% distinct, 21% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 214 values are missing."
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 214 values are missing."
+    },
+    {
+     "file": "matched_master_sheet_2_gpt-4.1-mini_bs-1.xlsx",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Studies on visualisation in science classrooms: a systematic literature review/Studies on visualisation in science classrooms: A systematic literature review; Do SPOC Really Improve Student Learning in Vocational Schools? A Meta-Analysis of Studies in Chinese Cont…"
+    },
+    {
+     "file": "matched_master_sheet_2_gpt-4.1-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_2_gpt-4.1-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1469 characters, 100% distinct, 41% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_2_gpt-4.1-mini_bs-1.xlsx",
+     "column": "final-decision_include",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_3-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Studies on visualisation in science classrooms: a systematic literature review/Studies on visualisation in science classrooms: A systematic literature review; Do SPOC Really Improve Student Learning in Vocational Schools? A Meta-Analysis of Studies in Chinese Cont…"
+    },
+    {
+     "file": "matched_master_sheet_3-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_3-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1469 characters, 100% distinct, 41% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_3-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "final-decision_include",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Studies on visualisation in science classrooms: a systematic literature review/Studies on visualisation in science classrooms: A systematic literature review; Informal digital learning of English (IDLE): a scoping review of what has been done and a look towards wh…"
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1469 characters, 100% distinct, 41% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "pub_year",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"2001-2002\", \"2008-2009\", \"2006-2007\""
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "publication",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Journal of Library & Information Services in Distance Learning/Journal of Library & Information Services In Distance Learning; EURASIA Journal of Mathematics, Science & Technology Education/Eurasia Journal of Mathematics, Science & Technology Education; Internatio…"
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5103 values are missing."
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "duplicate_ERIC",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5103 values are missing."
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "inclusion_1",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "inclusion_2",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "final-decision_include",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "article_type_1",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A Systematic Review/a systematic review; literature review/Literature Review/Literature review; Systematic Review/systematic review/Systematic review; Meta-Analysis/meta-analysis/Meta-analysis; A Systematic Literature Review/a systematic literature review; Review/…"
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "article_type_2",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: literature review/Literature review/Literature Review; A Literature Review/A literature review/a literature review; Systematic review/Systematic Review/systematic review/systematic Review; Meta-Analysis/meta-analysis/Meta-analysis; scoping review/Scoping Review; R…"
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "medical/health sciences",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "digital/technology",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Studies on visualisation in science classrooms: a systematic literature review/Studies on visualisation in science classrooms: A systematic literature review; Informal digital learning of English (IDLE): a scoping review of what has been done and a look towards wh…"
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1469 characters, 100% distinct, 41% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "pub_year",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"2001-2002\", \"2008-2009\", \"2006-2007\""
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "publication",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Journal of Library & Information Services in Distance Learning/Journal of Library & Information Services In Distance Learning; EURASIA Journal of Mathematics, Science & Technology Education/Eurasia Journal of Mathematics, Science & Technology Education; Internatio…"
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5103 values are missing."
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "duplicate_ERIC",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5103 values are missing."
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "inclusion_1",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "inclusion_2",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "final-decision_include",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "article_type_1",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A Systematic Review/a systematic review; literature review/Literature Review/Literature review; Systematic Review/systematic review/Systematic review; Meta-Analysis/meta-analysis/Meta-analysis; A Systematic Literature Review/a systematic literature review; Review/…"
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "article_type_2",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: literature review/Literature review/Literature Review; A Literature Review/A literature review/a literature review; Systematic review/Systematic Review/systematic review/systematic Review; Meta-Analysis/meta-analysis/Meta-analysis; scoping review/Scoping Review; R…"
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "medical/health sciences",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": "digital/technology",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Studies on visualisation in science classrooms: a systematic literature review/Studies on visualisation in science classrooms: A systematic literature review; Informal digital learning of English (IDLE): a scoping review of what has been done and a look towards wh…"
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1469 characters, 100% distinct, 41% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "pub_year",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 3 values cannot be parsed: \"2001-2002\", \"2008-2009\", \"2006-2007\""
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "publication",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Journal of Library & Information Services in Distance Learning/Journal of Library & Information Services In Distance Learning; EURASIA Journal of Mathematics, Science & Technology Education/Eurasia Journal of Mathematics, Science & Technology Education; Internatio…"
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5103 values are missing."
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "duplicate_ERIC",
+     "label": "Empty column",
+     "detail": "Column is empty: all 5103 values are missing."
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "inclusion_1",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "inclusion_2",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "final-decision_include",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "article_type_1",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A Systematic Review/a systematic review; literature review/Literature Review/Literature review; Systematic Review/systematic review/Systematic review; Meta-Analysis/meta-analysis/Meta-analysis; A Systematic Literature Review/a systematic literature review; Review/…"
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "article_type_2",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: literature review/Literature review/Literature Review; A Literature Review/A literature review/a literature review; Systematic review/Systematic Review/systematic review/systematic Review; Meta-Analysis/meta-analysis/Meta-analysis; scoping review/Scoping Review; R…"
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "medical/health sciences",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "digital/technology",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "matched_master_sheet_2-low-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Studies on visualisation in science classrooms: a systematic literature review/Studies on visualisation in science classrooms: A systematic literature review; Do SPOC Really Improve Student Learning in Vocational Schools? A Meta-Analysis of Studies in Chinese Cont…"
+    },
+    {
+     "file": "matched_master_sheet_2-low-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_2-low-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1469 characters, 100% distinct, 41% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "matched_master_sheet_2-low-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": "final-decision_include",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "shuffled_master_sheet.xlsx",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Studies on visualisation in science classrooms: a systematic literature review/Studies on visualisation in science classrooms: A systematic literature review; Do SPOC Really Improve Student Learning in Vocational Schools? A Meta-Analysis of Studies in Chinese Cont…"
+    },
+    {
+     "file": "shuffled_master_sheet.xlsx",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "shuffled_master_sheet.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1469 characters, 100% distinct, 41% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "shuffled_master_sheet.xlsx",
+     "column": "final-decision_include",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "master-sheet-full.xlsx",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Studies on visualisation in science classrooms: a systematic literature review/Studies on visualisation in science classrooms: A systematic literature review; Informal digital learning of English (IDLE): a scoping review of what has been done and a look towards wh…"
+    },
+    {
+     "file": "master-sheet-full.xlsx",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "master-sheet-full.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1466 characters, 100% distinct, 41% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "master-sheet-full.xlsx",
+     "column": "inclusion_1",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "master-sheet-full.xlsx",
+     "column": "inclusion_2",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"abstract\""
+    },
+    {
+     "file": "master-sheet-full.xlsx",
+     "column": "final-decision_include",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"NA\", \"abstract\""
+    },
+    {
+     "file": "master-sheet-full.xlsx",
+     "column": "medical/health sciences",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "master-sheet-full.xlsx",
+     "column": "digital/technology",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "synergy-dataset-plus/Brons_2024/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 275 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Pinos-Cisneros_2023/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 228 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Pinos-Cisneros_2023/labels.csv",
+     "column": "label_abstract_included",
+     "label": "Empty column",
+     "detail": "Column is empty: all 228 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Donners_2021/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 260 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Donners_2021/labels.csv",
+     "column": "label_abstract_included",
+     "label": "Empty column",
+     "detail": "Column is empty: all 260 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Maciel_2024/labels.csv",
+     "column": "doi",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ssn (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "synergy-dataset-plus/Maciel_2024/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 987 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Abgaz_2023/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 733 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Zinsser_2022/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 468 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Theobald_2021/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 351 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Pijls_2017/labels.csv",
+     "column": "label_abstract_included",
+     "label": "Empty column",
+     "detail": "Column is empty: all 255 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Hanlon_2022/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 206 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/de_Matteis_2024a/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 302 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/de_Matteis_2024a/labels.csv",
+     "column": "label_abstract_included",
+     "label": "Empty column",
+     "detail": "Column is empty: all 302 values are missing."
+    },
+    {
+     "file": "synergy-dataset-plus/Taschner_2024/labels.csv",
+     "column": "doi",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (7 values, 0%). Review before sharing."
+    },
+    {
+     "file": "synergy-dataset-plus/Taschner_2024/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3828 values are missing."
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Screening: multiple",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Screening: content",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Labels match",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"?\""
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Research Question",
+     "label": "Whitespace",
+     "detail": "7 values with leading/trailing whitespace: \"The goal of this work is to provide the first extensive systematic literature review (SLR) of business process meta-models. This SLR aims to answer research questions concerning: (1) the kind of meta-models proposed in the literature, (2) the recurring co…"
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Research Question",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 236 characters, 99% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Eligibility Criteria",
+     "label": "Whitespace",
+     "detail": "12 values with leading/trailing whitespace: \"Here we sought to include studies reporting diagnostic biomarkers for sJIA and/or AOSD. We included only studies with data on accuracy (ie, reporting receiver operating characteristic (ROC) curve values, area under the ROC curve (AUC) and/or sensitivity …"
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Eligibility Criteria",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 930 characters, 100% distinct, 53% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Review of Educational Research/Review of Educational research"
+    },
+    {
+     "file": "reviews.csv",
+     "column": "License paper",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Databases searched",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Pubmed, Embase, Cochrane/PubMed, Embase, Cochrane"
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Databases searched",
+     "label": "Whitespace",
+     "detail": "6 values with leading/trailing whitespace: \" IEEE Xplore, ACM Digital Library, Science Direct, SpringerLink, Wiley Online, and Scopus, Google Scholar\", \" MEDLINE, Embase, Epistemonikos and the Cochrane Library\", \" Scopus, IEEE Xplore, ACM Digital Library, and Web of Science\", \" Scopus, Web of Scien…"
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Ti-ab comments",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"6 in total did training session, 2 per article but 6 ti-ab screeners in total. \""
+    },
+    {
+     "file": "reviews.csv",
+     "column": "FT comments",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"The articles selected were read in detail, and eligibility criteria were checked. \""
+    },
+    {
+     "file": "reviews.csv",
+     "column": "Paper after ft size",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"-\""
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Clark]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Deaf native signers are better readers than nonnative signers: Myth or truth?/Deaf Native Signers Are Better Readers Than Nonnative Signers: Myth or Truth?"
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Clark]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1285 characters, 100% distinct, 42% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Oliveira]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: The Outcomes of a Social Skills Teaching Program for Inclusive Classroom Teachers/The outcomes of a social skills teaching program for inclusive classroom teachers"
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Oliveira]",
+     "column": "Abstract",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Teachers are being increasingly held accountable for their quality of student instruction. They need to prepare well for each lesson taught and provide for individual differences among learners. Documentation of teaching success is desired. Tracking resul…"
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Oliveira]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1326 characters, 99% distinct, 31% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Pierre-Antoine]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1143 characters, 100% distinct, 42% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Ruggeri]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Short and long term prolonged release melatonin treatment for sleep disorders in children with autism spectrum disorders: results of a phase iii randomized clinical trial/Short and long term prolonged release melatonin treatment for sleep disorders in children wit…"
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Ruggeri]",
+     "column": "Abstract",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Background: The purpose of this study was to conduct a systematic review of the literature to evaluate empirical support for the use of exercise as an evidence-based practice (EBP) for individuals with autism spectrum disorder (ASD), aged 1-21 years, using the Ada…"
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Ruggeri]",
+     "column": "Abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%); ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Ruggeri]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1354 characters, 99% distinct, 53% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Toffalini]",
+     "column": "Abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Toffalini]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1375 characters, 100% distinct, 46% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Ali et al datasets.xlsx [VanHoorn]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Developmental problems in patients with oesophageal atresia: A longitudinal follow-up study/Developmental problems in patients with oesophageal atresia: a longitudinal follow-up study; The Correlates of Body Mass Index and Risk Factors for Being Overweight Among P…"
+    },
+    {
+     "file": "Ali et al datasets.xlsx [VanHoorn]",
+     "column": "Abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (3 values, 0%); ip_address (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Ali et al datasets.xlsx [VanHoorn]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1519 characters, 98% distinct, 55% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Ward]",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Attention-Deficit/Hyperactivity Disorder/Attention-deficit/hyperactivity disorder; The effects of school-based interventions for attention deficit hyperactivity disorder: A meta-analysis/The effects of school-based interventions for Attention Deficit Hyperactivity…"
+    },
+    {
+     "file": "Ali et al datasets.xlsx [Ward]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1387 characters, 100% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Cinquin_2018/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 908 values are missing."
+    },
+    {
+     "file": "E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Oliveira_2021/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 567 values are missing."
+    },
+    {
+     "file": "E2_zenodo_v1.2.zip/E2_zenodo_v1.2/data/sources/synergy_plus/Ward_2020/labels.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1313 values are missing."
+    },
+    {
+     "file": "especialista_pedido.txt",
+     "column": "Eres un revisor de cribado de título y resumen para una revisión sistemática",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 76 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "especialista_pedido.txt",
+     "column": "trabajas de forma ciega e independiente y juzgas UN solo criterio de elegibilidad.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 82 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "CRITERIOS_METODOS_PM42386350.txt",
+     "column": "ELIGIBILITY CRITERIA copied verbatim from the Methods section of the review (section «Eligibility criteria»; original English",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 125 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "CRITERIOS_METODOS_PM42386350.txt",
+     "column": "V3",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 98 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "CRITERIOS_METODOS_PM42532626.txt",
+     "column": "ELIGIBILITY CRITERIA copied verbatim from the Methods section of the review (section «Eligibility criteria»; original English",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 125 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "CRITERIOS_METODOS_PM42877099.txt",
+     "column": "ELIGIBILITY CRITERIA copied verbatim from the Methods section of the review (section «Study selection»; original English",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "CRITERIOS_METODOS_PM42877099.txt",
+     "column": "ELIGIBILITY CRITERIA copied verbatim from the Methods section of the review (section «Study selection»; original English",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 122 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/data/records.csv.gz/records.csv",
+     "column": "record_id",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2097 values cannot be parsed: \"W2413283888\", \"W2074956048\", \"W2022257576\", \"W4300496490\", \"W1973476180\", \"W2124376405\", \"W2537704465\", \"W2063520957\", \"W2330470373\", \"W2015206296\""
+    },
+    {
+     "file": "ensemble_screening_llm_data_v1.zip/ensemble_screening_llm_data_v1/data/votes.csv.gz/votes.csv",
+     "column": "justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Excluido: mide rigidez hepática, no esplénica, y usa histología METAVIR como referencia, no endoscopia./Excluido: mide rigidez hepática, no esplénica, y usa histología Metavir como referencia, no endoscopia."
+    },
+    {
+     "file": "df_EligibleStudies.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "06_EffectSizes.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "selection_of_metaanalysis_01162023.xlsx",
+     "column": null,
+     "label": "LarsKÃ¶nig_JCR_FavoritesList_E",
+     "detail": "1 cell uses fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "EndNote_AbstractOK.xml.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "34 columns are empty or have a blank header."
+    },
+    {
+     "file": "EndNote_ALL.xml.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "37 columns are empty or have a blank header."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx",
+     "column": null,
+     "label": "ABSTRACTS '18",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx",
+     "column": null,
+     "label": "Full Text '18",
+     "detail": "5 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx",
+     "column": null,
+     "label": "ABSTRACTS '20",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx",
+     "column": null,
+     "label": "ABSTRACTS '20 NODUPL",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx",
+     "column": null,
+     "label": "FULLTEXT20",
+     "detail": "5 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx",
+     "column": null,
+     "label": "Counts",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx",
+     "column": null,
+     "label": "Sheet2",
+     "detail": "1 cell uses fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx",
+     "column": null,
+     "label": "Database",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Literature Search Results 2020_05.xlsx",
+     "column": null,
+     "label": "ARCHIVEABSTRACTS20",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Title, Abstract Screening.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (58% of columns are free text and 58% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "Title, Abstract Screening.xlsx",
+     "column": null,
+     "label": "articles",
+     "detail": "14 columns are empty or have a blank header."
+    },
+    {
+     "file": "Full_text_articles_Reasons.xlsx",
+     "column": null,
+     "label": "articles",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "matched_master_sheet_full_9_gpt-5-mini_bs-1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "matched_master_sheet_full_8-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "matched_master_sheet_full_8-low-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "matched_master_sheet_full_7_gpt-5-mini_bs-1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "matched_master_sheet_full_6_gpt-5-mini_bs-1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "matched_master_sheet_full_8-high-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "matched_master_sheet_full_9-minimal-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "matched_master_sheet_full_9-low-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "matched_master_sheet_full_9-high-reasoning_gpt-5-mini_bs-1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "matched_master_sheet_full_8_gpt-5-mini_bs-1.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
   {
    "id": "v6nht_v1",
    "title": "Most AI-Assisted Assessment Studies Report No Fairness Evidence: An Evidence and Gap Map",

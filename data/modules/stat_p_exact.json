@@ -11,6 +11,7 @@
   "349rc_v1",
   "396sf_v1",
   "3e95a_v1",
+  "3jtwc_v1",
   "3utak_v1",
   "472dj_v1",
   "4tcsu_v1",
@@ -179,6 +180,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "3jtwc_v1",
+   "title": "How many large language models does title–abstract screening need in education? Stages E1 and E2 of a registered transfer test",
+   "url": "https://osf.io/preprints/edarxiv/3jtwc_v1/",
+   "published": "2026-12-21T21:08:49.853474",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 8 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Allowing for differences between reviews, 3.8 final inclusions would have been expected among the 22 (stratified permutation test, two-sided p = 0.026; unstratified Fisher's exact test, p = 0.002); a single final inclusion would have made the difference non-significant (exact stratified one-sided p ≈ 0.07).",
+     "mark": "p ≈ 0.07",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "hu49z_v1",
    "title": "Autorégulation par la demande d’aide dans des contextes de formation professionnelle et préprofessionnelle : l’importance des croyances sur la discipline",

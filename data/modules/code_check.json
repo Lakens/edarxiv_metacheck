@@ -11,6 +11,7 @@
   "349rc_v1",
   "396sf_v1",
   "3e95a_v1",
+  "3jtwc_v1",
   "3utak_v1",
   "472dj_v1",
   "4tcsu_v1",
@@ -179,6 +180,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "3jtwc_v1",
+   "title": "How many large language models does title–abstract screening need in education? Stages E1 and E2 of a registered transfer test",
+   "url": "https://osf.io/preprints/edarxiv/3jtwc_v1/",
+   "published": "2026-12-21T21:08:49.853474",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 17 R, 180 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files. Repository https://doi.org/10.34894/DDCVCV exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 22788 members omitted. Raise `max_download_size` to include more. Repository https://doi.org/10.34894/DDCVCV exceeds the 500 MB per-repository budget: downloaded the smallest files up to the cap, 48 files omitted. Raise `max_download_size` to include more.\n-  9 code files (00_descargar_ali.py, 00_descargar_konig.py, 00_descargar_campos.py, 00_descargar_synergy_plus.py, 00b_completar_procedencia.py, contar.py, 00_descargar_campos.py, 00_descargar_synergy_plus.py, 00b_completar_procedencia.py) had no comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in 04_analyses_results_vf.qmd, Non-CNN + CNN code.ipynb, 08_analizar_E2.py, armar_deposito_E2.py, extraer_cifras_E2.py, figuras_E1E2.py, tablas_resultados_E1E2.py, 08_analizar_E1.py, armar_deposito_E1.py, extraer_cifras_E1.py, tablas_resultados_E1.py, build_package_armar_paquete.py, figuras_jce.py, correr_agentes.py, 06_figuras.py, 21_preparar_corridas.py, 24_prospectivo.py, 27_multifamilia.py, 32_preparar_corridas_clef.py, 41_preparar_corridas_r2.py, 48_preparar_corridas_r3.py, 53_preparar_corridas_op3.py, 08_analizar_E1.py, armar_deposito_E1.py, extraer_cifras_E1.py, tablas_resultados_E1.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
   {
    "id": "v6nht_v1",
    "title": "Most AI-Assisted Assessment Studies Report No Fairness Evidence: An Evidence and Gap Map",

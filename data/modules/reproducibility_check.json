@@ -11,6 +11,7 @@
   "349rc_v1",
   "396sf_v1",
   "3e95a_v1",
+  "3jtwc_v1",
   "3utak_v1",
   "472dj_v1",
   "4tcsu_v1",
@@ -179,6 +180,1129 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "3jtwc_v1",
+   "title": "How many large language models does title–abstract screening need in education? Stages E1 and E2 of a registered transfer test",
+   "url": "https://osf.io/preprints/edarxiv/3jtwc_v1/",
+   "published": "2026-12-21T21:08:49.853474",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "03_cleaning_sim_results.r",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "01_Pre_processing.r",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "04_analyses_results_vf.qmd",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "05_plotting_and_tables_vf.qmd",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "06_data_results_heuristics.rdata"
+    },
+    {
+     "file": "04_generateRAACs.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "03_cleanOACs.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "07_prepareAndSummarizeData.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "06_runStoppingRules.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "01_screeningLiterature.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "05_runASReview.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "02_requestData.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "08_analyzeData.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "09_generateFigures.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "Knee_method.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "cotejo_figuras_E1E2.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "cotejo_figuras_E1.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "merge_descriptives.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "get_plot.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "merge_metrics.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "merge_tds.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "03f_human-disagreement_LLM-errors.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "03e_record-level_variability.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "02b_matching_detailed_coding.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "03_overlap.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "01b_coding_local.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "01_coding_api.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "03d_overlap_detailed_coding.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "02_matching.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "03b_overlap_nonbinary.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "03c_overlap_multiple_runs.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "08b_confidence-comparisons.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "03g_record-variability_human-disagreement.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "08a_confidence-intervals.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "07_simulating_workflow.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "LLM code.ipynb",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "prompt.json"
+    },
+    {
+     "file": "Non-CNN + CNN code.ipynb",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "check_seal_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "rebuild_sample_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "reproduce_key_numbers_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "00_descargar_ali.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "00_descargar_konig.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "04c_calibrar_mundos_salud_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "05_congelar_corpus_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "06_fuentes_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "07_preparar_corridas_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "e2_registros.csv, clave_e2_no_entregar.csv"
+    },
+    {
+     "file": "08_analizar_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "09_sellar_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "45_anthropic_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "46_openrouter_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "armar_deposito_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "clave_e2_no_entregar.csv"
+    },
+    {
+     "file": "46e_openrouter_E1_desviaciones.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "46e_openrouter_E1_desviaciones_ronda1.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "E2_zenodo_v1.2/code/execution/26_cribado_openrouter.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "claves.json"
+    },
+    {
+     "file": "E2_zenodo_v1.2/code/execution/38_cribado_anthropic_api.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "claves.json"
+    },
+    {
+     "file": "E2_zenodo_v1.2/code/execution/45_cribado_anthropic_corridas.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "E2_zenodo_v1.2/code/execution/46_cribado_openrouter_corridas.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "extraer_cifras_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "figuras_E1E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "tablas_resultados_E1E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "13_posthoc_T4_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "reproduce_T4_interval_E2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "check_seal.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "rebuild_sample.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "E1_zenodo_v1.0/code/reproduce_key_numbers.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "00_descargar_campos.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "00_descargar_heller.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "00_descargar_synergy_plus.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "00b_completar_procedencia.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "1.0"
+    },
+    {
+     "file": "01_piloto_heller.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "02_revisar_synergy_plus.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "03_revisar_campos.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "04_simular_poder.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "04b_calibrar_T4.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "04c_calibrar_mundos_salud.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "05_congelar_corpus.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "06_estimar_costo.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "07_preparar_corridas.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "e1_registros.csv, clave_e1_no_entregar.csv"
+    },
+    {
+     "file": "08_analizar_E1.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "09_sellar_E1.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "armar_deposito_E1.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "clave_e1_no_entregar.csv"
+    },
+    {
+     "file": "extraer_cifras_E1.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "figuras_E1.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "tablas_resultados_E1.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "10_posthoc_E1.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "11_posthoc_rutas_calibracion_E1.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "12_posthoc_texto_completo_E1.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "build_package_armar_paquete.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "ensemble_screening_llm_data_v1/code/reproduce_key_numbers.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "construir_docx.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "contar.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "manuscript_v3.md"
+    },
+    {
+     "file": "figuras_jce.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "flujo_figura1.json"
+    },
+    {
+     "file": "generar_apendice.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "apendice_texto.md, apendice_g_tripod_llm.md, apendice_referencias.md"
+    },
+    {
+     "file": "correr_agentes.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "claves.json"
+    },
+    {
+     "file": "sim_agentes.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "01_matriz_votos.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "02_empirico.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "03_piloto.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "04_modelo.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "05_diversidad_mapa.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "06_figuras.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "07_cifras_paper.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "08_montecarlo.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "09_tamano_muestra.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "10_sensibilidad.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "11_muestra_reducida.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "12_kopt_empirico.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "13_montecarlo_recalibrado.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "rng = np.random"
+    },
+    {
+     "file": "14_busqueda.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "15_cribado_G.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "16_importar_antigravity.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "20_corpus_prospectivo.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "21_preparar_corridas.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "22_pendientes_lotes.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "23_lotes_frontera.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "24_prospectivo.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "25_figura_prospectivo.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "ensemble_screening_llm_data_v1/code/analisis/26_cribado_openrouter.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "claves.json"
+    },
+    {
+     "file": "27_multifamilia.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "28_figura_multifamilia.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "29_figuras_jce.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "30_panel_real.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "31_corpus_clef.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "32_preparar_corridas_clef.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "33_clef_registrado.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "34_repeticiones_p7.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "registros.jsonl"
+    },
+    {
+     "file": "35_tabla_esquemas.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "36_pagina_publica.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "37_clases_latentes.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "ensemble_screening_llm_data_v1/code/analisis/38_cribado_anthropic_api.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "claves.json"
+    },
+    {
+     "file": "39_agente_vs_api.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "40_corpus_replica2_prevalencia.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "41_preparar_corridas_r2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "42_lotes_adjudicacion_prev.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "42b_lotes_adjudicacion_prev2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "42c_lotes_adjudicacion_op3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "43_replica2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "44_prevalencia.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "ensemble_screening_llm_data_v1/code/analisis/45_cribado_anthropic_corridas.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "ensemble_screening_llm_data_v1/code/analisis/46_cribado_openrouter_corridas.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "46b_openrouter_op3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "46c_openrouter_revoto.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "47_corpus_replica3_prevalencia2.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "47b_corpus_contexto.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "48_preparar_corridas_r3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "48b_priores_predicciones_r3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "49_replica3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "50_prevalencia2_contexto.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "51_corpus_opcion3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "51c_conciliar_incluidos.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "52_opcion3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "52b_priores_opcion3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "53_preparar_corridas_op3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "54_prueba_memoria.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "54b_memoria_op3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "55_metodos_op3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "55a_preparar_metodos_op3.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "56_revoto_dirigido.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "57_revoto_prospectivo.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "57a_preparar_revoto_prospectivo.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    }
+   ],
+   "scripts": 159
+  },
   {
    "id": "v6nht_v1",
    "title": "Most AI-Assisted Assessment Studies Report No Fairness Evidence: An Evidence and Gap Map",
