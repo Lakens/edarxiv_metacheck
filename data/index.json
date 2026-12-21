@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "ahqjb_v2",
+   "base_id": "ahqjb",
+   "version": 2,
+   "title": "Neuroscienze educative e pratica riflessiva nella formazione degli insegnanti della scuola secondaria: una revisione narrativa",
+   "authors": [
+    "Giampaolo Ranaldi"
+   ],
+   "published": "2026-12-21T18:43:46.056912",
+   "url": "https://osf.io/preprints/edarxiv/ahqjb_v2/",
+   "checked": "2026-12-21T18:45:50+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "duxca_v1",
    "base_id": "duxca",
    "version": 1,
