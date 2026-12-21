@@ -144,6 +144,7 @@
   "ujmxp_v1",
   "ujsa6_v1",
   "v47jz_v1",
+  "v6nht_v1",
   "v9wy7_v1",
   "vcqdm_v1",
   "vdb3y_v4",
@@ -178,6 +179,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "v6nht_v1",
+   "title": "Most AI-Assisted Assessment Studies Report No Fairness Evidence: An Evidence and Gap Map",
+   "url": "https://osf.io/preprints/edarxiv/v6nht_v1/",
+   "published": "2026-12-21T21:01:44.701495",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 266 files in 1 repository.\n-  We found 14 README files and 0 repositories without READMEs.\n-  We could not classify 17 files.\n-  We found 3 file naming problems to fix.",
+   "findings": []
+  },
   {
    "id": "duxca_v1",
    "title": "Skin colour or competence? A scoping review of the recruitment, experiences and integration of Black teachers in East and Southeast Asia",

@@ -144,6 +144,7 @@
   "ujmxp_v1",
   "ujsa6_v1",
   "v47jz_v1",
+  "v6nht_v1",
   "v9wy7_v1",
   "vcqdm_v1",
   "vdb3y_v4",
@@ -178,6 +179,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "v6nht_v1",
+   "title": "Most AI-Assisted Assessment Studies Report No Fairness Evidence: An Evidence and Gap Map",
+   "url": "https://osf.io/preprints/edarxiv/v6nht_v1/",
+   "published": "2026-12-21T21:01:44.701495",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "hk3g8_v1",
    "title": "Most U.S. Public College and Local Government Home Pages Fail an Automated Accessibility Check: Title II Readiness Index, Cycle 1 (TRI-2026-01)",
