@@ -65,6 +65,7 @@
   "cm438_v1",
   "cuygs_v1",
   "cvj2k_v1",
+  "dbm8w_v1",
   "dp3f6_v1",
   "dpb6x_v1",
   "duxca_v1",
@@ -588,6 +589,16 @@
      "detail": "1 fully empty row inside the data range."
     }
    ]
+  },
+  {
+   "id": "dbm8w_v1",
+   "title": "Linguistic Signals of Proficiency and Sex in Short L2 English Essays: Evidence from ICNALE",
+   "url": "https://osf.io/preprints/edarxiv/dbm8w_v1/",
+   "published": "2026-12-21T18:36:06.356738",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  **We found 1 key** (such as an API key or an access token) in 1 file. Anyone who downloads this file can use the service at the authors' cost.\n-  We classified 1771 files: 31 data, 1017 code, 421 documentation, 115 materials, 187 unknown.\n-  We found 6 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 10 collection-level files (README/ro-crate metadata).\n-  6 files read as a table but are not a usable rectangular dataset (build-constraints.txt: 100% of columns are free text, not variables; CC0.txt: 100% of columns are free text, not variables; CC_BY-SA-3.0.txt: 100% of columns are free text, not variables; CC_BY-SA-4.0.txt: 100% of columns are free text, not variables; jieba_zh.txt: 100% of columns are free text, not variables; jieba_zh_orig.txt: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: build-constraints.txt, CC0.txt, CC_BY-SA-3.0.txt, CC_BY-SA-4.0.txt, jieba_zh.txt, jieba_zh_orig.txt. We found no readable tabular data files to validate.",
+   "findings": []
   },
   {
    "id": "9j586_v3",

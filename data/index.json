@@ -97,6 +97,38 @@
    }
   },
   {
+   "id": "dbm8w_v1",
+   "base_id": "dbm8w",
+   "version": 1,
+   "title": "Linguistic Signals of Proficiency and Sex in Short L2 English Essays: Evidence from ICNALE",
+   "authors": [
+    "Richard Konopka"
+   ],
+   "published": "2026-12-21T18:36:06.356738",
+   "url": "https://osf.io/preprints/edarxiv/dbm8w_v1/",
+   "checked": "2026-12-21T18:51:37+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "red",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na",
+    "reproducibility_check": "fail"
+   }
+  },
+  {
    "id": "u8vpr_v1",
    "base_id": "u8vpr",
    "version": 1,

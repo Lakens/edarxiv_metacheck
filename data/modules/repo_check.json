@@ -65,6 +65,7 @@
   "cm438_v1",
   "cuygs_v1",
   "cvj2k_v1",
+  "dbm8w_v1",
   "dp3f6_v1",
   "dpb6x_v1",
   "duxca_v1",
@@ -184,6 +185,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 79 files in 1 repository.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://doi.org/10.17605/OSF.IO/AT8UZ.\n-  We found 3 README files and 0 repositories without READMEs.\n-  We found 79 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "dbm8w_v1",
+   "title": "Linguistic Signals of Proficiency and Sex in Short L2 English Essays: Evidence from ICNALE",
+   "url": "https://osf.io/preprints/edarxiv/dbm8w_v1/",
+   "published": "2026-12-21T18:36:06.356738",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1835 files in 3 repositories.\n-  We found 10 README files and 0 repositories without READMEs.\n-  We could not classify 181 files.\n-  We found 6 file naming problems to fix.\n-  We left out 1 file of editor settings (1). Keep it only if you mean to share it.",
    "findings": []
   },
   {
