@@ -158,6 +158,7 @@
   "wktcr_v1",
   "wn9t7_v2",
   "wrn5b_v1",
+  "wt4rj_v1",
   "wu93c_v1",
   "x38n5_v1",
   "x8ybj_v1",
@@ -770,6 +771,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "wt4rj_v1",
+   "title": "Subject-Specific Characteristic Analysis：Characterizing Cognitive Profiles Across School Subjects Based on Principal Components",
+   "url": "https://osf.io/preprints/edarxiv/wt4rj_v1/",
+   "published": "2026-11-07T23:54:34.073117",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]
