@@ -208,75 +208,19 @@ Linguistic Signals of Proficiency and Sex in Short L2 English Essays:
 Evidence from ICNALE
 </p>
 <p class="meta">
-2026-12-21 · Metacheck 0.6.1.9
+2026-12-21 · Metacheck 0.6.1.10
 </p>
 </header>
 <div class="mc-main">
 <nav class="counts" aria-label="Results">
-<a class="count fix" href="#fix"><b>2</b><span>to
-fix</span></a><a class="count improve" href="#improve"><b>4</b><span>to
+<a class="count fix" href="#fix"><b>1</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>5</b><span>to
 check</span></a><span class="count decide zero"><b>0</b><span>to decide
 by
 hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>10</b><span>not
 applicable</span></a>
 </nav>
-<h2 id="fix">To fix <span class="n">(2)</span></h2>
-<div class="check fix">
-<div class="check-head">
-<p><span class="tag fix">To fix</span> <span class="check-title">Data
-Check</span></p>
-</div>
-<div class="rows">
-<div class="label">
-<p>What we found</p>
-</div>
-<div class="text">
-<ul>
-<li><strong>We found 1 key</strong> (such as an API key or an access
-token) in 1 file. Anyone who downloads this file can use the service at
-the authors’ cost.</li>
-<li>We classified 1771 files: 31 data, 1017 code, 421 documentation, 115
-materials, 187 unknown.</li>
-<li>We found 6 tabular data files and extracted 0 columns from 0 of
-them.</li>
-<li>We grouped the files into 3 study groups (ex1, ex2, ex3), plus 10
-collection-level files (README/ro-crate metadata).</li>
-<li>6 files read as a table but are not a usable rectangular dataset
-(build-constraints.txt: 100% of columns are free text, not variables;
-CC0.txt: 100% of columns are free text, not variables; CC_BY-SA-3.0.txt:
-100% of columns are free text, not variables; CC_BY-SA-4.0.txt: 100% of
-columns are free text, not variables; jieba_zh.txt: 100% of columns are
-free text, not variables; jieba_zh_orig.txt: 100% of columns are free
-text, not variables). No columns were extracted and they were not sent
-to the LLM. Share the underlying data as a plain rectangular table (one
-header row, one column per variable) with a codebook:
-build-constraints.txt, CC0.txt, CC_BY-SA-3.0.txt, CC_BY-SA-4.0.txt,
-jieba_zh.txt, jieba_zh_orig.txt. We found no readable tabular data files
-to validate.</li>
-</ul>
-</div>
-</div>
-<details>
-<summary>
-Show details
-</summary>
-<div class="fold">
-<p>This module classifies repository files and, for tabular data files
-available locally, extracts each column’s type and summary
-statistics.</p>
-<h4 id="keys-in-the-repository">Keys in the repository</h4>
-<p><strong>We found 1 key</strong> (such as an API key or an access
-token) in 1 file. Anyone who downloads this file can use the service at
-the authors’ cost.</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Where</th><th class="dt-right">Key</th><th>Type of key</th><th>Beginning</th></tr></thead><tbody><tr><td>explosion/spaCy-v3.7.2.zip/explosion-spaCy-a89eae9/spacy/tests/tokenizer/test_urls.py</td><td>line 25, line 26, line 31, line 32</td><td class="dt-right">1</td><td>generic-credential-uri</td><td>pass...</td></tr></tbody></table></div>
-<p>Revoke each key with its provider and make a new one, then remove it
-from the files. Deleting the file or the line does not remove the key:
-GitHub keeps every earlier version of a repository, and the OSF keeps
-earlier versions of a file. Metacheck shows only the beginning of each
-key, and does not test whether it still works.</p>
-</div>
-</details>
-</div>
+<h2 id="fix">To fix <span class="n">(1)</span></h2>
 <div class="check fix">
 <div class="check-head">
 <p><span class="tag fix">To fix</span> <span class="check-title">reproducibility_check</span></p>
@@ -306,35 +250,7 @@ all matched essays. This step</p>
 </div>
 </div>
 </div>
-<h2 id="improve">To check <span class="n">(4)</span></h2>
-<div class="check improve">
-<div class="check-head">
-<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
-</div>
-<div class="rows">
-<div class="label">
-<p>What we found</p>
-</div>
-<div class="text">
-<p>1 of 1 paper appeared to report data about people or animals that
-need an ethics statement, and lacked one.</p>
-</div>
-</div>
-<details>
-<summary>
-Show details
-</summary>
-<div class="fold">
-<p>The paper appears to report data that the authors collected from
-people or animals, but we found no ethics statement. Such data need one:
-approval by an ethics committee, or a reason why none was needed. We
-based this on the sentences below. A paper can describe someone else’s
-study in the same words; if these data are not the authors’ own, no
-statement is needed.</p>
-<p>We based this on: a Participants or Procedure heading.</p>
-</div>
-</details>
-</div>
+<h2 id="improve">To check <span class="n">(5)</span></h2>
 <div class="check improve">
 <div class="check-head">
 <p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
@@ -394,6 +310,34 @@ Your Statistical Inferences</a>.</p>
 </div>
 <div class="check improve">
 <div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>1 of 1 paper appeared to report data about people or animals that
+need an ethics statement, and lacked one.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>The paper appears to report data that the authors collected from
+people or animals, but we found no ethics statement. Such data need one:
+approval by an ethics committee, or a reason why none was needed. We
+based this on the sentences below. A paper can describe someone else’s
+study in the same words; if these data are not the authors’ own, no
+statement is needed.</p>
+<p>We based this on: a Participants or Procedure heading.</p>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
 <p><span class="tag improve">To check</span> <span class="check-title">Repository Check</span></p>
 </div>
 <div class="rows">
@@ -421,7 +365,7 @@ Show details
 <h4 id="repositories">Repositories</h4>
 <div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.5281/zenodo.25128625" target="_blank">doi.org/10.5281/zenodo.25128625</a></td><td>zenodo</td><td class="dt-right">15</td><td class="dt-right">0</td><td class="dt-right">14</td><td class="dt-right">1</td><td class="dt-right">0</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.1212303" target="_blank">doi.org/10.5281/zenodo.1212303</a></td><td>zenodo</td><td class="dt-right">1722</td><td class="dt-right">28</td><td class="dt-right">980</td><td class="dt-right">8</td><td class="dt-right">0</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.7199437" target="_blank">doi.org/10.5281/zenodo.7199437</a></td><td>zenodo</td><td class="dt-right">98</td><td class="dt-right">66</td><td class="dt-right">23</td><td class="dt-right">1</td><td class="dt-right">0</td></tr></tbody></table></div>
 <h4 id="files">Files</h4>
-<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq2_ngram_perm.py</td><td>5 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>requirements.txt</td><td>68 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq1_ngrams.py</td><td>6.7 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq3_withinband.py</td><td>7.9 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq3.py</td><td>6.9 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>README.md</td><td>4.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq2.py</td><td>12.1 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>.gitignore</td><td>290 B</td><td>other</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq1_withinarea.py</td><td>4.6 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_features.py</td><td>10.1 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>check_versions.py</td><td>1.4 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_prepare.py</td><td>9.2 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq1.py</td><td>11.6 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq3_wordlength.py</td><td>5.3 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>requirements-lock.txt</td><td>292 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>CONTRIBUTOR_AGREEMENT.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>01_bugs.md</td><td>644 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>02_docs.md</td><td>453 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>config.yml</td><td>768 B</td><td>config</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>PULL_REQUEST_TEMPLATE.md</td><td>987 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>0x2b3bfa0.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>5hirish.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>ALSchwalm.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>AMArostegui.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>AlJohri.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Arvindcheenu.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>AyushExel.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Azagh3l.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Baciccin.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Bharat123rox.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>BigstickCarpet.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>BramVanroy.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>BreakBB.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Bri-Will.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Brixjohn.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Cinnamy.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>DeNeutoy.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>DimaBryuhanov.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Dobita21.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>DoomCoder.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>DuyguA.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>EARL_GREYT.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Eleni170.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>EmilStenstrom.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>F0rge1cE.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>FallakAsad.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>GiorgioPorgio.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Gizzio.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>GuiGel.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Hazoom.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>HiromuHota.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>ICLRandD.md</td><td>5.6 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>IsaacHaze.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>JKhakpour.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Jan-711.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>JannisTriesToCode.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Jette16.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>KKsharma99.md</td><td>5.6 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>KennethEnevoldsen.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Kimahriman.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>LRAbbade.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Loghijiaha.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Lucaterre.md</td><td>5.3 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>MartinoMensio.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>MateuszOlko.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>MathiasDesch.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>MiniLau.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>MisterKeefe.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Mlawrence95.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>NSchrading.md</td><td>4.9 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>NirantK.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Nuccy90.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Olamyy.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Pantalaymon.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Pavle992.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>PeterGilles.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>PluieElectrique.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Poluglottos.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>PolyglotOpenstreetmap.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>R1j1t.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>RvanNieuwpoort.md</td><td>5.6 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>SamEdwardes.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>SamuelLKane.md</td><td>5.3 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Schibsted.png</td><td>264.9 kB</td><td>image</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Stannislav.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Tiljander.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>YohannesDatasci.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>ZeeD.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>aajanki.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>aaronkub.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>aashishg.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>abchapman93.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>abhi18av.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>adrianeboyd.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>adrienball.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>ajrader.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>akki2825.md</td><td>4.3 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>akornilo.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>alexcombessie.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>alexvy86.md</td><td>4.3 kB</td><td>text</td></tr></tbody></table></div></div>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq2_ngram_perm.py</td><td>5 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>requirements.txt</td><td>68 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq1_ngrams.py</td><td>6.7 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq3_withinband.py</td><td>7.9 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq3.py</td><td>6.9 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>README.md</td><td>4.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq2.py</td><td>12.1 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>.gitignore</td><td>290 B</td><td>config</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq1_withinarea.py</td><td>4.6 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_features.py</td><td>10.1 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>check_versions.py</td><td>1.4 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_prepare.py</td><td>9.2 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq1.py</td><td>11.6 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>icnale_rq3_wordlength.py</td><td>5.3 kB</td><td>code</td></tr><tr><td>https://doi.org/10.5281/zenodo.25128625</td><td>requirements-lock.txt</td><td>292 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>CONTRIBUTOR_AGREEMENT.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>01_bugs.md</td><td>644 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>02_docs.md</td><td>453 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>config.yml</td><td>768 B</td><td>config</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>PULL_REQUEST_TEMPLATE.md</td><td>987 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>0x2b3bfa0.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>5hirish.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>ALSchwalm.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>AMArostegui.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>AlJohri.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Arvindcheenu.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>AyushExel.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Azagh3l.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Baciccin.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Bharat123rox.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>BigstickCarpet.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>BramVanroy.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>BreakBB.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Bri-Will.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Brixjohn.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Cinnamy.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>DeNeutoy.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>DimaBryuhanov.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Dobita21.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>DoomCoder.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>DuyguA.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>EARL_GREYT.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Eleni170.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>EmilStenstrom.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>F0rge1cE.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>FallakAsad.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>GiorgioPorgio.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Gizzio.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>GuiGel.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Hazoom.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>HiromuHota.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>ICLRandD.md</td><td>5.6 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>IsaacHaze.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>JKhakpour.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Jan-711.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>JannisTriesToCode.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Jette16.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>KKsharma99.md</td><td>5.6 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>KennethEnevoldsen.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Kimahriman.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>LRAbbade.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Loghijiaha.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Lucaterre.md</td><td>5.3 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>MartinoMensio.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>MateuszOlko.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>MathiasDesch.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>MiniLau.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>MisterKeefe.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Mlawrence95.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>NSchrading.md</td><td>4.9 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>NirantK.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Nuccy90.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Olamyy.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Pantalaymon.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Pavle992.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>PeterGilles.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>PluieElectrique.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Poluglottos.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>PolyglotOpenstreetmap.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>R1j1t.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>RvanNieuwpoort.md</td><td>5.6 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>SamEdwardes.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>SamuelLKane.md</td><td>5.3 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Schibsted.png</td><td>264.9 kB</td><td>image</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Stannislav.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>Tiljander.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>YohannesDatasci.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>ZeeD.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>aajanki.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>aaronkub.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>aashishg.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>abchapman93.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>abhi18av.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>adrianeboyd.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>adrienball.md</td><td>5.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>ajrader.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>akki2825.md</td><td>4.3 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>akornilo.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>alexcombessie.md</td><td>5.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.1212303</td><td>alexvy86.md</td><td>4.3 kB</td><td>text</td></tr></tbody></table></div></div>
 <p><em>Showing the first 100 of 1835 rows.</em></p>
 <p>README files were found in all repositories.</p>
 <h4 id="unclassified-files">Unclassified Files</h4>
@@ -726,6 +670,48 @@ no parsing issues.</p>
 </div>
 </details>
 </div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Data Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We classified 1771 files: 31 data, 1017 code, 421 documentation, 115
+materials, 187 unknown.</li>
+<li>We found 6 tabular data files and extracted 0 columns from 0 of
+them.</li>
+<li>We grouped the files into 3 study groups (ex1, ex2, ex3), plus 10
+collection-level files (README/ro-crate metadata).</li>
+<li>6 files read as a table but are not a usable rectangular dataset
+(build-constraints.txt: 100% of columns are free text, not variables;
+CC0.txt: 100% of columns are free text, not variables; CC_BY-SA-3.0.txt:
+100% of columns are free text, not variables; CC_BY-SA-4.0.txt: 100% of
+columns are free text, not variables; jieba_zh.txt: 100% of columns are
+free text, not variables; jieba_zh_orig.txt: 100% of columns are free
+text, not variables). No columns were extracted and they were not sent
+to the LLM. Share the underlying data as a plain rectangular table (one
+header row, one column per variable) with a codebook:
+build-constraints.txt, CC0.txt, CC_BY-SA-3.0.txt, CC_BY-SA-4.0.txt,
+jieba_zh.txt, jieba_zh_orig.txt. We found no readable tabular data files
+to validate.</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>This module classifies repository files and, for tabular data files
+available locally, extracts each column’s type and summary
+statistics.</p>
+</div>
+</details>
+</div>
 <h2 id="fine">Fine <span class="n">(1)</span></h2>
 <div class="done">
 <div class="done-row">
@@ -748,10 +734,22 @@ zero or impossible <em>p</em> values out of 40 detected.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-2">Power Analysis Check</a></p>
+<p><a href="#detail-1">Power Analysis Check</a></p>
 </div>
 <div class="d">
 <p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
 </div>
 </div>
 <div class="done-row">
@@ -770,11 +768,33 @@ zero or impossible <em>p</em> values out of 40 detected.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p>Marginal Significance</p>
+<p>PubPeer Comments</p>
 </div>
 <div class="d">
-<p>No effects were described with terms related to ‘marginally
-significant’.</p>
+<p>We found no references with DOIs</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>RetractionWatch</p>
+</div>
+<div class="d">
+<p>We found no references with DOIs</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Replication Check</p>
+</div>
+<div class="d">
+<p>We found no references with DOIs, so none could be checked against
+FLoRA.</p>
 </div>
 </div>
 <div class="done-row">
@@ -823,40 +843,6 @@ statistics written in APA format.</p>
 scale.</p>
 </div>
 </div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p>PubPeer Comments</p>
-</div>
-<div class="d">
-<p>We found no references with DOIs</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p>RetractionWatch</p>
-</div>
-<div class="d">
-<p>We found no references with DOIs</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p>Replication Check</p>
-</div>
-<div class="d">
-<p>We found no references with DOIs, so none could be checked against
-FLoRA.</p>
-</div>
-</div>
 </div>
 <h2 id="files">Files in the repository</h2>
 <p>Where the files sit within each repository. Each file is followed by
@@ -871,14 +857,14 @@ are marked.</p>
         ├── check_versions.py         💻 code   repo 1
         ├── icnale_features.py        💻 code   repo 1
         ├── icnale_prepare.py         💻 code   repo 1
+        ├── icnale_rq1.py             💻 code   repo 1
         ├── icnale_rq1_ngrams.py      💻 code   repo 1
         ├── icnale_rq1_withinarea.py  💻 code   repo 1
-        ├── icnale_rq1.py             💻 code   repo 1
-        ├── icnale_rq2_ngram_perm.py  💻 code   repo 1
         ├── icnale_rq2.py             💻 code   repo 1
+        ├── icnale_rq2_ngram_perm.py  💻 code   repo 1
+        ├── icnale_rq3.py             💻 code   repo 1
         ├── icnale_rq3_withinband.py  💻 code   repo 1
         ├── icnale_rq3_wordlength.py  💻 code   repo 1
-        ├── icnale_rq3.py             💻 code   repo 1
         ├── README.md                 📄 readme
         ├── requirements-lock.txt     💻 code   repo 1
         └── requirements.txt          💻 code   repo 1</code></pre>
@@ -1353,8 +1339,8 @@ are marked.</p>
             │   │   │   ├── remote_storage.py                        💻 code                              repo 2
             │   │   │   └── run.py                                   💻 code                              repo 2
             │   │   ├── templates/
-            │   │   │   ├── quickstart_training_recommendations.yml  💻 code                              repo 2
-            │   │   │   └── quickstart_training.jinja                ❓ unknown                           repo 2
+            │   │   │   ├── quickstart_training.jinja                ❓ unknown                           repo 2
+            │   │   │   └── quickstart_training_recommendations.yml  💻 code                              repo 2
             │   │   ├── __init__.py                                  💻 code                              repo 2
             │   │   ├── _util.py                                     💻 code                              repo 2
             │   │   ├── apply.py                                     💻 code                              repo 2
@@ -1385,10 +1371,10 @@ are marked.</p>
             │   │   ├── __init__.py                                  💻 code                              repo 2
             │   │   ├── candidate.pxd                                ❓ unknown                           repo 2
             │   │   ├── candidate.pyx                                💻 code                              repo 2
-            │   │   ├── kb_in_memory.pxd                             ❓ unknown                           repo 2
-            │   │   ├── kb_in_memory.pyx                             💻 code                              repo 2
             │   │   ├── kb.pxd                                       ❓ unknown                           repo 2
-            │   │   └── kb.pyx                                       💻 code                              repo 2
+            │   │   ├── kb.pyx                                       💻 code                              repo 2
+            │   │   ├── kb_in_memory.pxd                             ❓ unknown                           repo 2
+            │   │   └── kb_in_memory.pyx                             💻 code                              repo 2
             │   ├── lang/
             │   │   ├── af/
             │   │   │   ├── __init__.py                              💻 code                              repo 2
@@ -1932,8 +1918,8 @@ are marked.</p>
             │   │   ├── span_ruler.py                                💻 code                              repo 2
             │   │   ├── spancat.py                                   💻 code                              repo 2
             │   │   ├── tagger.pyx                                   💻 code                              repo 2
-            │   │   ├── textcat_multilabel.py                        💻 code                              repo 2
             │   │   ├── textcat.py                                   💻 code                              repo 2
+            │   │   ├── textcat_multilabel.py                        💻 code                              repo 2
             │   │   ├── tok2vec.py                                   💻 code                              repo 2
             │   │   ├── trainable_pipe.pxd                           ❓ unknown                           repo 2
             │   │   ├── trainable_pipe.pyx                           💻 code                              repo 2
@@ -1952,8 +1938,8 @@ are marked.</p>
             │   │   │   ├── test_pickle_doc.py                       💻 code                              repo 2
             │   │   │   ├── test_retokenize_merge.py                 💻 code                              repo 2
             │   │   │   ├── test_retokenize_split.py                 💻 code                              repo 2
-            │   │   │   ├── test_span_group.py                       💻 code                              repo 2
             │   │   │   ├── test_span.py                             💻 code                              repo 2
+            │   │   │   ├── test_span_group.py                       💻 code                              repo 2
             │   │   │   ├── test_token_api.py                        💻 code                              repo 2
             │   │   │   └── test_underscore.py                       💻 code                              repo 2
             │   │   ├── lang/
@@ -2219,8 +2205,8 @@ are marked.</p>
             │   │   │   ├── uk/
             │   │   │   │   ├── __init__.py                          💻 code                              repo 2
             │   │   │   │   ├── test_lemmatizer.py                   💻 code                              repo 2
-            │   │   │   │   ├── test_tokenizer_exc.py                💻 code                              repo 2
-            │   │   │   │   └── test_tokenizer.py                    💻 code                              repo 2
+            │   │   │   │   ├── test_tokenizer.py                    💻 code                              repo 2
+            │   │   │   │   └── test_tokenizer_exc.py                💻 code                              repo 2
             │   │   │   ├── ur/
             │   │   │   │   ├── __init__.py                          💻 code                              repo 2
             │   │   │   │   ├── test_prefix_suffix_infix.py          💻 code                              repo 2
@@ -2269,8 +2255,8 @@ are marked.</p>
             │   │   │   ├── test_neural_parser.py                    💻 code                              repo 2
             │   │   │   ├── test_nn_beam.py                          💻 code                              repo 2
             │   │   │   ├── test_nonproj.py                          💻 code                              repo 2
-            │   │   │   ├── test_parse_navigate.py                   💻 code                              repo 2
             │   │   │   ├── test_parse.py                            💻 code                              repo 2
+            │   │   │   ├── test_parse_navigate.py                   💻 code                              repo 2
             │   │   │   ├── test_preset_sbd.py                       💻 code                              repo 2
             │   │   │   ├── test_space_attachment.py                 💻 code                              repo 2
             │   │   │   └── test_state.py                            💻 code                              repo 2
@@ -2342,8 +2328,8 @@ are marked.</p>
             │   │   ├── enable_gpu.py                                💻 code                              repo 2
             │   │   ├── README.md                                    📄 readme
             │   │   ├── test_architectures.py                        💻 code                              repo 2
-            │   │   ├── test_cli_app.py                              💻 code                              repo 2
             │   │   ├── test_cli.py                                  💻 code                              repo 2
+            │   │   ├── test_cli_app.py                              💻 code                              repo 2
             │   │   ├── test_displacy.py                             💻 code                              repo 2
             │   │   ├── test_errors.py                               💻 code                              repo 2
             │   │   ├── test_language.py                             💻 code                              repo 2
@@ -2368,12 +2354,12 @@ are marked.</p>
             │   │   ├── morphanalysis.pxd                            ❓ unknown                           repo 2
             │   │   ├── morphanalysis.pyi                            ❓ unknown                           repo 2
             │   │   ├── morphanalysis.pyx                            💻 code                              repo 2
-            │   │   ├── span_group.pxd                               ❓ unknown                           repo 2
-            │   │   ├── span_group.pyi                               ❓ unknown                           repo 2
-            │   │   ├── span_group.pyx                               💻 code                              repo 2
             │   │   ├── span.pxd                                     ❓ unknown                           repo 2
             │   │   ├── span.pyi                                     ❓ unknown                           repo 2
             │   │   ├── span.pyx                                     💻 code                              repo 2
+            │   │   ├── span_group.pxd                               ❓ unknown                           repo 2
+            │   │   ├── span_group.pyi                               ❓ unknown                           repo 2
+            │   │   ├── span_group.pyx                               💻 code                              repo 2
             │   │   ├── token.pxd                                    ❓ unknown                           repo 2
             │   │   ├── token.pyi                                    ❓ unknown                           repo 2
             │   │   ├── token.pyx                                    💻 code                              repo 2
@@ -2388,9 +2374,9 @@ are marked.</p>
             │   │   ├── __init__.pxd                                 ❓ unknown                           repo 2
             │   │   ├── __init__.py                                  💻 code                              repo 2
             │   │   ├── align.pyx                                    💻 code                              repo 2
+            │   │   ├── alignment.py                                 💻 code                              repo 2
             │   │   ├── alignment_array.pxd                          ❓ unknown                           repo 2
             │   │   ├── alignment_array.pyx                          💻 code                              repo 2
-            │   │   ├── alignment.py                                 💻 code                              repo 2
             │   │   ├── augment.py                                   💻 code                              repo 2
             │   │   ├── batchers.py                                  💻 code                              repo 2
             │   │   ├── callbacks.py                                 💻 code                              repo 2
@@ -2411,8 +2397,8 @@ are marked.</p>
             │   ├── attrs.pxd                                        ❓ unknown                           repo 2
             │   ├── attrs.pyx                                        💻 code                              repo 2
             │   ├── compat.py                                        💻 code                              repo 2
-            │   ├── default_config_pretraining.cfg                   📁 materials                         repo 2
             │   ├── default_config.cfg                               📁 materials                         repo 2
+            │   ├── default_config_pretraining.cfg                   📁 materials                         repo 2
             │   ├── errors.py                                        💻 code                              repo 2
             │   ├── glossary.py                                      💻 code                              repo 2
             │   ├── language.py                                      💻 code                              repo 2
@@ -2567,9 +2553,9 @@ are marked.</p>
             │   │   │   ├── project/
             │   │   │   │   └── [slug].tsx                           💻 code                              repo 2  contains a character other than letters, digits, underscore, or dash
             │   │   │   └── index.tsx                                💻 code                              repo 2
+            │   │   ├── [...listPathPage].tsx                        💻 code                              repo 2  contains a character other than letters, digits, underscore, or dash
             │   │   ├── _app.tsx                                     💻 code                              repo 2
             │   │   ├── _document.tsx                                💻 code                              repo 2
-            │   │   ├── [...listPathPage].tsx                        💻 code                              repo 2  contains a character other than letters, digits, underscore, or dash
             │   │   ├── 404.js                                       💻 code                              repo 2
             │   │   └── index.tsx                                    💻 code                              repo 2
             │   ├── plugins/
@@ -2590,7 +2576,6 @@ are marked.</p>
             │   │   │   ├── cli_init_fill-config_diff.jpg            📁 materials                         repo 2
             │   │   │   ├── course.jpg                               📁 materials                         repo 2
             │   │   │   ├── dep-match-diagram.svg                    📁 materials                         repo 2
-            │   │   │   ├── displacy_jupyter.jpg                     📁 materials                         repo 2
             │   │   │   ├── displacy-compact.svg                     📁 materials                         repo 2
             │   │   │   ├── displacy-custom-parser.svg               📁 materials                         repo 2
             │   │   │   ├── displacy-dep-founded.svg                 📁 materials                         repo 2
@@ -2600,16 +2585,17 @@ are marked.</p>
             │   │   │   ├── displacy-model-rules2.svg                📁 materials                         repo 2
             │   │   │   ├── displacy-small.svg                       📁 materials                         repo 2
             │   │   │   ├── displacy.svg                             📁 materials                         repo 2
+            │   │   │   ├── displacy_jupyter.jpg                     📁 materials                         repo 2
             │   │   │   ├── huggingface_hub.jpg                      📁 materials                         repo 2
             │   │   │   ├── lifecycle.svg                            📁 materials                         repo 2
             │   │   │   ├── matcher-demo.jpg                         📁 materials                         repo 2
-            │   │   │   ├── pipeline_transformer.svg                 📁 materials                         repo 2
             │   │   │   ├── pipeline-design.svg                      📁 materials                         repo 2
             │   │   │   ├── pipeline.svg                             📁 materials                         repo 2
+            │   │   │   ├── pipeline_transformer.svg                 📁 materials                         repo 2
+            │   │   │   ├── prodigy.jpg                              📁 materials                         repo 2
             │   │   │   ├── prodigy_overview.jpg                     📁 materials                         repo 2
             │   │   │   ├── prodigy_spans-manual.jpg                 📁 materials                         repo 2
             │   │   │   ├── prodigy_train_curve.jpg                  📁 materials                         repo 2
-            │   │   │   ├── prodigy.jpg                              📁 materials                         repo 2
             │   │   │   ├── project_document.jpg                     📁 materials                         repo 2
             │   │   │   ├── projects.png                             📁 materials                         repo 2
             │   │   │   ├── projects.svg                             📁 materials                         repo 2
@@ -2722,15 +2708,15 @@ are marked.</p>
             │   │   │   │   ├── streamlit.svg                        📁 materials                         repo 2
             │   │   │   │   └── wandb.svg                            📁 materials                         repo 2
             │   │   │   ├── explosion.svg                            📁 materials                         repo 2
+            │   │   │   ├── icon.png                                 📁 materials                         repo 2
             │   │   │   ├── icon_legacy.png                          📁 materials                         repo 2
             │   │   │   ├── icon_nightly.png                         📁 materials                         repo 2
-            │   │   │   ├── icon.png                                 📁 materials                         repo 2
             │   │   │   ├── logo.svg                                 📁 materials                         repo 2
             │   │   │   ├── pattern_blue.png                         📁 materials                         repo 2
             │   │   │   ├── pattern_green.png                        📁 materials                         repo 2
+            │   │   │   ├── pattern_landing.png                      📁 materials                         repo 2
             │   │   │   ├── pattern_landing_legacy.png               📁 materials                         repo 2
             │   │   │   ├── pattern_landing_nightly.png              📁 materials                         repo 2
-            │   │   │   ├── pattern_landing.png                      📁 materials                         repo 2
             │   │   │   ├── pattern_legacy.png                       📁 materials                         repo 2
             │   │   │   ├── pattern_nightly.png                      📁 materials                         repo 2
             │   │   │   ├── pattern_purple.png                       📁 materials                         repo 2
@@ -2841,8 +2827,8 @@ are marked.</p>
             │   └── test_transliteration.py  💻 code          repo 3
             ├── wordfreq/
             │   ├── data/
-            │   │   ├── jieba_zh_orig.txt    📊 data          repo 3
-            │   │   └── jieba_zh.txt         📊 data          repo 3
+            │   │   ├── jieba_zh.txt         📊 data          repo 3
+            │   │   └── jieba_zh_orig.txt    📊 data          repo 3
             │   ├── __init__.py              💻 code          repo 3
             │   ├── chinese.py               💻 code          repo 3
             │   ├── language_info.py         💻 code          repo 3
@@ -2867,7 +2853,7 @@ are marked.</p>
 </div>
 <h2 id="more-detail">More detail</h2>
 <div class="more">
-<details id="detail-2">
+<details id="detail-1">
 <summary>
 Power Analysis Check
 </summary>
@@ -2906,126 +2892,6 @@ indicated that with 64 participants in each group, and an alpha level of
 </details>
 <details>
 <summary>
-How Ethics Approval Check works
-</summary>
-<div class="fold">
-<p>This module searches for statements of ethics approval, IRB approval,
-institutional review board approval, and related terms.</p>
-<p>Patterns are designed to capture:</p>
-<p><strong>Human research committee names</strong> -
-<code>Institutional Review Board</code> / IRB (US standard), also
-<code>Internal Review Board</code> -
-<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
-clinical trial term); not <code>IEC</code> followed by a number, which
-is a technical standard - <code>Ethical/Ethics Review Board</code>
-(generic) -
-<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
-in the singular or plural -
-<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
-- <code>Medical Ethics Committee</code>,
-<code>Bioethics Committee/Commission</code>,
-<code>Ethikkommission</code> -
-<code>Ethical Review Authority/Unit/Office/Agency</code> -
-<code>Human Subjects/Research Committee</code> /
-<code>Human Research Ethics (Advisory) Panel</code> -
-<code>Human Research Protection Office/Program</code>,
-<code>Office for Human Subjects Protection</code> -
-<code>Committee for/on the Protection of Human Subjects</code> -
-<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
-<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
-ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
-unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
-abbreviation, <code>DEC</code> as a decision-task label,
-<code>Reb</code> as an author surname), so these four require an
-ethics/approval/committee/board/panel/institutional/ protocol word
-within ~30 characters in the same sentence. IRB and IEC are kept
-unconstrained as they are not observed to collide in practice. - Dutch:
-<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
-<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
-<p><strong>Animal research committee names</strong> -
-<code>Institutional Animal Care and Use Committee</code> / IACUC (US
-standard) - Any sentence containing <code>animal(s)</code> and
-<code>committee</code> (or <code>board</code>/<code>panel</code>) within
-~5 words of each other — catches
-<code>Experimental Animal Care and Use Committee</code>,
-<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
-<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
-<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
-<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
-<code>Instantie voor Dierenwelzijn</code> / IvD - German:
-<code>Tierversuchskommission</code> / TvK (advisory committee under §15
-Tierschutzgesetz) - French:
-<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
-<code>Comité d&#39;éthique animale</code> - Spanish:
-<code>Comité de ética en experimentación animal</code> / CEEA</p>
-<p><strong>Approval phrasing</strong> -
-<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
-- <code>Ethically approved</code> -
-<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
--
-<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
-- <code>Study was ethically approved</code> -
-<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
-- <code>In accordance with ... ethical (guidelines|standards)</code> -
-<code>Ethics protocol</code> -
-<code>Approved under (protocol|reference|number)</code></p>
-<p><strong>Waiver / exemption</strong> -
-<code>Ethics/Ethical (waiver|exemption)</code> -
-<code>IRB (waiver|exemption|exempt)</code> -
-<code>Exempted from (ethics|irb|institutional review)</code> -
-<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
-- <code>Deemed exempt</code> - Ethics review that was not needed:
-<code>Ethics review was not required</code>,
-<code>did not require further ethical review</code>,
-<code>exempt from formal human   research ethics review</code>,
-<code>no new institutional ethics review</code></p>
-<p>A template line the authors have not filled in (“[Add ethics approval
-… here.]”) is not a statement.</p>
-<p><strong>Declaration of Helsinki</strong> -
-<code>Declaration of Helsinki</code> /
-<code>Helsinki Declaration</code></p>
-<p>Patterns are NOT designed to capture: - General ethical
-considerations or ethical dilemmas in study content - Mentions of
-“ethics” in theoretical or philosophical contexts - Author approval of a
-manuscript (e.g. “all authors approved the final version”) - Ethical
-behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
-containing “ethics” in path components</p>
-<p><strong>When a statement is expected</strong></p>
-<p>The module sorts each paper by where its data came from (the internal
-<code>.data_source()</code>; the signs and how the rule was tested are
-described in <code>R/data-source.R</code>): - <code>own</code>: the
-authors collected data from people or animals, for this paper, in an
-earlier study of their own, or (a protocol) will collect them; -
-<code>existing_records</code>: records about individual people that the
-authors obtained for this study, such as hospital records or a cohort; -
-<code>existing_unclear</code>: existing data about people from a source
-the module could not identify; - <code>open_resource</code>: an open
-resource any researcher can use, such as UK Biobank or NHANES; -
-<code>none</code>: no data about people or animals (a review,
-simulation, commentary, theory, tutorial, coding of published papers, or
-figures about groups); - <code>uncertain</code>: the signs were missing
-or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
-<p>A statement is expected for <code>own</code>,
-<code>existing_records</code> and <code>existing_unclear</code>. A paper
-without a statement in these classes, or in <code>uncertain</code>, is
-flagged. The module reads the text, and the results of
-<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
-<code>repo_check</code>, <code>data_check</code> and
-<code>prereg_check</code> when they ran before it (run it after them);
-without <code>stat_p_exact</code>, it finds the p-values in the
-text.</p>
-<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
-fixed, the module decided right whether a statement is needed for 86.9%
-(the earlier live-data search: 83.4%). Its main errors: other people’s
-studies described in the words of a new study, records and specimens
-described only as counts, and open resources the paper does not call
-open.</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
 How Power Analysis Check works
 </summary>
 <div class="fold">
@@ -3060,6 +2926,37 @@ statements, 203 were correctly detected (true positives), 22 were missed
 (false negatives) and 21 were incorrectly detected (false positives).
 Overall, among all instances flagged as power statements, 90.6% were
 correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
 </div>
 </div>
 </details>
@@ -3153,33 +3050,100 @@ manual</a>.</p>
 </details>
 <details>
 <summary>
-How Marginal Significance works
+How PubPeer Comments works
 </summary>
 <div class="fold">
-<p>List all sentences that describe an effect as ‘marginally
-significant’.</p>
-<p>The marginal module searches for regular expressions that match a
-predefined pattern. The list of terms is a subset of those listed in a
-<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
-post by Matthew Hankins</a>. The module returns all sentences that match
-terms describing ‘marginally significant’ results.</p>
-<p>Some of the terms identified might not be problematic in some
-contexts, and there are ways to describe ‘marginal significance’ that
-are not detected by the module.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
 manual</a>.</p>
-<div class="validation">
-<p>Validation: In a sample of 51 papers with 87 statements, this module
-correctly identified 38 statements (true positives) and incorrectly
-flagged 22 statements (false positives). It failed to detect 27
-statements. Thus, among all statements flagged by the module, 63% were
-genuine cases (positive predictive value). However, the module missed
-42% of all true statements (false negative rate). This validation was
-made with an earlier, looser pattern; the pattern now requires
-“significant” or “significance” to follow the trigger word closely
-(#695).</p>
 </div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
 </div>
 </details>
 <details>
@@ -3374,6 +3338,126 @@ reported Cohen’s d effect sizes, it correctly indicated coherence in 218
 cases (99%). In a validation against 485 partial eta-squared effect
 sizes, it correctly indicated coherence in 480 (99%)</p>
 </div>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
 </div>
 </details>
 <details>
@@ -3820,104 +3904,6 @@ manual</a>.</p>
 scale_check module have unknown error rates. Carefully evaluate the
 output of this module.</p>
 </div>
-</div>
-</details>
-<details>
-<summary>
-How PubPeer Comments works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations that have
-comments on pubpeer (excluding Statcheck comments).</p>
-<p>The PubPeer module uses the PubPeer API to check for each reference
-that has a DOI whether there are comments on the post-publication peer
-review platform. If comments are found, a link to the comments is
-provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How RetractionWatch works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations in the
-RetractionWatch Database.</p>
-<p>The RetractionWatch Check module compares the reference list against
-studies in the RetractionWatch database based on the DOI. If a study in
-the database is found, a reminder is provided that the study was
-retracted, has an expression of concern, or a correction.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>It is possible the authors are already aware that a study was
-retracted, but the module can’t evaluate this.</p>
-<p>The table gives the date of each notice
-(<code>retraction_date</code>, in the order of the notices in
-<code>retractionwatch</code>). For a paper with a publication date
-(<code>published_date</code> in <code>info</code>),
-<code>notice_after_paper</code> says whether every notice of a reference
-is dated after it: the authors could not have known of such a notice
-when they wrote the paper.</p>
-<p>The database can be manually updated with the rw_update function. For
-more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How Replication Check works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations of original
-studies for which replication or reproduction studies exist in the FLoRA
-database.</p>
-<p>The Replication Check module compares the reference list against
-original studies in the FLoRA (FORRT Library of Reproduction and
-Replication Attempts) database based on the DOI. If a study in the
-database is found, a reminder is provided that a replication or
-reproduction of the original study exists, and should be cited.</p>
-<p>No reminder is given when the paper already cites that replication or
-reproduction, or is that replication. A reference matches when it has
-the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
-individual report of a study in a project paper, or that project paper),
-or when its text contains both the replication’s title (of at least 20
-characters, compared as words in lower case) and the surname of its
-first author. The title and surname also find a replication cited
-without a DOI or as another version, and keep apart replications with
-the same title by different authors. The paper itself counts as the
-replication when it has the replication’s DOI or its title.</p>
-<p>No reminder is given either for a replication or reproduction
-published more than a year after the paper, which the authors could not
-have cited: the year in brackets in FLoRA’s reference is compared with
-the year of the paper’s publication date (<code>published_date</code> in
-<code>info</code>). A paper without a publication date, such as a
-manuscript, gets every reminder.</p>
-<p>Original studies are found only by DOI: the DOI in the paper’s
-reference list, or one looked up with <code>add_bib_match()</code>
-before the module runs (see <code>ref_table()</code>). A cited original
-without a DOI is not checked.</p>
-<p>It is possible the original study was cited for other reasons than
-the empirical claim tested, or that the replication/reproduction in the
-FLoRA database is for only one of the studies in the paper, and not the
-study the authors discuss.</p>
-<p>metacheck looks for a newer FLoRA once a day (see
-<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
-For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
-<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
-Wallrich</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
-manual</a>.</p>
 </div>
 </details>
 <details>
