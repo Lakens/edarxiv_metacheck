@@ -34,6 +34,38 @@
    }
   },
   {
+   "id": "2aduq_v1",
+   "base_id": "2aduq",
+   "version": 1,
+   "title": "Reading Beyond the Report Card: Designing Interactive K–12 English Language Arts Lessons with Direct Instruction",
+   "authors": [
+    "Alapeti Ware"
+   ],
+   "published": "2026-12-21T23:54:49.793677",
+   "url": "https://osf.io/preprints/edarxiv/2aduq_v1/",
+   "checked": "2026-12-21T23:59:48+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "wn9t7_v2",
    "base_id": "wn9t7",
    "version": 2,
