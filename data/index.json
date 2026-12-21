@@ -36,6 +36,38 @@
    }
   },
   {
+   "id": "aq4cr_v1",
+   "base_id": "aq4cr",
+   "version": 1,
+   "title": "Giving the Synoptic Vision a place: The H account of two lines of practice and two families of images",
+   "authors": [
+    "Albert Zeyer"
+   ],
+   "published": "2026-12-21T21:22:27.527322",
+   "url": "https://osf.io/preprints/edarxiv/aq4cr_v1/",
+   "checked": "2026-12-21T22:21:06+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "3jtwc_v1",
    "base_id": "3jtwc",
    "version": 1,
