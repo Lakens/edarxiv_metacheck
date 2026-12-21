@@ -66,6 +66,7 @@
   "cvj2k_v1",
   "dp3f6_v1",
   "dpb6x_v1",
+  "duxca_v1",
   "dw6nm_v1",
   "e5ka3_v1",
   "e6xpf_v1",
@@ -174,6 +175,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "duxca_v1",
+   "title": "Skin colour or competence? A scoping review of the recruitment, experiences and integration of Black teachers in East and Southeast Asia",
+   "url": "https://osf.io/preprints/edarxiv/duxca_v1/",
+   "published": "2026-12-21T18:39:26.938025",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 26 variable definitions from codebook/README files.\n-  35 of 146 data columns (24%) are documented in a codebook; 111 are not.",
+   "findings": []
+  },
   {
    "id": "9j586_v3",
    "title": "A framework for critical AI literacy in higher education",

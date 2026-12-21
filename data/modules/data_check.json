@@ -66,6 +66,7 @@
   "cvj2k_v1",
   "dp3f6_v1",
   "dpb6x_v1",
+  "duxca_v1",
   "dw6nm_v1",
   "e5ka3_v1",
   "e6xpf_v1",
@@ -174,6 +175,419 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "duxca_v1",
+   "title": "Skin colour or competence? A scoping review of the recruitment, experiences and integration of Black teachers in East and Southeast Asia",
+   "url": "https://osf.io/preprints/edarxiv/duxca_v1/",
+   "published": "2026-12-21T18:39:26.938025",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  **We found 1 key** (such as an API key or an access token) in 1 file. Anyone who downloads this file can use the service at the authors' cost.\n-  We classified 79 files: 14 data, 19 documentation, 43 materials, 3 output.\n-  We found 14 tabular data files and extracted 146 columns from 13 of them.\n-  We grouped the files into 1 study group (ex1), plus 3 collection-level files (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (01 Protocol deviations 20261212.xlsx: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: 01 Protocol deviations 20261212.xlsx. We ran automated data-quality checks on 146 columns; 36 columns have at least one potential issue (19 columns whose name contains file-illegal characters or is excessively long; 8 columns with inconsistent category casing; 7 columns with numeric values stored as text; 3 columns whose values look like personal information; 2 columns of free text that may contain personal detail). 12 of 12 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "02 Search strings and log 20261210.xlsx",
+     "column": "Results (number)",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 6 values cannot be parsed: \"Not searched\", \"About 12,600\", \"About 8,940\", \"About 7,440\", \"About 8,850\", \"About 2,180\""
+    },
+    {
+     "file": "03 CORE 20261209.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Dealing with incidents of serious disciplinary problems amongst learners: A comparative study between South Africa and selected countries/Dealing with incidents of serious disciplinary problems amongst learners: a comparative study between South Africa and selecte…"
+    },
+    {
+     "file": "04 AI first pass suggestions 20261210.xlsx",
+     "column": "Authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hernandez, Cecil/HERNANDEZ, CECIL; Maddamsetti, Jihea; Hinton, KaaVonia/Maddamsetti, Jihea; Hinton, Kaavonia"
+    },
+    {
+     "file": "04 AI first pass suggestions 20261210.xlsx",
+     "column": "Journal / publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: South African Journal of Education/South African journal of education; International Journal of Environmental Research and Public Health/International journal of environmental research and public health"
+    },
+    {
+     "file": "04 AI first pass suggestions 20261210.xlsx",
+     "column": "Journal / publisher",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "04 AI first pass suggestions 20261210.xlsx",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1371 characters, 100% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "04 AI first pass suggestions 20261210.xlsx",
+     "column": "DOI or link",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ssn (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "04 AI first pass suggestions 20261210.xlsx",
+     "column": "AI suggested code (1/2/0)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "04 Title abstract screening FINAL 20261210.xlsx",
+     "column": "Authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hernandez, Cecil/HERNANDEZ, CECIL; Maddamsetti, Jihea; Hinton, KaaVonia/Maddamsetti, Jihea; Hinton, Kaavonia"
+    },
+    {
+     "file": "04 Title abstract screening FINAL 20261210.xlsx",
+     "column": "Journal / publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: South African Journal of Education/South African journal of education; International Journal of Environmental Research and Public Health/International journal of environmental research and public health"
+    },
+    {
+     "file": "04 Title abstract screening FINAL 20261210.xlsx",
+     "column": "Journal / publisher",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "04 Title abstract screening FINAL 20261210.xlsx",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1371 characters, 100% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "04 Title abstract screening FINAL 20261210.xlsx",
+     "column": "DOI or link",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ssn (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "04 Title abstract screening FINAL 20261210.xlsx",
+     "column": "Decision (1/2/0)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "05 Rescreen 20pct coded 20261212.xlsx",
+     "column": "Journal / publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: South African Journal of Education/South African journal of education"
+    },
+    {
+     "file": "05 Rescreen 20pct coded 20261212.xlsx",
+     "column": "Journal / publisher",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "05 Rescreen 20pct coded 20261212.xlsx",
+     "column": "DOI or link",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ssn (1 value, 2%). Review before sharing."
+    },
+    {
+     "file": "05 Rescreen 20pct coded 20261212.xlsx",
+     "column": "Decision round 2 (1/2/0)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "05 Rescreen 20pct results 20261212.xlsx",
+     "column": "Included in review?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "06 Full text screening FINAL 20261210.xlsx",
+     "column": "Authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hernandez, Cecil/HERNANDEZ, CECIL; Maddamsetti, Jihea; Hinton, KaaVonia/Maddamsetti, Jihea; Hinton, Kaavonia"
+    },
+    {
+     "file": "06 Full text screening FINAL 20261210.xlsx",
+     "column": "Journal / publisher",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "06 Full text screening FINAL 20261210.xlsx",
+     "column": "Full text retrieved? (Yes/No)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\", \"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [2 Candidates]",
+     "column": "Journal / publisher",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [2 Candidates]",
+     "column": "Linked to ID",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 7 values cannot be parsed: \"54,64,58\", \"54,52,64,58,40\", \"364,199,322\", \"54,140,199,64\", \"54,52,58,40\", \"140,199,64,58,322\", \"364,199,64,58,40,322\""
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [2 Candidates]",
+     "column": "AI suggestion (1/2)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [2 Candidates]",
+     "column": "Reviewer title/abstract decision (1/2/0)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [2 Candidates]",
+     "column": "Full text retrieved? (Yes/No)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\", \"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [3 PRISMA counts]",
+     "column": "PRISMA box (identification via other methods: citation searching)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"); a length of 65 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [4 Not covered]",
+     "column": "Included ID",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 5 values cannot be parsed: \"2 (+79, 385)\", \"52 (+414)\", \"Reproduce in OpenAlex (open in browser):\", \"Forward (citing works)\", \"Backward (references)\""
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [6 Manual reference lists]",
+     "column": "Reference list read?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [7 Final included]",
+     "column": "No.",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"Included at screening but excluded at data charting (11 Dec 2026):\", \"Final review: 30 studies in 33 reports (25 from databases, 5 from citation searching). Unnumbered database rows are extra reports of included studies.\""
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [7 Final included]",
+     "column": "ID",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 6 values cannot be parsed: \"C3\", \"C12\", \"C24\", \"C38\", \"C40\", \"C1\""
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx [7 Final included]",
+     "column": "Author(s)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Hernandez, Cecil/HERNANDEZ, CECIL"
+    },
+    {
+     "file": "09 Results descriptive summary 20261211.xlsx [Study characteristics]",
+     "column": "ID",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 5 values cannot be parsed: \"C3\", \"C12\", \"C38\", \"C24\", \"C40\""
+    },
+    {
+     "file": "09 Results descriptive summary 20261211.xlsx [Study characteristics]",
+     "column": "Recruitment findings?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "09 Results descriptive summary 20261211.xlsx [Study characteristics]",
+     "column": "Lived experience findings?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "09 Results descriptive summary 20261211.xlsx [Study characteristics]",
+     "column": "Professional integration findings?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "09 Results descriptive summary 20261211.xlsx [Summary tables]",
+     "column": "Number of studies",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \"Number of studies\""
+    },
+    {
+     "file": "10 PRISMA ScR checklist 20261212.xlsx",
+     "column": "Reported in (article section / supplementary file)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "01 Data charting form blank 20261207.xlsx",
+     "column": null,
+     "label": "Charting",
+     "detail": "52 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "01 Protocol deviations 20261212.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (100% of columns are free text, not variables). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "01 Protocol deviations 20261212.xlsx",
+     "column": null,
+     "label": "Deviations",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "02 Search strings and log 20261210.xlsx",
+     "column": null,
+     "label": "2 Search strings",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "02 Search strings and log 20261210.xlsx",
+     "column": null,
+     "label": "3 Search log",
+     "detail": "9 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "04 AI first pass suggestions 20261210.xlsx",
+     "column": null,
+     "label": "Title-abstract screening",
+     "detail": "11 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "04 AI first pass suggestions 20261210.xlsx",
+     "column": null,
+     "label": "Codes",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "04 Title abstract screening FINAL 20261210.xlsx",
+     "column": null,
+     "label": "Title-abstract screening",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "05 Rescreen 20pct coded 20261212.xlsx",
+     "column": null,
+     "label": "Re-screen",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "05 Rescreen 20pct results 20261212.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "05 Rescreen 20pct results 20261212.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "06 Full text screening FINAL 20261210.xlsx",
+     "column": null,
+     "label": "Full-text screening",
+     "detail": "15 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "06 Full text screening FINAL 20261210.xlsx",
+     "column": null,
+     "label": "Reason codes",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx",
+     "column": null,
+     "label": "2 Candidates",
+     "detail": "20 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx",
+     "column": null,
+     "label": "4 Not covered",
+     "detail": "16 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx",
+     "column": null,
+     "label": "4 Not covered",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx",
+     "column": null,
+     "label": "5 Removed duplicates",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx",
+     "column": null,
+     "label": "6 Manual reference lists",
+     "detail": "6 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx",
+     "column": null,
+     "label": "6 Manual reference lists",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx",
+     "column": null,
+     "label": "7 Final included",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "07 Citation searching FINAL 20261211.xlsx",
+     "column": null,
+     "label": "7 Final included",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "08 Data charting FINAL 20261211.xlsx",
+     "column": null,
+     "label": "Charting",
+     "detail": "52 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "08 Data charting FINAL 20261211.xlsx",
+     "column": null,
+     "label": "PRISMA update",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "09 Results descriptive summary 20261211.xlsx",
+     "column": null,
+     "label": "Summary tables",
+     "detail": "10 fully empty rows inside the data range."
+    },
+    {
+     "file": "09 Results descriptive summary 20261211.xlsx",
+     "column": null,
+     "label": "Summary tables",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "09 Results descriptive summary 20261211.xlsx",
+     "column": null,
+     "label": "PRISMA numbers",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "10 PRISMA ScR checklist 20261212.xlsx",
+     "column": null,
+     "label": "PRISMA-ScR checklist",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "10 PRISMA ScR checklist 20261212.xlsx",
+     "column": null,
+     "label": "PRISMA-ScR checklist",
+     "detail": "1 fully empty row inside the data range."
+    }
+   ]
+  },
   {
    "id": "9j586_v3",
    "title": "A framework for critical AI literacy in higher education",
