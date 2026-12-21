@@ -45,6 +45,7 @@
   "8xatr_v1",
   "8xjhk_v1",
   "9j586_v1",
+  "9j586_v3",
   "9zn3v_v1",
   "ad39y_v1",
   "afecy_v1",
@@ -170,6 +171,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "9j586_v3",
+   "title": "A framework for critical AI literacy in higher education",
+   "url": "https://osf.io/preprints/edarxiv/9j586_v3/",
+   "published": "2026-12-21T17:50:02.221831",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
+   "findings": []
+  },
   {
    "id": "m2czv_v1",
    "title": "How Georgia’s Unified National Mathematics Exam Struggles to Distinguish Its Strongest Students",

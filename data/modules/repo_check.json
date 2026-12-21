@@ -45,6 +45,7 @@
   "8xatr_v1",
   "8xjhk_v1",
   "9j586_v1",
+  "9j586_v3",
   "9zn3v_v1",
   "ad39y_v1",
   "afecy_v1",
@@ -170,6 +171,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "9j586_v3",
+   "title": "A framework for critical AI literacy in higher education",
+   "url": "https://osf.io/preprints/edarxiv/9j586_v3/",
+   "published": "2026-12-21T17:50:02.221831",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  The OSF project https://osf.io/emr32 is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 5 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 5 file naming problems to fix.",
+   "findings": []
+  },
   {
    "id": "rwj84_v1",
    "title": "Are Large Language Models Method Actors? Adding Flair, Lesson Adherence and Adaptive Repertoire to Automated Pedagogy",
