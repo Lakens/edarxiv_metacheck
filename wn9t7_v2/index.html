@@ -1,0 +1,1934 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Refrain, then Amplify: A Curriculum Framework
+for Sequencing Generative AI to Form Professional Judgement</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Refrain, then Amplify: A Curriculum Framework for Sequencing Generative AI to Form Professional Judgement">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/wn9t7_v2/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/wn9t7_v2/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Refrain, then Amplify: A Curriculum Framework for Sequencing Generative AI to Form Professional Judgement">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Refrain, then Amplify: A Curriculum Framework for Sequencing Generative
+AI to Form Professional Judgement
+</p>
+<p class="meta">
+2026-12-21 · Metacheck 0.6.1.10 · DOI 10.1080/00220272.2026.2779613
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>16</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 2 references with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(16)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found no method part, no sample description and no
+statistical results, and at most one sign that the authors collected
+data), so we do not expect an ethics statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 62 of 75 references; 13 had no DOI. You cited 2 references
+with comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcí, OT ., &amp; Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), e2422633122. https://doi.org/10.1073/pnas.2422633122</td><td class="dt-right">1</td><td>Brownea leucantha</td><td><a href="https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173" target="_blank">link</a></td></tr><tr><td>Kaebnick, G. E., Magnus, D. C., Kao, A., Hosseini, M., Resnik, D., DubljevicJ , V., Rentmeester, C., Gordijn, B., &amp; Cherry, M. J. (2023). Editors&#39; Statement on the Responsible Use of Generative AI Technologies in Scholarly Journal Publishing. Hastings Center Report, 53(5), 3-6. https://doi.org/10.10…</td><td class="dt-right">1</td><td>Entoloma pamelae</td><td><a href="https://pubpeer.com/publications/2FB3CAB14EED6553DC940189361468" target="_blank">link</a></td></tr></tbody></table></div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 62 of 75 references; 13 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 62 of 75 references; 13 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Universities are having three separate conversations about the same question: one about student devices, another about generative artificial intelligence (GenAI) in assessed work, and a third, unspoken, that leaves instructors to decide both at their own professional risk. The question underneath: does the technology serve the formation of a capacity, or do the work in the student&#x27;s place? This paper holds the three as one, at the level where curricular design happens: the programme. On a refrain-then-amplify design, a programme withholds a generative tool while a capacity is forming, then restores it to amplify that capacity once the student can direct it, judge what it returns, and answer for it. Devices are allowed where they support engaged work, excluded where they drain attention. Both sit in a single floor beneath every course, the first governed by a formingversus-offloading criterion: whether a stretch of work forms a capacity or puts it through the tool. The programme fixes outcomes and integrity, reserving teaching method to the instructor, and places a hard-to-fake checkpoint at each refrain-to-amplify hinge. Each element has published precedent: the withholding, the taught restoration, the test. None of that work owns the movement at programme level, with a verified transition.</p>
+<h3>Introduction</h3>
+<p>Around 370 BC, in Plato&#x27;s dialogue Phaedrus, Socrates recounts a king&#x27;s complaint against the &#x27;new technology&#x27; of writing: those who trust external marks will cease to remember for themselves (Plato, 1995). Today, with artificial intelligence in universities, the concern repeats itself. Those repetitions have mostly ended in the technology&#x27;s favour, and for a reason worth recovering: what those tools took over was rarely the capacity the curriculum was forming (Bangert-Drowns, 1993; MacArthur et al., 1996). The instructive exception came where the tool did the work of a capacity still forming (Hembree &amp; Dessart, 1986). With generative artificial intelligence (GenAI), the danger This article has been accepted for publication in Journal of Curriculum Studies, published by Taylor &amp; Francis. This preprint is the version submitted to the journal in August 2026; the accepted article was substantially revised in response to peer review. Please cite the published version: https://doi.org/10.1080/00220272.2026.2779613. 2026.2779613 is no longer only that we lose capacities we stop exercising: as one commentator puts it, &#x27;you cannot atrophy a muscle that was never built&#x27; (Cook, 2026). A student who lets the tool do the work before the capacity has formed has no baseline to return to, a risk the higher education literature has begun to document (Fan et al., 2025); the evidence also indicates that GenAI may enhance immediate task completion without necessarily supporting learning (Bastani et al., 2025). That trial was run in secondary mathematics, but the logic reaches university work, where what the tool drafts is what the student must later defend.</p>
+<p>Two decades of evidence lend limited support to the claim that technological implementation consistently or directly improves educational processes (Selwyn, 2022); adopted without strategy or reflection, technologies tend to reinforce traditional practice rather than transform it (Rivera Vargas &amp; Cobo RomaníJ , 2020).</p>
+<p>An early systematic review of the field found a near-absence of critical reflection on the challenges and risks of AI in education, and a weak connection to theoretical pedagogical perspectives (Zawacki-Richter et al., 2019); a more recent meta-review finds the gap persists (Bond et al., 2024). A recent conceptual analysis puts the difficulty more sharply: the trouble is less that educational questions go unasked than that AI is evaluated through categories drawn from a thin, commonsense account of education, so that its significance is settled in terms of access, performance, and efficiency (Deng, 2026). Read in the developmental terms that account leaves out, the risk has a precise shape. A generated response arrives independently of the student&#x27;s own developing line of thought, and work increasingly carried by such responses can reduce sustained involvement in the situations through which understanding forms. What makes such an experience miseducative is not that it produces error but that it weakens the continuity through which one piece of work builds the capacity for the next (Deng, 2026). That the question is institutional instead of individual was argued early (Popenici &amp; Kerr, 2017), and this paper poses it there. Yet universities are settling it several times over, in conversations that do not talk to each other: one about student devices in classrooms, a second about when and how GenAI may be used in assessed work, guided by principles institutions set and then devolve (Curtis, 2025; Russell Group, 2023), and a third, largely unspoken, that leaves each instructor to decide both alone, at his or her own professional risk, an inconsistency documented on the GenAI side (Simkute et al., 2025) We propose a refrain-then-amplify framework, drawing on curriculum sequencing, instructional design, and programmatic assessment (Collins et al., 1989; Pearson &amp; Gallagher, 1983; van der Vleuten et al., 2012; van MerrieN nboer &amp; Kirschner, 2018). Coordinating the sequence of refraining and amplifying at programme level, instead of leaving each decision to the individual teacher, is what protects the student&#x27;s own capacity: from a tool that does the work in his or her place, and from an environment that drains the attention needed to form it. What the programme owns is deliberately narrow: the outcomes a degree certifies and the integrity of the evidence for them; how anyone teaches toward them stays with the teacher. The programme is not a new authority but an existing one: programmes already approve courses, set the outcomes a degree certifies, and map where each is taught and assessed, and whatever body does that, a curriculum committee, a programme director, a faculty board, is where this decision belongs. Where a course serves several programmes, the rule is that it adopts the strictest refrain among them for the capacities they share.</p>
+<h3>The Formation of Competence</h3>
+<p>The formation this paper protects is what we call professional judgement. Its core is what the assessment literature calls evaluative judgement, the command of the criteria a field uses to tell good work from bad (Bearman et al., 2024); but the formation at stake here is wider, taking in the self-regulation that decides when a tool may be relied on, and the disposition to answer personally for what goes out under one&#x27;s name. It is what lets future professionals judge, defend, and repair their own work.</p>
+<p>Expertise forms through effortful, targeted practice (Ericsson et al., 1993), and conditions that feel more difficult produce more durable outcomes (Bjork &amp; Bjork, 2011). Struggling with a problem before instruction helps (Kapur, 2014), though the benefit depends on designed problems and the instruction that consolidates them (Sinha &amp; Kapur, 2021): an interval in which a tool is withheld must be taught, not merely emptied. Cognitive load theory distinguishes effort that forms a capacity from effort that merely obstructs learning (Sweller et al., 1998), and where an adequate external aid is available students tend to offload the effortful thinking, which affects what they retain and how far they trust their own capacities (Risko &amp; Gilbert, 2016).</p>
+<p>Offloading is not inherently problematic; human cognition has long extended into the instruments people use (Clark &amp; Chalmers, 1998). What matters is not how much is handed over but whether the capacity that governs the work is already the student&#x27;s. Where it is not, a tool that does that work displaces the formation it was meant to support. Where it is, the student who directs the work, judges what returns, and answers for it is amplifying: the formed capacity reaches further through the tool than it could alone. Between them sits a third case, which matters once amplifying begins: a student may own a capacity and simply not exercise it, taking what the tool returns on trust. The student keeps the product, and the responsibility for it, and loses the reasons, a dispossession of the command the capacity was formed to give, as a recent preprint names it (FaJ brega, 2026). This is the forming-versus-offloading criterion, which asks of each stretch of work which of these it is: work that must still form the capacity, or work a formed capacity may put through the tool. Offload the arithmetic so a student can concentrate on the statistical modelling, and the tool helps; offload the modelling the course exists to teach, and it harms; offload the modelling one has mastered and never read what comes back, and the work is no longer the student&#x27;s in any sense a degree can certify. Amplification is therefore a practice, not a permission. Asking students to think first is not enough: in a two-experiment study the advantage of prior thinking decayed within a couple of exchanges, and what sustained their sense of ownership, and the novelty and usefulness of what they produced, was being required to carry their own ideas through the collaboration (Guo et al., 2025).</p>
+<p>In a controlled trial in secondary mathematics, students using an unguarded chatbot solved more problems while they had the tool but performed markedly worse once it was removed; a redesigned version that offered hints instead of answers largely avoided the decline (Bastani et al., 2025). How a tool is governed alters its educational effects.</p>
+<p>The consequences depend, then, on both the timing and the manner of use. Research on cognitive engagement ranks those modes: receiving material passively is weakest, manipulating what is given is better, and the deepest learning comes from generating something beyond it (Chi &amp; Wylie, 2014). GenAI may support learning where students keep responsibility for directing, evaluating, and revising its output, and erode it where unguarded use invites them to delegate the very thinking they are meant to learn (Fan et al., 2025; Vendrell &amp; Johnston, 2026). In a trial across ten courses, students given automated assistance came to rely on it rather than learn from it, and prompting them to self-regulate did not fully substitute for it once withdrawn, an effect produced by a system that was not even generative (Darvishi et al., 2024). Permission alone cannot establish whether use supports learning or displaces the capacity being formed.</p>
+<p>Two capacities govern that responsibility. Evaluative judgement determines the quality of work (Bearman et al., 2024); metacognitive self-regulation decides when reliance on a tool supports capacity formation and when it undermines it, though whether it can be taught directly remains contested (Darvishi et al., 2024; Sweller &amp; Paas, 2017). Both are disciplinarily situated, and the disposition they support transfers, but neither automatically nor often (S. M. Barnett &amp; Ceci, 2002).</p>
+<p>The movement this paper proposes is meant to form two things: the domain capacity a course is about, and a higher-order capacity to use a generative tool as amplification without surrendering one&#x27;s judgement to it: to frame the problem, steer the tool, interrogate what it returns, reappropriate it until it is genuinely one&#x27;s own, and take responsibility for the result. Most compactly, the formed professional learns to offload the doing while keeping the owning, which includes knowing when the doing itself must not be offloaded. We call this the meta-capacity. Its two parts stand differently: the first, that a collaboration can be designed to keep the student&#x27;s own thinking in the loop, has experimental support, though within single sessions and with ownership selfreported (Guo et al., 2025); the second, that a graduate will know when the doing must not be offloaded in work no programme observes, is a claim about transfer, taken up among the limits.</p>
+<p>What is at stake when formation fails is not, at bottom, economic. The worry that graduates can only do what the tool does for anyone for free measures them against the tool on its own terms.</p>
+<p>Where curriculum thinking is fragmented across disciplines, normative questions about the kind of person an education forms become hard to pose, and a market model of the individual settles in as the default (Wheelahan &amp; Moodie, 2021). The deeper stake is the profile a degree certifies, and that profile has never been only cognitive. The curriculum literature has long said as much: a curriculum forms identities across three domains, knowledge, action and self, and the weight each carries is part of what distinguishes one field&#x27;s degree from another&#x27;s (R. Barnett et al., 2001). The professional a university claims to form also cares about the work and the people who receive it, stays present to a task rather than absenting himself or herself from it (Crawford, 2015), and answers personally for what goes out under his or her name (Kaebnick et al., 2023). These dispositions form in the same soil as judgement: in doing the work oneself. In the professionalethics literature that judgement is precisely what integrates a practitioner&#x27;s knowledge, concern for the work, and sense of professional identity, rather than one competence standing beside them (KristjaJ nsson, 2024). A student who hands the work to a tool before the capacity is formed forgoes not only the skill but the formation of the person who cares about, and answers for, its exercise; the debt is cognitive, affective, and moral at once. The forming-versus-offloading criterion is stated cognitively because that is what a programme can most readily verify and enforce. Stating it that way does not confine what is at stake to the cognitive: to decide where a generative tool enters a formation is to decide what kind of professional a degree sends out, and that is a formative and ethical decision before it is an administrative one.</p>
+<h3>What the Curriculum Tradition Already Knows About Sequencing</h3>
+<p>The curriculum-sequencing and instructional-design tradition has known for decades that complex capacities form through deliberately ordered support. The gradual release of responsibility hands work over as the learner becomes capable of performing it unaided (Pearson &amp; Gallagher, 1983); cognitive apprenticeship makes disciplinary practice visible, models it, and progressively transfers it to the learner (Collins et al., 1989). The framework proposed below borrows this tradition&#x27;s level of analysis and inverts its most familiar movement. Scaffolding and the gradual release of responsibility withdraw support so that the learner ends up working unaided; the design developed below withholds a tool so that a capacity can form, then reintroduces it, so that the learner ends up working augmented. And where scaffolding is faded on the instructor&#x27;s judgement, course by course, the withholding here is decided by an explicit criterion of forming versus offloading, and owned above the individual course. That level is not new ground. Designing backward from the outcomes a degree certifies, and aligning teaching and assessment to them, is established at programme as well as course scale (Biggs &amp; Tang, 2011; Wiggins &amp; McTighe, 2005).</p>
+<p>What that apparatus does not specify is whether the work that forms a capacity is the student&#x27;s own or the tool&#x27;s.</p>
+<h3>Why Permission Scales Do Not Settle the Question</h3>
+<p>Universities have responded to generative AI by developing institutional policies and guidelines for its use in teaching and assessment (Russell Group, 2023), and the literature increasingly rejects both complete prohibition and unrestricted permission in favour of differentiated approaches that determine when and how students may use it (Curtis, 2025). Three pillars run through the debate: developing students&#x27; AI literacy (UNESCO, 2024); the conditions under which GenAI use should be permitted in assessed work, where permission-tier instruments such as the Artificial Intelligence Assessment Scale are prominent (Perkins et al., 2024); and reforming assessment to develop and protect the forms of judgement GenAI may otherwise displace (Bearman et al., 2024; Lodge et al., 2023).</p>
+<p>The debate over whether a tool builds or substitutes has been run before. Mathematics education worked it out over calculators across four decades, finding a net favourable record with an instructive exception where sustained use hindered a fluency still forming (Hembree &amp; Dessart, 1986); its national panel drew the line at assessment, recommending that calculators not be used on items designed to assess computational facility (National Mathematics Advisory Panel, 2008).</p>
+<p>Writing technologies tell the same story. Word processing produced a small but real gain in writing quality, largest for the weakest writers, whose remedial classes averaged more than five times the effect of the rest, though that contrast is marginal and does not separate the remedial instruction from the writers receiving it; the meta-analyst read this as motivational, not cognitive, since longer exposure did not produce larger gains (Bangert-Drowns, 1993). Students using a spell-checker corrected four times as many errors, and looked for none it had not flagged (MacArthur et al., 1996).</p>
+<p>Read through the forming-versus-offloading criterion, that record is not a puzzle. Each of these tools offloaded a sub-skill while the capacity the curriculum was forming stayed with the student: the calculator took the arithmetic and not the mathematical reasoning, the word processor took the friction of transcription and not the composing. These are the cases the criterion permits. It says which side of the line a tool falls on, not why a gain appears. The exceptions fall where it says they should: on the capacity itself, and at the moment of its assessment.</p>
+<p>What is new is not the worry but the tool. Generative AI is the first of these that can do the target capacity&#x27;s work. A word processor could never write the essay. The debate is being re-run now as the question of a &#x27;new calculator&#x27; (Simkute et al., 2025), and universities are answering it one instructor at a time.</p>
+<p>Existing university policies largely assign responsibility for GenAI use to individual educators, leaving open who coordinates decisions across courses and what evidence a programme requires before AI-supported work counts as competence. Devolution of this kind is not neutral: institutional ambiguity, as one recent account of AI policy puts it, distributes risk downward, so that individual faculty absorb the labour of navigating what the institution has declined to settle (Santschi, 2026).</p>
+<p>The research literature is organized the same way: a meta-systematic review of AI in higher education sorts the field into teaching and learning, which held 97% of the work, and institutional or administrative services, reached by under 40% (Bond et al., 2024). Its corpus excludes generative AI by design, and its scheme has no category for the programme, which is itself the finding: the level is not yet one the field looks at. The scarcity is wider than this topic: a survey of higher-education curriculum research found theoretical and conceptual work on the undergraduate curriculum relatively rare, leaving standing the questions of what an undergraduate qualification is for and whether curriculum coherence still matters (Krause, 2022).</p>
+<h3>The Programme-Level Governance Gap</h3>
+<p>The framework&#x27;s parts, developed in the next section, can be named here. A programme withholds the generative tool from a capacity that is still forming and restores it once the student can direct it to ends he or she sets, judge what it returns by standards he or she can apply without it, and answer for the result. Which of the two any stretch of work calls for is settled by the forming-versusoffloading criterion. The point of return is the refrain-to-amplify hinge, and the checkpoint is the hard-to-fake test placed there. The programme, not the individual course, is where all of this is set: the governance floor.</p>
+<p>The contribution of this framework is a synthesis, and the neighbouring literature has converged on most of its parts. Assessment scholarship secures evidence of unaided capability at programme level to inform progression (Lodge et al., 2023); permission frameworks graduate access developmentally (Curtis, 2025; Perkins et al., 2024); a criterion of allowable offloading, applied task by task across a credential, is already specified (Dawson, 2020), and unaided capability probes are already designed (Shintani, 2026). What none of them does is own that movement at programme level, with a verified transition at the hinge. That ownership, and the floor that carries it, is what we add. The difference shows in a case programmes meet routinely. A capacity, reading a regression output and saying what it does and does not license, is introduced in one course and relied on in another, taught by a different instructor a semester later. Each may alternate unaided and tool-assisted work coherently, and each may be right about their own stretch: the first has students interpret results unaided, the second lets them work with a tool because its material is harder. Nothing asks whether the capacity formed before the tool arrived, because no one owns the interval between the courses. Securing unaided evidence at a progression decision would catch the failure, but only after both courses had run. Naming the capacity, placing the refrain across both, and putting the checkpoint at the hinge between them is a decision only the programme can make.</p>
+<p>A parallel argument reaches the same boundary from the philosophy of education: contemporary AI can mediate educational practice but cannot itself realize the relations that constitute it, and what it threatens is their displacement (Deng, 2026). That claim holds of the practice as a whole, leaving open where within a programme mediation is benign and where it displaces. The forming-versus-offloading criterion answers at that level, and its answer is positional: whether a tool displaces a formation or extends it turns not on the tool but on where the work sits in the formation of the capacity at issue.</p>
+<p>Of the three policy strands above, assessment reform reaches furthest into programme-level territory. It asks programmes to identify the moments at which students must evidence what they can do without AI, and to secure those instead of every task, since securing everything is unaffordable (Lodge et al., 2023). We take from it the level at which the decision sits, and the reason our checkpoint is graduated rather than applied everywhere. What it does not do is protect the span of formation that leads to the moment of evidence it secures.</p>
+<p>Our framework leans hardest on the permission-tier literature. Its clearest instrument, the AI Assessment Scale (Perkins et al., 2024), arrays generative-AI use from no AI to full AI, asks the educator to select a level by learning outcome, and holds that the levels build capability progressively. The developmental intent is common ground; what differs is who decides, and what gets verified. The scale is applied per assessment, course by course, by the individual educator, where the forming-versus-offloading criterion is owned by the programme as a governance floor; and it fixes a permission rather than carrying the recurring, hard-to-fake test the refrain-to-amplify hinge requires. A recent analysis makes the same point about verification from the side of assessment security (Corbin et al., 2025), classifying the scale as a discursive instrument, one that supports a conversation about AI use rather than structurally constraining it, and quoting the authors of its second version granting that permitting any use of AI effectively permits all use. A hard-to-fake probe is a structural instrument: it changes what a student must be able to do, not what a student is told. Two recent preprints extend the permission-tier approach, one toward sequence (Liu &amp; Levy, 2026) and one toward a governed unit (Shintani, 2026), the second designing probes close to ours. What neither builds is the refrain-then-amplify movement and the transition those probes would test.</p>
+<p>Further neighbours stand close, each on a different dimension. On the capacity itself, the closest is the assessment scholarship on evaluative judgement (Bearman et al., 2024): the capacity to judge the quality of work matters more, not less, under generative AI; using a tool exercises that judgement but does not build it; and it must be built systematically across a whole programme. The logic that a tool can either build a capacity or stand in for it is shared with that scholarship and with the older debates above, and the forming-versus-offloading criterion generalizes it. What that literature does not do is sequence refraining and amplifying as a curriculum&#x27;s organizing movement, place the decision as a governance floor, not a pedagogy, or govern the attentional axis at all. On the criterion, the closest is the assessment literature&#x27;s most programmatic statement of that logic (Dawson, 2020): a programme should specify what cognitive offloading it will allow, task by task and for the credential as a whole, and may permit the offloading of already-mastered lower-order outcomes. Dawson states a criterion and a developmental direction much as we do, but for the security of assessment rather than the protection of formation, and carries neither a refrain phase nor a recurring test that ownership survives the tool&#x27;s return.</p>
+<p>The level of decision is itself contributed by the assessment and competency traditions: capability is built and assessed across whole programmes rather than inside single courses (Bearman et al., 2024; van der Vleuten et al., 2012). Programmatic assessment warns against resting a high-stakes decision on a single point of data, and states one exception: genuine mastery tasks, which may legitimately be high-stakes at a single point and must be certified when they occur (van der Vleuten et al., 2012). The checkpoint&#x27;s non-negotiable is mastery, which places it inside that exception rather than against the rule.</p>
+<p>Closest of all in design is the alternation of AI-free and AI-mediated phases within a course, which protects cognitive ownership (Vendrell &amp; Johnston, 2026). It shares the refrain-then-amplify movement, and the reason for it: work that is still forming a capacity has to be done by the student.</p>
+<p>It does not carry programme ownership of the arrangement, nor a checkpoint verifying that ownership survives the tool&#x27;s reintroduction: its alternation is a pedagogical design within a course, not a criterion-governed floor sequenced across a degree.</p>
+<h3>The Refrain-then-Amplify Framework: A Conceptual Proposal</h3>
+<p>The framework&#x27;s centre is one movement, refrain-then-amplify: for each capacity a programme means to form, the generative tool is withheld while the capacity is forming, and reintroduced, to amplify that capacity, once the student can own what it produces. The refrain-to-amplify hinge is a governance position: the point at which the programme judges a capacity formed enough for the tool to be introduced or return. The checkpoint is the test that sits at that position and reads whether the judgement is warranted: what it verifies is a piece of the professional judgement the degree certifies. The two coincide but are different kinds of thing. Three decisions bind the movement into a design: it is sequenced developmentally across the curriculum, not improvised course by course; each step is decided by the explicit forming-versus-offloading criterion; and the whole arrangement is owned by the programme as a governance floor (Figure 1). The vertical line is the refrain-to-amplify hinge, a governance position; the filled diamond is the hard-to-fake checkpoint placed there, recurring through the amplify phase as a mastery check. The rising line is schematic, not measured; hinges are plural (Figure 2). The framework&#x27;s unit is a stretch of teaching governed as a whole with respect to GenAI and devices, a formation regime: whatever span of work shares a single answer to the question the forming-versus-offloading criterion asks, whether the capacity this work is meant to form is still forming here, so that the work has to be the student&#x27;s own, or is already the student&#x27;s, so that the tool may help carry it. A second-year course on regression modelling (a working example, not a prescription) is not one formation regime but several: the weeks in which students learn to read a coefficient, diagnose a misspecified model, and decide which model a question needs are governed one way; the later weeks, in which they scale a well-understood analysis up to messy real data, another.</p>
+<h3>A Course as an Arc of Formation Regimes</h3>
+<p>A course, then, is an arc of formation regimes that compose freely (Figure 2). Some courses are a single regime; most are a sequence, and the sequences need not be monotonic: a curriculum can refrain, amplify, then refrain again on a harder capacity, sending a student who has learned to own the tool for one task back behind the wall to form the next. What makes the arc developmental is that it is laid down across the programme, not improvised inside a term. This is the level at which the curriculum tradition has always reasoned about continuity, sequence, and the building of complex capability over time (Bruner, 1960; Tyler, 1949; van MerrieN nboer &amp; Kirschner, 2018). The framework adds one organizing decision, the forming-versus-offloading criterion, applied at each step. Decomposing a degree this way is not the granularizing that turns a curriculum into interchangeable units. Where micro-credential logics make credentials stackable, additive, and commutative, so that the order of acquisition stops mattering (Wheelahan &amp; Moodie, 2021), an arc of formation regimes is ordered by construction: refrain precedes amplify, and the sequence is the design.</p>
+<h3>Two Axes, Two Logics</h3>
+<p>Within a formation regime, the programme sets two conditions that follow different logics. The first governs GenAI, and its logic is the refrain-then-amplify movement itself. In the regression course, the early regimes refrain; the later regimes amplify, with students driving an AI assistant to handle scale and routine while they direct the work and answer for the result. The amplify phase is a designed span with its own formative agenda, where framing, steering, and re-appropriating the tool&#x27;s output are taught. Working with the tool reshapes the work and the worker past the hinge as much as before, which is why the checkpoint recurs instead of certifying once. Students remain free to work unaided beyond the governance floor, to reject amplification as a matter of professional identity; where augmented work is a named outcome, they must also show they can own it, tool in hand.</p>
+<p>Devices in the learning environment belong to the same conversation as GenAI in assessed work: where devices sit decides whether a refrain phase exists in practice or only on the syllabus. A university committee reviewing trust in teaching recently recommended a device-free classroom default and named unguarded generative-AI use in the same breath (Yale Committee on Trust in Higher Education, 2026). The second condition governs devices, and its logic is simpler: allow them where they support engaged work, disallow them where they drain attention. What matters is not whether a device is present but whether a channel to something other than the work is open, whether or not the student intends to use it; where engagement and distraction coexist in one activity, the regime weighs which predominates. In-class laptop multitasking lowers comprehension for the multitasker and for peers seated in view of the screen (Sana et al., 2013); logged non-academic use predicts lower performance independently of ability and motivation (Ravizza et al., 2017); and in a large randomized trial, reported in a working paper, collecting phones at the door modestly raised grades, most among the academically vulnerable (Sungu et al., 2025). The evidence establishes the harm, not who decides. Sana and colleagues (2013), who measured the peer effect, reject a blanket ban and prefer an etiquette negotiated course by course; we differ on consistency rather than on evidence, since an arrangement renegotiated in every room is one the student meets differently in every course, and a notification that never arrives needs no resisting. Some students, as the same study notes, rely on a device to work at all, and the closure a regime specifies has to leave that route open. The device-light classroom is a working condition of formation, and the decision should be owned by the programme, not carried by whoever is brave enough to ask.</p>
+<p>Two further conditions apply in every formation regime, whichever phase it is in. The first is the manner of use, and the framework&#x27;s rule is manner before tool: a regime specifies not only whether GenAI is in play but whether the engagement it requires is generative, the student producing something beyond what the tool returned instead of accepting or lightly retouching it (Chi &amp; Wylie, 2014; Guo et al., 2025). The second is the working environment: the medium of the work and whether outside channels are open. Calling GenAI a tool understates what is being fixed here: technology is never a neutral element ordered before or after pedagogy, but mutually shaping with method, purpose and context (Fawns, 2022), and these are systems whose training, defaults, and commercial design settle in advance what they make easy and what they leave effortful. A formation regime that fixed only which tool is allowed would have decided less than it appears to.</p>
+<h3>A Governance Floor, not a Pedagogy</h3>
+<p>The programme owns the framework as a governance floor, not a pedagogy, on one principle: mandate the invariant, reserve the method. The floor fixes what must hold no matter who teaches: that each formation regime is decided by the forming-versus-offloading criterion; that attention is protected for formative work, with channels to anything other than the work closed where formation requires it; and that mastery is verified by a hard-to-fake checkpoint. The reserved space it leaves is not untouched, since fixing the tool, the manner, and the environment already shapes how a class can be taught; the floor&#x27;s claim is that this shaping is bounded and declared rather than left for each instructor to absorb silently.</p>
+<p>The division is old, and the curriculum tradition drew it in much the same place. When Prussian school governance replaced regulation by ordinance with written curriculum guidelines, the earliest was more concerned with what should not be taught than with micromanaging what Accepted in Journal of Curriculum Studies; the published article was substantially revised. Please cite https://doi.org/10.1080/00220272.2026.2779613</p>
+<p>Refrain, then Amplify • Preprint • August 2026 happened in schools; the tradition that grew around them holds the necessary autonomy of teaching among its constitutive commitments, which is why its core has been characterized as restrained teaching (Hopmann, 2007). Klafki (1958 Klafki ( /2015) ) treats it as the desirable form of a guideline that it give basic issues and thematic areas and leave suitable details to the school or the teacher. A floor that withholds a tool and reserves the method is that instrument put to a new question.</p>
+<p>The floor also stops where it does for a reason internal to what education can do. Pedagogical action does not produce formation directly; it establishes the conditions under which formation may occur (Deng, 2026). What a programme can govern is the conditions: whether the tool that would do the work is at hand, whether attention is available, and whether anyone checks.</p>
+<p>Control over a curriculum has several dimensions (selection, sequencing, pacing, evaluation), and a floor need not claim them all. This one claims two: the sequencing of the refrain-then-amplify movement across the arc, and the evaluative criteria the checkpoint sets. Selection, examples, the manner of teaching, and the pacing within a formation regime stay with the instructor. That division should not be mistaken for the deeper one it resembles. Critical curriculum scholarship identifies, as a condition of instrumentalism, the tendency to separate curriculum from pedagogy so that the problem becomes one of how to teach rather than what is taught or how the two are joined (Wheelahan &amp; Moodie, 2021). This framework denies that separation: whether a generative tool does a stretch of work is not a question of method, because it settles whether the capacity forms at all. Governing the tool is curricular. What stays with the instructor is method in a narrower sense than the separation supposes. Those two dimensions decide what a degree certifies, which is why a programme may own them as matters of outcome and integrity while leaving pedagogical decisions to its teachers, compatibly with academic freedom. Programmatic assessment has long defended the same division: high-stakes certification belongs to the programme&#x27;s design, not to any single assessor&#x27;s discretion (van der Vleuten et al., 2012).</p>
+<p>Compatibility in principle is not compatibility in practice, and the evidence on curriculum reform gives little comfort. In a study of one such reform, the stricter the advice became, the more academics defended their territory; prestige purchased exemption, in the judgement that this does not concern us because our education is different, which is exactly the move a floor claiming to hold beneath every course cannot absorb. The reform also redistributed which qualities counted, favouring functional, hierarchical, and hard ones over dialogical, inclusive, and pedagogical, and those holding intellectually and pedagogically ambitious visions of curriculum change were the ones who lost (Annala et al., 2022). We claim no exemption. Mandating few invariants and reserving method bounds the surface over which such a redistribution can operate; it does not abolish it, and a programme adopting this design should expect the pattern.</p>
+<p>A floor of this kind governs students rather than being negotiated with them, which is a real cost, and the objection is paternalism: deciding for students, in their own interest, what they may use. What answers it is the shape of the arrangement rather than its intent: a refrain phase is bounded, its end is announced in advance, and the checkpoint states the terms on which it ends.</p>
+<p>What is withheld is not the choice but its timing. A programme that explains why a formation regime refrains, and what the amplify phase gives back, is asking for an assent it can earn.</p>
+<h3>The Mastery Checkpoint</h3>
+<p>A degree governed this way has several hinges, one for each governed capacity, each carrying its own non-negotiable checkpoint. Past the hinge the checkpoint does a second, lighter duty, recurring as a mastery-preservation check that asks whether ownership survives continued use. Two quiet failures make that worth checking, and the automation literature has named both: a capacity decaying back into dependence, the deskilling irony in which those set to monitor a system that usually works lose the skills needed to catch its failures (Bainbridge, 1983); and a capacity still intact but no longer exercised, its holder&#x27;s attention reallocated under competing demands away from a tool that usually works, a complacency that reaches experts and is not dispelled by telling them it exists (Parasuraman &amp; Manzey, 2010).</p>
+<p>The checkpoint is what makes the governance floor enforceable, and its non-negotiable is mastery: at the end of a formation regime, the student delivers something he or she owns and can defend unaided, knowing its supporting concepts, its evidence, and its weaknesses. The difficulty is that mastery can be performed, and a checkpoint a non-master can perform certifies nothing. The framework therefore specifies, drawing on the assessment scholarship on evaluative judgement and hard-to-outsource assessment (Bearman et al., 2024; Dawson, 2020), a small set of probes, each asking for something hard to fake, and testing hardest not the mechanical execution an assistant handles well but the judgement that goes first when a student hands the task over: whether the solution answers the right problem. Transfer asks the student to perform on a new, unseen variant, which a memoriser cannot; adversarial defence to defend the product and name its weaknesses under live questioning, which a student who merely accepted an output cannot; repair to find and fix a fault seeded into an AI-assisted product, which only someone who understands the work can manage (Figure 3). There is a reason the test must be hard to fake rather than merely unaided. A learner part-way through a difficult concept can reproduce the discourse of a field without yet holding the understanding it expresses, a mimicry the threshold-concepts literature treats as characteristic of that in-between state rather than a failure of effort (Meyer &amp; Land, 2005).</p>
+<p>The risk is not only the learner&#x27;s: assessors are disposed to read formally aligned output as evidence of understanding, a projection that generative tools amplify and that inspecting the finished product alone cannot correct (Bini &amp; Quattrociocchi, 2026). Hard to fake is not yet reliable or fair, and the invariant that mastery be verified requires a probe that is both; how a programme secures that is implementation, not framework.</p>
+<p>An objection runs the other way. Requiring students to demonstrate a capacity under examination can be read as treating them as subjects requiring surveillance rather than as capable of judgement, a concern raised in terms of epistemic justice (Santschi, 2026). A checkpoint whose criterion is declared in advance, and whose purpose is to return a tool rather than to catch a cheat, asks of the student only what the programme has said it will ask. What makes a test an instrument of surveillance is that its grounds are undisclosed.</p>
+<p>The checkpoint is graduated, because recurring live defence of every product is unaffordable in many settings; a programme may vary how heavy it is and how often it recurs, and lighter, devolved forms are legitimate. Graduation is also where a floor can silently fail, so even the lightest form should keep at least one hard-to-fake probe. A checkpoint that decays into recall or self-report looks intact on paper while certifying nothing.</p>
+<p>Because the checkpoint recurs, it absorbs a fact a cohort-level design would miss: formation does not arrive in the same week for everyone. A checkpoint&#x27;s outcome sets the student&#x27;s formation regime, not just a mark: if the student clears it, the tool opens for that capacity; if not, the student keeps working unaided while remediation runs, the return loop of Figure 2. A course absorbs the student-to-student variance through familiar means, a remedial re-probe within the term or reassessment at the next scheduled checkpoint, so that a programme fixes that the checkpoint is passed, not when.</p>
+<h3>The Framework Under Pressure: Two Contested Cases</h3>
+<p>Consider first a degree in which programming with a generative assistant is the stated outcome.</p>
+<p>Here the refrain phase looks perverse: why withhold the very thing the course exists to teach? The answer is that the refrain phase does not build an obsolete craft; it builds the capacity to direct, judge, and own what the machine produces, and that capacity does not form on its own: in one controlled trial (an AI laboratory&#x27;s own researchers reporting, in a preprint, that coding assistance can impair learning), developers who learned an unfamiliar software library with an assistant scored markedly lower on a later unaided comprehension test, worst of all at debugging (Shen &amp; Tamkin, 2026). The owning capacity also includes what the assistant most often misses: judging whether a solution answers the right problem, since these systems tend to tell their users what they want to hear rather than challenge a mistaken brief (Sharma et al., 2024), flipping a correct answer to an incorrect one under user pushback in about one case in seven, across mathematical and medical benchmarks (Fanous et al., 2025). This is why the repair probe matters most here: it finds exactly the capacity the coding trial found most at risk.</p>
+<p>The mirror case is writing in the humanities and social sciences, where refraining is what teaching has always done and amplification carries the risk: a student submits his own draft to an AI&#x27;s critique and folds what it returns into a revision. What makes the result still his? Adversarial defence matters most here. A student who has genuinely re-appropriated a suggestion can defend the argument under live questioning, name where it is weakest, and say why a competing reading is worse; one who pasted in a critique he did not understand cannot (Bearman et al., 2024; Dawson, 2020). Re-appropriation is amplification, not formation: a capacity already built, put to work on something a student without it could neither steer nor defend. The steering is what matters, because ungoverned use pulls writing toward a machine-flavoured sameness, a flattening of individual voice measurable in the texts themselves (Doshi &amp; Hauser, 2024), and at the scale of a whole field narrows the range of topics taken up (Hao et al., 2026).</p>
+<p>Across both cases the governance floor holds and the probes change. That is the disciplinelevel differentiation a survey of 95,513 undergraduates calls for, though it locates the work above the university, with disciplinary societies and accreditors rather than the programme (Chirikov et al., 2026).</p>
+<h3>Conclusion</h3>
+<p>The paper has argued one design. A programme governs generative AI and devices as one question: it sequences a movement of refraining and amplifying across the curriculum, decides each step by the forming-versus-offloading criterion, owns the arrangement as a governance floor, and tests at each hinge, with a hard-to-fake checkpoint, that the capacity has formed before the tool returns.</p>
+<p>What the arrangement protects, across a degree, is the professional judgement the degree claims to form.</p>
+<p>The tools keep moving and the evidence lags them, because what gets measured is the generation before, and that lag runs in the framework&#x27;s favour. The coding trial studied a chatbased assistant, and its authors state their estimate should be read as a lower bound, since agentic tools require even less of the person (Shen &amp; Tamkin, 2026). An assessment designed against an earlier generation of the tool, and rarely revisited, is evidence that the tool has moved and the assessment has not; much current assessment may itself be performable without the capacity it is meant to certify (Curtis, 2025; Dawson, 2020). Against a moving tool the framework offers not a better one-off test but a recurring checkpoint owned at a level the tool&#x27;s advance cannot outflank.</p>
+<p>There are three limits to the framework. First, the recurring checkpoint that makes the floor enforceable is expensive. Graduation relieves the cost, but a resource-constrained programme will keep the minimum: one hard-to-fake probe per formation regime, read student by student.</p>
+<p>Recurring probes also invite coaching, worst for the adversarial defence the writing case leans on, and the mitigations are the programme&#x27;s to design. Much of that expense is time, and it is the least separable from the probe&#x27;s purpose: a programme that automates the reading away has automated away its own evidence. The second limit is that the design asks instructors to teach a practice many are still learning themselves. Teaching well with a new tool is not a skill bolted onto existing craft but a new, situated form of knowledge, and readiness cannot be mandated into being (Mishra &amp; Koehler, 2006); it grows where instructors design with the tool themselves, over time and with support. Reluctance is also not always lag: many UK academics decline these tools in their own scholarly work on grounds they hold deliberately (Watermeyer et al., 2025), and a defensible right to refuse them has now been argued in rights terms (Daly, 2026). The floor mandates invariants rather than personal use of any tool, so it can coexist with such refusal.</p>
+<p>A third limit is the claim the movement itself rests on. The design assumes that a capacity formed unaided, then amplified under supervision, leaves a graduate able to judge for themselves when to refrain, in work no programme observes. That is a claim about transfer, and we have no direct evidence for it. What this design offers instead is a record. The recurring checkpoint asks the same question at intervals, so a programme wrong about the bet meets the evidence in its own students rather than in its graduates. A last caution concerns what happens to a proposal like this one. A floor is easy to read as a ceiling, and an invariant is easy to convert into a form to be filled in; a programme that keeps the checkpoint as a record and stops arguing the criterion will have acquired the apparatus and not the design.</p>
+<p>What a programme decides about these tools determines whether its graduates leave as people who can stand behind what goes out under their names -judge it, defend it, repair it, adapt it -or as people who merely passed it along. The stakes are also unequal. The students who arrive least prepared have the most to lose when the sequence is left to chance. The same literature cuts the other way for those already competent, since support that helps a novice can hinder an expert (Kalyuga et al., 2003); the checkpoint keeps a floor from holding such a student back, because it is passed student by student and a capacity already formed can be shown at once. Ungoverned use exposes everyone: in the trial by Bastani and colleagues (2025), where performance fell once the tool was withdrawn, the effect held across levels of prior ability; and access to technology, absent careful non-technical design, can simply amplify the inequalities a cohort already carries (Rivera Vargas &amp; Cobo RomaníJ , 2020). The amplify phase is where the design gives something back. A formed professional offloads the doing and gains real speed and reach, and what makes the gain defensible is the capacity beneath it, which lets the professional steer what the tool produces and stand behind it. That capacity includes knowing when the work must be done unaided, and the professions already mark such moments. The National Institutes of Health formally prohibits its grant reviewers from delegating their critiques to generative AI (National Institutes of Health, 2023), and journal editors have argued the underlying principle, that some judgements need an agent with moral responsibility standing behind them (Kaebnick et al., 2023). The opening of a new project is the same kind of moment: everything after inherits it. That judgement of when to refrain is the forming-versus-offloading criterion internalized, the graduate now applying unprompted what the programme once applied on the student&#x27;s behalf. Behind that judgement stands the whole profile the refrain phase protected, a formation cognitive, affective, and moral at once.</p>
+<p>What this design protects is a graduate who is autonomous, accountable, and more capable, on terms he or she can defend. The proposal is to hold as one design what universities now hold as three separate conversations, owned where curricular design belongs, at the programme: modest in form, large in consequence.</p>
+<h3>Acknowledgements</h3>
+<p>The authors thank Elisa RodríJ guez for comments on earlier drafts, Macarena Sanhueza for detailed comments on the abstract and for criticism that sharpened the argument, and Andrea Pardo for pointing us to sources that shaped the argument.</p>
+<h3>Funding</h3>
+<p>The first author&#x27;s work was supported by a postdoctoral grant from the Fondo de Ayuda a la InvestigacioJ n (FAI), Universidad de los Andes, Chile.</p>
+<h3>Disclosure of interest</h3>
+<p>No potential conflict of interest was reported by the author(s).</p>
+<h3>Declaration of generative AI use</h3>
+<p>The argument of this manuscript, and the selection of the literature supporting it, are the authors&#x27; own. Some of the authors used a generative AI assistant (Claude Opus 4.8 and 5, Anthropic) between May and August 2026, for literature search, drafting support, and critical feedback; the authors directed that work and rewrote the text across successive revisions. Parts of the manuscript, including parts of the literature review and the general review, were written without these tools. The authors have reviewed every claim, argument, and citation, and answer for each.</p>
+<h3>Author contributions</h3>
+<p>CRediT: Manuel Torres-Sahli: Conceptualization, Investigation, Visualization, Writing -original draft, Project administration. Jorge Blake: Investigation, Writing -review &amp; editing. Ángela Novoa-Echaurren: Investigation, Writing -review &amp; editing. Isabel Pavez: Investigation, Writingoriginal draft, Writing -review &amp; editing.</p>
+<h3>References</h3>
+<p>Annala, J., MaN kinen, M., LindeJ n, J., &amp; Henriksson, J. (2022). Change and stability in academic agency in higher education curriculum reform. Journal of Curriculum Studies, 54(1), 53-69. https://doi.org/10.1080/00220272.2020.1836261</p>
+<p>Bainbridge, L. (1983). Ironies of Automation. Automatica, 19(6), 775-779. https://doi.org/10.1016/0005-1098(83)90046-8</p>
+<p>Bangert-Drowns, R. L. (1993). The Word Processor as an Instructional Tool: A Meta-Analysis of Word Processing in Writing Instruction. Review of Educational Research, 63(1), 69-93. https://doi.org/10.3102/00346543063001069</p>
+<p>Barnett, R., Parry, G., &amp; Coate, K. (2001). Conceptualising Curriculum Change. Teaching in Higher Education, 6(4), 435-449. https://doi.org/10.1080/13562510120078009</p>
+<p>Barnett, S. M., &amp; Ceci, S. J. (2002). When and where do we apply what we learn? A taxonomy for far transfer. Psychological Bulletin, 128(4), 612-637. https://doi.org/10.1037/0033-2909.128.4.612</p>
+<p>Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcí, OT ., &amp; Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), e2422633122. https://doi.org/10.1073/pnas.2422633122</p>
+<p>Bearman, M., Tai, J., Dawson, P., Boud, D., &amp; Ajjawi, R. (2024). Developing evaluative judgement for a time of generative artificial intelligence. Assessment &amp; Evaluation in Higher Education, 49(6), 893-905. https://doi.org/10.1080/02602938.2024.2335321</p>
+<p>Biggs, J. B., &amp; Tang, C. S. (2011). Teaching for quality learning at university: What the student does (4th ed.). McGraw-Hill.</p>
+<p>Bini, G., &amp; Quattrociocchi, W. (2026). Epistemia in the classroom: The problem of evidence of understanding in education in the age of generative AI. AI &amp; Society. https://doi.org/10.1007/s00146-026-03227-y</p>
+<p>Bjork, E. L., &amp; Bjork, R. A. (2011). Making Things Hard on Yourself, but in a Good Way: Creating Desirable Difficulties to Enhance Learning. In M. A. Gernsbacher, R. W. Pew, L. M. Hough, &amp; J. R. Pomerantz (Eds.), Psychology and the Real World: Essays Illustrating Fundamental Contributions to Society (pp. 56-64). Worth Publishers.</p>
+<p>Bond, M., Khosravi, H., de Laat, M., Bergdahl, N., Negrea, V., Oxley, E., Pham, P., Chong, S. W., &amp; Siemens, G. (2024). A meta systematic review of artificial intelligence in higher education: A call for increased ethics, collaboration, and rigour. International Journal of Educational Technology in Higher Education, 21(1), 4. https://doi.org/10.1186/s41239-023-00436-z</p>
+<p>Bruner, J. S. (1960). The Process of Education. Harvard University Press.</p>
+<p>Chi, M. T. H., &amp; Wylie, R. (2014). The ICAP Framework: Linking Cognitive Engagement to Active Learning Outcomes. Educational Psychologist, 49(4), 219-243. https://doi.org/10.1080/00461520.2014.965823</p>
+<p>Chirikov, I., Smirnov, I., &amp; Kizilcec, R. F. (2026). Generative AI use and misuse call for assessment reform in higher education. Science, 392(6800), 818-820. https://doi.org/10.1126/science.aec5115</p>
+<p>Clark, A., &amp; Chalmers, D. (1998). The Extended Mind. Analysis, 58(1), 7-19. https://doi.org/10.1093/analys/58.1.7</p>
+<p>Collins, A., Brown, J. S., &amp; Newman, S. E. (1989). Cognitive Apprenticeship: Teaching the Crafts of Reading, Writing, and Mathematics. In L. B. Resnick (Ed.), Knowing, Learning, and Instruction: Essays in Honor of Robert Glaser (pp. 453-494). Lawrence Erlbaum Associates.</p>
+<p>Cook, T. (2026). Adults Lose Skills to AI. Children Never Build Them. In Psychology Today. https://www.psychologytoday.com/us/blog/the-algorithmic-mind/202603/adults-lose-skills-to-ai- children-never-build-them</p>
+<p>Corbin, T., Dawson, P., &amp; Liu, D. (2025). Talk is cheap: Why structural assessment changes are needed for a time of GenAI. Assessment &amp; Evaluation in Higher Education, 50(7), 1087-1097. https://doi.org/10.1080/02602938.2025.2503964</p>
+<p>Crawford, M. B. (2015). The world beyond your head: On becoming an individual in an age of distraction. Farrar, Straus and Giroux.</p>
+<p>Curtis, G. J. (2025). The two-lane road to hell is paved with good intentions: Why an all-or-none approach to generative AI, integrity, and assessment is insupportable. Higher Education Research &amp; Development, 44(8), 2151-2158. https://doi.org/10.1080/07294360.2025.2476516</p>
+<p>Daly, T. (2026). Grounding the right to refuse AI chatbot use in higher education. AI and Ethics. https://doi.org/10.1007/S43681-026-01233-W</p>
+<p>Darvishi, A., Khosravi, H., Sadiq, S., GasU evicJ , D., &amp; Siemens, G. (2024). Impact of AI assistance on student agency. Computers &amp; Education, 210, 104967. https://doi.org/10.1016/j.compedu.2023.104967</p>
+<p>Dawson, P. (2020). Defending Assessment Security in a Digital World: Preventing E-Cheating and Supporting Academic Integrity in Higher Education (1st ed.). Routledge. https://doi.org/10.4324/9780429324178</p>
+<p>Deng, Z. (2026). Artificial intelligence and the internal structure of education: Re-reading Dewey through PaN dagogik and Didaktik. Journal of Curriculum Studies, 1-20. https://doi.org/10.1080/00220272.2026.2695210</p>
+<p>Doshi, A. R., &amp; Hauser, O. P. (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. Science Advances, 10(28), eadn5290. https://doi.org/10.1126/sciadv.adn5290</p>
+<p>Ericsson, K. A., Krampe, R. T., &amp; Tesch-RoN mer, C. (1993). The role of deliberate practice in the acquisition of expert performance. Psychological Review, 100(3), 363-406. https://doi.org/10.1037/0033-295X.100.3.363</p>
+<p>FaJ brega, J. (2026). Epistemic Ownership in Human-AI Cognition [Preprint, under review]. ResearchGate. https://doi.org/10.13140/RG.2.2.22173.88807</p>
+<p>Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., &amp; GasU evicJ , D. (2025). Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance. British Journal of Educational Technology, 56(2), 489-530. https://doi.org/10.1111/bjet.13544</p>
+<p>Fanous, A., Goldberg, J., Agarwal, A., Lin, J., Zhou, A., Xu, S., Bikia, V., Daneshjou, R., &amp; Koyejo, S. (2025). SycEval: Evaluating LLM Sycophancy. Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society, 8, 893- 900. https://doi.org/10.1609/aies.v8i1.36598</p>
+<p>Fawns, T. (2022). An entangled pedagogy: Looking beyond the pedagogy-technology dichotomy. Postdigital Science and Education, 4(3), 711-728. https://doi.org/10.1007/s42438-022-00302-7</p>
+<p>Guo, W., Liang, Z., Wang, C., Li, X., Hu, H., Chen, S., Yu, Q., &amp; Zhao, Q. (2025). Student-AI collaborative creative Problem-Solving: The role of human agency. Computers &amp; Education, 239, 105433. https://doi.org/10.1016/j.compedu.2025.105433</p>
+<p>Hao, Q., Xu, F., Li, Y., &amp; Evans, J. (2026). Artificial intelligence tools expand scientists&#x27; impact but contract science&#x27;s focus. Nature, 649(8099), 1237-1243. https://doi.org/10.1038/s41586-025-09922-y</p>
+<p>Hembree, R., &amp; Dessart, D. J. (1986). Effects of Hand-Held Calculators in Precollege Mathematics Education: A Meta-Analysis. Journal for Research in Mathematics Education, 17(2), 83-99. https://doi.org/10.5951/jresematheduc.17.2.0083</p>
+<p>Hopmann, S. (2007). Restrained Teaching: The Common Core of Didaktik. European Educational Research Journal, 6(2), 109-124. https://doi.org/10.2304/eerj.2007.6.2.109</p>
+<p>Kaebnick, G. E., Magnus, D. C., Kao, A., Hosseini, M., Resnik, D., DubljevicJ , V., Rentmeester, C., Gordijn, B., &amp; Cherry, M. J. (2023). Editors&#x27; Statement on the Responsible Use of Generative AI Technologies in Scholarly Journal Publishing. Hastings Center Report, 53(5), 3-6. https://doi.org/10.1002/hast.1507</p>
+<p>Kalyuga, S., Ayres, P., Chandler, P., &amp; Sweller, J. (2003). The expertise reversal effect. Educational Psychologist, 38(1), 23-31. https://doi.org/10.1207/S15326985EP3801_4</p>
+<p>Kapur, M. (2014). Productive Failure in Learning Math. Cognitive Science, 38(5), 1008-1022. https://doi.org/10.1111/cogs.12107</p>
+<p>Klafki, W. (2015). Didaktik analysis as the core of preparation of instruction. In I. Westbury, S. Hopmann, &amp; K. Riquarts (Eds.), Teaching as a reflective practice: The German didaktik tradition (pp. 139-159). Routledge. (Original work published 1958)</p>
+<p>Krause, K.-L. D. (2022). Vectors of change in higher education curricula. Journal of Curriculum Studies, 54(1), 38-52. https://doi.org/10.1080/00220272.2020.1764627</p>
+<p>KristjaJ nsson, K. (2024). Aristotelian practical wisdom (Phronesis) as the key to professional ethics in teaching. Topoi, 43(3), 1031-1042. https://doi.org/10.1007/s11245-023-09974-7</p>
+<p>Liu, J. P., &amp; Levy, R. (2026). Beyond Tool Adoption: A Practical Five-Stage Developmental Continuum for AI Literacy in Higher Education [Preprint]. arXiv. https://doi.org/10.48550/ARXIV.2606.00038</p>
+<p>Lodge, J. M., Howard, S., Bearman, M., &amp; Dawson, P. (2023). Assessment reform for the age of artificial intelligence (p. 12). Tertiary Education Quality and Standards Agency (TEQSA), Australia. https://www.teqsa.gov.au/sites/default/files/2023-09/assessment-reform-age-artificial-intelligence- discussion-paper.pdf</p>
+<p>MacArthur, C. A., Graham, S., Haynes, J. B., &amp; De La Paz, S. (1996). Spelling Checkers and Students with Learning Disabilities: Performance Comparisons and Impact on Spelling. The Journal of Special Education, 30(1), 35-57. https://doi.org/10.1177/002246699603000103</p>
+<p>Meyer, J. H. F., &amp; Land, R. (2005). Threshold concepts and troublesome knowledge (2): Epistemological considerations and a conceptual framework for teaching and learning. Higher Education, 49(3), 373- 388. https://doi.org/10.1007/s10734-004-6779-5</p>
+<p>Mishra, P., &amp; Koehler, M. J. (2006). Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge. Teachers College Record: The Voice of Scholarship in Education, 108(6), 1017-1054. https://doi.org/10.1111/j.1467-9620.2006.00684.x National Institutes of Health. (2023). The Use of Generative Artificial Intelligence Technologies is Prohibited for the NIH Peer Review Process (Notice No. NOT-OD-23-149). https://grants.nih.gov/grants/guide/notice- files/NOT-OD-23-149.html National Mathematics Advisory Panel. (2008). Foundations for Success: The Final Report of the National Mathematics Advisory Panel. https://files.eric.ed.gov/fulltext/ED500486.pdf</p>
+<p>Parasuraman, R., &amp; Manzey, D. H. (2010). Complacency and Bias in Human Use of Automation: An Attentional Integration. Human Factors, 52(3), 381-410. https://doi.org/10.1177/0018720810376055</p>
+<p>Pearson, P. D., &amp; Gallagher, M. C. (1983). The instruction of reading comprehension. Contemporary Educational Psychology, 8(3), 317-344. https://doi.org/10.1016/0361-476X(83)90019-X</p>
+<p>Perkins, M., Furze, L., Roe, J., &amp; MacVaugh, J. (2024). The Artificial Intelligence Assessment Scale (AIAS): A Framework for Ethical Integration of Generative AI in Educational Assessment. Journal of University Teaching and Learning Practice, 21(06). https://doi.org/10.53761/q3azde36</p>
+<p>Plato. (1995). Phaedrus (A. Nehamas &amp; P. Woodruff, Trans.). Hackett Publishing.</p>
+<p>Popenici, S. A. D., &amp; Kerr, S. (2017). Exploring the impact of artificial intelligence on teaching and learning in higher education. Research and Practice in Technology Enhanced Learning, 12(1), 22. https://doi.org/10.1186/s41039-017-0062-8</p>
+<p>Ravizza, S. M., Uitvlugt, M. G., &amp; Fenn, K. M. (2017). Logged in and zoned out: How laptop internet use relates to classroom learning. Psychological Science, 28(2), 171-180. https://doi.org/10.1177/0956797616677314</p>
+<p>Risko, E. F., &amp; Gilbert, S. J. (2016). Cognitive Offloading. Trends in Cognitive Sciences, 20(9), 676-688. https://doi.org/10.1016/j.tics.2016.07.002</p>
+<p>Rivera Vargas, P., &amp; Cobo RomaníJ , C. (2020). Digital learning: Distraction or default for the future. Digital Education Review, (37). https://raco.cat/index.php/DER/article/view/374851</p>
+<p>Russell Group. (2023). Russell Group Principles on the Use of Generative AI Tools in Education. https://russellgroup.ac.uk/media/6137/rg_ai_principles-final.pdf</p>
+<p>Sana, F., Weston, T., &amp; Cepeda, N. J. (2013). Laptop multitasking hinders classroom learning for both users and nearby peers. Computers &amp; Education, 62, 24-31. https://doi.org/10.1016/j.compedu.2012.10.003</p>
+<p>Santschi, S. (2026). Think tasks, not tools: Why AI policy in higher education needs constructive alignment. Teaching in Higher Education, 1-11. https://doi.org/10.1080/13562517.2026.2671391</p>
+<p>Selwyn, N. (2022). Education and technology: Key issues and debates (3rd ed.). Bloomsbury Academic. https://doi.org/10.5040/9781350145573</p>
+<p>Sharma, M., Tong, M., Korbak, T., Duvenaud, D., Askell, A., Bowman, S. R., Durmus, E., Hatfield-Dodds, Z., Johnston, S. R., Kravec, S. M., Maxwell, T., McCandlish, S., Ndousse, K., Rausch, O., Schiefer, N., Yan, D., Zhang, M., &amp; Perez, E. (2024). Towards Understanding Sycophancy in Language Models. The Twelfth International Conference on Learning Representations. https://openreview.net/forum?id=tvhaxkMKAn</p>
+<p>Shen, J. H., &amp; Tamkin, A. (2026). How AI Impacts Skill Formation [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2601.20245</p>
+<p>Shintani, S. A. (2026). AI to Learn 2.0: A Deliverable-Oriented Governance Framework and Maturity Rubric for Opaque AI in Learning-Intensive Domains [Preprint]. arXiv. https://doi.org/10.48550/ARXIV.2604.19751</p>
+<p>Simkute, A., Kewenig, V., Sellen, A., Rintel, S., &amp; Tankelevitch, L. (2025). The New Calculator? Practices, Norms, and Implications of Generative AI in Higher Education [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2501.08864</p>
+<p>Sinha, T., &amp; Kapur, M. (2021). When Problem Solving Followed by Instruction Works: Evidence for Productive Failure. Review of Educational Research, 91(5), 761-798. https://doi.org/10.3102/00346543211019105</p>
+<p>Sungu, A., Choudhury, P. K., &amp; Bjerre-Nielsen, A. (2025). Removing phones from classrooms improves academic performance [Preprint]. Social Science Research Network. https://doi.org/10.2139/ssrn.5370727</p>
+<p>Sweller, J., &amp; Paas, F. (2017). Should self-regulated learning be integrated with cognitive load theory? A commentary. Learning and Instruction, 51, 85-89. https://doi.org/10.1016/j.learninstruc.2017.05.005</p>
+<p>Sweller, J., van MerrieN nboer, J. J. G., &amp; Paas, F. G. W. C. (1998). Cognitive Architecture and Instructional Design. Educational Psychology Review, 10(3), 251-296. https://doi.org/10.1023/A:1022193728205</p>
+<p>Tyler, R. W. (1949). Basic Principles of Curriculum and Instruction. University of Chicago Press.</p>
+<p>UNESCO. (2024). AI competency framework for students. UNESCO. https://doi.org/10.54675/JKJB9835</p>
+<p>van der Vleuten, C. P. M., Schuwirth, L. W. T., Driessen, E. W., Dijkstra, J., Tigelaar, D., Baartman, L. K. J., &amp; van Tartwijk, J. (2012). A model for programmatic assessment fit for purpose. Medical Teacher, 34(3), 205- 214. https://doi.org/10.3109/0142159X.2012.652239</p>
+<p>van MerrieN nboer, J. J. G., &amp; Kirschner, P. A. (2018). Ten Steps to Complex Learning: A Systematic Approach to Four-Component Instructional Design. Routledge.</p>
+<p>Vendrell, M., &amp; Johnston, S.-K. (2026). Scaffolding critical thinking with generative AI: Design principles for integrating large language models in higher education. Computers and Education: Artificial Intelligence, 10, 100572. https://doi.org/10.1016/j.caeai.2026.100572</p>
+<p>Watermeyer, R., Lanclos, D., Phipps, L., Shapiro, H., Guizzo, D., &amp; Knight, C. (2025). Academics&#x27; Weak(ening) Resistance to Generative AI: The Cause and Cost of Prestige? Postdigital Science and Education, 7(4), 1171-1191. https://doi.org/10.1007/s42438-024-00524-x</p>
+<p>Wheelahan, L., &amp; Moodie, G. (2021). Analysing micro-credentials in higher education: A Bernsteinian analysis. Journal of Curriculum Studies, 53(2), 212-228. https://doi.org/10.1080/00220272.2021.1887358</p>
+<p>Wiggins, G. P., &amp; McTighe, J. (2005). Understanding by design (2nd ed.). Association for Supervision and Curriculum Development.</p>
+<p>Yale Committee on Trust in Higher Education. (2026). Report of the Yale Committee on Trust in Higher Education. Yale University. https://president.yale.edu/sites/default/files/2026-04/Report-of-the- Committee-on-Trust-in-Higher-Education.pdf</p>
+<p>Zawacki-Richter, O., MaríJ n, V. I., Bond, M., &amp; Gouverneur, F. (2019). Systematic review of research on artificial intelligence applications in higher education -where are the educators? International Journal of Educational Technology in Higher Education, 16(1), 39. https://doi.org/10.1186/s41239-019-0171-0</p>
+<p>That third conversation is the costly one. An institution that declines to settle the question does not leave it open; it devolves it, course by course, to whoever is teaching. The instructor who withholds a tool a colleague permits defends the difference alone and carries the risk of appearing arbitrary; the one who permits what a colleague withholds cannot know what next year&#x27;s students will already be unable to do. Neither can see the sequence, and neither can bind it. What looks like local autonomy is an institutional decision passed down rather than made. The question underneath is single: does the technology in play serve the formation of a capacity, or do the work in the student&#x27;s place? It should be answered once, where curricular design happens.</p>
+<p>Figure1. The refrain-then-amplify movement for one governed capacity. Across developmental time the programme withholds the generative tool while the capacity is forming (refrain), then restores it once the student can own what it produces (amplify). The vertical line is the refrain-to-amplify hinge, a governance position; the filled diamond is the hard-to-fake checkpoint placed there, recurring through the amplify phase as a mastery check. The rising line is schematic, not measured; hinges are plural (Figure2).</p>
+<p>Figure2. A degree as an arc of formation regimes, with plural hinges. Each lane follows one governed capacity; each segment is one formation regime. Hatched segments are refrain phases, tinted segments amplify phases; each vertical line is that capacity&#x27;s hinge, carrying its checkpoint (filled diamond), with recurring mastery checkpoints (open diamonds) after it. Hinges fall at different points for different capacities, and arcs compose freely, including the non-monotonic arc that returns to refrain at a higher level (bottom lane). A student who does not clear a checkpoint is returned to the refrain phase (dashed loop, top lane). Capacity labels are generic placeholders.</p>
+<p>Figure3. The refrain-or-permit compass: how a programme reasons about one capacity. Walking six steps, one capacity at a time, a curriculum committee decides whether generative AI is withheld or permitted here, and where the checkpoint at the hinge belongs. A capacity still forming, whose work the tool would do, calls for refrain, the single hatched cell; everywhere else the verdict is permit, and permission over a capacity already owned is amplification proper. Where the verdict is refrain, the programme places a nonnegotiable checkpoint at the hinge and schedules it to recur. Rubrics and cut-scores belong to the institutional instrument.</p>
+<p>Accepted in Journal of Curriculum Studies; the published article was substantially revised. Please cite https://doi.org/10.1080/00220272.2026.2779613</p>
+<p>Accepted in Journal of Curriculum Studies; the published article was substantially revised. Please cite https://doi.org/10.1080/00220272.2026.2779613 Refrain, then Amplify • Preprint • August 2026</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

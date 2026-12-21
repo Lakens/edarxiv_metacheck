@@ -155,6 +155,7 @@
   "vz498_v1",
   "w3p2n_v1",
   "wktcr_v1",
+  "wn9t7_v2",
   "wrn5b_v1",
   "wu93c_v1",
   "x38n5_v1",
@@ -180,6 +181,27 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "wn9t7_v2",
+   "title": "Refrain, then Amplify: A Curriculum Framework for Sequencing Generative AI to Form Professional Judgement",
+   "url": "https://osf.io/preprints/edarxiv/wn9t7_v2/",
+   "published": "2026-12-21T21:23:42.673801",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcí, OT ., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), e2422633122. https://doi.org/10.1073/pnas.2422633122",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    },
+    {
+     "reference": "Kaebnick, G. E., Magnus, D. C., Kao, A., Hosseini, M., Resnik, D., DubljevicJ , V., Rentmeester, C., Gordijn, B., & Cherry, M. J. (2023). Editors' Statement on the Responsible Use of Generative AI Technologies in Scholarly Journal Publishing. Hastings Center Report, 53(5), 3-6. https://doi.org/10.1002/hast.1507",
+     "link": "https://pubpeer.com/publications/2FB3CAB14EED6553DC940189361468",
+     "note": "1 comment on PubPeer (by Entoloma pamelae)"
+    }
+   ]
+  },
   {
    "id": "t769k_v1",
    "title": "From Information Scarcity to Friction Scarcity: The Educator’s Role in Higher Education in the Age of Generative AI",
