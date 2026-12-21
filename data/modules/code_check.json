@@ -85,6 +85,7 @@
   "h982u_v1",
   "hb9u8_v1",
   "hd6e8_v2",
+  "hk3g8_v1",
   "hmqpy_v1",
   "hpfj8_v1",
   "hu49z_v1",
@@ -173,6 +174,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "hk3g8_v1",
+   "title": "Most U.S. Public College and Local Government Home Pages Fail an Automated Accessibility Check: Title II Readiness Index, Cycle 1 (TRI-2026-01)",
+   "url": "https://osf.io/preprints/edarxiv/hk3g8_v1/",
+   "published": "2026-12-21T18:37:15.180374",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 4 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
   {
    "id": "rwj84_v1",
    "title": "Are Large Language Models Method Actors? Adding Flair, Lesson Adherence and Adaptive Repertoire to Automated Pedagogy",
