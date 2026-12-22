@@ -184,6 +184,7 @@
   "xr7k6_v1",
   "xsv5g_v1",
   "xt5dm_v1",
+  "y3esh_v1",
   "y3m28_v1",
   "y3vka_v1",
   "y7hpj_v1",
@@ -396,6 +397,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 21 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  23 files could not be downloaded, so the checks did not see them.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in 03a_bayesian_network_setup.R, 03b_bayesian_model.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "y3esh_v1",
+   "title": "Where does structure help? A retrospective benchmark of municipal and grade-level school enrollment forecasts in Colombia, with a preregistered prospective test",
+   "url": "https://osf.io/preprints/edarxiv/y3esh_v1/",
+   "published": "2026-11-07T20:03:22.531017",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 3 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

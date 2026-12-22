@@ -184,6 +184,7 @@
   "xr7k6_v1",
   "xsv5g_v1",
   "xt5dm_v1",
+  "y3esh_v1",
   "y3m28_v1",
   "y3vka_v1",
   "y7hpj_v1",
@@ -1902,6 +1903,23 @@
     }
    ],
    "scripts": 21
+  },
+  {
+   "id": "y3esh_v1",
+   "title": "Where does structure help? A retrospective benchmark of municipal and grade-level school enrollment forecasts in Colombia, with a preregistered prospective test",
+   "url": "https://osf.io/preprints/edarxiv/y3esh_v1/",
+   "published": "2026-11-07T20:03:22.531017",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "figuras_datos.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "figuras_datos.py: error: the following arguments are required: --bench, --panel, --salida, --unidad",
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
   }
  ]
 }

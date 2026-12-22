@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-22T00:43:23.518638",
  "backfill_day": "2026-11-06",
- "backfill_sent": 118,
+ "backfill_sent": 119,
  "queue": [
-  {
-   "id": "y3esh_v1",
-   "published": "2026-11-07T20:03:22.531017",
-   "source": "older"
-  },
   {
    "id": "hdf78_v1",
    "published": "2026-11-07T19:57:53.473361",
@@ -208,7 +203,7 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-22T06:52:20+00:00",
+ "older_sent_at": "2026-12-22T07:56:53+00:00",
  "not_stored": {},
  "restarts": {}
 }
