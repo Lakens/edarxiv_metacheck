@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "gt3sw_v1",
+   "base_id": "gt3sw",
+   "version": 1,
+   "title": "Presence Reallocation in Online Learning: A Monte Carlo Study of Explainable AI Feedback and Social Presence",
+   "authors": [
+    "Jean Baptiste MBANZABUGABO"
+   ],
+   "published": "2026-12-22T00:29:27.998023",
+   "url": "https://osf.io/preprints/edarxiv/gt3sw_v1/",
+   "checked": "2026-12-22T00:33:45+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "green",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "green",
+    "codebook_check": "yellow",
+    "scale_check": "yellow",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "6wg89_v2",
    "base_id": "6wg89",
    "version": 2,

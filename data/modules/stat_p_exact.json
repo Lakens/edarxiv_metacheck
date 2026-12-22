@@ -88,6 +88,7 @@
   "fs7em_v1",
   "fwzq7_v1",
   "g42np_v1",
+  "gt3sw_v1",
   "gva2t_v1",
   "gz7th_v1",
   "h24ne_v1",
@@ -190,6 +191,27 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "gt3sw_v1",
+   "title": "Presence Reallocation in Online Learning: A Monte Carlo Study of Explainable AI Feedback and Social Presence",
+   "url": "https://osf.io/preprints/edarxiv/gt3sw_v1/",
+   "published": "2026-12-22T00:29:27.998023",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 14 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "For each estimand, model and condition, the study recorded mean estimate, bias, relative bias (bias / true value), root mean squared error (RMSE), coverage of the Wald 95% confidence interval, and empirical power (proportion of replications with p < .05).",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Each point is the proportion of 300 synthetic replications with p < .05 (two-sided) for a true effect of −0.15.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "3jtwc_v1",
    "title": "How many large language models does title–abstract screening need in education? Stages E1 and E2 of a registered transfer test",
