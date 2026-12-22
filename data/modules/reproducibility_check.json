@@ -85,6 +85,7 @@
   "ek6mq_v1",
   "et2vp_v1",
   "f65hd_v1",
+  "f93ze_v1",
   "f9zte_v1",
   "fcb6z_v1",
   "fs7em_v1",
@@ -1807,6 +1808,100 @@
     }
    ],
    "scripts": 7
+  },
+  {
+   "id": "f93ze_v1",
+   "title": "Relative Effectiveness of Gamified Instructional Delivery Modes and Design Components on Student Academic Achievement: A Bayesian Network and Component Network Meta-Analysis",
+   "url": "https://osf.io/preprints/edarxiv/f93ze_v1/",
+   "published": "2026-11-07T20:08:28.990273",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "04e_mode_interaction.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(R2jags) : there is no package called ‘R2jags’",
+     "missing_files": null
+    },
+    {
+     "file": "01_setup_and_load.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pkg, character.only = TRUE) : there is no package called ‘R2jags’",
+     "missing_files": null
+    },
+    {
+     "file": "02a_merge_dependent_measures.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `mutate()`: ℹ In argument: `ind_g = calculate_hedges_g(mean1, sd1, n1, mean2, sd2, n2)`. ℹ In group 1: `studlab = \"Adeniyi_and_Kuku_2020\"`, `treat1 = \"GF2F\"`, `treat2 = \"F2F\"`. Caused by error in `any(is.na(c(mean1, sd1, n1, mean2, sd2, n2))) || (n1 + n2 <= 2)`: ! 'length = 2' in coercion …",
+     "missing_files": null
+    },
+    {
+     "file": "extra1_league_tables.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in relative.effect(mcmc, t1 = treatments[i]) : could not find function \"relative.effect\"",
+     "missing_files": null
+    },
+    {
+     "file": "run_all.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pkg, character.only = TRUE) : there is no package called ‘R2jags’",
+     "missing_files": null
+    },
+    {
+     "file": "03c_consistency_assessment.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "02d_analysis.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : No risk of bias data found.",
+     "missing_files": null
+    },
+    {
+     "file": "04c_meta_regression.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(R2jags) : there is no package called ‘R2jags’",
+     "missing_files": null
+    },
+    {
+     "file": "04a_moderator_data_prep.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'outlier_results' not found",
+     "missing_files": null
+    },
+    {
+     "file": "03e_sensitivity_analyses.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pkg, character.only = TRUE) : there is no package called ‘R2jags’",
+     "missing_files": null
+    },
+    {
+     "file": "04b_interaction_model.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(R2jags) : there is no package called ‘R2jags’",
+     "missing_files": null
+    },
+    {
+     "file": "04d_cnma_analysis.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(R2jags) : there is no package called ‘R2jags’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 21
   }
  ]
 }

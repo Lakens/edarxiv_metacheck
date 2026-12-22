@@ -85,6 +85,7 @@
   "ek6mq_v1",
   "et2vp_v1",
   "f65hd_v1",
+  "f93ze_v1",
   "f9zte_v1",
   "fcb6z_v1",
   "fs7em_v1",
@@ -8500,6 +8501,167 @@
      "column": "answers 899",
      "label": "Empty column",
      "detail": "Column is empty: all 7 values are missing."
+    }
+   ]
+  },
+  {
+   "id": "f93ze_v1",
+   "title": "Relative Effectiveness of Gamified Instructional Delivery Modes and Design Components on Student Academic Achievement: A Bayesian Network and Component Network Meta-Analysis",
+   "url": "https://osf.io/preprints/edarxiv/f93ze_v1/",
+   "published": "2026-11-07T20:08:28.990273",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  17 files could not be downloaded, so the checks did not see them.\n-  We classified 230 files: 137 data, 22 code, 18 documentation, 53 materials.\n-  We found 137 tabular data files and extracted 884 columns from 96 of them.\n-  29 data files were not read. They belong to 2 groups of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata).\n-  7 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  1 R workspace file (`.RData`/`.rda`/`.rds`) contains no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: 01_mcmc_settings.RData.\n-  4 files read as a table but are not a usable rectangular dataset (extra1_league_tables.RData: 100% of columns are free text, not variables; 01_data_loading_report.txt: 100% of columns are free text, not variables; extra1_league_table_full.csv: 100% of columns are free text, not variables; 03c_consistency_assessment.csv: 79% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: extra1_league_tables.RData, 01_data_loading_report.txt, extra1_league_table_full.csv, 03c_consistency_assessment.csv. We ran automated data-quality checks on 884 columns; 14 columns have at least one potential issue (8 columns with numeric values stored as text; 6 columns with no observed values (entirely empty)). 11 R files hold an R object, not a table, so metacheck read a table it found inside them; share the data as CSV: 03c_consistency_results.RData, 03b_bayesian_results.RData, 03a2_study_characteristics.RData, 03d_publication_bias_results.RData, 03e_sensitivity_analyses.RData, 04b_interaction_results.RData, 04c_metareg_results.RData, 05_grade_assessment.RData, 01_raw_data.RData, extra1_league_tables.RData, 02b_effect_sizes.RData.",
+   "findings": [
+    {
+     "file": "02d_risk_of_bias.RData",
+     "column": "impact_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 177 values are missing."
+    },
+    {
+     "file": "02d_risk_of_bias.RData",
+     "column": "multiple_status",
+     "label": "Empty column",
+     "detail": "Column is empty: all 177 values are missing."
+    },
+    {
+     "file": "03d_publication_bias_results.RData",
+     "column": "impact_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 177 values are missing."
+    },
+    {
+     "file": "03d_publication_bias_results.RData",
+     "column": "multiple_status",
+     "label": "Empty column",
+     "detail": "Column is empty: all 177 values are missing."
+    },
+    {
+     "file": "02b_effect_sizes.RData",
+     "column": "impact_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 178 values are missing."
+    },
+    {
+     "file": "02b_effect_sizes.RData",
+     "column": "multiple_status",
+     "label": "Empty column",
+     "detail": "Column is empty: all 178 values are missing."
+    },
+    {
+     "file": "03d_publication_bias_summary.csv",
+     "column": "Result",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"MODERATE EVIDENCE\""
+    },
+    {
+     "file": "03e_sensitivity_summary.csv",
+     "column": "Delta_DIC",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"Reference\""
+    },
+    {
+     "file": "extra1_league_table_simple.csv",
+     "column": "GBLN",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"GBLN\""
+    },
+    {
+     "file": "extra1_league_table_simple.csv",
+     "column": "GF2F",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"GF2F\""
+    },
+    {
+     "file": "extra1_league_table_simple.csv",
+     "column": "GONL",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"GONL\""
+    },
+    {
+     "file": "extra1_league_table_simple.csv",
+     "column": "BLN",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"BLN\""
+    },
+    {
+     "file": "extra1_league_table_simple.csv",
+     "column": "F2F",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"F2F\""
+    },
+    {
+     "file": "extra1_league_table_simple.csv",
+     "column": "ONL",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"ONL\""
+    },
+    {
+     "file": "03c_consistency_results.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `consistency_results$global_dic_metrics` (one of 3 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "03b_bayesian_results.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `bayesian_results$mcmc_results$model$network$data.re` (one of 33 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "03a2_study_characteristics.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `characteristics_results$table_s10` (one of 3 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "03d_publication_bias_results.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `publication_bias_results$data_used` (one of 7 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "03e_sensitivity_analyses.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `sensitivity_analysis_results$raw_metrics` (one of 11 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "04b_interaction_results.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `interaction_results$continent$pairwise_contrasts` (one of 12 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "04c_metareg_results.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `metareg_final$metaregression_results$summary` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "05_grade_assessment.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `grade_results$cinema_table` (one of 6 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "01_raw_data.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `raw_data$moderators` (one of 2 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "extra1_league_tables.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `league_results$full_league` (one of 6 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "02b_effect_sizes.RData",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `effect_size_results$final_effect_sizes` (one of 3 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
     }
    ]
   }

@@ -85,6 +85,7 @@
   "ek6mq_v1",
   "et2vp_v1",
   "f65hd_v1",
+  "f93ze_v1",
   "f9zte_v1",
   "fcb6z_v1",
   "fs7em_v1",
@@ -846,6 +847,22 @@
      "reference": "H. Bastani, O. Bastani, A. Sungu, H. Ge, Ö. Kabakcı, and R. Mariman, \"Generative AI without guardrails can harm learning: Evidence from high school mathemat- ics,\" Proceedings of the National Academy of Sciences, vol. 122, 2025. doi: 10.1073/pnas.2422633122",
      "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
      "note": "1 comment on PubPeer (by Brownea leucantha)"
+    }
+   ]
+  },
+  {
+   "id": "f93ze_v1",
+   "title": "Relative Effectiveness of Gamified Instructional Delivery Modes and Design Components on Student Academic Achievement: A Bayesian Network and Component Network Meta-Analysis",
+   "url": "https://osf.io/preprints/edarxiv/f93ze_v1/",
+   "published": "2026-11-07T20:08:28.990273",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "T. C. Hoffmann, P. P. Glasziou, I. Boutron, R. Milne, R. Perera, D. Moher, D. G. Altman, V. Barbour, H. Macdonald, M. Johnston, S. E. Lamb, M. Dixon-Woods, P. McCulloch, J. C. Wyatt, A.-W. Chan, S. Michie. (2014). Better reporting of interventions: Template for intervention description and replication (TIDieR) checklist and guide. BMJ, 348, g1687. https://doi.org/10.1136/bmj.g1687",
+     "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
+     "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
     }
    ]
   }

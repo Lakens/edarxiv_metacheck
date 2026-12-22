@@ -85,6 +85,7 @@
   "ek6mq_v1",
   "et2vp_v1",
   "f65hd_v1",
+  "f93ze_v1",
   "f9zte_v1",
   "fcb6z_v1",
   "fs7em_v1",
@@ -385,6 +386,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 7 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in rejudge.py, check_thinking.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "f93ze_v1",
+   "title": "Relative Effectiveness of Gamified Instructional Delivery Modes and Design Components on Student Academic Achievement: A Bayesian Network and Component Network Meta-Analysis",
+   "url": "https://osf.io/preprints/edarxiv/f93ze_v1/",
+   "published": "2026-11-07T20:08:28.990273",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 21 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  23 files could not be downloaded, so the checks did not see them.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in 03a_bayesian_network_setup.R, 03b_bayesian_model.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]
