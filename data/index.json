@@ -6264,6 +6264,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "vquj4_v2",
+   "base_id": "vquj4",
+   "version": 2,
+   "title": "Digital Privacy in Education: Surveillance, Data Governance, and Privacy-Respecting Alternatives in Japan and Beyond",
+   "authors": [
+    "Matyas Koszegi"
+   ],
+   "published": "2026-11-07T20:11:37.396166",
+   "url": "https://osf.io/preprints/edarxiv/vquj4_v2/",
+   "checked": "2026-12-22T04:32:09+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
