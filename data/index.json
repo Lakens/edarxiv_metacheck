@@ -6394,6 +6394,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "hdf78_v1",
+   "base_id": "hdf78",
+   "version": 1,
+   "title": "Sociocognitive Theory Implications for the Assessment on the AI (AoA) Framework",
+   "authors": [
+    "Jaehwa Choi",
+    "Rachel Y. Choi"
+   ],
+   "published": "2026-11-07T19:57:53.473361",
+   "url": "https://osf.io/preprints/edarxiv/hdf78_v1/",
+   "checked": "2026-12-22T09:03:03+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "green",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
