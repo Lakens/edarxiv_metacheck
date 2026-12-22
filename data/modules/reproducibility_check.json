@@ -1418,6 +1418,86 @@
    "scripts": 20
   },
   {
+   "id": "dbm8w_v1",
+   "title": "Linguistic Signals of Proficiency and Sex in Short L2 English Essays: Evidence from ICNALE",
+   "url": "https://osf.io/preprints/edarxiv/dbm8w_v1/",
+   "published": "2026-12-21T18:36:06.356738",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "icnale_rq2_ngram_perm.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "icnale_rq1_ngrams.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "icnale_rq3_withinband.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "icnale_rq3.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "icnale_rq2.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "icnale_rq1_withinarea.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "icnale_features.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "icnale_prepare.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "icnale_rq1.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "icnale_rq3_wordlength.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    }
+   ],
+   "scripts": 11
+  },
+  {
    "id": "et2vp_v1",
    "title": "Do school ICT resources bend the within-school socioeconomic gradient? A two-level test with US PISA 2012",
    "url": "https://osf.io/preprints/edarxiv/et2vp_v1/",
