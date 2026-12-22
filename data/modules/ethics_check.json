@@ -11,6 +11,7 @@
   "2tfp3_v1",
   "349rc_v1",
   "396sf_v1",
+  "3cvts_v2",
   "3e95a_v1",
   "3jtwc_v1",
   "3utak_v1",
@@ -818,6 +819,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "3cvts_v2",
+   "title": "Where Motivation to Learn Science Breaks Down: Closing the Circle in the Synoptic Transfer Framework",
+   "url": "https://osf.io/preprints/edarxiv/3cvts_v2/",
+   "published": "2026-11-07T19:33:20.671235",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]
