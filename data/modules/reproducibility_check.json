@@ -53,6 +53,7 @@
   "8vdme_v2",
   "8xatr_v1",
   "8xjhk_v1",
+  "9cx8n_v1",
   "9j586_v1",
   "9j586_v3",
   "9zn3v_v1",
@@ -2024,6 +2025,30 @@
      "outcome": "needs_a_person",
      "reason": "interactive",
      "message": "slef_reference_analysis.py: error: the following arguments are required: dataset",
+     "missing_files": null
+    }
+   ],
+   "scripts": 2
+  },
+  {
+   "id": "9cx8n_v1",
+   "title": "Priors That Route but Do Not Score: Linking, Prior-Informed Routing, and Fairness in Through-Year Assessment Systems",
+   "url": "https://osf.io/preprints/edarxiv/9cx8n_v1/",
+   "published": "2026-11-07T17:37:23.355274",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "em.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in ty_simulate(seed = 1) : could not find function \"ty_simulate\"",
+     "missing_files": null
+    },
+    {
+     "file": "explore.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in ty_simulate(seed = 1) : could not find function \"ty_simulate\"",
      "missing_files": null
     }
    ],

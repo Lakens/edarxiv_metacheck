@@ -6754,6 +6754,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "9cx8n_v1",
+   "base_id": "9cx8n",
+   "version": 1,
+   "title": "Priors That Route but Do Not Score: Linking, Prior-Informed Routing, and Fairness in Through-Year Assessment Systems",
+   "authors": [
+    "H. Daniel Edi"
+   ],
+   "published": "2026-11-07T17:37:23.355274",
+   "url": "https://osf.io/preprints/edarxiv/9cx8n_v1/",
+   "checked": "2026-12-22T22:05:42+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "red",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

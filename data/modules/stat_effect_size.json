@@ -53,6 +53,7 @@
   "8vdme_v2",
   "8xatr_v1",
   "8xjhk_v1",
+  "9cx8n_v1",
   "9j586_v1",
   "9j586_v3",
   "9zn3v_v1",
@@ -535,6 +536,22 @@
     {
      "sentence": "Condition did not interact with time (OR=0.52, t(131)=-1.68, p=.095), so the gain in FCI did not differ detectably between conditions.",
      "mark": "t(131) = -1.68",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "9cx8n_v1",
+   "title": "Priors That Route but Do Not Score: Linking, Prior-Informed Routing, and Fairness in Through-Year Assessment Systems",
+   "url": "https://osf.io/preprints/edarxiv/9cx8n_v1/",
+   "published": "2026-11-07T17:37:23.355274",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Three interims at t = 0.2, 0.5, 0.8 were reported on a 200 + 10 θ scale, with error from 30-item forms, and the summative was at t = 1.",
+     "mark": "t = 0.2",
      "note": "No effect size reported with this test."
     }
    ]

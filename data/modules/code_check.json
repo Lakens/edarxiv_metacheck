@@ -53,6 +53,7 @@
   "8vdme_v2",
   "8xatr_v1",
   "8xjhk_v1",
+  "9cx8n_v1",
   "9j586_v1",
   "9j586_v3",
   "9zn3v_v1",
@@ -428,6 +429,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 4 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  3 files could not be downloaded, so the checks did not see them.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in slef_reference_analysis.py, slef_reference_analysis.py.\n-  A list of Python packages was found (requirements.txt, requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "9cx8n_v1",
+   "title": "Priors That Route but Do Not Score: Linking, Prior-Informed Routing, and Fairness in Through-Year Assessment Systems",
+   "url": "https://osf.io/preprints/edarxiv/9cx8n_v1/",
+   "published": "2026-11-07T17:37:23.355274",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 2 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (explore.R) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]
