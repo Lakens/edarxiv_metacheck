@@ -162,6 +162,7 @@
   "ujsa6_v1",
   "v47jz_v1",
   "v6nht_v1",
+  "v978s_v1",
   "v9wy7_v1",
   "vcqdm_v1",
   "vdb3y_v4",
@@ -479,6 +480,33 @@
     {
      "sentence": "A sensitivity analysis was conducted for the primary correlational test given the fixed sample size of N = 41. Using a two-tailed test with α = .05, a sample of this size provides approximately 80% power to detect a population correlation of r ≥ .43, a medium-to-large effect, and higher power for the large correlation actually observed (r = .84).",
      "note": "Not found: the software."
+    }
+   ]
+  },
+  {
+   "id": "v978s_v1",
+   "title": "Student Choice Matters: Supplemental Videos in Physics Classroom Instruction",
+   "url": "https://osf.io/preprints/edarxiv/v978s_v1/",
+   "published": "2026-11-07T19:24:11.439464",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 4 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Power curves for the classroom and online cohorts for H1. Power was estimated from 100 simulated datasets per sample size, with the outcome and predictors generated as described in the power analysis section. (a) Classroom cohort, with 7 sessions per participant; at least 107 participants are required to achieve 80% power. (b) Online cohort, with 1 session per participant; at least 460 participants are required to achieve 80% power. The dashed vertical lines mark these sample sizes, and the red dotted line marks the 80% power threshold.",
+     "note": "Not found: the statistical test, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Power curves for the classroom and online cohorts for H1. Power was estimated from 100 simulated datasets per sample size, with the outcome and predictors generated as described in the power analysis section. (a) Classroom cohort, with 7 sessions per participant; at least 107 participants are required to achieve 80% power. (b) Online cohort, with 1 session per participant; at least 460 participants are required to achieve 80% power. The dashed vertical lines mark these sample sizes, and the red dotted line marks the 80% power threshold.",
+     "note": "Not found: the statistical test, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "A simulation was conducted for a longitudinal study (seven sessions, three videos each) to determine the sample size needed for the classroom cohort for H1. The design reflected the nesting of the study, with participants nested within four sections, sections assigned to two teaching assistants, and repeated quiz scores nested within participants. Quiz performance (scored 0-10) modeled against condition, prior knowledge, attention state, and motivation state (expected beta=0.30 based on (Cordova & Lepper, 1996; Patall et al., 2008)). Fixed-effect parameters for choice were set at beta=0.13 (F…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "The same simulation was run for the online cohort, assuming a 0% dropout rate, given recruitment continued until a fixed sample size was reached, and an intercept of 3.5, accounting for the online cohort's less recent exposure to the topics compared to the classroom group. Evaluating 100 simulations per candidate size (ranging from 300 to 600) at alpha=.05 demonstrated that 460 participants would yield 80% statistical power. The model equation and the corresponding power curves are reported in Supplement Section 7, Fig. S1.",
+     "note": "Not found: the statistical test, the effect size, the effect size metric, the software."
     }
    ]
   }

@@ -6556,6 +6556,43 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "v978s_v1",
+   "base_id": "v978s",
+   "version": 1,
+   "title": "Student Choice Matters: Supplemental Videos in Physics Classroom Instruction",
+   "authors": [
+    "Melanie Victoria Adler",
+    "Richard Steinberg",
+    "Teomara Rutherford",
+    "Aimar Silvan",
+    "Nicholas Leotta",
+    "Lucas C. Parra"
+   ],
+   "published": "2026-11-07T19:24:11.439464",
+   "url": "https://osf.io/preprints/edarxiv/v978s_v1/",
+   "checked": "2026-12-22T14:47:22+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "red",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "yellow",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

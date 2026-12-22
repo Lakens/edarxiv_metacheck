@@ -162,6 +162,7 @@
   "ujsa6_v1",
   "v47jz_v1",
   "v6nht_v1",
+  "v978s_v1",
   "v9wy7_v1",
   "vcqdm_v1",
   "vdb3y_v4",
@@ -592,6 +593,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "v978s_v1",
+   "title": "Student Choice Matters: Supplemental Videos in Physics Classroom Instruction",
+   "url": "https://osf.io/preprints/edarxiv/v978s_v1/",
+   "published": "2026-11-07T19:24:11.439464",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 23 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

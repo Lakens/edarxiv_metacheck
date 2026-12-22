@@ -162,6 +162,7 @@
   "ujsa6_v1",
   "v47jz_v1",
   "v6nht_v1",
+  "v978s_v1",
   "v9wy7_v1",
   "vcqdm_v1",
   "vdb3y_v4",
@@ -276,6 +277,55 @@
      "reported_p": 0.015,
      "p_comp": "=",
      "computed_p": 0.0177177232111776,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Results"
+    }
+   ]
+  },
+  {
+   "id": "v978s_v1",
+   "title": "Student Choice Matters: Supplemental Videos in Physics Classroom Instruction",
+   "url": "https://osf.io/preprints/edarxiv/v978s_v1/",
+   "published": "2026-11-07T19:24:11.439464",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "t(92)=-3.32, p<0.001",
+     "sentence": "Lower midterm scores (OR=0.72, t(92)=-3.32, p<0.001), male sex (female: OR=0.26, t(92)=-2.38, p=.017), and higher amotivation (OR=1.11, t(92)=1.97, p=.049) were associated with dropout.",
+     "reported_p": 0.001,
+     "p_comp": "<",
+     "computed_p": 0.00129150175823627,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Complete case versus partial data analysis"
+    },
+    {
+     "test": "t(92)=-2.38, p=.017",
+     "sentence": "Lower midterm scores (OR=0.72, t(92)=-3.32, p<0.001), male sex (female: OR=0.26, t(92)=-2.38, p=.017), and higher amotivation (OR=1.11, t(92)=1.97, p=.049) were associated with dropout.",
+     "reported_p": 0.017,
+     "p_comp": "=",
+     "computed_p": 0.019376409354258,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "Complete case versus partial data analysis"
+    },
+    {
+     "test": "t(92)=1.97, p=.049",
+     "sentence": "Lower midterm scores (OR=0.72, t(92)=-3.32, p<0.001), male sex (female: OR=0.26, t(92)=-2.38, p=.017), and higher amotivation (OR=1.11, t(92)=1.97, p=.049) were associated with dropout.",
+     "reported_p": 0.049,
+     "p_comp": "=",
+     "computed_p": 0.0518455834345486,
+     "decision_error": true,
+     "one_tailed_in_text": false,
+     "section": "Complete case versus partial data analysis"
+    },
+    {
+     "test": "t(491)=1.16, p=.31",
+     "sentence": "The same is true for attentional states (condition: beta=0.003, t(491)=0.21, p=.83; TA: beta=0.02, t(491)=1.13, p=.26 motivation: beta=0.001, t(491)=1.16, p=.31, Fig. 4C; Tables S7 and S8 for the partial and complete case results respectively).",
+     "reported_p": 0.31,
+     "p_comp": "=",
+     "computed_p": 0.246612547507283,
      "decision_error": false,
      "one_tailed_in_text": false,
      "section": "Results"

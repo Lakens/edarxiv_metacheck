@@ -162,6 +162,7 @@
   "ujsa6_v1",
   "v47jz_v1",
   "v6nht_v1",
+  "v978s_v1",
   "v9wy7_v1",
   "vcqdm_v1",
   "vdb3y_v4",
@@ -398,6 +399,137 @@
     {
      "sentence": "Despite the strong relationship reported above, a paired-samples t-test showed that mean scores were lower on the delayed assessment, t(40) = -9.66, p < .001; the mean difference was -9.39 points, 95% CI [-11.35, -7.43].",
      "mark": "t(40) = -9.66",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "v978s_v1",
+   "title": "Student Choice Matters: Supplemental Videos in Physics Classroom Instruction",
+   "url": "https://osf.io/preprints/edarxiv/v978s_v1/",
+   "published": "2026-11-07T19:24:11.439464",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 24 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Lower midterm scores (OR=0.72, t(92)=-3.32, p<0.001), male sex (female: OR=0.26, t(92)=-2.38, p=.017), and higher amotivation (OR=1.11, t(92)=1.97, p=.049) were associated with dropout.",
+     "mark": "t(92) = -3.32",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Lower midterm scores (OR=0.72, t(92)=-3.32, p<0.001), male sex (female: OR=0.26, t(92)=-2.38, p=.017), and higher amotivation (OR=1.11, t(92)=1.97, p=.049) were associated with dropout.",
+     "mark": "t(92) = -2.38",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Lower midterm scores (OR=0.72, t(92)=-3.32, p<0.001), male sex (female: OR=0.26, t(92)=-2.38, p=.017), and higher amotivation (OR=1.11, t(92)=1.97, p=.049) were associated with dropout.",
+     "mark": "t(92) = 1.97",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Intrinsic motivation (OR=1.03, t(92)=1.15, p=0.25) and extrinsic motivation (OR=0.96, t(92)=-1.55, p=0.12) were not.",
+     "mark": "t(92) = 1.15",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Intrinsic motivation (OR=1.03, t(92)=1.15, p=0.25) and extrinsic motivation (OR=0.96, t(92)=-1.55, p=0.12) were not.",
+     "mark": "t(92) = -1.55",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "A one-way ANOVA showed no statistically significant difference between group means at pretest (F(3, 96)=0.50, p=.68).",
+     "mark": "F(3, 96) = 0.50",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For quiz scores in the classroom cohort (Table S3), condition had no statistically significant effect (OR=1.15, t(437)=0.91, p=.36, Fig. 4A).",
+     "mark": "t(437) = 0.91",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was no statistically significant association between outcome and TA (OR=0.91, t(437)=-0.65, p=.52) nor motivation (OR=0.99, t(437)=-1.22, p=.22).",
+     "mark": "t(437) = -0.65",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "There was no statistically significant association between outcome and TA (OR=0.91, t(437)=-0.65, p=.52) nor motivation (OR=0.99, t(437)=-1.22, p=.22).",
+     "mark": "t(437) = -1.22",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The pretest score, reflecting prior knowledge, had a statistically significant positive association with quiz (OR=1.13, t(437)=4.40, p<.001).",
+     "mark": "t(437) = 4.40",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Attention state had no association (OR=0.74, t(435)=-0.80, p=.42).",
+     "mark": "t(435) = -0.80",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For the online experiment, condition had no statistically significant effect on quiz performance (OR=1.02, t(346)=0.23, p=.82, Fig. 5A, Table S12).",
+     "mark": "t(346) = 0.23",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Attention state also did not significantly predict quiz score (OR=1.11, t(346)=0.40, p=.69) nor did motivation state (OR=1.01, t(346)=0.60, p=.55) or the pretest (OR=1, t(346)=-0.05, p=.96).",
+     "mark": "t(346) = 0.40",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Attention state also did not significantly predict quiz score (OR=1.11, t(346)=0.40, p=.69) nor did motivation state (OR=1.01, t(346)=0.60, p=.55) or the pretest (OR=1, t(346)=-0.05, p=.96).",
+     "mark": "t(346) = 0.60",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Attention state also did not significantly predict quiz score (OR=1.11, t(346)=0.40, p=.69) nor did motivation state (OR=1.01, t(346)=0.60, p=.55) or the pretest (OR=1, t(346)=-0.05, p=.96).",
+     "mark": "t(346) = -0.05",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The complete case analysis showed a statistically significant positive effect of condition on final exam performance, consistent with H2 (OR=2.13, t(47)=2.95, p=.005, Fig. 6A, Table S9).",
+     "mark": "t(47) = 2.95",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Performance was not associated with TA (OR=1.07, t(47)=0.29, p=.78).",
+     "mark": "t(47) = 0.29",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Pretest had a statistically significant positive association with performance (OR=1.20, t(47)=3.32, p=.002).",
+     "mark": "t(47) = 3.32",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Amotivation had a statistically significant negative association, (OR=0.90, t(47)=-3.68, p<.001, Fig. 6C), as did extrinsic motivation (OR=0.95, t(47)=-2.97, p=.005, Fig. 6D).",
+     "mark": "t(47) = -3.68",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Amotivation had a statistically significant negative association, (OR=0.90, t(47)=-3.68, p<.001, Fig. 6C), as did extrinsic motivation (OR=0.95, t(47)=-2.97, p=.005, Fig. 6D).",
+     "mark": "t(47) = -2.97",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "STM had no statistically significant association (OR=1.05, t(47)=0.56, p=.58), nor did intrinsic motivation (OR=1.01, t(47)=0.74, p=.46).",
+     "mark": "t(47) = 0.56",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "STM had no statistically significant association (OR=1.05, t(47)=0.56, p=.58), nor did intrinsic motivation (OR=1.01, t(47)=0.74, p=.46).",
+     "mark": "t(47) = 0.74",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For the FCI, the classroom model showed a statistically significant positive association with time (OR=2.99, t(131)=4.67, p<.001, Fig. 6B), indicating overall pre-to-post gains.",
+     "mark": "t(131) = 4.67",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Condition did not interact with time (OR=0.52, t(131)=-1.68, p=.095), so the gain in FCI did not differ detectably between conditions.",
+     "mark": "t(131) = -1.68",
      "note": "No effect size reported with this test."
     }
    ]
