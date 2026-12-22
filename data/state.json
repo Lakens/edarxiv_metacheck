@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-22T00:43:23.518638",
  "backfill_day": "2026-11-06",
- "backfill_sent": 113,
+ "backfill_sent": 114,
  "queue": [
-  {
-   "id": "8fnrh_v1",
-   "published": "2026-11-07T22:49:21.405453",
-   "source": "older"
-  },
   {
    "id": "ta4nv_v1",
    "published": "2026-11-07T20:12:50.098565",
@@ -233,7 +228,7 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-22T01:28:27+00:00",
+ "older_sent_at": "2026-12-22T02:29:35+00:00",
  "not_stored": {},
  "restarts": {}
 }
