@@ -183,6 +183,7 @@
   "yzkg9_v1",
   "z2d89_v1",
   "z79md_v1",
+  "z7acf_v1",
   "zamb3_v1",
   "zguke_v2",
   "ztdj6_v1",
@@ -368,6 +369,22 @@
      "sentence": "Planned comparisons among the three groups resulted in a moderate but non-significant effect between the High Dosage Group and Low Dosage Group t (39) = 1.70, p = .10, g = 0.59, and a significant and large effect when comparing the High Dosage Group and the No Dosage Group t (26) = 2.48, p < .025, g = 0.89.",
      "mark": "t(26) = 2.48",
      "note": "The effect size g = 0.89 does not fit the test. No match under tested assumptions (paired dz, independent equal-n, independent unequal-n range, each also with Hedges' small-sample correction). Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    }
+   ]
+  },
+  {
+   "id": "z7acf_v1",
+   "title": "Does the Exam Score Predict Later Performance? Examination Performance and Delayed Parallel-Form Performance in a Grade 5 Science Classroom in Nepal",
+   "url": "https://osf.io/preprints/edarxiv/z7acf_v1/",
+   "published": "2026-11-07T23:20:14.782914",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Despite the strong relationship reported above, a paired-samples t-test showed that mean scores were lower on the delayed assessment, t(40) = -9.66, p < .001; the mean difference was -9.39 points, 95% CI [-11.35, -7.43].",
+     "mark": "t(40) = -9.66",
+     "note": "No effect size reported with this test."
     }
    ]
   }

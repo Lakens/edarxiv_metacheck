@@ -183,6 +183,7 @@
   "yzkg9_v1",
   "z2d89_v1",
   "z79md_v1",
+  "z7acf_v1",
   "zamb3_v1",
   "zguke_v2",
   "ztdj6_v1",
@@ -297,6 +298,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 1 preregistration.",
+   "findings": []
+  },
+  {
+   "id": "z7acf_v1",
+   "title": "Does the Exam Score Predict Later Performance? Examination Performance and Delayed Parallel-Form Performance in a Grade 5 Science Classroom in Nepal",
+   "url": "https://osf.io/preprints/edarxiv/z7acf_v1/",
+   "published": "2026-11-07T23:20:14.782914",
+   "report_page": true,
+   "light": "info",
+   "summary": "No preregistration links were found.",
    "findings": []
   }
  ]

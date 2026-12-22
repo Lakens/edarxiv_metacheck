@@ -183,6 +183,7 @@
   "yzkg9_v1",
   "z2d89_v1",
   "z79md_v1",
+  "z7acf_v1",
   "zamb3_v1",
   "zguke_v2",
   "ztdj6_v1",
@@ -406,6 +407,21 @@
     {
      "sentence": "Statistical power for the confirmatory model was evaluated following MacCallum et al. (1996). With 360 degrees of freedom at N = 106, the test of close fit has power of approximately .99 to reject an RMSEA of .08 against a null of .05 (α = .05), and the test of not-close fit has power of .91; power of .80 on the former would be reached at N = 59. Power to detect misfit is therefore high, because it rises with degrees of freedom as well as with sample size. The constraint imposed by this sample is on the precision of individual parameter estimates — roughly one case per free parameter — rather…",
      "note": "Not found: the effect size, the software."
+    }
+   ]
+  },
+  {
+   "id": "z7acf_v1",
+   "title": "Does the Exam Score Predict Later Performance? Examination Performance and Delayed Parallel-Form Performance in a Grade 5 Science Classroom in Nepal",
+   "url": "https://osf.io/preprints/edarxiv/z7acf_v1/",
+   "published": "2026-11-07T23:20:14.782914",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "A sensitivity analysis was conducted for the primary correlational test given the fixed sample size of N = 41. Using a two-tailed test with α = .05, a sample of this size provides approximately 80% power to detect a population correlation of r ≥ .43, a medium-to-large effect, and higher power for the large correlation actually observed (r = .84).",
+     "note": "Not found: the software."
     }
    ]
   }
