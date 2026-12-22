@@ -84,6 +84,7 @@
   "edar3_v1",
   "ehmcu_v1",
   "ek6mq_v1",
+  "esmx2_v2",
   "et2vp_v1",
   "f65hd_v1",
   "f93ze_v1",
@@ -399,6 +400,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 198 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "esmx2_v2",
+   "title": "Can Assigned Learner States Be Recovered from Synthetic Tutoring Dialogues? A Factorial Study with SLEF",
+   "url": "https://osf.io/preprints/edarxiv/esmx2_v2/",
+   "published": "2026-11-07T19:32:11.257216",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 178 extracted data columns.",
    "findings": []
   }
  ]
