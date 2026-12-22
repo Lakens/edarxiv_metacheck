@@ -6593,6 +6593,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "qhjgs_v2",
+   "base_id": "qhjgs",
+   "version": 2,
+   "title": "HAIML: A Human-Centered AI Metacognitive Learning Model A Framework for Human Agency and Reflective Learning in the Age of Artificial Intelligence",
+   "authors": [
+    "Catheryn McClellan Reardon"
+   ],
+   "published": "2026-11-07T19:15:16.856797",
+   "url": "https://osf.io/preprints/edarxiv/qhjgs_v2/",
+   "checked": "2026-12-22T16:17:36+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
