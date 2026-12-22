@@ -1,6 +1,39 @@
 {
  "papers": [
   {
+   "id": "ygdsn_v1",
+   "base_id": "ygdsn",
+   "version": 1,
+   "title": "Trustworthy Adaptive Game-Based Learning: A Critical Review of Learner Modelling, Explainable AI, Privacy-Preserving Analytics and Verifiable Credentials",
+   "authors": [
+    "Lubna Kakkengal",
+    "Hassankutty Kiliyamparambil"
+   ],
+   "published": "2026-12-22T00:08:02.278719",
+   "url": "https://osf.io/preprints/edarxiv/ygdsn_v1/",
+   "checked": "2026-12-22T00:11:23+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "green",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "g42np_v1",
    "base_id": "g42np",
    "version": 1,

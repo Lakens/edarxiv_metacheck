@@ -177,6 +177,7 @@
   "y3m28_v1",
   "y3vka_v1",
   "y7hpj_v1",
+  "ygdsn_v1",
   "yzkg9_v1",
   "z2d89_v1",
   "z79md_v1",
@@ -186,6 +187,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "ygdsn_v1",
+   "title": "Trustworthy Adaptive Game-Based Learning: A Critical Review of Learner Modelling, Explainable AI, Privacy-Preserving Analytics and Verifiable Credentials",
+   "url": "https://osf.io/preprints/edarxiv/ygdsn_v1/",
+   "published": "2026-12-22T00:08:02.278719",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "3jtwc_v1",
    "title": "How many large language models does title–abstract screening need in education? Stages E1 and E2 of a registered transfer test",
