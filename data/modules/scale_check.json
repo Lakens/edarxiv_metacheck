@@ -143,6 +143,7 @@
   "stpr9_v1",
   "t4xeb_v1",
   "t769k_v1",
+  "ta4nv_v1",
   "tcdhp_v1",
   "tga4f_v1",
   "tmqdx_v1",
@@ -262,6 +263,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 7 sets of columns that we could not name.",
+   "findings": []
+  },
+  {
+   "id": "ta4nv_v1",
+   "title": "Interpreting EXETAT scores for university admission and international scholarships: comparability across sessions and reference scales",
+   "url": "https://osf.io/preprints/edarxiv/ta4nv_v1/",
+   "published": "2026-11-07T20:12:50.098565",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
    "findings": []
   }
  ]
