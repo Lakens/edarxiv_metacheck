@@ -69,6 +69,7 @@
   "bxt7n_v1",
   "bzmsf_v1",
   "c5spr_v1",
+  "c6n2z_v1",
   "cgyf6_v1",
   "cm438_v1",
   "cuygs_v1",
@@ -871,6 +872,22 @@
      "reference": "T. C. Hoffmann, P. P. Glasziou, I. Boutron, R. Milne, R. Perera, D. Moher, D. G. Altman, V. Barbour, H. Macdonald, M. Johnston, S. E. Lamb, M. Dixon-Woods, P. McCulloch, J. C. Wyatt, A.-W. Chan, S. Michie. (2014). Better reporting of interventions: Template for intervention description and replication (TIDieR) checklist and guide. BMJ, 348, g1687. https://doi.org/10.1136/bmj.g1687",
      "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
      "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
+    }
+   ]
+  },
+  {
+   "id": "c6n2z_v1",
+   "title": "The AI Integrity Crisis: When Artificial Intelligence Challenges What It Means to Earn a Degree",
+   "url": "https://osf.io/preprints/edarxiv/c6n2z_v1/",
+   "published": "2026-11-07T18:51:49.094085",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), 100779. https://doi.org/10.1016/j.patter.2023.100779",
+     "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
+     "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
     }
    ]
   }
