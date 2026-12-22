@@ -151,6 +151,7 @@
   "snawz_v1",
   "snvr4_v1",
   "stpr9_v1",
+  "szk4r_v1",
   "t4xeb_v1",
   "t769k_v1",
   "ta4nv_v1",
@@ -609,6 +610,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 23 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "szk4r_v1",
+   "title": "Measuring Relative Grading Positions: A Network Framework and the Limits of External Validation",
+   "url": "https://osf.io/preprints/edarxiv/szk4r_v1/",
+   "published": "2026-11-07T17:34:36.074885",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

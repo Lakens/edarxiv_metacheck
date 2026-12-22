@@ -1,0 +1,2104 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Measuring Relative Grading Positions:</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Measuring Relative Grading Positions: A Network Framework and the Limits of External Validation">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/szk4r_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/szk4r_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Measuring Relative Grading Positions: A Network Framework and the Limits of External Validation">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Measuring Relative Grading Positions:
+</p>
+<p class="meta">
+2026-12-23 · Metacheck 0.6.1.16
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<a class="count fix" href="#fix"><b>1</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>2</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>13</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="fix">To fix <span class="n">(1)</span></h2>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Effect
+Sizes in t-tests and F-tests</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 1 t-test and/or F-test where effect sizes are not reported.
+Check these tests in the table below, and consider adding effect
+sizes.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We recommend checking the sentences below, and add any missing effect
+sizes.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th></th></tr></thead><tbody><tr><td>The raw-grade component adds little after the score component (t = 0.66, p = .516).</td></tr></tbody></table></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>For metascientific articles demonstrating that effect sizes are often
+not reported:</p>
+<ul>
+<li>Peng, C.-Y. J., Chen, L.-T., Chiang, H.-M., &amp; Chiang, Y.-C.
+(2013). The Impact of APA and AERA Guidelines on Effect Size Reporting.
+Educational Psychology Review, 25(2), 157–209. <a href="doi:%5B10.1007/s10648-013-9218-2" class="uri">doi:[10.1007/s10648-013-9218-2</a>](<a href="https://doi.org/10.1007/s10648-013-9218-2" class="uri">https://doi.org/10.1007/s10648-013-9218-2</a>).</li>
+</ul>
+<p>For educational material on reporting effect sizes:</p>
+<ul>
+<li><a href="https://matthewbjane.quarto.pub/guide-to-effect-sizes-and-confidence-intervals/">Guide
+to Effect Sizes and Confidence Intervals</a></li>
+</ul>
+</details>
+<details>
+<summary>
+All detected and assessed stats
+</summary>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Sentence</th><th>Effect Size</th><th>Reported Test</th><th>Test Type</th><th>d Coherence</th><th>d Assumption</th><th>d Coherence Note</th><th>eta Coherence</th><th>eta Assumption</th><th>eta Coherence Note</th></tr></thead><tbody><tr><td>The raw-grade component adds little after the score component (t = 0.66, p = .516).</td><td data-na="1"></td><td>t = 0.66</td><td>t-test</td><td>indeterminate</td><td>none</td><td>No parseable t(df)=value found.</td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td></tr></tbody></table></div>
+</details>
+</div>
+</details>
+</div>
+<h2 id="improve">To check <span class="n">(2)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>For 1 of 1 paper we could not tell whether it reports data about
+people or animals, and found no ethics statement.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We could not tell whether this paper reports data about people or
+animals: the signs we look for were missing or pointed both ways. If it
+does, it needs an ethics statement, and we found none.</p>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 2 non-significant p values that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<div class="dt-static-wrap"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>Text</th><th>Sentence</th></tr></thead><tbody><tr><td>p = .093 </td><td>After controlling the raw-grade component, the score component’s partial correlation is .367 (p = .093 with 20 degrees of freedom; Fisher interval −.065 to .683), and it raises R² from .110 to .230.</td></tr><tr><td>p = .516</td><td>The raw-grade component adds little after the score component (t = 0.66, p = .516).</td></tr></tbody></table></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</details>
+</div>
+</details>
+</div>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We found no imprecise <em>p</em> values, <em>p</em>-values of exactly
+zero or impossible <em>p</em> values out of 2 detected.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(13)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 45 of 64 references; 19 had no DOI. No references with
+comments in PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 45 of 64 references; 19 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 45 of 64 references; 19 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Course grades are compared across courses even though most courses lack a common external assessment. Networks formed by overlapping student schedules can place courses and course–teacher units on a relative grading scale, but agreement with an external benchmark does not establish accuracy. This paper applies an established additive model of student and course–teacher-unit effects, decomposing the fitted unit effects into course Relative Grading Position Index (RGPI) and teacher-within-course position component (TWCP). Its validation framework distinguishes internal reproducibility, separately estimated convergence, concurrent concordance, and outcome corroboration. An exact coefficient-change identity isolates the adjustment associated with an added benchmark. In one anonymized U.S. public high school (8,192 enrollments, 229 courses, and 310 course–teacher units), course RGPI replicates across disjoint students at median r = .947 and TWCP at .701. Across 23 Advanced Placement (AP) exams, prior-year benchmark discrepancies correlate .462 with current RGPI (Fisher 95% interval .061 to .734). At the teacher level, AP-adjusted and other-course-grade-adjusted calibrations yield similar median agreement with TWCP across disjoint students (.727 and .731). Adding AP to a network-based grade baseline increases median disjoint agreement by .023; the same-student slope ratio is 1.069, with 2.5th–97.5th bootstrap percentiles 0.947 to 1.132. Simulations with known grading offsets show that higher agreement and steeper calibrations can accompany either improved or poorer recovery, including when accuracy and agreement use the same half-sample estimates and when grades are uncapped. The evidence supports diagnostic inquiry on supported, persistent patterns. Grade correction requires an independently justified target and further validation.</p>
+<p>Keywords: relative grading position; external validation; grade-only baselines; coefficient decomposition; fixed effects; Advanced Placement</p>
+<p>A Network Framework and the Limits of External Validation</p>
+<p>Yi Yang theyangs20@gmail.com</p>
+<p>October 2026 | Version 1</p>
+<h3>1 Introduction</h3>
+<p>Course grades summarize classroom performance, shape grade-point averages and recognition, and communicate achievement to families and colleges. Yet grades are locally produced. Courses differ in content, assessment design, expectations, student composition, and instructional context, and teacher-assigned grades combine achievement with effort, completion, and other classroom-valued behaviors (Bowers, 2011; Brookhart, 2015; Brookhart et al., 2016). Grades nonetheless predict later outcomes even where their meaning varies across schools (Allensworth &amp; Clark, 2020). The measurement question is therefore not whether grades are useful but whether their systematic variation across courses can be placed on a transparent relative scale and evaluated with evidence suited to the intended interpretation.</p>
+<p>Most courses lack a common external assessment. Test-based measures of grading standards can be estimated only where appropriate tests are available (Figlio &amp; Lucas, 2004; Gershenson et al., 2024). Grade networks use overlapping student schedules to link courses and course–teacher units on a relative scale. The estimator is established (Section 2); the question addressed here is what an external benchmark contributes to its validation.</p>
+<p>A correlation between a grade-network measure and a benchmark-adjusted grade index can reflect several sources of agreement. Both retain the focal grade difference, and both adjust for student composition. Their association can therefore reflect grading environments, similar composition adjustments, or shared estimation error. The shared-method problem in convergent validation (Campbell &amp; Fiske, 1959) motivates a comparison with grade-only baselines before attributing agreement to the benchmark (Sechrest, 1963).</p>
+<p>This paper addresses that problem in four parts. First, it applies the additive student–course–teacher model with an exact decomposition into course RGPI and TWCP, and reports support and precision where contrasts are identified. Second, informed by the emphasis on interpretations and uses in validity theory (American Educational Research Association et al., 2014; Kane, 2013), it develops an evidence hierarchy that distinguishes internal reproducibility, separately estimated convergence, concurrent concordance, and outcome corroboration. Third, it applies a standard coefficient-change decomposition (Gelbach, 2016) to show exactly how an added benchmark changes each calibrated teacher offset. Together with grade-only baselines, disjoint-student designs, and scale diagnostics, the decomposition separates agreement from scale and from accuracy. Fourth, simulations with known grading offsets and selected precision characteristics calibrated to the school, show which agreement patterns can accompany better or worse recovery. AP scores are the current benchmark implementation, not part of any definition (Figure 1).</p>
+<p>The empirical demonstration uses the same school records as a related study of school-wide grading heterogeneity (Yang, 2026). That study describes dispersion across courses and teachers; the present paper concerns how a signed relative measure should be interpreted and validated. It does not introduce the network estimator or a new sample.</p>
+<p>The paper asks three questions:</p>
+<p>What evidence supports interpreting a grade-network measure of course and teacher-within-course grading position before any external benchmark is used?</p>
+<p>What information does an external benchmark add beyond grade-only baselines estimated on the same records?</p>
+<p>When do changes in agreement or scale after adding a benchmark fail to reveal whether the measure became more accurate?</p>
+<p>Figure 1. Measurement and validation architecture. RGPI and TWCP are defined entirely by the grade network. A benchmark enters only through the validation framework and does not alter the measure’s definition.</p>
+<h3>2 Prior approaches to measuring grading standards</h3>
+<p>Efforts to place grades from different settings on a common scale predate most modern grading research. Central prediction systems treated each secondary school and college as having its own grade scale and estimated scaling constants from students who linked institutions, with test scores as additional predictors (Bloom &amp; Peters, 1961; Lindquist, 1963; Tucker, 1963). Tucker’s formal treatment already noted that the estimated scales depend on how evenly students connect institutions, an early illustration of the support problem that also affects RGPI comparisons. Linn’s (1965) review concluded that such adjustments added little cross-validated predictive accuracy once standardized test scores were included. This paper asks a related question with the conditioning reversed. Linn asked what grade adjustment adds once tests are in the prediction; here the question is what an external test adds once grades are already used for adjustment, and the target is a grading-position measure rather than later academic performance.</p>
+<p>Within a single institution, students who take several courses serve as internal comparators. Within-student comparisons (Goldman &amp; Widawski, 1976; Strenta &amp; Elliott, 1987), additive student-plus-course models (Caulkins et al., 1996), and item response or latent-variable formulations (Johnson, 1997, 2003; Young, 1990) estimate relative course grading without a common test. Young (1993) reviews these methods, and Lei et al. (2003) compare several of them empirically. The additive model remains in use for course-difficulty analysis in higher education (Baucks et al., 2025; Baucks &amp; Wiskott, 2023). The closest secondary-school precedent is Bassiri and Schulz (2003), who fit a Rasch rating scale model to high school course grades. Courses taken by the same students act as common items within a school, and ACT scores act as common items linking schools; the resulting adjusted grade point average predicted first-year college grades better than the unadjusted average.</p>
+<p>A parallel literature on examination comparability asks whether grades in different subjects represent comparable standards. Kelly’s (1976) method, used in Scotland, sets subject adjustments so that candidates obtain, on average, the same grade in each subject as in their other subjects. Subject-pairs analysis and Rasch models extend the same common-examinee logic (Coe, 2007, 2008; Ofqual, 2015). Scottish schools applied the idea internally as “relative ratings,” comparing pupils’ grades in a department with the same pupils’ grades in their other subjects (Munro, 1997). The principal critiques concern non-random subject choice and multidimensional achievement. Korobko et al. (2008) model both explicitly, and Bramley (2016) shows that subject choice alone can make some subjects appear easier. These critiques apply directly to RGPI, whose student effect summarizes a general grade profile rather than subject-specific preparation (Newton, 1997).</p>
+<p>A second line of work measures grading standards against an external test. In U.S. schools, standards are often estimated by relating course grades to the same students’ standardized test scores, either for teachers (Denning et al., 2026; Figlio &amp; Lucas, 2004; Gershenson, 2020; Gershenson et al., 2024) or for schools (Betts &amp; Grogger, 2003; Gershenson, 2018). Related designs compare school-set and central examinations in the Netherlands (Himmler &amp; Schwager, 2013), school and national examinations in Greece (Lavy &amp; Megalokonomou, 2024), and blind and non-blind marking of the same students (Lavy, 2008). Economists have also studied variation in teachers’ grading practices and its consequences for achievement (Bonesrønning, 1999, 2004; Montmarquette &amp; Mahseredjian, 1989) and grade inflation under school competition (Wikström &amp; Wikström, 2005). Measurement research examines why teacher-assigned grades and external tests diverge (Arencibia Alemán et al., 2024; Tyner &amp; Gershenson, 2020; Willingham et al., 2002). In the test-anchored designs, an external assessment helps operationalize the grading standard. Here the roles are reversed: the grade network defines the measure, and a benchmark supplies validation evidence whose independence, timing, and coverage must be stated.</p>
+<p>Two further literatures bear on the teacher layer. In higher education, student fixed effects identify differences in how instructors grade the same students (Bar &amp; Zussman, 2012), and random assignment of students to professors separates instructor effects on contemporaneous and follow-on course performance (Carrell &amp; West, 2010). In psychometrics, many-facet Rasch models estimate rater severity jointly with examinee proficiency and require a connected rating design, the measurement analogue of the network connectivity required here (Linacre, 1989; Myford &amp; Wolfe, 2003). A recent vignette experiment defines teacher leniency as a teacher’s deviation from the mean grade that other teachers assign to the same transcript (Parkes et al., 2026).</p>
+<p>Against this background, the course layer of RGPI is an application of the additive student-plus-course model, and its identification and interpretation problems are long-standing. The contribution here concerns validation. The paper decomposes course and course–teacher effects exactly within one connected model and reports support where contrasts are identified. It states an evidence hierarchy for external benchmarks. Through a coefficient-change identity, grade-only baselines, scale diagnostics, and known-target simulations, it shows what agreement with a benchmark can and cannot establish. To the author’s knowledge, no prior secondary-school study has used a grade-only network to separate teacher-within-course grading positions and then evaluated them against an external benchmark under stated evidence classes.</p>
+<h3>3 The grade network</h3>
+<h3>3.1 Model and decomposition</h3>
+<p>Let i index students, c courses, t teachers, and y school years. The observation is the final percentage grade G for a student in a course–teacher unit, a course taught by a particular teacher in a particular year. The joint additive projection is</p>
+<p>The student effect α summarizes the student’s general grade profile over observed courses; it is not labeled subject-independent ability. The unit effect θ is identified through students who connect units by taking several courses, following connected two-way fixed-effect logic (Abowd et al., 1999; Abowd et al., 2002). The graph structure governs which contrasts are identified and how precisely (Jochmans &amp; Weidner, 2019).</p>
+<p>For course c, let wcty be the enrollment share of unit t. The course component and the teacher-within-course deviation are defined from the same fitted unit effects:</p>
+<p>The decomposition is exact because both layers come from one fitted model. Here, adjusted means conditional on the fitted student grade profiles. Positive values indicate lower adjusted grades relative to the declared network reference; zero is an enrollment-weighted reference, not a standard of correct grading. Within every multi-teacher course the enrollment-weighted mean TWCP is zero. In a single-teacher course TWCP is structurally zero and is not interpreted. Table 1 summarizes the network measures.</p>
+<p>Table 1. Network measures</p>
+<p>These are relative grading-environment measures. Course demands, assessment design, instruction, and subject-specific student strengths may all enter their systematic variation. They do not identify causal teacher strictness, an absolute standard, or an appropriate grade correction. Adding a constant to every grade leaves them unchanged, and disconnected graph components have separate zeros.</p>
+<h3>3.2 Identification, support, and precision</h3>
+<p>Relative fixed effects require a connected student-to-unit graph and a location constraint. A course graph can be connected while its course–teacher graph is not, so connectedness is checked at the estimation level. Connectedness is necessary but not sufficient for precise comparison: thin bridges, small units, and limited overlap make some contrasts uncertain. Each estimate is therefore reported with enrollment, graph component, cluster-robust standard error, and support status. Estimated fixed-effect dispersion is not automatically true heterogeneity, because sampling error inflates plug-in variance and can distort correlations in linked fixed-effects models (Andrews et al., 2008; Kline et al., 2020). Uncertainty clusters score contributions by student and propagates the fitted unit covariance into course and within-course contrasts. These intervals describe estimation uncertainty under the working additive model, not misspecification or endogenous course assignment.</p>
+<h3>4 Validation design</h3>
+<p>The External Benchmark Validation Framework (EBVF) organizes evidence about a network-defined grading-position measure. It specifies the benchmark, comparison population, grade-only baselines, and interpretation supported by each design. RGPI and TWCP are estimated before the benchmark enters; the benchmark-specific EBGI supplies a comparison rather than redefining them.</p>
+<h3>4.1 Benchmark admission and evidence hierarchy</h3>
+<p>A benchmark is admitted only after six properties are documented:</p>
+<p>Construct alignment: which knowledge, skills, and course content are measured, and how they differ from the final grade.</p>
+<p>Timing: whether the score measures prior preparation, concurrent attainment, or later performance.</p>
+<p>Scoring independence: who designed, administered, and scored the assessment, and whether the score entered the course grade.</p>
+<p>Scale and precision: score type, linking, reliability, ceiling and floor effects, and common support.</p>
+<p>Coverage and selection: eligible students and units, participation, missing scores, and the resulting target population.</p>
+<p>Linkage and mapping: verified student, year, course, teacher, and assessment links, including one-to-many relations.</p>
+<p>These properties determine what a benchmark can validate. A common assessment may be closely aligned but locally scored; a state test may be independently scored but only broadly aligned. Standardizing scores does not by itself create a common construct, equal reliability, or a cross-subject mastery scale.</p>
+<p>Table 2 classifies the evidence according to the records and outcomes used. Separately estimated convergence, termed independent convergence in the evidence classification, removes direct reuse of the same student-grade records across the two estimates. It does not imply statistical independence across units or eliminate common selection patterns. Different-year estimates reduce shared-grade dependence but can retain overlapping students, teachers, and institutional practices. Disjoint-student estimation removes overlap in student records within the cohort. Same-student comparisons that share focal grades provide concurrent concordance. These designs address different sources of dependence and should be interpreted together.</p>
+<p>Table 2. Evidence classification for external benchmarks</p>
+<p>Note. No single threshold or correlation establishes validity.</p>
+<h3>4.2 Benchmark-specific grading indices</h3>
+<p>For benchmark b, unit u, and comparison stratum h, the conditional External Benchmark Grading Index (EBGI) comes from a calibration of grades on benchmark information and declared covariates X:</p>
+<p>Positive EBGI means lower grades for students with the same observed benchmark information under the model. Where a common cross-course calibration is not defensible, a narrower discrepancy index standardizes grades and scores in one declared reference population and reverses and centers the unit mean grade-minus-score discrepancy:</p>
+<p>The denominator is the number of benchmark-linked records in the unit and stratum. The centering weights are nonnegative and sum to one across the declared comparison units. The discrepancy index supports association and rank comparisons, not a claim that score points are equated units of mastery across subjects (Newton, 1997).</p>
+<h3>4.3 Grade-only baselines and combined calibrations</h3>
+<p>In the AP implementation, each teacher-level calibration is fitted within a multi-teacher course that maps to one AP exam. Its sign-reversed teacher coefficients form a benchmark or grade-only index, denoted b. The indices and TWCP are centered on fixed full-sample AP-linked enrollment weights, and every comparison uses the same records, centering weights, and supported units across methods. Table 3 lists the calibrations.</p>
+<p>Table 3. Calibration methods and retained information</p>
+<p>The raw other-course mean ignores differences in the grading environments of those other courses. The leave-course-out baseline addresses this: for each focal course the network is refitted without any of its grades, and the resulting student effects become a covariate with a course-specific slope. In disjoint comparisons the covariate is computed solely from the calibration half’s records; in whole-student resamples it is refitted with the resampled weights. Observed-sample and disjoint-half calibrations require at least five linked records per teacher, a full-rank design, and at least one residual degree of freedom; a course that fails any method is excluded from all methods.</p>
+<h3>4.4 The coefficient-change identity</h3>
+<p>Within a course, let G denote either grade-only covariate and B the vector of AP-category indicators, omitting a reference category. For each category, regress its indicator on G and the teacher indicators using the same records and weights, and collect teacher t’s centered auxiliary coefficients in πt. Then where βB are the AP-category coefficients in the combined grade regression.</p>
+<p>This is an omitted-variable coefficient identity (Gelbach, 2016), not a new identification result; Appendix A gives the projection argument. With AP entered linearly, πt reduces to the teacher offset at from regressing AP on G and teacher indicators:</p>
+<p>Equation 6 is the identity for the calibrations reported in this paper, which enter AP as score categories: the change in each teacher’s index is exactly the coefficient-weighted combination ∑k​βkπtk of that teacher’s category-specific outcome offsets. Equation 7 is the identity for a separate calibration that enters AP linearly. The numeric AP-outcome offset reported in Section 6.4 relates the two. Writing sk for the score of category k and s0 for the reference score, it equals at = ∑k​(sk-s0)πtk, a different fixed combination of the same category offsets. The two coincide up to a course-specific factor if the grade coefficients βk are proportional to sk-s0, that is, when grades rise linearly with the AP score. This is a sufficient condition, not a necessary condition in a particular sample. In general, the two combinations need not be proportional. Because β is estimated course by course, that factor also varies across courses, so pooled correlations of the two need not match. The numeric AP-outcome association is therefore a closely related diagnostic of the offsets that drive the categorical adjustment, not an exact restatement of it, and neither is an independent confirmation of the other. Disjoint students do not undo this dependence: the identity holds within the calibration half, while correlation uses the other half’s network estimate.</p>
+<p>In a course with two teachers, every centered teacher-offset vector lies in a one-dimensional contrast space. The categorical change and numeric AP offset are therefore collinear regardless of the grade coefficients; when the numeric vector is nonzero, the change can be expressed as a course-specific multiple of it. That multiple may be negative and differs across courses. If the numeric offset is zero, a nonzero categorical change need not be its finite multiple. Of the 13 AP courses, 10 have two teachers, two have three and one has four. Within-course non-collinearity can arise only in the latter three courses. Pooling can change correlations even among the two-teacher courses because their multipliers differ, so Equations 6–7 do not imply the reported pooled outcome correlations.</p>
+<h3>4.5 Agreement, scale, and accuracy</h3>
+<p>Agreement is correlation with TWCP. Scale is assessed by regressing each calibration index on TWCP and comparing slopes before and after adding AP; the slope ratio exceeds one when the combined index is steeper along the TWCP direction. The root mean squared change in offsets gives a grade-point measure of the adjustment. Accuracy requires a declared target and an independently justified reference. Simulation provides known latent grading offsets; the school application lacks an independent reference identifying the corresponding offsets. Correlation ignores proportional scaling, so adding a component aligned with TWCP can raise agreement while amplifying a distorted offset. The AP outcome association remains observational because AP follows the course and can reflect instruction, preparation, selection, and grading-related expectations.</p>
+<h3>5 Data and implementation</h3>
+<h3>5.1 Setting and records</h3>
+<p>The demonstration uses de-identified administrative records from one U.S. public high school. The grade network covers core-subject course enrollments in 2025–26; AP exam files provide linked course grades and scores for 2024–25 and 2025–26. Conventional letter-grade records with numeric percentages were retained. The analysis excluded 38 in-class-support records, which were separate support-course entries rather than credit-bearing subject grades; one unresolved A-minus record with a zero percentage; and 13 records from one course graded 100 for every student. Four valid percentages above 100 were retained, and each student–course pair is unique (Table 4).</p>
+<p>Table 4. Exclusion flow and analytic support</p>
+<p>The AP teacher comparison contains 1,512 linked records. Its 13 courses have two to four teachers (median two), and AP-linked unit sizes range from 12 to 106 records (median 45). The SD of centered TWCP across these 30 units is 0.885 grade points. AP scores average 4.42 (SD 0.77), and 56.3% are 5.</p>
+<h3>5.2 Network estimation and internal validation</h3>
+<p>The model jointly fits student and course–teacher-unit fixed effects by least squares, with enrollment-centered unit effects. Student-cluster-robust covariance is propagated to reported contrasts; a finite-sample alternative that treats student effects as nested within clusters is also reported because the conventional correction may be conservative (Cameron &amp; Miller, 2015). A reduced student-plus-course model is a sensitivity analysis.</p>
+<p>Internal validation has two parts. Five within-student folds hold out grades and compare student-only, student-plus-course, and student-plus-course–teacher predictions on common held-out records. Next, 100 random half-splits assign whole students to disjoint samples and re-estimate course RGPI, course–teacher RGPI, and TWCP. Course comparisons require at least 20 enrollments overall, 10 in each half, and every original course–teacher unit on both main connected scales. Unit comparisons require at least five records per half; TWCP comparisons additionally require complete multi-teacher courses. For full-sample precision summaries, courses and course–teacher units require at least 20 enrollments, whereas TWCP summaries cover all 135 multi-teacher units. For diagnostic flags, each half supplies its own cluster-robust interval for selection and evaluates selected units in the other half (Table 12).</p>
+<h3>5.3 AP implementation</h3>
+<p>AP provides externally scored, subject-specific outcomes for part of the curriculum. Scores use an ordered 1–5 scale with score-setting procedures intended to maintain standards across forms and years (College Board, n.d.-a, n.d.-b). The scale is nevertheless coarse and ceiling-concentrated in this sample, and it is not treated as a cardinal cross-subject mastery scale.</p>
+<p>At the course level, grades and AP scores are standardized annually over the same mapped exam universe, and the discrepancy EBGI of Equation 5 is computed by exam. The current-year mapping requires one exam per course and one course per exam, yielding 23 exams. Because the prior-year file lacks course identifiers, the analysis assumes that the same exam-to-course relation held in that year. Prior-year EBGI is compared with current RGPI as out-of-year convergence; current-year EBGI is compared with current RGPI only as concurrent concordance. The discrepancy index splits exactly into a negative raw-grade component and a positive score component, so the analysis also reports each component’s association and the score component’s partial association after the raw-grade component.</p>
+<p>At the teacher level, each eligible multi-teacher AP course receives the calibrations in Table 3, with AP entered as score-category indicators. In each of 100 random student partitions, the network is fitted in half A and the calibrations in half B, then the roles are reversed and the two correlations are averaged on the Fisher-z scale. A course is retained only when every teacher has at least five AP-linked records in each half, every calibration has full rank, and the complete within-course contrast is supported in both networks. Partitions retain 10–13 courses and 23–30 units. A fixed-support sensitivity keeps the eight courses and 17 units supported in every partition, leaving nine linearly independent contrasts. Outcome corroboration reverses the criterion: AP score is the outcome in a course-specific model with the grade covariate and teacher indicators.</p>
+<h3>5.4 Uncertainty</h3>
+<p>Uncertainty is reported in several forms, each with a different meaning. Observed same-student estimates summarize the cohort. Disjoint medians and 2.5th–97.5th partition percentiles describe repeated divisions of the same students; partition frequencies are not sampling probabilities. Whole-student bootstrap draws resample complete student profiles and refit the network and every calibration; 500 draws are used for prediction gains and 1,000 for the teacher-level diagnostics, with the centering reference fixed. All 1,000 teacher-level draws identify every original AP unit with full rank and positive residual degrees of freedom; a sensitivity that reapplies the five-record rule within draws retains 957. These are diagnostics of estimated-effect statistics, conditional on the observed school and units, not bias-corrected intervals for latent correlations. The leave-course-out baseline is a covariate construction, not the leave-out variance estimator of Kline et al. (2020). For the 23-exam course comparison, primary summaries are the Fisher interval, a 20,000-draw exam bootstrap, and leave-one-exam-out influence. Fisher intervals and tests use the usual approximate independent-exam calculation; shared students and school context can induce dependence. Exam resampling describes variation over the observed exam panel, not over schools.</p>
+<h3>6 Results</h3>
+<h3>6.1 Network precision and internal reproducibility</h3>
+<p>All 310 course–teacher units form one connected component. The joint model has in-sample RMSE 3.067 and R² = .744. Enrollment-weighted standard deviations are 3.709 grade points for course RGPI, 3.796 for course–teacher RGPI, and 1.061 for TWCP within multi-teacher courses. Among the 135 units in the 54 multi-teacher courses, 91.4% of enrollment-weighted plug-in unit variation lies between courses and 8.6% within them; subtracting estimated sampling variance lowers the TWCP SD to 0.929 and the within-course share to 6.7%. Median conventional cluster-robust standard errors are .554 among 115 supported courses, .628 among 158 supported course–teacher units, and .518 for TWCP; the nested finite-sample alternative multiplies these by 0.914. Conventional intervals exclude zero for 82 courses and 52 TWCP units, as descriptive counts without multiplicity adjustment. Joint and reduced-model course RGPI correlate .999.</p>
+<p>Five-fold prediction covers 8,174 of 8,192 records (99.8%). Student-only RMSE is 5.327; adding course RGPI reduces it to 3.981, and course–teacher RGPI to 3.931 (Table 5). Course RGPI replicates across disjoint halves at median r = .947 over a median 102 supported courses, course–teacher RGPI at .907, and TWCP at .701 over 105 units in 44 courses. The within-course layer is smaller and less stable than the course layer (Figure 2).</p>
+<p>Table 5. Internal validation</p>
+<p>Note. Ranges are 2.5th–97.5th percentiles across partitions or bootstrap draws, as labeled.</p>
+<p>Figure 2. RGPI dispersion and disjoint-student reproducibility. Panel A includes courses with at least 20 enrollments; Panel B includes multi-teacher units. Panel C shows medians and 2.5th–97.5th percentile whiskers across partitions; these are stability ranges, not sampling confidence intervals.</p>
+<h3>6.2 Course-level AP evidence</h3>
+<p>The AP discrepancy index replicates across consecutive school years: across 23 strictly mapped exams, prior- and current-year EBGI correlate .746 (rank .848). The combined prior-year EBGI correlates .462 with current RGPI (rank .579; Fisher interval .061 to .734; exam bootstrap .154 to .760). Leave-one-exam-out estimates range from .397 to .585, and precision weighting gives .642.</p>
+<p>The component decomposition qualifies this association (Figure 3). The prior-year raw-grade component alone correlates .332 with current RGPI; the AP-score component alone correlates .462, which can reflect achievement sorting or exam-scale differences. After controlling the raw-grade component, the score component’s partial correlation is .367 (p = .093 with 20 degrees of freedom; Fisher interval −.065 to .683), and it raises R² from .110 to .230. The raw-grade component adds little after the score component (t = 0.66, p = .516). This decomposition has no student-grade-adjusted comparison, because prior-year AP records lack student identifiers. Current-year EBGI correlates .844 with RGPI, but both contain the same grades and this is concurrent concordance, not independent validation. With national rather than local AP score moments, out-of-year convergence is .415.</p>
+<p>Figure 3. Course-level AP evidence. Panel A shows the prior-year raw-grade component, Panel B the descriptive AP-score component, and Panel C the combined discrepancy EBGI. The score-only association is not validity evidence by itself.</p>
+<h3>6.3 Teacher-level agreement and grade-only baselines</h3>
+<p>In the same-student comparison, TWCP correlates .841 with the raw gap, .964 with the other-course-mean calibration, and .913 with the AP-only calibration; the leave-course-out network baseline reaches .989 (Figure 4). Among the 10 two-teacher courses, AP-adjusted and network contrasts agree in sign in eight. The very high grade-only correlations show how shared records can favor a grade-only comparison just as they can favor a benchmark comparison: the other-course-mean advantage over AP is .051 with the same students, but the median paired advantage across disjoint students is only .002. Disjoint correlations are therefore primary.</p>
+<p>Across disjoint students, median correlations are .599 for the raw gap, .731 for the other-course mean, .727 for AP alone, and .753 for the network baseline. AP improves on the raw gap by a median .139, positive in all 100 partitions. Relative to the other-course mean, the median paired AP difference is −.002, positive in 49 partitions. AP adjustment increases agreement with TWCP relative to raw section means, but does not consistently improve agreement over the other-course-grade calibration across the observed student partitions. Similar median correlations do not establish equivalence between the calibrations. This AP-only comparison differs from the conditional comparison in Section 6.4, which retains the grade baseline when adding AP; the network-baseline increment there is +.023. Internal TWCP replication on the matched AP units is .753. Under a classical parallel-half model its square root would suggest a reference correlation near .87, but that model is not established here.</p>
+<p>Figure 4. Agreement with TWCP across raw, grade-only, and AP calibrations. Circles show median disjoint correlations and bars 2.5th–97.5th partition percentiles, not confidence intervals. Diamonds show same-student correlations. The dashed line marks the leave-course-out network baseline. All methods share support within each partition.</p>
+<p>Table 6 places each external comparison in its evidence class.</p>
+<p>Table 6. External benchmark evidence by class</p>
+<p>Note. The outcome row uses the leave-course-out network baseline. Rank correlations are shown where reported.</p>
+<h3>6.4 The linked adjustment and its scale</h3>
+<p>Adding AP to a retained grade baseline gives combined disjoint correlations of .780 with the other-course mean and .778 with the network baseline. The paired increment falls from .049 to .023 when the network-based grade baseline is retained (Table 7), so part of the apparent increment depends on how grades alone are used. On fixed support, the network-baseline increment is .015 (−.021 to .078). The category identity of Equation 6, and the linear-AP identity of Equation 7 for the separate linear calibration, hold with maximum numerical error below 10⁻¹². The AP outcome correlations use numeric scores: they are .719 and .729 with the same students and .555 and .563 across disjoint students. As Section 4.4 explains, they describe the category offsets that drive the categorical adjustment without restating it exactly, and they are not a second independent validation result.</p>
+<p>Table 7. Conditional AP adjustment and scale diagnostics</p>
+<p>Note. Slopes, ratios, and RMS changes use the same-student calibration; slopes regress each index on TWCP. RMS changes are in grade points. Parentheses contain partition ranges. Increments use paired partitions and need not equal differences of separately reported medians.</p>
+<p>With the network baseline, adding AP makes the fitted slope 6.9% steeper and changes offsets by 0.151 grade points RMS, about 17% of the TWCP SD among AP units. The disjoint ratio is 1.097 (partition range 1.029 to 1.172). These statistics describe the magnitude and direction of the fitted adjustment. They do not determine whether accuracy improved against an independently justified grading target.</p>
+<h3>6.5 Resampling and the AP ceiling</h3>
+<p>Whole-student resampling shifts estimated-effect statistics substantially from their observed values (Table 8). The bootstrap AP outcome correlations have medians of .489 and .474; positive values occur in 993 and 988 of 1,000 draws. Both slope-ratio ranges include one; 80.9% of draws exceed one with the network baseline and 92.1% with the other-course mean. The larger RMS changes under resampling are consistent with the sensitivity of squared-distance statistics to estimation noise. The same-student network-baseline increment is negative in 976 draws, although the paired disjoint median is positive; the two summarize different comparisons. Reapplying the five-record rule within draws retains 957 resamples and gives a network-baseline ratio median of 1.035 (0.948 to 1.135).</p>
+<p>Table 8. Observed estimates and whole-student bootstrap distributions</p>
+<p>Note. All 1,000 draws retain the original units and pass rank and residual-df checks. These are resampling diagnostics of estimated-effect statistics, not bias-corrected confidence intervals. A near-zero endpoint is rounded to .000.</p>
+<p>Because 56.3% of AP scores are 5, the outcome is also replaced by an indicator for scoring 5. The network-baseline correlation is .440 with the same students and .335 (.198 to .452) across disjoint halves; its bootstrap median is .215, with a range that includes negative values. The numeric-score result should be reported with this sensitivity rather than treated as decisive.</p>
+<h3>6.6 Sensitivity</h3>
+<p>Course RGPI is similar under equal rather than enrollment-based teacher weights (r = .999) and under letter-grade rather than percentage outcomes (r = .967). Among the 135 multi-teacher units, the corresponding TWCP correlations are .962 and .965. Department-specific student profiles yield lower agreement: after restricting each department to its largest connected component, pooled correlations with the primary estimates are .832 for courses and .721 for TWCP. These department-specific estimates have separate within-department reference points and do not define a common cross-department scale. Appendix D reports support and mapping sensitivities.</p>
+<h3>7 Simulations with known grading offsets</h3>
+<h3>7.1 Design and calibration</h3>
+<p>Synthetic schools contain 1,300 students taking five to seven of 229 courses; 54 courses have two to four teachers, and 13 are AP courses. The latent grade is 90 plus 3.5 points per SD of general achievement, a course effect (SD 3.6), a centered teacher grading offset, and residual noise; observed grades are capped at 100.5. Stronger students select into AP courses. AP latent outcomes combine general achievement, an exam shift (SD 0.4), and noise (SD 0.7), cut into five categories.</p>
+<p>Selected precision and composition parameters were chosen in a reproducible pilot. The pilot crossed 80 combinations of teacher SD, residual SD, and sorting share, each evaluated in 24 informative-AP schools with five partitions. It selected the setting closest to the school’s matched internal replication, same-student raw-gap agreement, and disjoint mean-grade agreement: teacher SD 1.2, residual SD 2.5, and no sorting. The selection is a finite-grid design choice, not an estimate of the school’s parameters; Appendix B reports its Monte Carlo variability. In independent main seeds, informative-AP schools match internal replication (.766 against .753) and disjoint mean-grade agreement (.757 against .731) closely, but exceed same-student raw agreement (.883 against .841). Table 9 lists the six scenario families.</p>
+<p>Table 9. Simulation scenario families</p>
+<p>In the informative, noise, and two imposed AP–grade families, all section assignments are random. The two sorting-defined families impose at least 40% sorting so that a zero baseline share does not turn their mechanisms off. The imposed AP–grade relationships change AP after grades are generated; they illustrate observable directions, not causal learning or standards models. The main experiment runs 40 schools per family with 10 disjoint partitions each. Within each partition, agreement comes from the disjoint half-sample fits, while slope ratios and accuracy come from full-sample fits restricted to the same complete courses. The statistics therefore share support but not estimates.</p>
+<p>Recovery is scored against a declared target: each section’s centered teacher offset in the uncapped latent grade equation. Observed grades are capped at 100.5, so near the ceiling the observed-grade offset can differ from this target even for a perfect estimator. The simulations therefore supply counterexamples for this target. They do not show which estimator best recovers every reasonable definition of grading position. Section 7.3 repeats the comparison with half-sample estimates and without the cap.</p>
+<h3>7.2 Agreement, scale, and accuracy</h3>
+<p>Table 10 and Figure 5 compare the change in agreement after adding AP to the network baseline with the paired change in recovery of the known offsets. When AP is higher with lower grades, agreement rises slightly (.011) and the slope ratio is 1.11, yet RMSE worsens by a median 7.4% and recovery worsens in 75.0% of schools. This is amplification that an agreement statistic cannot detect. A ratio above one is not specific to it, however. When stronger students sort toward stricter sections, AP adjustment can improve recovery of the declared grading-offset target: with the mean-grade baseline, the ratio is 1.070 and RMSE improves (−0.030) in 82.5% of schools. Even informative AP produces same-student network-baseline ratios between 0.951 and 1.024 at the 10th and 90th percentiles.</p>
+<p>Table 10. Simulation diagnostics using the network baseline</p>
+<p>Note. Medians across 40 schools, each summarized over 10 partitions. Change in r uses the disjoint half-sample fits. Slope ratio, baseline RMSE, and RMSE changes use full-sample fits restricted to the courses supported in each partition; Table B4 gives the half-sample and uncapped versions. RMSE change is combined minus baseline; positive means worse. Percentage changes are computed within each partition and then summarized by medians. The target is the teacher offset in the uncapped latent grade equation; observed grades are capped.</p>
+<p>Sorted hidden composition is a known-target counterexample to treating the network as truth. Adding AP lowers RMSE by 27.1% and worsens recovery in only 5.0% of schools. AP-only agreement with TWCP is .117 lower than the network baseline’s, yet AP-only RMSE against the known offsets is 0.166 grade points lower than the network measure’s. Disagreement with the network can thus accompany better recovery when a systematically sorted skill is missing from other-course grades. Agreement, a positive AP outcome association, and a slope ratio above one therefore do not identify the direction of accuracy change in the school.</p>
+<p>Figure 5. Agreement changes and paired accuracy changes in simulated schools. Each point summarizes one school over 10 partitions. The horizontal coordinate uses the disjoint half-sample fits; the vertical coordinate uses full-sample fits restricted to the same complete courses (Table B4 gives the half-sample version). Points above zero have higher RMSE against the declared target, regardless of agreement. The school has no observed accuracy target and is not plotted. Scenario labels describe imposed relationships and do not classify the school.</p>
+<h3>7.3 Half-sample estimates and uncapped grades</h3>
+<p>Two sensitivities address how the comparison is constructed (Table B4). The first recomputes accuracy from the same half-sample fits that produce the agreement statistics. In each partition, each half’s calibrations and the other half’s TWCP are scored against the known offsets on the same courses, and the two directions are averaged. The second regenerates the same schools without the grade cap, so observed grades equal latent grades; every random draw is unchanged.</p>
+<p>The counterexamples survive both changes. When AP is higher with lower grades, agreement still rises (.011 capped, .010 uncapped). Yet half-sample recovery worsens by a median 10.0% in capped schools and 12.9% in uncapped schools, in 85.0% and 100% of schools respectively. With sorted hidden composition, agreement still falls while half-sample recovery improves by 16.5% (16.9% uncapped), worsening in only 2.5% of schools. AP-only half-sample RMSE also remains 0.077 grade points below the network measure’s. With the mean-grade baseline and stricter sections enrolling stronger students, the half-sample slope ratio is 1.117 and recovery still improves in 75.0% of schools.</p>
+<p>The sensitivity also exposes a precision cost. Half-sample estimates are noisier: for informative AP, the baseline RMSE is 0.530 rather than 0.376. Adding AP categories also adds parameters to every course model. In half samples, adding AP to the network baseline therefore worsens recovery in 75.0% of informative-AP schools and 92.5% of AP-noise schools, against 57.5% in each with full-sample fits. Small accuracy differences in the benign scenarios thus depend on the estimation basis. The scenarios in which agreement and accuracy move in opposite directions do not.</p>
+<h3>8 Interpretation and reporting recommendations</h3>
+<h3>8.1 Interpretation of the evidence</h3>
+<p>The grade network yields a reproducible relative measure in this school. Adding course and course–teacher effects improves held-out grade prediction, and course RGPI replicates strongly across disjoint students (median r = .947). TWCP captures a smaller and less stable component. Its interpretation remains local: it compares course–teacher units within a course and a declared reference population.</p>
+<p>The external evidence is more qualified. At the course level, AP contributes suggestive but imprecise information beyond the raw-grade component. At the teacher level, AP adjustment increases agreement with TWCP over raw section means, but AP alone does not consistently outperform the other-course-grade calibration. The conditional increment also decreases when the retained grade covariate is network-based. This incremental question is related to Linn’s (1965), with the conditioning reversed (Section 2). The coefficient identity locates the benchmark’s algebraic contribution in its adjusted teacher category offsets, weighted by the category coefficients in the grade regression. A positive AP outcome association can reflect preparation, instruction, selection, or expectations. Evidence linking grading practices to achievement elsewhere motivates these interpretations without identifying a mechanism here (Bonesrønning, 2004; Gershenson, 2020). The school data show that adding AP changes estimated grading positions, agreement, and scale; they do not identify whether the change improves accuracy against a grading target.</p>
+<p>The framework permits benchmarks beyond AP. A state assessment could extend coverage, subject to course alignment; a common end-of-course assessment could improve alignment, with scoring independence determined by its design. A pre-course diagnostic would address prior preparation rather than end-of-course attainment. Each benchmark defines a specific comparison and covered population. Agreement across benchmarks on common units would strengthen convergence, while disagreement would identify interpretations requiring closer examination.</p>
+<h3>8.2 Practical applications and evidence requirements</h3>
+<p>The evidence required depends on the proposed interpretation and use (American Educational Research Association et al., 2014; Kane, 2013). Diagnostic review asks whether a pattern warrants investigation; prescribing a correction asks how much a recorded grade should change against a justified standard. Diagnostic screening does not require an observed accuracy target, but it does require supported contrasts, adequate precision, and evidence that a flag is sufficiently stable to merit review. A reproducible flag is a reason to examine assessment practices, not a finding of unfairness. Table 11 distinguishes uses supported by the present evidence from uses requiring additional designs.</p>
+<p>Table 11. Practical applications and evidence requirements</p>
+<p>The present evidence supports piloting diagnostic review on adequately supported units. Prediction and overall split correlations establish aggregate reproducibility; Table 12 examines held-out replication of individual flags and extreme-deviation membership. The results support inquiry into supported persistent patterns, while the lower confirmation and tail-retention rates for TWCP caution against treating a single extreme deviation as a stable label. They do not identify whether a pattern arises from marking, curriculum demands, subject-specific preparation, instruction, or selection. Benchmark agreement supplies additional context, but the school data cannot determine whether adding AP makes the estimates more accurate against an independently established grading target.</p>
+<p>Table 12 selects flags using each discovery half alone: the half-sample 95% interval must exclude zero, and the other half evaluates sign and same-sign interval confirmation. The roles are reversed, and directional rates are averaged within each partition. Median same-sign persistence is 98.6% for courses and 94.6% for TWCP; same-sign confirmation by the other half’s own interval is 89.0% and 58.5%, respectively. Held-out signed magnitudes are smaller than discovery magnitudes, with median directional ratios of 0.967 for courses and 0.747 for TWCP.</p>
+<p>This attenuation is consistent with selection-related shrinkage and does not measure accuracy against latent grading differences. Under a model with zero-centered Gaussian unit effects and independent, equal-variance half-sample errors, the ratio approximates model-based half-sample reliability; the lower TWCP ratio is consistent with its larger sampling-noise share in Section 6.1, although this model is not established by the present diagnostics.</p>
+<p>Selection uses no grades from the evaluation half, conditional on common support and the declared enrollment reference. It remains a within-cohort assessment rather than validation on future cohorts.</p>
+<p>Table 12. Held-out flag replication and extreme-deviation retention</p>
+<h3>Panel A. Flags selected separately in each discovery half</h3>
+<h3>Panel B. Largest positive and negative deviations</h3>
+<p>Note. Values are medians across 100 partitions; brackets give 2.5th–97.5th partition percentiles, not confidence intervals. Panel A selects flags using the discovery half’s student-cluster-robust 95% interval and evaluates them in the other half, then averages the A-to-B and B-to-A rates. Flags per half is the mean of the two directional counts. Same-sign confirmation requires the evaluation half’s interval also to exclude zero in the discovery sign. The magnitude ratio divides the mean evaluation estimate in the discovery sign by the mean absolute discovery estimate, separately by direction before averaging. The matched sets contain a median 102 courses and 105 TWCP units per partition. For each half, Panel B selects the highest and lowest 10% of the same matched units, rounding the number selected upward. Retention is overlap divided by tail size; the independent-random-subset reference is tail size divided by matched-unit count, not a dependence-adjusted null test. TWCP tails are the largest within-course deviations pooled across courses, not global teacher rankings. Within-course centering couples partner units; in a two-teacher course their deviations have opposite signs, so upper and lower tails are not independent confirmations. Support rules match the half-split replication in Table 5 (Section 5.2): complete courses on both main connected scales, course enrollment at least 20 overall and 10 per half, and at least five records per unit per half for TWCP. Full-sample enrollment weights define course aggregation.</p>
+<p>Upper- and lower-tail retention is well above the descriptive random-overlap reference of about 10–11%, but is appreciably lower for pooled within-course deviations than for course RGPI. These results distinguish a reproducible directional flag from membership in a fixed set of extreme deviations. They do not support global teacher rankings, and the two tails should not be counted as independent evidence.</p>
+<p>A reference design must match the intended target. If the target is marking differences, teachers could independently score the same anonymized work using a common rubric in a many-facet rater design (Linacre, 1989; Myford &amp; Wolfe, 2003), with overlapping assignments that connect the rater–work graph. Such a design holds the work being judged constant and permits estimation of relative marking differences and their uncertainty. Comparing those estimates with TWCP would assess a narrower interpretation of the within-course measure; it would not establish accuracy for all features of the course grading environment.</p>
+<p>If the target is grades awarded at comparable subject mastery, an aligned common assessment, independently scored and covering the relevant students, could provide a benchmark-defined reference. Pre-course assessments and repeated cohorts could help distinguish preparation from subsequent achievement. End-of-course performance alone does not separate instruction from selection or establish what classroom grades should represent. Comparisons across subjects require a defensible common scale or an explicitly justified cross-subject standard; separate subject tests do not automatically provide one.</p>
+<p>Corrective use adds a normative requirement to the measurement requirement. A school must specify whether grades are intended to represent assessed mastery, the broader curriculum, or other valued coursework before defining an appropriate adjustment. Strong AP performance alongside lower internal grades can motivate a review of alignment and grading practices, but neither that discrepancy nor a positive RGPI determines the points to add. Proposed corrections should be evaluated on separate records against the declared target, with uncertainty and consequences assessed. Accuracy evidence also matters for substantive rankings and consequential evaluation; diagnostic review can proceed earlier because its immediate action is inquiry rather than correction.</p>
+<h3>8.3 Reporting recommendations</h3>
+<p>The following practices support transparent benchmark validation of grade-based measures. Appendix C summarizes the reporting requirements.</p>
+<p>Specify the target, its sign and reference, and the benchmark’s timing, alignment, scoring independence, and coverage.</p>
+<p>Report raw, simple grade-only, and network-adjusted grade-only baselines on identical calibration records and supported units.</p>
+<p>Show the coefficient-change identity for added benchmark covariates in the form actually fitted, categorical or linear. Treat benchmark-outcome offsets and combined-index changes as related diagnostics of the same benchmark offsets, not independent evidence.</p>
+<p>Use disjoint students and report matched internal replication, support thresholds, contrast dimensions, and fixed-support results.</p>
+<p>Report calibration slopes, slope ratios, and grade-point changes alongside correlation increments.</p>
+<p>Distinguish partition stability from bootstrap diagnostics, and show observed values beside bootstrap centers.</p>
+<p>Check sensitivity to ceiling-concentrated or ordinal benchmark outcomes.</p>
+<p>In simulations, report paired accuracy changes against a declared target, compute them from the same estimates as the agreement statistics or show that the conclusion survives that choice, and calibrate precision and composition sorting to the empirical setting.</p>
+<h3>9 Limitations</h3>
+<p>Single setting. The results come from one school and one network year; connectedness and dispersion are properties of this setting. Neither partitions nor student resamples measure variation across schools.</p>
+<p>Relative and additive scale. RGPI has no absolute fairness threshold and cannot detect a uniform school-wide shift. Student effects summarize general grade level and do not capture subject-specific preparation, course selection, or nonlinear interactions; department-specific profiles agree only partially.</p>
+<p>Noncausal contrasts. Teacher assignment is not random, instruction can affect both grades and benchmark performance, and TWCP is identified only within multi-teacher courses with overlap. The 17 within-course contrast dimensions are not 17 independent observations.</p>
+<p>Estimation noise. Estimates for small or weakly linked units are noisy; the noise-corrected variance is approximate, and resampling does not correct estimated-effect correlations for measurement error.</p>
+<p>Benchmark coverage and scale. AP covers advanced courses and examinees only, follows instruction, and is ordinal and ceiling-concentrated; the score-5 check is coarser and its bootstrap range includes zero. Cross-subject discrepancy indices are descriptive, not equated.</p>
+<p>Course mapping. The prior-year AP file lacks course and student identifiers, so the out-of-year analysis assumes the current exam-to-course relation and has no grade-adjusted rung.</p>
+<p>Simulation scope. The simulation matches selected agreement summaries, not the full empirical distribution. Its parameters are stylized and its scenario families are not identified mechanisms. Accuracy is defined against the uncapped latent offset, so the counterexamples hold for that target; Section 7.3 shows that they do not depend on the grade cap.</p>
+<h3>10 Conclusion</h3>
+<p>Three findings emerge from the school data. First, the grade network improves held-out grade prediction and yields reproducible relative positions: course RGPI replicates across disjoint students at a median correlation of .947, while TWCP is smaller and less stable (.701). Second, prior-year AP discrepancies are positively but imprecisely associated with current course RGPI. Third, AP adjustment increases agreement with TWCP over raw section gaps but does not consistently outperform an other-course-grade calibration. Its conditional increment is smaller when the retained grade baseline uses the network.</p>
+<p>The simulations establish that agreement and scale are insufficient to determine accuracy. Against a declared latent target, adding a benchmark can increase agreement and steepen a calibration while worsening recovery; it can also reduce agreement while improving recovery. These counterexamples persist when accuracy and agreement use the same half-sample estimates and when observed grades are uncapped.</p>
+<p>For the school, the direction of any accuracy change, the source of the positive AP outcome association, and an absolute or causal grading standard remain unidentified. Validation should therefore compare benchmarks with grade-only baselines, report the identity-linked adjustment and scale diagnostics, and state the independence of the records used. The present evidence supports diagnostic review of supported, persistent patterns. Grade correction, substantive rankings, and consequential evaluation require additional evidence matched to the proposed use (Table 11).</p>
+<h3>Reproducibility</h3>
+<p>The reproducibility package (version 1) contains analysis code, aggregate empirical results, simulation outputs and settings, figure scripts, exact dependency versions, and automated checks. It excludes student records and local course and teacher identifiers. Public unit-level files are rounded and independently shuffled; Figures 2 and 3 use nonpublic full-precision plotting inputs, so their public rebuilds are approximate. The two empirical pipelines independently verify the same registered workbook before and after estimation and agree within 10⁻¹⁰ on quantities estimated by both. The package records the source hash, random seeds, and support rules. A synthetic workbook and end-to-end demonstration allow public testing without private records. Aggregate flag diagnostics can be recomputed from the public partition outputs; regenerating the underlying half-sample estimates requires the private workbook. The manuscript is distributed separately.</p>
+<h3>Appendix A Projection proof</h3>
+<p>Within one course, let X contain an intercept, the retained grade covariate G, and reference-coded teacher indicators; let B contain the AP-category indicators; and let W contain the observation weights. Write the combined least-squares fit as Y = Xa+BβB+e with X⊤We = 0. Regressing Y on X alone gives the exact relation aG-aG+B = (X⊤WX)-1X⊤WBβB</p>
+<p>The teacher rows of (X⊤WX)-1X⊤WB are the auxiliary teacher coefficients from regressing each AP indicator on X. Sign reversal and the same linear within-course centering give Equation 6; with numeric AP there is one auxiliary outcome offset and Equation 7 follows. Because a numeric score is a fixed linear combination of its category indicators plus a constant, the numeric outcome offset equals ∑k​(sk-s0)πtk exactly, by linearity of least squares. Course-specific coefficients and arbitrary positive weights are allowed. The package checks both identities before pooling correlations.</p>
+<h3>Appendix B Simulation calibration and sensitivity</h3>
+<p>Table B1. Precision targets and informative-scenario agreement</p>
+<p>Note. Default precision uses teacher SD 1.0, residual SD 3.0, and 40% sorting, evaluated in 10 sensitivity schools with five partitions. Calibrated precision uses 40 independent main schools and 10 partitions. The empirical TWCP SD of 0.885 is not a calibration target.</p>
+<p>Table B2. Selected sensitivity diagnostics (mean-grade baseline)</p>
+<p>Note. Ten schools per scenario and five partitions per setting. The 40% baseline-sorting row changes the four non-sorting-defined families from random assignment to 40% sorting; hidden composition and stricter sections always use at least 40%. No universal mechanism thresholds are implied.</p>
+<p>Table B3. Low-loss pilot settings and the most frequent resampling winner</p>
+<p>Note. The first three rows have the smallest pilot losses; the last is the most frequent winner across 1,000 joint resamples of the 24 pilot seeds. Summed by sorting level, minimum-loss shares are 20.1% for 0%, 10.2% for 10%, 32.1% for 20%, and 37.6% for 40% sorting. These are simulation-design diagnostics, not estimates of school parameters.</p>
+<p>Table B4. Estimation-basis and uncapped sensitivity (network baseline)</p>
+<h3>Panel A. Capped grades</h3>
+<h3>Panel B. Uncapped grades</h3>
+<p>Note. Medians across the 40 main-simulation schools per scenario, 10 partitions each. “Full” uses full-sample fits restricted to each partition’s supported courses, as in Table 10. “Half” scores the half-sample fits that produce the agreement statistics on the same courses and averages the two directions. “Uncapped” regenerates the same schools with observed grades equal to latent grades. The capped full-sample columns reproduce Table 10. Percentage changes are computed within partitions; positive changes mean worse recovery.</p>
+<h3>Appendix C Reporting contract</h3>
+<p>Table C1. Minimum reporting fields for grade-network measures and benchmark validation</p>
+<h3>Appendix D Model and mapping sensitivity</h3>
+<p>In a 29-exam common panel that permits observed many-to-one current mappings, EBGI replication is .739, out-of-year convergence .486, and same-year concordance .846. The reduced student-plus-course estimate yields out-of-year convergence of .466. Replacing local AP score moments with national references gives out-of-year .415, same-year .894, and EBGI replication .646; the 2026 national moments are approximate because published percentages are rounded (College Board, 2025, 2026). Restricting the comparison to the 18 exams with at least 20 AP records in each school year gives r = .637. For the primary 23-exam association, the conditional student bootstrap interval holding prior EBGI fixed is .392 to .520.</p>
+<p>Equal rather than enrollment-based teacher weights preserve course RGPI at r = .999; among the 135 multi-teacher units, TWCP correlations are .962 (rank .976). Letter-grade models correlate .967 with course RGPI, and TWCP correlations are .965 (rank .956). Department-specific profiles are restricted to each department’s largest connected component, covering 176 courses and 116 multi-teacher units; World Language has 45 components before restriction. Pooled correlations of the department-specific estimates with the primary estimates are .832 for courses and .721 for TWCP. Each department has its own reference point, so these comparisons assess a change of model and reference, not agreement on a common cross-department scale. The primary model was not selected by maximizing benchmark agreement.</p>
+<h3>References</h3>
+<p>J. M. Abowd, R. H. Creecy, F. Kramarz. (2002). Computing person and firm effects using linked longitudinal employer-employee data (LEHD Technical Paper No.  TP-2002-06). U.S. Census Bureau</p>
+<p>J. M. Abowd, F. Kramarz, D. N. Margolis. (1999). High wage workers and high wage firms. Econometrica, 67(2), 251-333. https://doi.org/10.1111/1468-0262.00020</p>
+<p>E. M. Allensworth, K. Clark. (2020). High school GPAs and ACT scores as predictors of college completion: Examining assumptions about consistency across high schools. Educational Researcher, 49(3), 198-211. https://doi.org/10.3102/0013189X20902110</p>
+<p>American Psychological Association American Educational Research Association, National Council on Measurement in Education. (2014). Standards for educational and psychological testing. American Educational Research Association</p>
+<p>M. J. Andrews, L. Gill, T. Schank, R. Upward. (2008). High wage workers and low wage firms: Negative assortative matching or limited mobility bias?. Journal of the Royal Statistical Society: Series A (Statistics in Society), 171(3), 673-697. https://doi.org/10.1111/j.1467-985X.2007.00533.x</p>
+<p>J. M. Arencibia Alemán, A. M. J. Sandsør, H. D. Zachrisson, S. Blömeke. (2024). Teacher-assigned grades and external exams: Sources of discrepancy. Assessment in Education: Principles, Policy &amp; Practice, 31(2), 94-115. https://doi.org/10.1080/0969594X.2024.2338764</p>
+<p>T. Bar, A. Zussman. (2012). Partisan grading. American Economic Journal: Applied Economics, 4(1), 30-48. https://doi.org/10.1257/app.4.1.30</p>
+<p>D. Bassiri, E. M. Schulz. (2003). Constructing a universal scale of high school course difficulty (ACT Research Report Series 2003-4). ACT</p>
+<p>F. Baucks, R. Schmucker, L. Wiskott. (2025). The course difficulty analysis cookbook (arXiv:2508. 13218). arXiv</p>
+<p>F. Baucks, L. Wiskott. (2023). Mitigating biases using an additive grade point model: Towards trustworthy curriculum analytics measures. In R. Röpke &amp; U. Schroeder (Eds.), 21. Fachtagung Bildungstechnologien (DELFI) (pp. 41–52). Gesellschaft für Informatik e.V. https://doi.org/10.18420/delfi2023-12</p>
+<p>J. R. Betts, J. Grogger. (2003). The impact of grading standards on student achievement, educational attainment, and entry-level earnings. Economics of Education Review, 22(4), 343-352. https://doi.org/10.1016/S0272-7757(02)00059-6</p>
+<p>B. S. Bloom, F. R. Peters. (1961). The use of academic prediction scales for counseling and selecting college entrants. Free Press of Glencoe</p>
+<p>H. Bonesrønning. (1999). The variation in teachers’ grading practices: Causes and consequences. Economics of Education Review, 18(1), 89-106. https://doi.org/10.1016/S0272-7757(98)00012-0</p>
+<p>H. Bonesrønning. (2004). Do the teachers’ grading practices affect student achievement?. Education Economics, 12(2), 151-167. https://doi.org/10.1080/0964529042000239168</p>
+<p>A. J. Bowers. (2011). What’s in a grade? The multidimensional nature of what teacher-assigned grades assess in high school. Educational Research and Evaluation, 17(3), 141-159. https://doi.org/10.1080/13803611.2011.597112</p>
+<p>T. Bramley. (2016). The effect of subject choice on the apparent relative difficulty of different subjects. Research Matters: A Cambridge Assessment Publication, 22, 23-26</p>
+<p>S. M. Brookhart. (2015). Graded achievement, tested achievement, and validity. Educational Assessment, 20(4), 268-296. https://doi.org/10.1080/10627197.2015.1093928</p>
+<p>S. M. Brookhart, T. R. Guskey, A. J. Bowers, J. H. McMillan, J. K. Smith, L. F. Smith, M. T. Stevens, M. E. Welsh. (2016). A century of grading research: Meaning and value in the most common educational measure. Review of Educational Research, 86(4), 803-848. https://doi.org/10.3102/0034654316672069</p>
+<p>A. C. Cameron, D. L. Miller. (2015). A practitioner’s guide to cluster-robust inference. Journal of Human Resources, 50(2), 317-372. https://doi.org/10.3368/jhr.50.2.317</p>
+<p>D. T. Campbell, D. W. Fiske. (1959). Convergent and discriminant validation by the multitrait-multimethod matrix. Psychological Bulletin, 56(2), 81-105. https://doi.org/10.1037/h0046016</p>
+<p>S. E. Carrell, J. E. West. (2010). Does professor quality matter? Evidence from random assignment of students to professors. Journal of Political Economy, 118(3), 409-432. https://doi.org/10.1086/653808</p>
+<p>J. P. Caulkins, P. D. Larkey, J. Wei. (1996). Adjusting GPA to reflect course difficulty [Working paper]. Heinz School of Public Policy and Management, Carnegie Mellon University. https://doi.org/10.1184/R1/6470981.v1</p>
+<p>R. Coe. (2007). Common examinee methods. In P. E. Newton, J.-A. Baird, H. Goldstein, H. Patrick, &amp; P. Tymms (Eds.), Techniques for monitoring the comparability of examination standards (pp. 331–367). Qualifications and Curriculum Authority</p>
+<p>R. Coe. (2008). Comparability of GCSE examinations in different subjects: An application of the Rasch model. Oxford Review of Education, 34(5), 609-636. https://doi.org/10.1080/03054980801970312</p>
+<p>https://apstudents.collegeboard.org/about-ap-scores</p>
+<p>https://apcentral.collegeboard.org/courses/how-ap-develops-courses-and-exams/score-setting-and-scoring</p>
+<p>College Board. (2025). 2025 AP student score distributions by subject</p>
+<p>College Board. (2026). 2026 AP score distributions. Retrieved October 17, 2026, from</p>
+<p>J. T. Denning, R. L. Nesbit, N. G. Pope, M. Warnick. (2026). Easy A’s, less pay: The long-term effects of grade inflation (NBER Working Paper No.  34952). National Bureau of Economic Research. https://doi.org/10.3386/w34952</p>
+<p>D. N. Figlio, M. E. Lucas. (2004). Do high grading standards affect student performance?. Journal of Public Economics, 88(9–10), 1815-1834. https://doi.org/10.1016/S0047-2727(03)00039-2</p>
+<p>J. B. Gelbach. (2016). When do covariates matter? And which ones, and how much?. Journal of Labor Economics, 34(2), 509-543. https://doi.org/10.1086/683668</p>
+<p>S. Gershenson. (2018). Grade inflation in high schools (2005–2016). Thomas B. Fordham Institute</p>
+<p>S. Gershenson. (2020). Great expectations: The impact of rigorous grading practices on student achievement. Thomas B. Fordham Institute</p>
+<p>S. Gershenson, S. B. Holt, A. Tyner. (2024). Making the grade: The effect of teacher grading standards on student outcomes. Contemporary Economic Policy, 42(2), 305-318. https://doi.org/10.1111/coep.12637</p>
+<p>R. D. Goldman, M. H. Widawski. (1976). A within-subjects technique for comparing college grading standards: Implications in the validity of the evaluation of college achievement. Educational and Psychological Measurement, 36(2), 381-390. https://doi.org/10.1177/001316447603600217</p>
+<p>O. Himmler, R. Schwager. (2013). Double standards in educational standards – Do schools with a disadvantaged student body grade more leniently?. German Economic Review, 14(2), 166-189. https://doi.org/10.1111/j.1468-0475.2012.00563.x</p>
+<p>K. Jochmans, M. Weidner. (2019). Fixed-effect regressions on network data. Econometrica, 87(5), 1543-1560. https://doi.org/10.3982/ECTA14605</p>
+<p>V. E. Johnson. (1997). An alternative to traditional GPA for evaluating student performance. Statistical Science, 12(4), 251-278. https://doi.org/10.1214/ss/1030037959</p>
+<p>V. E. Johnson. (2003). Grade inflation: A crisis in college education. Springer. https://doi.org/10.1007/b97309</p>
+<p>M. T. Kane. (2013). Validating the interpretations and uses of test scores. Journal of Educational Measurement, 50(1), 1-73. https://doi.org/10.1111/jedm.12000</p>
+<p>A. Kelly. (1976). A study of the comparability of external examinations in different subjects. Research in Education, 16(1), 37-63. https://doi.org/10.1177/003452377601600104</p>
+<p>P. Kline, R. Saggio, M. Sølvsten. (2020). Leave-out estimation of variance components. Econometrica, 88(5), 1859-1898. https://doi.org/10.3982/ECTA16410</p>
+<p>O. B. Korobko, C. A. W. Glas, R. J. Bosker, J. W. Luyten. (2008). Comparing the difficulty of examination subjects with item response theory. Journal of Educational Measurement, 45(2), 139-157. https://doi.org/10.1111/j.1745-3984.2007.00057.x</p>
+<p>V. Lavy. (2008). Do gender stereotypes reduce girls’ or boys’ human capital outcomes? Evidence from a natural experiment. Journal of Public Economics, 92(10–11), 2083-2105. https://doi.org/10.1016/j.jpubeco.2008.02.009</p>
+<p>V. Lavy, R. Megalokonomou. (2024). The short- and the long-run impact of gender-biased teachers. American Economic Journal: Applied Economics, 16(2), 176-218. https://doi.org/10.1257/app.20210052</p>
+<p>P.-W. Lei, D. Bassiri, E. M. Schulz. (2003). A comparative evaluation of methods of adjusting GPA for differences in grade assignment practices. Journal of Applied Measurement, 4(1), 70-86</p>
+<p>J. M. Linacre. (1989). Many-facet Rasch measurement. MESA Press</p>
+<p>E. F. Lindquist. (1963). An evaluation of a technique for scaling high school grades to improve prediction of college success. Educational and Psychological Measurement, 23(4), 623-646. https://doi.org/10.1177/001316446302300401</p>
+<p>R. L. Linn. (1965). Grade adjustments for prediction of academic performance: A review (Research Bulletin RB-65-17). Educational Testing Service. https://doi.org/10.1002/j.2333-8504.1965.tb00340.x</p>
+<p>C. Montmarquette, S. Mahseredjian. (1989). Could teacher grading practices account for unexplained variation in school achievements?. Economics of Education Review, 8(4), 335-343. https://doi.org/10.1016/0272-7757(89)90019-8</p>
+<p>https://www.tes.com/magazine/archive/searchlight-successes</p>
+<p>C. M. Myford, E. W. Wolfe. (2003). Detecting and measuring rater effects using many-facet Rasch measurement: Part I. Journal of Applied Measurement, 4(4), 386-422</p>
+<p>P. E. Newton. (1997). Measuring comparability of standards between subjects: Why our statistical techniques do not make the grade. British Educational Research Journal, 23(4), 433-449. https://doi.org/10.1080/0141192970230404</p>
+<p>Ofqual. (2015). Inter-subject comparability of exam standards in GCSE and A level (ISC Working Paper 3). Office of Qualifications and Examinations Regulation</p>
+<p>I. Parkes, A. Prati, E. Dagorn. (2026). Teachers’ leniency: Experimental evidence (CEP Discussion Paper No.  2204). Centre for Economic Performance, London School of Economics and Political Science</p>
+<p>L. Sechrest. (1963). Incremental validity: A recommendation. Educational and Psychological Measurement, 23(1), 153-158. https://doi.org/10.1177/001316446302300113</p>
+<p>A. C. Strenta, R. Elliott. (1987). Differential grading standards revisited. Journal of Educational Measurement, 24(4), 281-291. https://doi.org/10.1111/j.1745-3984.1987.tb00280.x</p>
+<p>L. R. Tucker. (1963). Formal models for a central prediction system (Psychometric Monograph No.  10). Psychometric Corporation</p>
+<p>A. Tyner, S. Gershenson. (2020). Conceptualizing grade inflation. Economics of Education Review, 78, 102037. https://doi.org/10.1016/j.econedurev.2020.102037</p>
+<p>C. Wikström, M. Wikström. (2005). Grade inflation and school competition: An empirical analysis based on the Swedish upper secondary schools. Economics of Education Review, 24(3), 309-322. https://doi.org/10.1016/j.econedurev.2004.04.010</p>
+<p>W. W. Willingham, J. M. Pollack, C. Lewis. (2002). Grades and test scores: Accounting for observed differences. Journal of Educational Measurement, 39(1), 1-37. https://doi.org/10.1111/j.1745-3984.2002.tb01133.x</p>
+<p>Y. Yang. (2026). Measuring school-wide grading heterogeneity without a universal external test: A student–course–teacher network with Advanced Placement validation [Preprint]. EdArXiv. https://doi.org/10.35542/osf.io/9wqnv_v1</p>
+<p>J. W. Young. (1990). Adjusting the cumulative GPA using item response theory. Journal of Educational Measurement, 27(2), 175-186. https://doi.org/10.1111/j.1745-3984.1990.tb00741.x</p>
+<p>J. W. Young. (1993). Grade adjustment methods. Review of Educational Research, 63(2), 151-165. https://doi.org/10.3102/00346543063002151</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

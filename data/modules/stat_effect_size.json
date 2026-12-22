@@ -151,6 +151,7 @@
   "snawz_v1",
   "snvr4_v1",
   "stpr9_v1",
+  "szk4r_v1",
   "t4xeb_v1",
   "t769k_v1",
   "ta4nv_v1",
@@ -552,6 +553,22 @@
     {
      "sentence": "Three interims at t = 0.2, 0.5, 0.8 were reported on a 200 + 10 θ scale, with error from 30-item forms, and the summative was at t = 1.",
      "mark": "t = 0.2",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "szk4r_v1",
+   "title": "Measuring Relative Grading Positions: A Network Framework and the Limits of External Validation",
+   "url": "https://osf.io/preprints/edarxiv/szk4r_v1/",
+   "published": "2026-11-07T17:34:36.074885",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "The raw-grade component adds little after the score component (t = 0.66, p = .516).",
+     "mark": "t = 0.66",
      "note": "No effect size reported with this test."
     }
    ]
