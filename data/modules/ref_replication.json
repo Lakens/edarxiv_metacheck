@@ -18,6 +18,7 @@
   "4tcsu_v1",
   "4u5we_v1",
   "4w7vk_v1",
+  "59mry_v1",
   "5cfha_v2",
   "5g83f_v2",
   "5gwbh_v1",
@@ -439,6 +440,22 @@
      "reference": "Hu, L., & Bentler, P. M. (1999). Cutoff 8 for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives. Structural Equation Modeling, 6, 1-55. https://psycnet.apa.org/doi/10.1080/10705519909540118",
      "link": "https://doi.org/10.3200/jexe.74.3.267-288",
      "note": "Replication, outcome: mixed. Sivo, S. A., Fan, X., Witta, E. L., & Willse, J. T. (2006). The Search for “Optimal” Cutoff Properties: Fit Index Criteria in Structural Equation Modeling. The Journal of Experimental Education, 74(3), 267–288."
+    }
+   ]
+  },
+  {
+   "id": "59mry_v1",
+   "title": "BEYOND THE CREDIT SYSTEM: A UNIVERSITY–INDUSTRY AP MODEL FOR STEM CAREER EDUCATION IN KOREA",
+   "url": "https://osf.io/preprints/edarxiv/59mry_v1/",
+   "published": "2026-11-07T23:10:59.171830",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Archer, L., Dawson, E., DeWitt, J., Seakins, A., & Wong, B. (2015). \"Science capital\": A conceptual, methodological, and empirical argument for extending Bourdieusian notions of capital beyond the arts. Journal of Research in Science Teaching, 52(7), 922-948. https://doi.org/10.1002/tea.21227",
+     "link": "https://doi.org/10.1080/02671522.2019.1678062",
+     "note": "Replication, outcome: successful. Moote, J., Archer, L., DeWitt, J., & MacLeod, E. (2019). Who has high science capital? An exploration of emerging patterns of science capital among students aged 17/18 in England. Research Papers in Education, 36(4), 402–422."
     }
    ]
   }
