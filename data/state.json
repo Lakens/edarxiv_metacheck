@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-23T07:01:43.621119",
  "backfill_day": "2026-11-06",
- "backfill_sent": 140,
+ "backfill_sent": 141,
  "queue": [
-  {
-   "id": "vs7nf_v1",
-   "published": "2026-11-07T04:32:55.133821",
-   "source": "older"
-  },
   {
    "id": "jtca5_v1",
    "published": "2026-11-07T03:40:57.443468",
@@ -92,6 +87,11 @@
    "id": "asbh9_v1",
    "published": "2026-11-07T05:21:45.572624",
    "source": "older"
+  },
+  {
+   "id": "vs7nf_v1",
+   "published": "2026-11-07T04:32:55.133821",
+   "source": "older"
   }
  ],
  "tries": {},
@@ -103,7 +103,7 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-23T11:38:49+00:00",
+ "older_sent_at": "2026-12-23T12:45:33+00:00",
  "not_stored": {},
  "restarts": {},
  "source_down": {
@@ -122,6 +122,10 @@
   "asbh9_v1": {
    "n": 1,
    "first": "2026-12-23T09:34:19+00:00"
+  },
+  "vs7nf_v1": {
+   "n": 1,
+   "first": "2026-12-23T12:47:16+00:00"
   }
  }
 }
