@@ -179,6 +179,7 @@
   "vquj4_v2",
   "vz498_v1",
   "w3p2n_v1",
+  "we9bh_v1",
   "wktcr_v1",
   "wn9t7_v2",
   "wpyux_v1",
@@ -909,6 +910,22 @@
      "reference": "H. Bastani, O. Bastani, A. Sungu, H. Ge, Ö. Kabakcı, R. Mariman. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), Article e2422633122. https://doi.org/10.1073/pnas.2422633122",
      "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
      "note": "1 comment on PubPeer (by Brownea leucantha)"
+    }
+   ]
+  },
+  {
+   "id": "we9bh_v1",
+   "title": "Automatisierte Kuratierung frühpädagogischer Wissenskorpora: Systemarchitektur der ECE Wissens-Pipeline v1.0 und explorative Evaluation lokaler RAG-Antworten",
+   "url": "https://osf.io/preprints/edarxiv/we9bh_v1/",
+   "published": "2026-11-07T17:12:43.047548",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., Bonino da Silva Santos, L., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., . . . Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3, Artikel 160018. https://doi.org/10.1038/sdata.2016.18",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
     }
    ]
   }
