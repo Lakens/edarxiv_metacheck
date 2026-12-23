@@ -1,23 +1,8 @@
 {
  "newest": "2026-12-23T07:01:43.621119",
  "backfill_day": "2026-11-06",
- "backfill_sent": 137,
+ "backfill_sent": 138,
  "queue": [
-  {
-   "id": "49bmu_v1",
-   "published": "2026-11-07T05:36:03.102719",
-   "source": "older"
-  },
-  {
-   "id": "4nj9r_v1",
-   "published": "2026-11-07T05:28:46.567873",
-   "source": "older"
-  },
-  {
-   "id": "asbh9_v1",
-   "published": "2026-11-07T05:21:45.572624",
-   "source": "older"
-  },
   {
    "id": "wtqyg_v1",
    "published": "2026-11-07T05:16:26.466492",
@@ -102,6 +87,21 @@
    "id": "xgvst_v2",
    "published": "2026-11-07T16:47:52.095936",
    "source": "older"
+  },
+  {
+   "id": "49bmu_v1",
+   "published": "2026-11-07T05:36:03.102719",
+   "source": "older"
+  },
+  {
+   "id": "4nj9r_v1",
+   "published": "2026-11-07T05:28:46.567873",
+   "source": "older"
+  },
+  {
+   "id": "asbh9_v1",
+   "published": "2026-11-07T05:21:45.572624",
+   "source": "older"
   }
  ],
  "tries": {},
@@ -113,13 +113,25 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-23T07:23:52+00:00",
+ "older_sent_at": "2026-12-23T09:32:46+00:00",
  "not_stored": {},
  "restarts": {},
  "source_down": {
   "xgvst_v2": {
    "n": 1,
    "first": "2026-12-23T03:15:51+00:00"
+  },
+  "49bmu_v1": {
+   "n": 1,
+   "first": "2026-12-23T09:25:10+00:00"
+  },
+  "4nj9r_v1": {
+   "n": 1,
+   "first": "2026-12-23T09:26:13+00:00"
+  },
+  "asbh9_v1": {
+   "n": 1,
+   "first": "2026-12-23T09:34:19+00:00"
   }
  }
 }
