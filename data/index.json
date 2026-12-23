@@ -6915,6 +6915,40 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "eyznf_v1",
+   "base_id": "eyznf",
+   "version": 1,
+   "title": "A QuantCrit-Guided Analysis of Suspension Overrepresentation Among Students with Intersectional identities Since the ESSA",
+   "authors": [
+    "Lindsay Griendling",
+    "Jesse Irvan Fleming",
+    "Xinyu Li"
+   ],
+   "published": "2026-11-07T16:36:29.089608",
+   "url": "https://osf.io/preprints/edarxiv/eyznf_v1/",
+   "checked": "2026-12-23T03:26:15+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
