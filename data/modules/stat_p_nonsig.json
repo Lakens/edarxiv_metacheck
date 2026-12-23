@@ -134,6 +134,7 @@
   "pg8j4_v1",
   "pgeyh_v1",
   "pmbwu_v1",
+  "pqng9_v1",
   "pvs3q_v1",
   "q2egm_v1",
   "q9gry_v1",
@@ -634,6 +635,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "pqng9_v1",
+   "title": "The Effect of Simulations on Content Learning in Social Studies for Grade 11 Students",
+   "url": "https://osf.io/preprints/edarxiv/pqng9_v1/",
+   "published": "2026-11-07T16:32:09.717934",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 12 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

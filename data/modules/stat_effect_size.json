@@ -134,6 +134,7 @@
   "pg8j4_v1",
   "pgeyh_v1",
   "pmbwu_v1",
+  "pqng9_v1",
   "pvs3q_v1",
   "q2egm_v1",
   "q9gry_v1",
@@ -573,6 +574,27 @@
     {
      "sentence": "The raw-grade component adds little after the score component (t = 0.66, p = .516).",
      "mark": "t = 0.66",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "pqng9_v1",
+   "title": "The Effect of Simulations on Content Learning in Social Studies for Grade 11 Students",
+   "url": "https://osf.io/preprints/edarxiv/pqng9_v1/",
+   "published": "2026-11-07T16:32:09.717934",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "A follow-up t test on the posttest scores between the two groups also showed no significant difference (t = -0.935, p = .178, ns).",
+     "mark": "t = -0.935",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For each of the ControlPre, TestPre, and ControlPost groups, the significance value is larger than the alpha level of .05; the students in ControlPre (M = 10.67, SD = 4.52) compared to the 18 students in TestPre (M = 10.72, SD = 2.469) demonstrated no significant difference in pretest scores, t(26.299) = -0.046, p = .964 two tailed.",
+     "mark": "t(26.299) = -0.046",
      "note": "No effect size reported with this test."
     }
    ]
