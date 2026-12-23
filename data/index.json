@@ -1,6 +1,39 @@
 {
  "papers": [
   {
+   "id": "xr6m4_v6",
+   "base_id": "xr6m4",
+   "version": 6,
+   "title": "Measuring Academic Performance in Psychology in the Era of AI: The benefits of an oral viva in assessing undergraduate dissertations",
+   "authors": [
+    "Xiaosheng Chen",
+    "Deborah Talmi"
+   ],
+   "published": "2026-12-23T07:01:43.621119",
+   "url": "https://osf.io/preprints/edarxiv/xr6m4_v6/",
+   "checked": "2026-12-23T07:18:52+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "sjbrv_v1",
    "base_id": "sjbrv",
    "version": 1,

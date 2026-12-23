@@ -199,6 +199,7 @@
   "xk9ht_v1",
   "xqdg8_v1",
   "xqf8r_v1",
+  "xr6m4_v6",
   "xr7k6_v1",
   "xsv5g_v1",
   "xt5dm_v1",
@@ -217,6 +218,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "xr6m4_v6",
+   "title": "Measuring Academic Performance in Psychology in the Era of AI: The benefits of an oral viva in assessing undergraduate dissertations",
+   "url": "https://osf.io/preprints/edarxiv/xr6m4_v6/",
+   "published": "2026-12-23T07:01:43.621119",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "A. Brand, L. Allen, M. Altman, M. Hlava, J. Scott. (2015). Beyond authorship: Attribution, contribution, collaboration, and credit. Learned Publishing, 28(2), 151-155. https://doi.org/10.1087/20150211",
+     "link": "https://pubpeer.com/publications/37C3EE3A9DDC255DEB50AE1A413437",
+     "note": "1 comment on PubPeer (by Helicopsyche melanochaeta)"
+    }
+   ]
+  },
   {
    "id": "wn9t7_v2",
    "title": "Refrain, then Amplify: A Curriculum Framework for Sequencing Generative AI to Form Professional Judgement",
