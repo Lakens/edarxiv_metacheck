@@ -74,6 +74,7 @@
   "c6n2z_v1",
   "cgyf6_v1",
   "cm438_v1",
+  "crmeu_v1",
   "cuygs_v1",
   "cvj2k_v1",
   "cy687_v3",
@@ -396,6 +397,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 24 files in 1 repository.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 22 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "crmeu_v1",
+   "title": "Keeping the Why: Armature and Design Data Infrastructure for Learning Engineering",
+   "url": "https://osf.io/preprints/edarxiv/crmeu_v1/",
+   "published": "2026-11-07T05:40:43.650460",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 620 files in 1 repository.\n-  We found 11 README files and 0 repositories without READMEs.\n-  We could not classify 8 files.\n-  We found 1 file naming problem to fix.\n-  We left out 2 files of editor settings (2). Keep them only if you mean to share them.",
    "findings": []
   }
  ]

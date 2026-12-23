@@ -74,6 +74,7 @@
   "c6n2z_v1",
   "cgyf6_v1",
   "cm438_v1",
+  "crmeu_v1",
   "cuygs_v1",
   "cvj2k_v1",
   "cy687_v3",
@@ -456,6 +457,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 6 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 3. Markdown Überprüfer.py.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "crmeu_v1",
+   "title": "Keeping the Why: Armature and Design Data Infrastructure for Learning Engineering",
+   "url": "https://osf.io/preprints/edarxiv/crmeu_v1/",
+   "published": "2026-11-07T05:40:43.650460",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-23T07:01:43.621119",
  "backfill_day": "2026-11-06",
- "backfill_sent": 136,
+ "backfill_sent": 137,
  "queue": [
-  {
-   "id": "crmeu_v1",
-   "published": "2026-11-07T05:40:43.650460",
-   "source": "older"
-  },
   {
    "id": "49bmu_v1",
    "published": "2026-11-07T05:36:03.102719",
@@ -118,7 +113,7 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-23T04:55:31+00:00",
+ "older_sent_at": "2026-12-23T07:23:52+00:00",
  "not_stored": {},
  "restarts": {},
  "source_down": {

@@ -74,6 +74,7 @@
   "c6n2z_v1",
   "cgyf6_v1",
   "cm438_v1",
+  "crmeu_v1",
   "cuygs_v1",
   "cvj2k_v1",
   "cy687_v3",
@@ -8674,6 +8675,16 @@
      "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `effect_size_results$final_effect_sizes` (one of 3 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
     }
    ]
+  },
+  {
+   "id": "crmeu_v1",
+   "title": "Keeping the Why: Armature and Design Data Infrastructure for Learning Engineering",
+   "url": "https://osf.io/preprints/edarxiv/crmeu_v1/",
+   "published": "2026-11-07T05:40:43.650460",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  **We found 4 keys** (such as an API key or an access token) in 26 files. Anyone who downloads these files can use the service at the authors' cost.\n-  We classified 620 files: 89 data, 283 code, 214 documentation, 24 materials, 10 unknown.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 1 study group (ex1), plus 11 collection-level files (README/ro-crate metadata). We found no readable tabular data files to validate.",
+   "findings": []
   }
  ]
 }
