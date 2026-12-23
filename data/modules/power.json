@@ -118,6 +118,7 @@
   "jmpkw_v1",
   "jqaxz_v6",
   "jt5uf_v2",
+  "jtca5_v1",
   "ju43v_v1",
   "jv2fc_v1",
   "kjbr8_v1",
@@ -523,6 +524,25 @@
     {
      "sentence": "The same simulation was run for the online cohort, assuming a 0% dropout rate, given recruitment continued until a fixed sample size was reached, and an intercept of 3.5, accounting for the online cohort's less recent exposure to the topics compared to the classroom group. Evaluating 100 simulations per candidate size (ranging from 300 to 600) at alpha=.05 demonstrated that 460 participants would yield 80% statistical power. The model equation and the corresponding power curves are reported in Supplement Section 7, Fig. S1.",
      "note": "Not found: the statistical test, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "jtca5_v1",
+   "title": "The Illusion of Learning Resulting from LLM-Generated Multiple-Choice Questions in Video-Based Learning",
+   "url": "https://osf.io/preprints/edarxiv/jtca5_v1/",
+   "published": "2026-11-07T03:40:57.443468",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "An a priori power analysis indicated that 63 participants per group (189 total) would be required to detect a smallto-medium effect size (f = 0.23, converted from η²G = .05 reported in Risko et al. 2023) with 80% power using analysis of covariance (ANCOVA) with three groups at an alpha level of .05. ANCOVA was selected to allow for the inclusion of pre-test and immediate post-test scores as covariates, thereby controlling for the participants previous knowledge. To account for potential data loss during collection, we oversampled to 80 participants per group (240 total). We recruited particip…",
+     "note": "Not found: the software."
+    },
+    {
+     "sentence": "This study provides, to our knowledge, the first comparison of LLM-generated and SME-written MCQs using student learning gains as the outcome, but several limitations must be acknowledged. Although an a priori power analysis indicated a sufficient sample size, recruitment challenges on Prolific led to an uneven distribution of participants across conditions, with fewer participants completing the delayed post-test. The resulting imbalance, particularly the LLM group with only 20 participants at the delayed post-test, limits the statistical power of the within-group analyses. Equivalence testi…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   }

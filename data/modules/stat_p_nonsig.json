@@ -118,6 +118,7 @@
   "jmpkw_v1",
   "jqaxz_v6",
   "jt5uf_v2",
+  "jtca5_v1",
   "ju43v_v1",
   "jv2fc_v1",
   "kjbr8_v1",
@@ -659,6 +660,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "jtca5_v1",
+   "title": "The Illusion of Learning Resulting from LLM-Generated Multiple-Choice Questions in Video-Based Learning",
+   "url": "https://osf.io/preprints/edarxiv/jtca5_v1/",
+   "published": "2026-11-07T03:40:57.443468",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 21 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

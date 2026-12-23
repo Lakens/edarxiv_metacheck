@@ -118,6 +118,7 @@
   "jmpkw_v1",
   "jqaxz_v6",
   "jt5uf_v2",
+  "jtca5_v1",
   "ju43v_v1",
   "jv2fc_v1",
   "kjbr8_v1",
@@ -345,6 +346,45 @@
      "decision_error": false,
      "one_tailed_in_text": false,
      "section": "Results"
+    }
+   ]
+  },
+  {
+   "id": "jtca5_v1",
+   "title": "The Illusion of Learning Resulting from LLM-Generated Multiple-Choice Questions in Video-Based Learning",
+   "url": "https://osf.io/preprints/edarxiv/jtca5_v1/",
+   "published": "2026-11-07T03:40:57.443468",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "t(171) = 2.68, p = .022",
+     "sentence": "Tukey-adjusted pairwise comparisons indicated that the Control group scored significantly higher than the LLM group (Estimate = 0.10, SE = 0.04, t(171) = 2.68, p = .022).",
+     "reported_p": 0.022,
+     "p_comp": "=",
+     "computed_p": 0.0080821291245667,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "5.2 Immediate Post-Test Performance"
+    },
+    {
+     "test": "t(171) = 1.46, p = .315",
+     "sentence": "Neither the Control versus SME contrast, Estimate = 0.05, SE = 0.03, t(171) = 1.46, p = .315, nor the SME versus LLM contrast, Estimate = 0.05, SE = 0.04, t(171) = 1.25, p = .427, reached significance, as shown in Table 6.",
+     "reported_p": 0.315,
+     "p_comp": "=",
+     "computed_p": 0.146124816742739,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "5.2 Immediate Post-Test Performance"
+    },
+    {
+     "test": "t(171) = 1.25, p = .427",
+     "sentence": "Neither the Control versus SME contrast, Estimate = 0.05, SE = 0.03, t(171) = 1.46, p = .315, nor the SME versus LLM contrast, Estimate = 0.05, SE = 0.04, t(171) = 1.25, p = .427, reached significance, as shown in Table 6.",
+     "reported_p": 0.427,
+     "p_comp": "=",
+     "computed_p": 0.213007534516889,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": "5.2 Immediate Post-Test Performance"
     }
    ]
   }

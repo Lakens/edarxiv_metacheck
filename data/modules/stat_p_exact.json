@@ -118,6 +118,7 @@
   "jmpkw_v1",
   "jqaxz_v6",
   "jt5uf_v2",
+  "jtca5_v1",
   "ju43v_v1",
   "jv2fc_v1",
   "kjbr8_v1",
@@ -924,6 +925,27 @@
     {
      "sentence": "The Wilcoxon two one-sided tests against the bounds reached equivalence in exactly the one row where the t-interval did, on the full set (19 October scoring) and on the primary set (run 20 October, wilcoxon_tost_primary.csv: calibrated lexical richness, lower p = 9 × 10⁻¹⁹ and upper p = 7 × 10⁻¹¹; uncalibrated lexical richness fails the lower test, p = 0.139; every other row has one side at p ≥ 0.50).",
      "mark": "p ≥ 0.50",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "jtca5_v1",
+   "title": "The Illusion of Learning Resulting from LLM-Generated Multiple-Choice Questions in Video-Based Learning",
+   "url": "https://osf.io/preprints/edarxiv/jtca5_v1/",
+   "published": "2026-11-07T03:40:57.443468",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 49 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "In the event of a significant omnibus effect at p < .05, we planned to conduct pairwise comparisons with Tukey's adjustment.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In the event of a significant omnibus effect at p < .05, we planned to conduct pairwise comparisons with Tukey's adjustment.",
+     "mark": "p < .05",
      "note": "imprecise"
     }
    ]

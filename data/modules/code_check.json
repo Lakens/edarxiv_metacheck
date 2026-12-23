@@ -118,6 +118,7 @@
   "jmpkw_v1",
   "jqaxz_v6",
   "jt5uf_v2",
+  "jtca5_v1",
   "ju43v_v1",
   "jv2fc_v1",
   "kjbr8_v1",
@@ -489,6 +490,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 3 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (prompts.py) had no comments.\n-  Libraries/imports were loaded in multiple places in prompts.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "jtca5_v1",
+   "title": "The Illusion of Learning Resulting from LLM-Generated Multiple-Choice Questions in Video-Based Learning",
+   "url": "https://osf.io/preprints/edarxiv/jtca5_v1/",
+   "published": "2026-11-07T03:40:57.443468",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://figshare.com/s/41b43bafdf54c394ebd1 (could not be listed: private share link (figshare.com/s/...) cannot be resolved without a browser).",
    "findings": []
   }
  ]

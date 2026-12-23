@@ -118,6 +118,7 @@
   "jmpkw_v1",
   "jqaxz_v6",
   "jt5uf_v2",
+  "jtca5_v1",
   "ju43v_v1",
   "jv2fc_v1",
   "kjbr8_v1",
@@ -599,6 +600,57 @@
     {
      "sentence": "For each of the ControlPre, TestPre, and ControlPost groups, the significance value is larger than the alpha level of .05; the students in ControlPre (M = 10.67, SD = 4.52) compared to the 18 students in TestPre (M = 10.72, SD = 2.469) demonstrated no significant difference in pretest scores, t(26.299) = -0.046, p = .964 two tailed.",
      "mark": "t(26.299) = -0.046",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "jtca5_v1",
+   "title": "The Illusion of Learning Resulting from LLM-Generated Multiple-Choice Questions in Video-Based Learning",
+   "url": "https://osf.io/preprints/edarxiv/jtca5_v1/",
+   "published": "2026-11-07T03:40:57.443468",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 8 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Pre-test scores were significantly related to immediate post-test performance, F(1, 171) = 67.51, p < .001, generalised eta-squared (ges) = 0.283.",
+     "mark": "F(1, 171) = 67.51",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "After adjusting for pre-test scores, group had a significant effect, F(2, 171) = 3.71, p = .026, ges = 0.042, as indicated in Table 5.",
+     "mark": "F(2, 171) = 3.71",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Tukey-adjusted pairwise comparisons indicated that the Control group scored significantly higher than the LLM group (Estimate = 0.10, SE = 0.04, t(171) = 2.68, p = .022).",
+     "mark": "t(171) = 2.68",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Neither the Control versus SME contrast, Estimate = 0.05, SE = 0.03, t(171) = 1.46, p = .315, nor the SME versus LLM contrast, Estimate = 0.05, SE = 0.04, t(171) = 1.25, p = .427, reached significance, as shown in Table 6.",
+     "mark": "t(171) = 1.46",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Neither the Control versus SME contrast, Estimate = 0.05, SE = 0.03, t(171) = 1.46, p = .315, nor the SME versus LLM contrast, Estimate = 0.05, SE = 0.04, t(171) = 1.25, p = .427, reached significance, as shown in Table 6.",
+     "mark": "t(171) = 1.25",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Both pre-test scores, F(1, 90) = 27.75, p < .001, ges = 0.236, and immediate post-test scores, F(1, 90) = 10.05, p = .002, ges = 0.100, were significantly related to delayed posttest performance.",
+     "mark": "F(1, 90) = 27.75",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Both pre-test scores, F(1, 90) = 27.75, p < .001, ges = 0.236, and immediate post-test scores, F(1, 90) = 10.05, p = .002, ges = 0.100, were significantly related to delayed posttest performance.",
+     "mark": "F(1, 90) = 10.05",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "After adjusting for these covariates, group had no significant effect, F(2, 90) = 0.19, p = .827, ges = 0.004, as indicated in Table 7.",
+     "mark": "F(2, 90) = 0.19",
      "note": "No effect size reported with this test."
     }
    ]

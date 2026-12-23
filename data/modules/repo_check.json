@@ -118,6 +118,7 @@
   "jmpkw_v1",
   "jqaxz_v6",
   "jt5uf_v2",
+  "jtca5_v1",
   "ju43v_v1",
   "jv2fc_v1",
   "kjbr8_v1",
@@ -419,6 +420,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 9 files in 1 repository.\n-  We did not check 1 linked deposit that is not this paper's own: osf.io/kynqr (others' code).\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 registration-linked OSF project that is closed; its files were retrieved from the OSF registration instead.",
+   "findings": []
+  },
+  {
+   "id": "jtca5_v1",
+   "title": "The Illusion of Learning Resulting from LLM-Generated Multiple-Choice Questions in Video-Based Learning",
+   "url": "https://osf.io/preprints/edarxiv/jtca5_v1/",
+   "published": "2026-11-07T03:40:57.443468",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://figshare.com/s/41b43bafdf54c394ebd1 (private share link (figshare.com/s/...) cannot be resolved without a browser).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]
