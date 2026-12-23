@@ -190,6 +190,7 @@
   "wpyux_v1",
   "wrn5b_v1",
   "wt4rj_v1",
+  "wtqyg_v1",
   "wu93c_v1",
   "x38n5_v1",
   "x8ybj_v1",
@@ -2085,6 +2086,205 @@
     }
    ],
    "scripts": 6
+  },
+  {
+   "id": "wtqyg_v1",
+   "title": "Within-Country Comparability of the PISA School Belonging Scale, 2018-2022: Invariance Diagnostics and Latent Mean Change for 69 Education Systems",
+   "url": "https://osf.io/preprints/edarxiv/wtqyg_v1/",
+   "published": "2026-11-07T05:16:26.466492",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "10_belonging_invariance.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (input == \"\" || length(grep(\"\\\\n|\\\\r\", input))) { : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "11_joint_invariance.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (input == \"\" || length(grep(\"\\\\n|\\\\r\", input))) { : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "12_belonging_partial_invariance.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (input == \"\" || length(grep(\"\\\\n|\\\\r\", input))) { : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "13_joint_partial_invariance.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (input == \"\" || length(grep(\"\\\\n|\\\\r\", input))) { : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "14_belonging_item_check.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file.path(out, \"belonging_invariance_by_country.csv\")) : File 'NA/02_invariance/belonging_invariance_by_country.csv' does not exist or is non-readable. getwd()=='/sandbox'",
+     "missing_files": null
+    },
+    {
+     "file": "15_joint_heywood_check.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file.path(out, \"joint_invariance_by_country.csv\")) : File 'NA/02_invariance/joint_invariance_by_country.csv' does not exist or is non-readable. getwd()=='/sandbox'",
+     "missing_files": null
+    },
+    {
+     "file": "16_belonging_invariance_weighted.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (input == \"\" || length(grep(\"\\\\n|\\\\r\", input))) { : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "17_method_factor.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (input == \"\" || length(grep(\"\\\\n|\\\\r\", input))) { : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "20_latent_means.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: mode %in% c(\"weighted\", \"unweighted\") is not TRUE",
+     "missing_files": null
+    },
+    {
+     "file": "21_latent_means_partial.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (input == \"\" || length(grep(\"\\\\n|\\\\r\", input))) { : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "22_latent_means_brr.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (input == \"\" || length(grep(\"\\\\n|\\\\r\", input))) { : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "25_alignment_sensitivity.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in if (input == \"\" || length(grep(\"\\\\n|\\\\r\", input))) { : missing value where TRUE/FALSE needed",
+     "missing_files": null
+    },
+    {
+     "file": "01_item_crosswalk.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": null
+    },
+    {
+     "file": "02_extract_data.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": null
+    },
+    {
+     "file": "03_block_completeness.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": "analysis_matrix.csv"
+    },
+    {
+     "file": "04_truancy_by_country.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": "analysis_matrix.csv"
+    },
+    {
+     "file": "05_escs_gradient.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": null
+    },
+    {
+     "file": "06_escs_gradient_trend.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": "escs_trend.csv, cy07_msu_stu_qqq.sav, cy08msp_stu_qqq.sav"
+    },
+    {
+     "file": "07_achievement_means_check.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": null
+    },
+    {
+     "file": "08_belong_index_check.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": null
+    },
+    {
+     "file": "09_systems_excluded.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": null
+    },
+    {
+     "file": "24_belonging_straightlining.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": null
+    },
+    {
+     "file": "26_figures.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "30_derived_tables.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": "cy08msp_stu_qqq.sav"
+    },
+    {
+     "file": "40_build_dictionary.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "41_extract_oecd_tables.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "run_all.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Set PISA_PUF_DIR",
+     "missing_files": null
+    }
+   ],
+   "scripts": 30
   }
  ]
 }

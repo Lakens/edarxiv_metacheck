@@ -190,6 +190,7 @@
   "wpyux_v1",
   "wrn5b_v1",
   "wt4rj_v1",
+  "wtqyg_v1",
   "wu93c_v1",
   "x38n5_v1",
   "x8ybj_v1",
@@ -427,6 +428,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 178 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "wtqyg_v1",
+   "title": "Within-Country Comparability of the PISA School Belonging Scale, 2018-2022: Invariance Diagnostics and Latent Mean Change for 69 Education Systems",
+   "url": "https://osf.io/preprints/edarxiv/wtqyg_v1/",
+   "published": "2026-11-07T05:16:26.466492",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 438 variable definitions from codebook/README files.\n-  1003 of 1012 data columns (99%) are documented in a codebook; 9 are not.",
    "findings": []
   }
  ]

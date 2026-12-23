@@ -190,6 +190,7 @@
   "wpyux_v1",
   "wrn5b_v1",
   "wt4rj_v1",
+  "wtqyg_v1",
   "wu93c_v1",
   "x38n5_v1",
   "x8ybj_v1",
@@ -8685,6 +8686,65 @@
    "light": "red",
    "summary": "-  **We found 4 keys** (such as an API key or an access token) in 26 files. Anyone who downloads these files can use the service at the authors' cost.\n-  We classified 620 files: 89 data, 283 code, 214 documentation, 24 materials, 10 unknown.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 1 study group (ex1), plus 11 collection-level files (README/ro-crate metadata). We found no readable tabular data files to validate.",
    "findings": []
+  },
+  {
+   "id": "wtqyg_v1",
+   "title": "Within-Country Comparability of the PISA School Belonging Scale, 2018-2022: Invariance Diagnostics and Latent Mean Change for 69 Education Systems",
+   "url": "https://osf.io/preprints/edarxiv/wtqyg_v1/",
+   "published": "2026-11-07T05:16:26.466492",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 198 files: 139 data, 31 code, 26 documentation, 2 materials.\n-  We found 139 tabular data files and extracted 1012 columns from 73 of them.\n-  66 data files were not read. They belong to a group of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 1012 columns; 8 columns have at least one potential issue (6 columns of free text that may contain personal detail; 2 columns with no observed values (entirely empty)).",
+   "findings": [
+    {
+     "file": "block_crosswalk.csv",
+     "column": "example_item",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 78 characters, 100% distinct, 25% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "item_crosswalk.csv",
+     "column": "label_2018",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 86 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "item_crosswalk.csv",
+     "column": "label_2022",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 80 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Art79_PISA_belonging_atlas_v2.1.0.zip/atlas_v2.1.0/data/01_instrument_map/block_crosswalk.csv",
+     "column": "example_item",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 78 characters, 100% distinct, 25% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Art79_PISA_belonging_atlas_v2.1.0.zip/atlas_v2.1.0/data/01_instrument_map/item_crosswalk.csv",
+     "column": "label_2018",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 86 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Art79_PISA_belonging_atlas_v2.1.0.zip/atlas_v2.1.0/data/01_instrument_map/item_crosswalk.csv",
+     "column": "label_2022",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 80 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ALB.csv",
+     "column": "freed_item",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "KAZ.csv",
+     "column": "freed_item",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    }
+   ]
   }
  ]
 }
