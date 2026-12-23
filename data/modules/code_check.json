@@ -189,6 +189,7 @@
   "wn9t7_v2",
   "wpyux_v1",
   "wrn5b_v1",
+  "wrs9t_v1",
   "wt4rj_v1",
   "wtqyg_v1",
   "wu93c_v1",
@@ -478,6 +479,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 14 R, 16 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in 30_derived_tables.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "wrs9t_v1",
+   "title": "Simulated student fidelity: a preregistered comparison of model-generated and real student turns on five measures in held-out classroom transcripts",
+   "url": "https://osf.io/preprints/edarxiv/wrs9t_v1/",
+   "published": "2026-11-07T04:42:15.739862",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 3 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (prompts.py) had no comments.\n-  Libraries/imports were loaded in multiple places in prompts.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

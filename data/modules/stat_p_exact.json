@@ -189,6 +189,7 @@
   "wn9t7_v2",
   "wpyux_v1",
   "wrn5b_v1",
+  "wrs9t_v1",
   "wt4rj_v1",
   "wtqyg_v1",
   "wu93c_v1",
@@ -907,6 +908,22 @@
     {
      "sentence": "The node-splitting analysis (Figure 7) indicated no statistically significant inconsistency across any of the comparisons (all p > .05).",
      "mark": "p > .05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "wrs9t_v1",
+   "title": "Simulated student fidelity: a preregistered comparison of model-generated and real student turns on five measures in held-out classroom transcripts",
+   "url": "https://osf.io/preprints/edarxiv/wrs9t_v1/",
+   "published": "2026-11-07T04:42:15.739862",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 5 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "The Wilcoxon two one-sided tests against the bounds reached equivalence in exactly the one row where the t-interval did, on the full set (19 October scoring) and on the primary set (run 20 October, wilcoxon_tost_primary.csv: calibrated lexical richness, lower p = 9 × 10⁻¹⁹ and upper p = 7 × 10⁻¹¹; uncalibrated lexical richness fails the lower test, p = 0.139; every other row has one side at p ≥ 0.50).",
+     "mark": "p ≥ 0.50",
      "note": "imprecise"
     }
    ]

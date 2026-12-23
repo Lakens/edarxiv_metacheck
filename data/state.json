@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-23T07:01:43.621119",
  "backfill_day": "2026-11-06",
- "backfill_sent": 139,
+ "backfill_sent": 140,
  "queue": [
-  {
-   "id": "wrs9t_v1",
-   "published": "2026-11-07T04:42:15.739862",
-   "source": "older"
-  },
   {
    "id": "vs7nf_v1",
    "published": "2026-11-07T04:32:55.133821",
@@ -108,7 +103,7 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-23T10:36:23+00:00",
+ "older_sent_at": "2026-12-23T11:38:49+00:00",
  "not_stored": {},
  "restarts": {},
  "source_down": {
