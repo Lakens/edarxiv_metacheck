@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-23T01:02:31.945100",
  "backfill_day": "2026-11-06",
- "backfill_sent": 133,
+ "backfill_sent": 134,
  "queue": [
-  {
-   "id": "cy687_v3",
-   "published": "2026-11-07T17:07:18.696658",
-   "source": "older"
-  },
   {
    "id": "xgvst_v2",
    "published": "2026-11-07T16:47:52.095936",
@@ -133,7 +128,7 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-23T00:17:29+00:00",
+ "older_sent_at": "2026-12-23T01:28:15+00:00",
  "not_stored": {},
  "restarts": {}
 }
