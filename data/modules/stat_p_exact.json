@@ -217,6 +217,7 @@
   "z2d89_v1",
   "z79md_v1",
   "z7acf_v1",
+  "zafhe_v1",
   "zamb3_v1",
   "zguke_v2",
   "ztdj6_v1",
@@ -236,6 +237,157 @@
      "sentence": "argue against dichotomizing p-values into \"statistically significant\" and \"not statistically significant\" findings, because using p-values, especially the p < .05 convention, as a bright-line decision threshold can distort scientific interpretation, reporting, and publication. In datafication-intensive environments, this distortion can be strengthened: individual p-values do not change their formal mathematical meaning, but large collections of threshold-crossing results require interpretation in relation to multiplicity, selection, dependence, effect size, prior plausibility, and practical importance. The example is not treated here as an instance of PGF, but as an adjacent case showing how analytic outputs can acquire excessive authority when converted into decision thresholds. In this sense, data deluge is a background condition of the digital turn, whereas datafication names the conversion of educational activity into governable evidence.In education, datafication occurs when learning activity, engagement, writing, participation, risk, collaboration, persistence, or well-being are represented through digital traces or analytic indicators.Clicks, time-on-task, completion, keystrokes, platform interactions, log-in frequency, feedback response, similarity scores, risk flags, and engagement indices are all examples of datafied representations. Datafication is especially important because it changes the evidence environment.",
      "mark": "p < .05",
      "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "zafhe_v1",
+   "title": "Evidence of Career Development and Student Wellbeing in Schools with Career Conversations: Orange County Schools",
+   "url": "https://osf.io/preprints/edarxiv/zafhe_v1/",
+   "published": "2026-12-23T18:02:51.228441",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 7 imprecise *p* values and 21 *p* values reported as exactly zero out of 138 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Appendix 3: Longitudinal Comparisons Table 11-Multivariate regression loadings for career reflection, significant to p-values< 0.05 and consistent between December and May of 2024-25 for Orange County Public Elementary and Middle School students Career Reflecting December: Elem+Middle (N=1,077) December: Middle only (N=389) May: Elem+Middle (N=684) May: Middle only (N=179) Career Identity (1-5) 0.05, SE=0.02, p=0.017 0.09, SE=0.03, p=0.006 0.07, SE=0.03, p=0.025 -Career Shaping (1-5) 0.21, SE=0.02, p<0.001 0.18, SE=0.05, p<0.001 0.21, SE=0.04, p<0.001 0.16, SE=0.07, p=0.038 Career Exploring (1-5) 0.47, SE=0.02, p<0.001 0.54, SE=0.04, p<0.001 0.49, SE=0.04, p<0.001 0.60, SE=0.07, p<0.001 Positive Wellbeing (1-5) 0.12, SE=0.02, p<0.001 0.11, SE=0.03, p=0.002 0.13, SE=0.03, p<0.001 0.14, SE=0.04, p<0.001 Internal Locus of Control (1-5) 0.08, SE=0.02, p<0.001 0.07, SE=0.03, p=0.043 0.07, SE=0.02, p=0.005 0.13, SE=0.05, p=0.011 Female vs Male 0.04, SE=0.02, p=0.032 0.11, SE=0.04, p=0.005 --Career exploration/networking activities -0.08, SE=0.03, p=0.01 --Middle vs Elementary ---0.09, SE=0.05, p=0.037 -Career experiencing activities ----0.15, SE=0.04, p<0.001",
+     "mark": "p-values< 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Figure 1-Persistent December-to-May significant positive correlations (p-value < 0.05) among Orange County student career development competencies, Career Identity, Wellbeing while at school and Locus of Control.",
+     "mark": "p-value < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Table 12 - Multivariate regression loadings for career shaping, significant to p-values< 0.05 and consistent between December and May of 2024-25 for Orange County Public Elementary and Middle School students",
+     "mark": "p-values< 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Table 13 - Multivariate regression loadings for career exploring, significant to p-values< 0.05 and consistent between December and May of 2024-25 for Orange County Public Elementary and Middle School students",
+     "mark": "p-values< 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Table 14 - Multivariate regression loadings for career networking scores (1-5), significant to p-values< 0.05 and consistent between December and May of 2024-25 for Orange County Public Elementary and Middle School students",
+     "mark": "p-values< 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Table 15 - Multivariate regression loadings for career identity scores (0 to 5), significant to p-values< 0.05 and consistent between December and May of 2024-25 for Orange County Public Elementary and Middle School students",
+     "mark": "p-values< 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Table 17 - Multivariate regression loadings for positive wellbeing (scale 0 to 5), significant to p-values< 0.05 and consistent between December and May of 2024-25 for Orange County Public Elementary and Middle School students",
+     "mark": "p-values< 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "p=0.000",
+     "mark": "p=0.000",
+     "note": "reported as zero"
     }
    ]
   },
