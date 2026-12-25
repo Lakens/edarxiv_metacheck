@@ -97,6 +97,39 @@
    }
   },
   {
+   "id": "hj723_v1",
+   "base_id": "hj723",
+   "version": 1,
+   "title": "Career Development and Wellbeing Among Students in a School District in Central Michigan",
+   "authors": [
+    "CRISTINA SANTOS",
+    "Kirk Melkonian"
+   ],
+   "published": "2026-12-23T18:02:14.836782",
+   "url": "https://osf.io/preprints/edarxiv/hj723_v1/",
+   "checked": "2026-12-25T06:08:14+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "xr6m4_v6",
    "base_id": "xr6m4",
    "version": 6,

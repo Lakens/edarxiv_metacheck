@@ -111,6 +111,7 @@
   "hb9u8_v1",
   "hd6e8_v2",
   "hdf78_v1",
+  "hj723_v1",
   "hk3g8_v1",
   "hmqpy_v1",
   "hpfj8_v1",
@@ -233,6 +234,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "hj723_v1",
+   "title": "Career Development and Wellbeing Among Students in a School District in Central Michigan",
+   "url": "https://osf.io/preprints/edarxiv/hj723_v1/",
+   "published": "2026-12-23T18:02:14.836782",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   },
   {

@@ -111,6 +111,7 @@
   "hb9u8_v1",
   "hd6e8_v2",
   "hdf78_v1",
+  "hj723_v1",
   "hk3g8_v1",
   "hmqpy_v1",
   "hpfj8_v1",
@@ -225,6 +226,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "hj723_v1",
+   "title": "Career Development and Wellbeing Among Students in a School District in Central Michigan",
+   "url": "https://osf.io/preprints/edarxiv/hj723_v1/",
+   "published": "2026-12-23T18:02:14.836782",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "gt3sw_v1",
    "title": "Presence Reallocation in Online Learning: A Monte Carlo Study of Explainable AI Feedback and Social Presence",
