@@ -97,6 +97,7 @@
   "f93ze_v1",
   "f9zte_v1",
   "fcb6z_v1",
+  "fpmkv_v3",
   "fs7em_v1",
   "fwzq7_v1",
   "g42np_v1",
@@ -222,6 +223,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "fpmkv_v3",
+   "title": "Proxy Governance Failure in Data-Driven Education DX: When Learning Indicators Drift from  Signals to Targets",
+   "url": "https://osf.io/preprints/edarxiv/fpmkv_v3/",
+   "published": "2026-12-23T18:08:27.278510",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 1 detected *p* value.",
+   "findings": [
+    {
+     "sentence": "argue against dichotomizing p-values into \"statistically significant\" and \"not statistically significant\" findings, because using p-values, especially the p < .05 convention, as a bright-line decision threshold can distort scientific interpretation, reporting, and publication. In datafication-intensive environments, this distortion can be strengthened: individual p-values do not change their formal mathematical meaning, but large collections of threshold-crossing results require interpretation in relation to multiplicity, selection, dependence, effect size, prior plausibility, and practical importance. The example is not treated here as an instance of PGF, but as an adjacent case showing how analytic outputs can acquire excessive authority when converted into decision thresholds. In this sense, data deluge is a background condition of the digital turn, whereas datafication names the conversion of educational activity into governable evidence.In education, datafication occurs when learning activity, engagement, writing, participation, risk, collaboration, persistence, or well-being are represented through digital traces or analytic indicators.Clicks, time-on-task, completion, keystrokes, platform interactions, log-in frequency, feedback response, similarity scores, risk flags, and engagement indices are all examples of datafied representations. Datafication is especially important because it changes the evidence environment.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "gt3sw_v1",
    "title": "Presence Reallocation in Online Learning: A Monte Carlo Study of Explainable AI Feedback and Social Presence",

@@ -97,6 +97,7 @@
   "f93ze_v1",
   "f9zte_v1",
   "fcb6z_v1",
+  "fpmkv_v3",
   "fs7em_v1",
   "fwzq7_v1",
   "g42np_v1",
@@ -222,6 +223,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "fpmkv_v3",
+   "title": "Proxy Governance Failure in Data-Driven Education DX: When Learning Indicators Drift from  Signals to Targets",
+   "url": "https://osf.io/preprints/edarxiv/fpmkv_v3/",
+   "published": "2026-12-23T18:08:27.278510",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
   {
    "id": "hk3g8_v1",
    "title": "Most U.S. Public College and Local Government Home Pages Fail an Automated Accessibility Check: Title II Readiness Index, Cycle 1 (TRI-2026-01)",

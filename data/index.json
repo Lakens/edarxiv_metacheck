@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "fpmkv_v3",
+   "base_id": "fpmkv",
+   "version": 3,
+   "title": "Proxy Governance Failure in Data-Driven Education DX: When Learning Indicators Drift from  Signals to Targets",
+   "authors": [
+    "DONGYUE LOUIS LIU"
+   ],
+   "published": "2026-12-23T18:08:27.278510",
+   "url": "https://osf.io/preprints/edarxiv/fpmkv_v3/",
+   "checked": "2026-12-25T06:03:18+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "xr6m4_v6",
    "base_id": "xr6m4",
    "version": 6,

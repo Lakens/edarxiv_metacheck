@@ -4,11 +4,6 @@
  "backfill_sent": 142,
  "queue": [
   {
-   "id": "fpmkv_v3",
-   "published": "2026-12-23T18:08:27.278510",
-   "source": "new"
-  },
-  {
    "id": "zafhe_v1",
    "published": "2026-12-23T18:02:51.228441",
    "source": "new"
