@@ -663,6 +663,45 @@
     "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n5ch3jdjg72v",
     "at": "2026-12-23T01:46:37+00:00"
    }
+  },
+  "zafhe_v1": {
+   "mastodon": {
+    "id": "117845619925515998",
+    "url": "https://mastodon.social/@metacheck/117845619925515998",
+    "at": "2026-12-25T06:50:56+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n5hyzqepzw25",
+    "cid": "bafyreiehr6peazo6girwmumv4xcnz3gzorjqciockpdfyae6fvnvlkrwoq",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n5hyzqepzw25",
+    "at": "2026-12-25T06:51:03+00:00"
+   }
+  },
+  "epr92_v1": {
+   "mastodon": {
+    "id": "117845620052692111",
+    "url": "https://mastodon.social/@metacheck/117845620052692111",
+    "at": "2026-12-25T06:50:58+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n5hyzrrnpv2c",
+    "cid": "bafyreihfwz2thqwdc6zteiectg7zmey3ljy4up37rbxykm7mpup2p2d7vm",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n5hyzrrnpv2c",
+    "at": "2026-12-25T06:51:05+00:00"
+   }
+  },
+  "hj723_v1": {
+   "mastodon": {
+    "id": "117845620175812910",
+    "url": "https://mastodon.social/@metacheck/117845620175812910",
+    "at": "2026-12-25T06:51:00+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n5hyztb5av2c",
+    "cid": "bafyreidyr3pasdcw7ibsnbt6wpinotbirubdfpcpqi4usbgi43raqhcrwq",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n5hyztb5av2c",
+    "at": "2026-12-25T06:51:06+00:00"
+   }
   }
  },
  "mastodon_problem": null,
