@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "5pf7g_v1",
+   "base_id": "5pf7g",
+   "version": 1,
+   "title": "Beyond Case Discussion: A Theory-Informed Framework for Developing Clinical Judgment Through Case-Based Learning in Nursing Education",
+   "authors": [
+    "Aby Abdul Rabb"
+   ],
+   "published": "2026-12-26T07:21:30.340660",
+   "url": "https://osf.io/preprints/edarxiv/5pf7g_v1/",
+   "checked": "2026-12-26T07:32:14+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "fpmkv_v3",
    "base_id": "fpmkv",
    "version": 3,
