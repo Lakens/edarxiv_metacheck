@@ -187,6 +187,7 @@
   "vkg3n_v2",
   "vmjpw_v1",
   "vmzt9_v1",
+  "vncxr_v1",
   "vnf3x_v1",
   "vquj4_v2",
   "vz498_v1",
@@ -230,6 +231,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "vncxr_v1",
+   "title": "Beyond Writing Style: Multidimensional Changes in Computer Engineering Bachelor's Theses, 2015-2026",
+   "url": "https://osf.io/preprints/edarxiv/vncxr_v1/",
+   "published": "2026-12-26T06:34:56.867909",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4 (7), 100779, https://doi.org/10.1016/j.patter.2023.100779",
+     "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
+     "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
+    }
+   ]
+  },
   {
    "id": "fpmkv_v3",
    "title": "Proxy Governance Failure in Data-Driven Education DX: When Learning Indicators Drift from  Signals to Targets",

@@ -187,6 +187,7 @@
   "vkg3n_v2",
   "vmjpw_v1",
   "vmzt9_v1",
+  "vncxr_v1",
   "vnf3x_v1",
   "vquj4_v2",
   "vz498_v1",
@@ -248,6 +249,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "vncxr_v1",
+   "title": "Beyond Writing Style: Multidimensional Changes in Computer Engineering Bachelor's Theses, 2015-2026",
+   "url": "https://osf.io/preprints/edarxiv/vncxr_v1/",
+   "published": "2026-12-26T06:34:56.867909",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 6 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

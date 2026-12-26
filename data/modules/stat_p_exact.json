@@ -187,6 +187,7 @@
   "vkg3n_v2",
   "vmjpw_v1",
   "vmzt9_v1",
+  "vncxr_v1",
   "vnf3x_v1",
   "vquj4_v2",
   "vz498_v1",
@@ -283,6 +284,32 @@
     {
      "sentence": "p < .01",
      "mark": "p < .01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "vncxr_v1",
+   "title": "Beyond Writing Style: Multidimensional Changes in Computer Engineering Bachelor's Theses, 2015-2026",
+   "url": "https://osf.io/preprints/edarxiv/vncxr_v1/",
+   "published": "2026-12-26T06:34:56.867909",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 18 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Pre-2023 trends were flat in all dimensions (β1 ≈ 0.01 points per year, all p > 0.25), so the later increase was not a continuation of earlier growth.",
+     "mark": "p > 0.25",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Results were similar with a 2024 breakpoint and, for the global score, Document Characteristics, Writing Quality, and Objectives, when controlling for report language; Results and Validation, Scientific Quality, and Critical Reflection weakened to p ≈ 0.06-0.10 under this control.",
+     "mark": "p ≈ 0.06",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Pre-2023 slopes ranged from +0.004 to +0.021 points per year (all p > 0.25), and no immediate level change at 2023 was significant.",
+     "mark": "p > 0.25",
      "note": "imprecise"
     }
    ]
