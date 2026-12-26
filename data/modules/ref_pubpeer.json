@@ -105,6 +105,7 @@
   "fs7em_v1",
   "fwzq7_v1",
   "g42np_v1",
+  "gkqt4_v1",
   "gt3sw_v1",
   "gva2t_v1",
   "gz7th_v1",
@@ -233,6 +234,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "gkqt4_v1",
+   "title": "Beyond Learner Representation: Cognitive Accessibility and Longitudinal Alignment in Inclusive AI Education",
+   "url": "https://osf.io/preprints/edarxiv/gkqt4_v1/",
+   "published": "2026-12-26T17:42:52.311498",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Bastani, H.; Bastani, O.; Sungu, A.; Ge, H.; Kabakçı, Ö.; and Mariman, R. 2025. Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26): e2422633122.",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    }
+   ]
+  },
   {
    "id": "vncxr_v1",
    "title": "Beyond Writing Style: Multidimensional Changes in Computer Engineering Bachelor's Theses, 2015-2026",
