@@ -223,10 +223,994 @@
   "zafhe_v1",
   "zamb3_v1",
   "zguke_v2",
+  "zrc8w_v1",
   "ztdj6_v1",
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "zrc8w_v1",
+   "title": "Building AI Literacy: Adolescents’ Long-Term Interactions with Social Robots Enhance AI Literacy and Motivation",
+   "url": "https://osf.io/preprints/edarxiv/zrc8w_v1/",
+   "published": "2026-12-26T06:52:44.655028",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 70 files: 25 data, 14 code, 21 documentation, 6 materials, 4 output.\n-  We found 6 tabular data files and extracted 484 columns from 6 of them.\n-  We grouped the files into 1 study group (pilot1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 484 columns; 125 columns have at least one potential issue (72 columns with no observed values (entirely empty); 27 columns whose name contains file-illegal characters or is excessively long; 14 columns with numeric values stored as text; 9 columns with leading/trailing whitespace; 7 columns of free text that may contain personal detail; 7 columns with values in a legacy (non-UTF-8) encoding; 3 columns with inconsistent category casing; 1 column whose names become identical when special characters are removed). We detected demographic columns for Age, Gender. 3 files are a Qualtrics survey export (9 rows look like previews/unfinished responses to review). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Group",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"Grand Total\""
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "LLM_enjoyment: How did you like your last voice interaction with Marty? Very bad (1), Rather bad, Neither, Rather good, Very good (5)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 133 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "LLM_learning: How much did your last conversation with Marty help you learn about microcontrollers?Very little (1), Rather little, Neither, Rather a lot, Very much (5)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 167 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "LLM_contributions: Did you feel that everyone in your group talked/wrote to Marty equally?No, not at all (1); No, not really; Yes, somewhat; Yes, absolutely (4)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\", \"?\"); a length of 160 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and under…"
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Students' feedback: Positives",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Students' feedback: Positives",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 142 characters, 100% distinct, 70% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Students' feedback: Negatives",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Students' feedback: Negatives",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 72 characters, 100% distinct, 60% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Notes on the interaction",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Struggling, No Frame in monowords, except to say you are stupid. Almost 3 minutes between turn 2 and 3. \""
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Notes on the interaction",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 86 characters, 100% distinct, 30% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Frame data present?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 1: identification of the concepts to use for the mnemonic",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 1: concepts identified",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: none/None"
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 1: concepts identified",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 1: concepts identified",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 133 characters, 100% distinct, 22% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 1: Number of concepts proposed by students",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 1: Collaboration",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 2: creation of a mnemonic",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 2: Student contributions",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"**Unknown:** You can control something with “high” or “low,” right?? Give me the answer quickly :) **nilloc:** Maybe with an example like mountains or something. **ALPHA:** That sounds good, we could also make “high” and “low” his friends. And make a path …"
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 2: Student contributions",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 2: Student contributions",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 175 characters, 100% distinct, 43% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 2: Number of relevant Student contributions",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Created mnemonic",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 404 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 2: Lenght of the mnemonic (in sentences or lines)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 2: Mnemonic Depth: Mean level of difficulty of the mnemonic\neasy: what is it and what does it do?\nmedium: how does it do it ()\nadvanced: precise vocabulary (3V and ESP32, HIGH/LOW)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\", \"/\"); 3 control characters (tab/newline); a length of 186 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer shor…"
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 2: Collaboration",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Phase 3: reciting the mnemonic",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "After closing",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"3 more turns: students ask to finish, marty refuses but asks questions \""
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Percentage of turns that went from off topic to on topic contributions",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 70 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Co-creation Level (0:LLM did it all, 1: concepts by students/rest llm, 2: concepts by the students, co-creation of the mnemonic, 3: mainly by students) _ Olga",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\"); a length of 158 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Co-creation Level (0:LLM did it all, 0.5: students contributed in guiding the LLM, but did not contribute  to the concepts; 1: concepts by students/rest llm, 2: concepts by the students, co-creation of the mnemonic, 3: mainly by students) _ Valentina",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\"); a length of 250 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Number of concepts that went from flagged misunderstanding/confusions to correct concepts",
+     "label": "Empty column",
+     "detail": "Column is empty: all 11 values are missing."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "Number of concepts that went from flagged misunderstanding/confusions to correct concepts",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 89 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "No Frame: student 1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "No Frame: student 2",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "No Frame: student 3",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "With Frame: student 1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "With Frame: student 2",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "S9_LLM analysis.csv",
+     "column": "With Frame: student 3",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "BuildBots_children_T1T4T7T8.csv",
+     "column": "googled_topics",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"2,4,5\""
+    },
+    {
+     "file": "BuildBots_children_T1T4T7T8.csv",
+     "column": "googled_topics_6_TEXT",
+     "label": "Empty column",
+     "detail": "Column is empty: all 112 values are missing."
+    },
+    {
+     "file": "BuildBots_children_T1T4T7T8.csv",
+     "column": "friends_who_4_TEXT",
+     "label": "Empty column",
+     "detail": "Column is empty: all 112 values are missing."
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "Duration (in seconds)",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"Duration (in seconds)\""
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "Participant ID",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"Bitte schreibe hier deinen Vornamen rein.\""
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "engagement",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"Wie engagiert fandest du deine SchülerInnen in der heutigen Stunde im Vergleich zu anderen Stunden?\""
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "questions",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"Wie viele relevanten Fragen haben deine SchülerInnen deiner Meinung nach in der heutigen Stunde gestellt?\""
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "difficulty_1 - content",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"Wie einfach war es die SchülerInnen durch die Stunde zu leiten im Bezug auf: - Den Inhalt\""
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "difficulty_2 - behavior",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"Wie einfach war es die SchülerInnen durch die Stunde zu leiten im Bezug auf: - Das Verhalten der SchülerInnen\""
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "learning",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"Wie viel haben deine SchülerInnen deiner Meinung nach in der heutigen Unterrichtsstunde gelernt?\""
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "negative",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"As expected, the random groups did indeed cause difficulties because our learning partners are not used to being assigned to groups, but prefer to work in their peer groups. \", \"Perhaps an intermediate exercise would have been good for the quick ones who …"
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "negative",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 168 characters, 100% distinct, 50% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "qualitative",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Many difficulties that led to frustration for me. The LPs were unfamiliar with laptops, as our LPs usually only work with iPads, so most of them have no idea how a classic Windows PC works. Nor were the LPs familiar with the editor, so here too they had no…"
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "qualitative",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"qualitative\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "project_challenging",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Too much theoretical content, too little time to gain practical experience. \""
+    },
+    {
+     "file": "BuildbotAnalysis - BuildBots_engagement_teachers.csv",
+     "column": "qualitative",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"qualitative\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "Participant ID",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Basler\""
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "postitive",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Das bauen/das bauen; Roboter bauen/Roboter Bauen; Marty Testen/Marty testen; Alles/alles; Das programmieren/Das Programmieren; Marty programmieren/Marty Programmieren"
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "postitive",
+     "label": "Whitespace",
+     "detail": "12 values with leading/trailing whitespace: \"bauen \", \"Marty bauen \", \"Das wir in Gruppen zusammenarbeiten durften. Das wir was bauen durften \", \"Das zusammen arbeiten Selbstständig \", \"Marty fertig \", \"Das wir fertig sind Sticker kleben \", \"Das wir fast fertig waren Das alleine arbeiten \", \"Das Pr…"
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "postitive",
+     "label": "Mixed encoding",
+     "detail": "24 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "negative",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Nichts/nichts; Keine/keine; Nix/nix; Programmieren/programmieren"
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "negative",
+     "label": "Whitespace",
+     "detail": "5 values with leading/trailing whitespace: \"Nichts, alles war gut und einfach \", \"Es fehlt immer um Er kann nicht laufen \", \"Er fllt die ganze Zeit um Er lauft nicht \", \" Das man machmal falsche Dinge zusammen gebaut hat\", \"Kind XXX hat genervt \""
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "negative",
+     "label": "Mixed encoding",
+     "detail": "16 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "LLM_nickname",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "LLM_liked",
+     "label": "Mixed encoding",
+     "detail": "6 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "LLM_disliked",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Alles war gut, also nichts \""
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "LLM_disliked",
+     "label": "Mixed encoding",
+     "detail": "6 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "project_liked",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "project_disliked",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "working_tries",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"mehr als 3\""
+    },
+    {
+     "file": "BuildBots_engagement_children_T1-T7.csv",
+     "column": "working_tries2",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"mehr als 3\""
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [T7_Q]",
+     "column": "google_time",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"*Qualitative\""
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [T7_Q]",
+     "column": "google_topics",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"2,4,5\""
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [T7_Q]",
+     "column": "google_topics_6_TEXT",
+     "label": "Empty column",
+     "detail": "Column is empty: all 56 values are missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [T7_Q]",
+     "column": "friends_who_4_TEXT",
+     "label": "Empty column",
+     "detail": "Column is empty: all 56 values are missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Participant ID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "age",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Gender",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "NAO_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "NAO_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "NAO_3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "NAO_4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "NAO_5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "NAO_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "NAO_7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Blossom_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Blossom_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Blossom_3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Blossom_4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Blossom_5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Blossom_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Blossom_7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Marty_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Marty_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Marty_3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Marty_4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Marty_5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Marty_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Marty_7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "SOAS_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "SOAS_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "SOAS_3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "SOAS_4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "SOAS_5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "SOAS_6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "SOAS_7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "attachment_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "attachment_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "attachment_3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "attachment_4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "attachment_5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "intention_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "intention_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "intention_3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "intention_4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "attentioncheck",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "attentioncheck2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "robotparts_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "robotparts_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "sensors_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "sensors_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "microcontrollers_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "microcontrollers_2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "AI_DA09",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "CA12",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "CI29",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "CI31",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "UA19",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "GA10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "LLMdesign_1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "GA13",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "EA05",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "GA04",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "PR1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "PR2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "PR3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "PR4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "GA17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "GA16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "EA11",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Experimental_group",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx [ID_Legend]",
+     "column": "Timepoint",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Learning objectives",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Learning objectives",
+     "detail": "18 merged ranges (B4:B5, C4:C5, B6:B7, C6:C7, B2:B3) break the rectangular grid."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Learning objectives",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "MAILS",
+     "detail": "2 merged ranges (C4:C13, D4:D13) break the rectangular grid."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "MAILS",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "RoSAS",
+     "detail": "2 merged ranges (C4:C17, D4:D17) break the rectangular grid."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "RoSAS",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "RoSAS",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "SOAS",
+     "detail": "2 merged ranges (D5:D10, C4:C10) break the rectangular grid."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "SOAS",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Attachment",
+     "detail": "2 merged ranges (C4:C8, D4:D8) break the rectangular grid."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Attachment",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Intentional acceptance",
+     "detail": "2 merged ranges (C4:C7, D4:D7) break the rectangular grid."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Intentional acceptance",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "LLM_microcontrollers",
+     "detail": "1 merged range (C2:C9) breaks the rectangular grid."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Project_evaluation",
+     "detail": "1 merged range (F2:F6) breaks the rectangular grid."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Control",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Intrinsic motivation inventory",
+     "detail": "2 merged ranges (D4:D11, E4:E11) break the rectangular grid."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Intrinsic motivation inventory",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "S7_Qualtrics_Codebook.xlsx",
+     "column": null,
+     "label": "Intrinsic motivation inventory",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "combineddf_T1_T4_T7.xlsx",
+     "column": null,
+     "label": "ID_Legend",
+     "detail": "67 columns are empty or have a blank header."
+    }
+   ]
+  },
   {
    "id": "3jtwc_v1",
    "title": "How many large language models does title–abstract screening need in education? Stages E1 and E2 of a registered transfer test",

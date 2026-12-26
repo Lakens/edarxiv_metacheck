@@ -223,10 +223,37 @@
   "zafhe_v1",
   "zamb3_v1",
   "zguke_v2",
+  "zrc8w_v1",
   "ztdj6_v1",
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "zrc8w_v1",
+   "title": "Building AI Literacy: Adolescents’ Long-Term Interactions with Social Robots Enhance AI Literacy and Motivation",
+   "url": "https://osf.io/preprints/edarxiv/zrc8w_v1/",
+   "published": "2026-12-26T06:52:44.655028",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 27 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "We did not find any significant effects regarding information sufficiency (p's > .53) nor pressure (p's > .24).",
+     "mark": "p's > .53",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "We did not find any significant effects regarding information sufficiency (p's > .53) nor pressure (p's > .24).",
+     "mark": "p's > .24",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Children's ratings of the overall project regarding enjoyment, difficulty, and learning showed no significant differences between groups (p's > .16; Figure 6).",
+     "mark": "p's > .16",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "fpmkv_v3",
    "title": "Proxy Governance Failure in Data-Driven Education DX: When Learning Indicators Drift from  Signals to Targets",

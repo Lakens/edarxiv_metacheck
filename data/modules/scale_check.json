@@ -223,10 +223,21 @@
   "zafhe_v1",
   "zamb3_v1",
   "zguke_v2",
+  "zrc8w_v1",
   "ztdj6_v1",
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "zrc8w_v1",
+   "title": "Building AI Literacy: Adolescents’ Long-Term Interactions with Social Robots Enhance AI Literacy and Motivation",
+   "url": "https://osf.io/preprints/edarxiv/zrc8w_v1/",
+   "published": "2026-12-26T06:52:44.655028",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 6 scales in the shared data, and columns that could be a scale but were not recognised as one: 26 sets of columns that we could not name, 2 files with rating columns in no scale.",
+   "findings": []
+  },
   {
    "id": "gt3sw_v1",
    "title": "Presence Reallocation in Online Learning: A Monte Carlo Study of Explainable AI Feedback and Social Presence",

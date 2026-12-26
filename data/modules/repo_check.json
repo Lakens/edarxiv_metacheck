@@ -223,10 +223,21 @@
   "zafhe_v1",
   "zamb3_v1",
   "zguke_v2",
+  "zrc8w_v1",
   "ztdj6_v1",
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "zrc8w_v1",
+   "title": "Building AI Literacy: Adolescents’ Long-Term Interactions with Social Robots Enhance AI Literacy and Motivation",
+   "url": "https://osf.io/preprints/edarxiv/zrc8w_v1/",
+   "published": "2026-12-26T06:52:44.655028",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We found 70 files in 1 repository. The paper cites https://osf.io/tgkmz only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 3 file naming problems to fix.\n-  We left out 651 files that do not belong in a repository: operating system (384), R history (1), RStudio session files (266). Remove them from the repository.",
+   "findings": []
+  },
   {
    "id": "3jtwc_v1",
    "title": "How many large language models does title–abstract screening need in education? Stages E1 and E2 of a registered transfer test",
