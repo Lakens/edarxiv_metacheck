@@ -68,6 +68,38 @@
    }
   },
   {
+   "id": "e8fs4_v2",
+   "base_id": "e8fs4",
+   "version": 2,
+   "title": "Examining the Effects of Mobile Phone Use, Presence, and Removal on Online Learning Outcomes: Testing Attention as a Mediator",
+   "authors": [
+    "Belal Alakk"
+   ],
+   "published": "2026-12-26T06:40:54.392206",
+   "url": "https://osf.io/preprints/edarxiv/e8fs4_v2/",
+   "checked": "2026-12-26T07:44:21+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "green",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
+  },
+  {
    "id": "fpmkv_v3",
    "base_id": "fpmkv",
    "version": 3,

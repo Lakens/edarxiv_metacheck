@@ -88,6 +88,7 @@
   "e6xpf_v1",
   "e7qra_v1",
   "e8fs4_v1",
+  "e8fs4_v2",
   "edar3_v1",
   "ehmcu_v1",
   "ek6mq_v1",
@@ -228,6 +229,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "e8fs4_v2",
+   "title": "Examining the Effects of Mobile Phone Use, Presence, and Removal on Online Learning Outcomes: Testing Attention as a Mediator",
+   "url": "https://osf.io/preprints/edarxiv/e8fs4_v2/",
+   "published": "2026-12-26T06:40:54.392206",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Thornton, B., Faires, A., Robbins, M., & Rollins, E. (2014). The mere presence of a cell phone may be distracting: Implications for attention and task performance. Social Psychology, 45(6), 479-488. https://doi.org/10.1027/1864-9335/a000216",
+     "link": "https://doi.org/10.17605/osf.io/pzu3b",
+     "note": "Replication, outcome: failed. Lyngs, U., & McKay, R. (2018). Is the Mere Presence of a Cell Phone Distracting? OSF Registries."
+    }
+   ]
+  },
   {
    "id": "4u5we_v1",
    "title": "Development of interdisciplinary computing self-efficacy",

@@ -88,6 +88,7 @@
   "e6xpf_v1",
   "e7qra_v1",
   "e8fs4_v1",
+  "e8fs4_v2",
   "edar3_v1",
   "ehmcu_v1",
   "ek6mq_v1",
@@ -228,6 +229,29 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "e8fs4_v2",
+   "title": "Examining the Effects of Mobile Phone Use, Presence, and Removal on Online Learning Outcomes: Testing Attention as a Mediator",
+   "url": "https://osf.io/preprints/edarxiv/e8fs4_v2/",
+   "published": "2026-12-26T06:40:54.392206",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 3 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "The IMPROVE authors did not report a priori power analysis or a statistical justification for selecting the sample size. However, the sample size is adequate for detecting a medium effect size (f² = 0.15) in between-groups and regression analyses at α = .05 and power = .80 (Cohen, 1988). According to Green's (1991) rule of thumb, the sample size of this experiment is adequate for testing the overall model fit (R²) and individual predictors in a multiple regression. A sensitivity power analysis conducted for the current research indicated that the study was powered to detect small-to-medium ef…",
+     "note": "Not found: the sample size, the software."
+    },
+    {
+     "sentence": "The IMPROVE authors did not report a priori power analysis or a statistical justification for selecting the sample size. However, the sample size is adequate for detecting a medium effect size (f² = 0.15) in between-groups and regression analyses at α = .05 and power = .80 (Cohen, 1988). According to Green's (1991) rule of thumb, the sample size of this experiment is adequate for testing the overall model fit (R²) and individual predictors in a multiple regression. A sensitivity power analysis conducted for the current research indicated that the study was powered to detect small-to-medium ef…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the power, the effect size, the software."
+    },
+    {
+     "sentence": "This study has several limitations that warrant consideration. Although the sample size (N = 107) provided adequate statistical power to detect medium-sized regression effects, smaller effects may have remained undetected. This limitation is particularly relevant to mediation analysis, as indirect effects can be difficult to detect and may require larger samples to achieve adequate statistical power because they represent the product of multiple pathways (Fritz & MacKinnon, 2007; Preacher & Hayes, 2004).",
+     "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
   {
    "id": "gt3sw_v1",
    "title": "Presence Reallocation in Online Learning: A Monte Carlo Study of Explainable AI Feedback and Social Presence",

@@ -88,6 +88,7 @@
   "e6xpf_v1",
   "e7qra_v1",
   "e8fs4_v1",
+  "e8fs4_v2",
   "edar3_v1",
   "ehmcu_v1",
   "ek6mq_v1",
@@ -236,6 +237,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 12 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "e8fs4_v2",
+   "title": "Examining the Effects of Mobile Phone Use, Presence, and Removal on Online Learning Outcomes: Testing Attention as a Mediator",
+   "url": "https://osf.io/preprints/edarxiv/e8fs4_v2/",
+   "published": "2026-12-26T06:40:54.392206",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   },
   {

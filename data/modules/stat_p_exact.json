@@ -88,6 +88,7 @@
   "e6xpf_v1",
   "e7qra_v1",
   "e8fs4_v1",
+  "e8fs4_v2",
   "edar3_v1",
   "ehmcu_v1",
   "ek6mq_v1",
@@ -250,6 +251,37 @@
     {
      "sentence": "Children's ratings of the overall project regarding enjoyment, difficulty, and learning showed no significant differences between groups (p's > .16; Figure 6).",
      "mark": "p's > .16",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "e8fs4_v2",
+   "title": "Examining the Effects of Mobile Phone Use, Presence, and Removal on Online Learning Outcomes: Testing Attention as a Mediator",
+   "url": "https://osf.io/preprints/edarxiv/e8fs4_v2/",
+   "published": "2026-12-26T06:40:54.392206",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 15 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Pre-test scores were positively associated with post-test scores, r(105) = .43, p < .01.",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .01",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .01",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p < .01",
+     "mark": "p < .01",
      "note": "imprecise"
     }
    ]
