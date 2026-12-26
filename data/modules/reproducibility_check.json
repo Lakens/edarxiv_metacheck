@@ -158,6 +158,7 @@
   "rwj84_v1",
   "s7wxn_v1",
   "s9uf5_v1",
+  "sd6ne_v1",
   "sdq2j_v1",
   "sjbrv_v1",
   "snawz_v1",
@@ -232,6 +233,226 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "sd6ne_v1",
+   "title": "Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method",
+   "url": "https://osf.io/preprints/edarxiv/sd6ne_v1/",
+   "published": "2026-12-26T17:51:18.584356",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "analyze_full_v1.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": "meta.rds"
+    },
+    {
+     "file": "analyze_sens_v1.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": "meta.rds"
+    },
+    {
+     "file": "figure0_flowchart.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "figure15_range.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "figure_anatomy.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "labels.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "meta_model_anova.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "method_by_factor.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "reliability_ci_packages.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "sr08_appendixB.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "me_kelley.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "P0_tests.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "P0_tests_noise_equalizer.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "P0_tests_reliability_ci.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "P0_tests_v6.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "meta.rds"
+    },
+    {
+     "file": "P1_small.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "full_v1.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "full_v1_corr.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": "meta.rds"
+    },
+    {
+     "file": "sens_v1.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "sens_v1_g2_1.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "sens_v1_known.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": "meta.rds"
+    },
+    {
+     "file": "figure_numbers.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": "reps_extract.rds"
+    },
+    {
+     "file": "figures_print.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": "reps_extract.rds"
+    },
+    {
+     "file": "me_plots.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "me_summarize.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "me_tests.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "pilot_measures.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "rho1_release_check.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "report_figures.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    },
+    {
+     "file": "run_smoke.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_7717339cc325'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 33
+  },
   {
    "id": "zrc8w_v1",
    "title": "Building AI Literacy: Adolescents’ Long-Term Interactions with Social Robots Enhance AI Literacy and Motivation",

@@ -158,6 +158,7 @@
   "rwj84_v1",
   "s7wxn_v1",
   "s9uf5_v1",
+  "sd6ne_v1",
   "sdq2j_v1",
   "sjbrv_v1",
   "snawz_v1",
@@ -232,6 +233,41 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "sd6ne_v1",
+   "title": "Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method",
+   "url": "https://osf.io/preprints/edarxiv/sd6ne_v1/",
+   "published": "2026-12-26T17:51:18.584356",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 198 files: 15 data, 42 code, 77 documentation, 50 materials, 14 output.\n-  We found 15 tabular data files and extracted 681 columns from 15 of them.\n-  We grouped the files into 4 study groups (ex1, ex2, ex3, pilot1), plus 6 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 681 columns; 2 columns have at least one potential issue (1 column with no observed values (entirely empty); 1 column with numeric values stored as text). 2 R files hold an R object, not a table, so metacheck read a table it found inside them; share the data as CSV: wangqiu-syr/sr08-kelley-pilot-v1.0.0.zip/wangqiu-syr-sr08-kelley-pilot-a0b76cc/engines/sr08/results/sr08/results_all.rds, wangqiu-syr/sr08-replication-v1.1.0.zip/wangqiu-syr-sr08-replication-321d852/results/sr08/results_all.rds.",
+   "findings": [
+    {
+     "file": "sens_cells.csv",
+     "column": "g2lab",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"any\""
+    },
+    {
+     "file": "results/full_v1_corr/settings_summary.csv.gz/settings_summary.csv",
+     "column": "g2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3456 values are missing."
+    },
+    {
+     "file": "wangqiu-syr/sr08-kelley-pilot-v1.0.0.zip/wangqiu-syr-sr08-kelley-pilot-a0b76cc/engines/sr08/results/sr08/results_all.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `results_intercept_FALSE` (one of 10 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "wangqiu-syr/sr08-replication-v1.1.0.zip/wangqiu-syr-sr08-replication-321d852/results/sr08/results_all.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `results_intercept_FALSE` (one of 10 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    }
+   ]
+  },
   {
    "id": "zrc8w_v1",
    "title": "Building AI Literacy: Adolescents’ Long-Term Interactions with Social Robots Enhance AI Literacy and Motivation",

@@ -158,6 +158,7 @@
   "rwj84_v1",
   "s7wxn_v1",
   "s9uf5_v1",
+  "sd6ne_v1",
   "sdq2j_v1",
   "sjbrv_v1",
   "snawz_v1",
@@ -232,6 +233,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "sd6ne_v1",
+   "title": "Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method",
+   "url": "https://osf.io/preprints/edarxiv/sd6ne_v1/",
+   "published": "2026-12-26T17:51:18.584356",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 681 extracted data columns.",
+   "findings": []
+  },
   {
    "id": "zrc8w_v1",
    "title": "Building AI Literacy: Adolescents’ Long-Term Interactions with Social Robots Enhance AI Literacy and Motivation",

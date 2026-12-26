@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "sd6ne_v1",
+   "base_id": "sd6ne",
+   "version": 1,
+   "title": "Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method",
+   "authors": [
+    "Qiu Wang"
+   ],
+   "published": "2026-12-26T17:51:18.584356",
+   "url": "https://osf.io/preprints/edarxiv/sd6ne_v1/",
+   "checked": "2026-12-26T17:56:59+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "na",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "ctgmu_v1",
    "base_id": "ctgmu",
    "version": 1,
