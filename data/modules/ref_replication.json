@@ -134,6 +134,7 @@
   "jv2fc_v1",
   "kjbr8_v1",
   "m2czv_v1",
+  "m84c5_v1",
   "mbr67_v1",
   "mj4bu_v2",
   "mqknj_v1",
@@ -239,6 +240,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "m84c5_v1",
+   "title": "Information, Position or Gate? A Critical Review of Signalling, Positional and Institutional Explanations of Credential Inflation",
+   "url": "https://osf.io/preprints/edarxiv/m84c5_v1/",
+   "published": "2026-12-27T07:34:58.728099",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 reproduction for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Horowitz, J. (2018). Relative education and the advantage of a college degree. American Sociological Review, 83(4), 771-801. https://doi.org/10.1177/0003122418785371",
+     "link": "https://doi.org/10.17605/osf.io/6ye5m",
+     "note": "Reproduction, outcome: computational issues, not checked. Huntington-Klein, N. (2020). [Reproduction report for “Relative Education and the Advantage of a College Degree”]. OSF."
+    }
+   ]
+  },
   {
    "id": "e8fs4_v2",
    "title": "Examining the Effects of Mobile Phone Use, Presence, and Removal on Online Learning Outcomes: Testing Attention as a Mediator",
