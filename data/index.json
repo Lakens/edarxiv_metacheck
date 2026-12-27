@@ -33,6 +33,38 @@
    }
   },
   {
+   "id": "5jgds_v1",
+   "base_id": "5jgds",
+   "version": 1,
+   "title": "A lousa como memória coletiva da aula: escrita efêmera, atenção e autoridade na educação básica brasileira",
+   "authors": [
+    "Juciano Bento da Silva"
+   ],
+   "published": "2026-12-27T17:59:08.898854",
+   "url": "https://osf.io/preprints/edarxiv/5jgds_v1/",
+   "checked": "2026-12-27T18:26:13+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "m84c5_v1",
    "base_id": "m84c5",
    "version": 1,
