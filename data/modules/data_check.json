@@ -110,6 +110,7 @@
   "fwzq7_v1",
   "g42np_v1",
   "g87bx_v1",
+  "gaw74_v1",
   "gkqt4_v1",
   "gt3sw_v1",
   "gva2t_v1",
@@ -241,6 +242,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "gaw74_v1",
+   "title": "Governing staff-built AI micro-tools in primary and secondary schools",
+   "url": "https://osf.io/preprints/edarxiv/gaw74_v1/",
+   "published": "2026-12-27T07:30:43.133202",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.5281/zenodo.25396897 (could not be listed: unfound).",
+   "findings": []
+  },
   {
    "id": "sd6ne_v1",
    "title": "Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method",

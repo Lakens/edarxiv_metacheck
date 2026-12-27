@@ -110,6 +110,7 @@
   "fwzq7_v1",
   "g42np_v1",
   "g87bx_v1",
+  "gaw74_v1",
   "gkqt4_v1",
   "gt3sw_v1",
   "gva2t_v1",
@@ -241,6 +242,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "gaw74_v1",
+   "title": "Governing staff-built AI micro-tools in primary and secondary schools",
+   "url": "https://osf.io/preprints/edarxiv/gaw74_v1/",
+   "published": "2026-12-27T07:30:43.133202",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://doi.org/10.5281/zenodo.25396897 (unfound).\n-  We found 0 files in 1 repository. The paper cites https://doi.org/10.5281/zenodo.25396897 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
   {
    "id": "zrc8w_v1",
    "title": "Building AI Literacy: Adolescents’ Long-Term Interactions with Social Robots Enhance AI Literacy and Motivation",

@@ -66,6 +66,38 @@
    }
   },
   {
+   "id": "gaw74_v1",
+   "base_id": "gaw74",
+   "version": 1,
+   "title": "Governing staff-built AI micro-tools in primary and secondary schools",
+   "authors": [
+    "Christian Ball"
+   ],
+   "published": "2026-12-27T07:30:43.133202",
+   "url": "https://osf.io/preprints/edarxiv/gaw74_v1/",
+   "checked": "2026-12-27T07:47:52+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "pj3sy_v1",
    "base_id": "pj3sy",
    "version": 1,
