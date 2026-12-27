@@ -97,6 +97,38 @@
    }
   },
   {
+   "id": "y6txu_v1",
+   "base_id": "y6txu",
+   "version": 1,
+   "title": "Utilizing an LLM for Automatic Assessment and Feedback in Higher Education: How Does It Compare to a Professor’s Feedback?",
+   "authors": [
+    "Evan Hernandez"
+   ],
+   "published": "2026-12-27T17:57:18.893598",
+   "url": "https://osf.io/preprints/edarxiv/y6txu_v1/",
+   "checked": "2026-12-27T18:29:34+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "m84c5_v1",
    "base_id": "m84c5",
    "version": 1,
