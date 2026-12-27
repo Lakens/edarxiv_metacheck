@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "57w3k_v1",
+   "base_id": "57w3k",
+   "version": 1,
+   "title": "Open Entry, Hidden Learning: How Competence Developed Through Work Becomes Visible and Recognised",
+   "authors": [
+    "LUCY CHIOMA ANIAGOLU"
+   ],
+   "published": "2026-12-27T05:30:12.123980",
+   "url": "https://osf.io/preprints/edarxiv/57w3k_v1/",
+   "checked": "2026-12-27T05:37:54+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "chx5r_v1",
    "base_id": "chx5r",
    "version": 1,
