@@ -203,6 +203,7 @@
   "vquj4_v2",
   "vz498_v1",
   "w3p2n_v1",
+  "wd8nt_v1",
   "we9bh_v1",
   "wktcr_v1",
   "wn9t7_v2",
@@ -242,6 +243,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "wd8nt_v1",
+   "title": "Adaptive routing reduces rapid guessing most where performance is lowest: a randomised comparison across 75 PISA 2022 systems",
+   "url": "https://osf.io/preprints/edarxiv/wd8nt_v1/",
+   "published": "2026-12-27T18:02:35.258354",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 R, 21 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
   {
    "id": "gaw74_v1",
    "title": "Governing staff-built AI micro-tools in primary and secondary schools",

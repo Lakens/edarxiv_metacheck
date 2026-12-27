@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "wd8nt_v1",
+   "base_id": "wd8nt",
+   "version": 1,
+   "title": "Adaptive routing reduces rapid guessing most where performance is lowest: a randomised comparison across 75 PISA 2022 systems",
+   "authors": [
+    "Richmond Panyin "
+   ],
+   "published": "2026-12-27T18:02:35.258354",
+   "url": "https://osf.io/preprints/edarxiv/wd8nt_v1/",
+   "checked": "2026-12-27T18:24:16+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "green",
+    "codebook_check": "yellow",
+    "scale_check": "info",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "m84c5_v1",
    "base_id": "m84c5",
    "version": 1,

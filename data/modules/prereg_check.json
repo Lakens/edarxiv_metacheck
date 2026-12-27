@@ -203,6 +203,7 @@
   "vquj4_v2",
   "vz498_v1",
   "w3p2n_v1",
+  "wd8nt_v1",
   "we9bh_v1",
   "wktcr_v1",
   "wn9t7_v2",
@@ -242,6 +243,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "wd8nt_v1",
+   "title": "Adaptive routing reduces rapid guessing most where performance is lowest: a randomised comparison across 75 PISA 2022 systems",
+   "url": "https://osf.io/preprints/edarxiv/wd8nt_v1/",
+   "published": "2026-12-27T18:02:35.258354",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 preregistration.",
+   "findings": []
+  },
   {
    "id": "3jtwc_v1",
    "title": "How many large language models does title–abstract screening need in education? Stages E1 and E2 of a registered transfer test",

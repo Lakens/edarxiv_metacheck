@@ -203,6 +203,7 @@
   "vquj4_v2",
   "vz498_v1",
   "w3p2n_v1",
+  "wd8nt_v1",
   "we9bh_v1",
   "wktcr_v1",
   "wn9t7_v2",
@@ -242,6 +243,142 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "wd8nt_v1",
+   "title": "Adaptive routing reduces rapid guessing most where performance is lowest: a randomised comparison across 75 PISA 2022 systems",
+   "url": "https://osf.io/preprints/edarxiv/wd8nt_v1/",
+   "published": "2026-12-27T18:02:35.258354",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "14_calibrate_2pl_and_gpcm_item_parameters_in_mirt.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file.path(d, \"calib_matrix.csv\")) : File '/.cache/pisa22/calib_matrix.csv' does not exist or is non-readable. getwd()=='/sandbox/pisa2022-adaptive-routing-rapid-guessing/code'",
+     "missing_files": "calib_matrix.csv, item_max.csv"
+    },
+    {
+     "file": "01_rerun_person_level_filtering_michaelides_2015.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/home/claude/osf_m2pna/x/Code and data for Math/Country_list.csv'",
+     "missing_files": "country_list.csv"
+    },
+    {
+     "file": "02_filtering_on_56_jurisdictions.py",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "NameError: name 'r' is not defined",
+     "missing_files": null
+    },
+    {
+     "file": "05_read_the_maths_routing_variables_for_all_students.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "pyreadstat._readstat_parser.PyreadstatError: File $CS_WORKDIR/.cache/pisa22/cog/CY08MSP_STU_COG.SAV does not exist!",
+     "missing_files": null
+    },
+    {
+     "file": "06_reproduce_published_pisa_2022_country_maths_means.py",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "NameError: name 'd' is not defined. Did you mean: 'id'?",
+     "missing_files": null
+    },
+    {
+     "file": "07_summarise_routes_per_country_against_mean_scores.py",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "NameError: name 'pd' is not defined. Did you mean: 'id'?",
+     "missing_files": null
+    },
+    {
+     "file": "08_build_the_student_by_item_maths_response_and_timing_fil.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "pyreadstat._readstat_parser.PyreadstatError: File $CS_WORKDIR/.cache/pisa22/cog/CY08MSP_STU_COG.SAV does not exist!",
+     "missing_files": null
+    },
+    {
+     "file": "09_flag_rapid_guesses_at_10_of_item_mean_time.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: $CS_WORKDIR/.cache/pisa22/items_long.parquet",
+     "missing_files": null
+    },
+    {
+     "file": "10_rapid_guessing_by_item_difficulty_and_linear_vs_adaptiv.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: $CS_WORKDIR/.cache/pisa22/items_long_rg.parquet",
+     "missing_files": null
+    },
+    {
+     "file": "12_score_maths_item_responses_with_pisa_missing_data_rules.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "pyreadstat._readstat_parser.PyreadstatError: File $CS_WORKDIR/.cache/pisa22/cog/CY08MSP_STU_COG.SAV does not exist!",
+     "missing_files": null
+    },
+    {
+     "file": "13_draw_the_500_per_country_calibration_sample.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: $CS_WORKDIR/.cache/pisa22/items_long_scored.parquet",
+     "missing_files": null
+    },
+    {
+     "file": "15_read_published_country_means_table_14_a_12.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '$CS_WORKDIR/.cache/pisa22/statlink/y3l6ba.xlsx'",
+     "missing_files": null
+    },
+    {
+     "file": "16_set_up_quadrature_scoring_and_compute_uncorrected_likel.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '$CS_WORKDIR/.cache/pisa22/item_parameters_raw.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "18_score_students_three_ways_in_memory_safe_chunks.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '$CS_WORKDIR/.cache/pisa22/scoring_setup.pkl'",
+     "missing_files": null
+    },
+    {
+     "file": "19_rescore_all_students_with_fixed_batch_boundaries.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '$CS_WORKDIR/.cache/pisa22/scoring_setup.pkl'",
+     "missing_files": null
+    },
+    {
+     "file": "20_map_pisa_countries_to_world_bank_fy2023_income_groups.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '$CS_WORKDIR/.cache/wb/OGHIST.xlsx'",
+     "missing_files": null
+    },
+    {
+     "file": "21_link_to_pisa_scale_compute_country_means_ranks_and_repl.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: $CS_WORKDIR/.cache/pisa22/theta_versions.parquet",
+     "missing_files": null
+    },
+    {
+     "file": "23_correct_linear_adaptive_contrast_for_multiplicity_split.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: $CS_WORKDIR/.cache/pisa22/theta_versions.parquet",
+     "missing_files": null
+    }
+   ],
+   "scripts": 22
+  },
   {
    "id": "sd6ne_v1",
    "title": "Measurement Error and Local/Non-Local Matching on Group-Specific Kelley Scores: The Stuart–Rubin–Kelley Method",
