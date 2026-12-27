@@ -135,6 +135,7 @@
   "jtca5_v1",
   "ju43v_v1",
   "jv2fc_v1",
+  "k2684_v1",
   "kjbr8_v1",
   "m2czv_v1",
   "m84c5_v1",
@@ -254,6 +255,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "k2684_v1",
+   "title": "Learning Beyond the Inner Voice: Endophasia, Anendophasia, Aphantasia, and Non-Verbal Cognition",
+   "url": "https://osf.io/preprints/edarxiv/k2684_v1/",
+   "published": "2026-12-27T17:56:42.884708",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   },
   {
