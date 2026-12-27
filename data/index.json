@@ -1,6 +1,39 @@
 {
  "papers": [
   {
+   "id": "pj3sy_v1",
+   "base_id": "pj3sy",
+   "version": 1,
+   "title": "Conceptual Framework for Everyday Movement and Physical Play in Early Childhood Education and Care",
+   "authors": [
+    "Lise Sohl Jeppesen",
+    "Mathilde Sederberg"
+   ],
+   "published": "2026-12-27T06:10:21.949878",
+   "url": "https://osf.io/preprints/edarxiv/pj3sy_v1/",
+   "checked": "2026-12-27T06:18:56+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "57w3k_v1",
    "base_id": "57w3k",
    "version": 1,
