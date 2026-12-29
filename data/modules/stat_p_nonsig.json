@@ -62,6 +62,7 @@
   "9cx8n_v1",
   "9j586_v1",
   "9j586_v3",
+  "9rtwc_v1",
   "9zn3v_v1",
   "ad39y_v1",
   "afecy_v1",
@@ -250,6 +251,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "9rtwc_v1",
+   "title": "Beyond Operational Competence: Developing a Practical AI Literacy Scale (PAILS) and Examining Differential Associations with AI Use",
+   "url": "https://osf.io/preprints/edarxiv/9rtwc_v1/",
+   "published": "2026-12-29T23:42:03.708212",
+   "report_page": true,
+   "light": "red",
+   "summary": "We checked 3 sentences with a nonsignificant p value. We flagged 1 that might misinterpret it.",
+   "findings": []
+  },
   {
    "id": "wd8nt_v1",
    "title": "Adaptive routing reduces rapid guessing most where performance is lowest: a randomised comparison across 75 PISA 2022 systems",

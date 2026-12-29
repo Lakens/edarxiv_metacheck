@@ -62,6 +62,7 @@
   "9cx8n_v1",
   "9j586_v1",
   "9j586_v3",
+  "9rtwc_v1",
   "9zn3v_v1",
   "ad39y_v1",
   "afecy_v1",
@@ -250,6 +251,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "9rtwc_v1",
+   "title": "Beyond Operational Competence: Developing a Practical AI Literacy Scale (PAILS) and Examining Differential Associations with AI Use",
+   "url": "https://osf.io/preprints/edarxiv/9rtwc_v1/",
+   "published": "2026-12-29T23:42:03.708212",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 22 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "MAI item with no AI reference, showed a significant negative relationship with baseline use (A5: ρ = -.198, p = .001) but not with concurrent use (I0: ρ = -.085, ns), while New5 (an explicit AI-specific item) showed significant negative relationships with both.",
+     "mark": "p = n.s.",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "zrc8w_v1",
    "title": "Building AI Literacy: Adolescents’ Long-Term Interactions with Social Robots Enhance AI Literacy and Motivation",

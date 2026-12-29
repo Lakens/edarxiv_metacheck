@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "9rtwc_v1",
+   "base_id": "9rtwc",
+   "version": 1,
+   "title": "Beyond Operational Competence: Developing a Practical AI Literacy Scale (PAILS) and Examining Differential Associations with AI Use",
+   "authors": [
+    "Margarita Zabelina"
+   ],
+   "published": "2026-12-29T23:42:03.708212",
+   "url": "https://osf.io/preprints/edarxiv/9rtwc_v1/",
+   "checked": "2026-12-29T23:46:41+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "red",
+    "stat_effect_size": "green",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "nxck8_v1",
    "base_id": "nxck8",
    "version": 1,
