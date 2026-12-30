@@ -176,6 +176,7 @@
   "r4b7h_v1",
   "r8x43_v2",
   "re9qc_v1",
+  "rjwfp_v1",
   "rwj84_v1",
   "s7wxn_v1",
   "s9uf5_v1",
@@ -257,6 +258,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "rjwfp_v1",
+   "title": "Losing and Regaining FIRE: A Distributed Cognition Lens on What Students Lose to Generative AI and How to Restore It",
+   "url": "https://osf.io/preprints/edarxiv/rjwfp_v1/",
+   "published": "2026-12-30T17:54:30.484769",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), Article e2422633122. https://doi.org/10.1073/pnas.2422633122",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    }
+   ]
+  },
   {
    "id": "dtwh3_v1",
    "title": "Can reversals of significant trends estimate the false discovery proportion in TIMSS?",
