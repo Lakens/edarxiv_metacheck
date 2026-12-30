@@ -65,6 +65,39 @@
    }
   },
   {
+   "id": "ph7tk_v1",
+   "base_id": "ph7tk",
+   "version": 1,
+   "title": "The Illusion of Professional Growth: Rethinking Teacher Knowledge and Deskilling in the Age of Generative AI",
+   "authors": [
+    "Ju Lim",
+    "Yuxiang Zhu"
+   ],
+   "published": "2026-12-30T02:54:47.947763",
+   "url": "https://osf.io/preprints/edarxiv/ph7tk_v1/",
+   "checked": "2026-12-30T03:16:45+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "v5en7_v1",
    "base_id": "v5en7",
    "version": 1,
