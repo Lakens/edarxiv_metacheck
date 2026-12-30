@@ -44,6 +44,7 @@
   "75yeu_v1",
   "78bgf_v1",
   "7axgj_v1",
+  "7eup6_v1",
   "7fgws_v1",
   "7yv54_v3",
   "7zasy_v3",
@@ -257,6 +258,22 @@
    "title": "Between the Lines of AI Policy: Scoring 44 U.S. Jurisdictions' Policies on Five Student Protections",
    "url": "https://osf.io/preprints/edarxiv/bhjq8_v1/",
    "published": "2026-12-30T00:43:06.927181",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., and Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7). https://arxiv.org/abs/2304.02819",
+     "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
+     "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
+    }
+   ]
+  },
+  {
+   "id": "7eup6_v1",
+   "title": "Drawing the Lines for K-12 Students: Five Protections from Global AI Frameworks",
+   "url": "https://osf.io/preprints/edarxiv/7eup6_v1/",
+   "published": "2026-12-30T00:41:43.217538",
    "report_page": true,
    "light": "info",
    "summary": "You cited 1 reference with comments in PubPeer.",
