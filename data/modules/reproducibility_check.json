@@ -198,6 +198,7 @@
   "ujmxp_v1",
   "ujsa6_v1",
   "v47jz_v1",
+  "v5en7_v1",
   "v6nht_v1",
   "v978s_v1",
   "v9wy7_v1",
@@ -253,6 +254,156 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "v5en7_v1",
+   "title": "Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools",
+   "url": "https://osf.io/preprints/edarxiv/v5en7_v1/",
+   "published": "2026-12-30T02:35:46.197136",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "c1_reuse.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "pooled_gap.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "counted_variance_check.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "coverage_direction_check.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "coverage_direction.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "exact_mcse.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "fig4.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "run_smoke.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in normalizePath(\"R\", mustWork = TRUE) : path[1]=\"R\": No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "analyze_full_v1.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "analyze_sens_v1.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "figure15_range.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file.path(\"analysis\", \"tables\", \"paired_by_setting.csv.gz\")) : File 'analysis/tables/paired_by_setting.csv.gz' does not exist or is non-readable. getwd()=='/sandbox/wangqiu-syr/wangqiu-syr-sr08-kelley-method-b16d6d2/analysis'",
+     "missing_files": null
+    },
+    {
+     "file": "figure_anatomy.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "meta_model_anova.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "method_by_factor.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "P0_tests_v6.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "full_v1.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "full_v1_corr.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "sens_v1.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "sens_v1_g2_1.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "sens_v1_known.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    }
+   ],
+   "scripts": 42
+  },
   {
    "id": "wd8nt_v1",
    "title": "Adaptive routing reduces rapid guessing most where performance is lowest: a randomised comparison across 75 PISA 2022 systems",

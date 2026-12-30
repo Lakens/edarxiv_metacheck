@@ -198,6 +198,7 @@
   "ujmxp_v1",
   "ujsa6_v1",
   "v47jz_v1",
+  "v5en7_v1",
   "v6nht_v1",
   "v978s_v1",
   "v9wy7_v1",
@@ -253,6 +254,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "v5en7_v1",
+   "title": "Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools",
+   "url": "https://osf.io/preprints/edarxiv/v5en7_v1/",
+   "published": "2026-12-30T02:35:46.197136",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 1977 extracted data columns.",
+   "findings": []
+  },
   {
    "id": "wd8nt_v1",
    "title": "Adaptive routing reduces rapid guessing most where performance is lowest: a randomised comparison across 75 PISA 2022 systems",

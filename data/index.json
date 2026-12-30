@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "v5en7_v1",
+   "base_id": "v5en7",
+   "version": 1,
+   "title": "Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools",
+   "authors": [
+    "Qiu Wang"
+   ],
+   "published": "2026-12-30T02:35:46.197136",
+   "url": "https://osf.io/preprints/edarxiv/v5en7_v1/",
+   "checked": "2026-12-30T03:10:24+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "na",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "bhjq8_v1",
    "base_id": "bhjq8",
    "version": 1,

@@ -198,6 +198,7 @@
   "ujmxp_v1",
   "ujsa6_v1",
   "v47jz_v1",
+  "v5en7_v1",
   "v6nht_v1",
   "v978s_v1",
   "v9wy7_v1",
@@ -253,6 +254,203 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "v5en7_v1",
+   "title": "Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools",
+   "url": "https://osf.io/preprints/edarxiv/v5en7_v1/",
+   "published": "2026-12-30T02:35:46.197136",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 312 files: 78 data, 67 code, 110 documentation, 47 materials, 10 output.\n-  We found 78 tabular data files and extracted 1977 columns from 78 of them.\n-  We grouped the files into 4 study groups (ex1, ex2, ex3, pilot1), plus 8 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 1977 columns; 18 columns have at least one potential issue (17 columns with no observed values (entirely empty); 1 column with numeric values stored as text). 13 R files hold an R object, not a table, so metacheck read a table it found inside them; share the data as CSV: results/confounding/meta.rds, results/main_grid/meta.rds, results/mechanism/curved_gap/meta.rds, results/mechanism/offsets/meta.rds, results/mechanism/school_size/meta.rds, results/mechanism/tau1_c2share/meta.rds, wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/confounding/meta.rds, wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/main_grid/meta.rds, wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/curved_gap/meta.rds, wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/offsets/meta.rds, wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/school_size/meta.rds, wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/tau1_c2share/meta.rds, results_all.rds.",
+   "findings": [
+    {
+     "file": "results/mechanism/offsets/predictions.csv",
+     "column": "dq_pred_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 288 values are missing."
+    },
+    {
+     "file": "results/mechanism/offsets/results.csv",
+     "column": "dq_pred_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 288 values are missing."
+    },
+    {
+     "file": "results/mechanism/offsets/results.csv",
+     "column": "cover0_c",
+     "label": "Empty column",
+     "detail": "Column is empty: all 288 values are missing."
+    },
+    {
+     "file": "results/mechanism/offsets/results.csv",
+     "column": "cover_c",
+     "label": "Empty column",
+     "detail": "Column is empty: all 288 values are missing."
+    },
+    {
+     "file": "results/mechanism/offsets/results.csv",
+     "column": "p2b_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 288 values are missing."
+    },
+    {
+     "file": "results/mechanism/school_size/predictions.csv",
+     "column": "dq_pred_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "results/mechanism/school_size/results.csv",
+     "column": "dq_pred_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "results/mechanism/school_size/results.csv",
+     "column": "p2b_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/offsets/predictions.csv",
+     "column": "dq_pred_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 288 values are missing."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/offsets/results.csv",
+     "column": "dq_pred_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 288 values are missing."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/offsets/results.csv",
+     "column": "cover0_c",
+     "label": "Empty column",
+     "detail": "Column is empty: all 288 values are missing."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/offsets/results.csv",
+     "column": "cover_c",
+     "label": "Empty column",
+     "detail": "Column is empty: all 288 values are missing."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/offsets/results.csv",
+     "column": "p2b_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 288 values are missing."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/school_size/predictions.csv",
+     "column": "dq_pred_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/school_size/results.csv",
+     "column": "dq_pred_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/school_size/results.csv",
+     "column": "p2b_pi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 384 values are missing."
+    },
+    {
+     "file": "sens_cells.csv",
+     "column": "g2lab",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"any\""
+    },
+    {
+     "file": "wangqiu-syr/sr08-kelley-method-v1.0.0.zip/wangqiu-syr-sr08-kelley-method-b16d6d2/results/full_v1_corr/settings_summary.csv.gz/settings_summary.csv",
+     "column": "g2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3456 values are missing."
+    },
+    {
+     "file": "results/confounding/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "results/main_grid/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "results/mechanism/curved_gap/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "results/mechanism/offsets/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "results/mechanism/school_size/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "results/mechanism/tau1_c2share/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/confounding/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/main_grid/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/curved_gap/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/offsets/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/school_size/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "wangqiu-syr/sr08-cluster-v1.0.0.zip/wangqiu-syr-sr08-cluster-6fd91f7/results/mechanism/tau1_c2share/meta.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `grid`; nothing else in the file was checked. Share the data in an open format such as CSV."
+    },
+    {
+     "file": "results_all.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `results_intercept_FALSE` (one of 10 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    }
+   ]
+  },
   {
    "id": "gaw74_v1",
    "title": "Governing staff-built AI micro-tools in primary and secondary schools",
