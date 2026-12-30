@@ -92,6 +92,7 @@
   "dbm8w_v1",
   "dp3f6_v1",
   "dpb6x_v1",
+  "dtwh3_v1",
   "duxca_v1",
   "dw6nm_v1",
   "e5ka3_v1",
@@ -255,6 +256,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "dtwh3_v1",
+   "title": "Can reversals of significant trends estimate the false discovery proportion in TIMSS?",
+   "url": "https://osf.io/preprints/edarxiv/dtwh3_v1/",
+   "published": "2026-12-30T02:56:38.527481",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Wilson, B. M., & Wixted, J. T. (2018). The prior odds of testing a true effect in cognitive and social psychology. Advances in Methods and Practices in Psychological Science, 1 (2), 186-197. https://doi.org/10.1177/2515245918767122",
+     "link": "https://pubpeer.com/publications/74ECBFF173971A7B8AF9C274C8E605",
+     "note": "1 comment on PubPeer (by Ulrich Schimmack)"
+    }
+   ]
+  },
   {
    "id": "bhjq8_v1",
    "title": "Between the Lines of AI Policy: Scoring 44 U.S. Jurisdictions' Policies on Five Student Protections",
