@@ -70,6 +70,7 @@
   "aq4cr_v1",
   "b35wz_v2",
   "b64yh_v1",
+  "bhjq8_v1",
   "bj546_v1",
   "bpc45_v1",
   "bs7ve_v4",
@@ -251,6 +252,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "bhjq8_v1",
+   "title": "Between the Lines of AI Policy: Scoring 44 U.S. Jurisdictions' Policies on Five Student Protections",
+   "url": "https://osf.io/preprints/edarxiv/bhjq8_v1/",
+   "published": "2026-12-30T00:43:06.927181",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., and Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7). https://arxiv.org/abs/2304.02819",
+     "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
+     "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
+    }
+   ]
+  },
   {
    "id": "hzbxr_v1",
    "title": "Disappearing Pressure, Enduring Purpose: Personal Purpose, Open AI Use, and Human Engagement in Education and Work",

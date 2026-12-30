@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "bhjq8_v1",
+   "base_id": "bhjq8",
+   "version": 1,
+   "title": "Between the Lines of AI Policy: Scoring 44 U.S. Jurisdictions' Policies on Five Student Protections",
+   "authors": [
+    "Dhruv Suryavanshi"
+   ],
+   "published": "2026-12-30T00:43:06.927181",
+   "url": "https://osf.io/preprints/edarxiv/bhjq8_v1/",
+   "checked": "2026-12-30T00:50:03+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "9rtwc_v1",
    "base_id": "9rtwc",
    "version": 1,

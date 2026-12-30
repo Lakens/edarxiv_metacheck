@@ -70,6 +70,7 @@
   "aq4cr_v1",
   "b35wz_v2",
   "b64yh_v1",
+  "bhjq8_v1",
   "bj546_v1",
   "bpc45_v1",
   "bs7ve_v4",
@@ -251,6 +252,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "bhjq8_v1",
+   "title": "Between the Lines of AI Policy: Scoring 44 U.S. Jurisdictions' Policies on Five Student Protections",
+   "url": "https://osf.io/preprints/edarxiv/bhjq8_v1/",
+   "published": "2026-12-30T00:43:06.927181",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no links to repositories on the Open Science Framework, Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others), Invenio (Zenodo and others), Dataverse, Figshare, Dryad, 4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals, GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data and Code Repository), and no link to or name of another repository registered at re3data.org.\n-  The paper links to 2 file-sharing services (Google Drive), which are not repositories; share data and code in a stable repository such as Zenodo.",
+   "findings": []
+  },
   {
    "id": "gaw74_v1",
    "title": "Governing staff-built AI micro-tools in primary and secondary schools",
