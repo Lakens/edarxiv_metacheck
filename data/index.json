@@ -68,6 +68,38 @@
    }
   },
   {
+   "id": "xj74k_v1",
+   "base_id": "xj74k",
+   "version": 1,
+   "title": "The Pater Loop and How Patriarchal Governance, Paternalistic Policy, and Patronizing Practice Reproduce Educational Inequity",
+   "authors": [
+    "Gerard Avila"
+   ],
+   "published": "2026-12-30T18:12:11.779353",
+   "url": "https://osf.io/preprints/edarxiv/xj74k_v1/",
+   "checked": "2026-12-30T18:26:14+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "rjwfp_v1",
    "base_id": "rjwfp",
    "version": 1,
