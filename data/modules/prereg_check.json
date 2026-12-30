@@ -150,6 +150,7 @@
   "ngrh5_v1",
   "nj7qw_v1",
   "nxck8_v1",
+  "nxj6c_v1",
   "p37be_v1",
   "p7u2f_v1",
   "p9g2m_v1",
@@ -254,6 +255,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "nxj6c_v1",
+   "title": "Essay Length and Fairness for English Language Learners in Large Language Model Essay Scoring",
+   "url": "https://osf.io/preprints/edarxiv/nxj6c_v1/",
+   "published": "2026-12-30T02:57:46.098949",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 preregistration.",
+   "findings": []
+  },
   {
    "id": "wd8nt_v1",
    "title": "Adaptive routing reduces rapid guessing most where performance is lowest: a randomised comparison across 75 PISA 2022 systems",
