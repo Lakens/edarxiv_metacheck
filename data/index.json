@@ -36,6 +36,38 @@
    }
   },
   {
+   "id": "yqwj7_v1",
+   "base_id": "yqwj7",
+   "version": 1,
+   "title": "Bears or Bots: A Student-Led Exploration of Experiential AI Literacy in K–12 Education",
+   "authors": [
+    "Thomas Heverin"
+   ],
+   "published": "2026-12-30T18:16:22.793634",
+   "url": "https://osf.io/preprints/edarxiv/yqwj7_v1/",
+   "checked": "2026-12-30T18:24:34+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "rjwfp_v1",
    "base_id": "rjwfp",
    "version": 1,
