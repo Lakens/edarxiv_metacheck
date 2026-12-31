@@ -184,6 +184,7 @@
   "qh8gv_v1",
   "qhjgs_v2",
   "qjh7m_v1",
+  "qkfrb_v1",
   "qtvnx_v2",
   "r4b7h_v1",
   "r8x43_v2",
@@ -273,6 +274,37 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "qkfrb_v1",
+   "title": "Cognitive Processes Underlying the Math Skills between Parents’ and Their Children",
+   "url": "https://osf.io/preprints/edarxiv/qkfrb_v1/",
+   "published": "2026-12-31T23:17:23.759728",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 27 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "p > .01",
+     "mark": "p > .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p > .05",
+     "mark": "p > .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p > .01",
+     "mark": "p > .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "p > .05",
+     "mark": "p > .05",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "9rtwc_v1",
    "title": "Beyond Operational Competence: Developing a Practical AI Literacy Scale (PAILS) and Examining Differential Associations with AI Use",

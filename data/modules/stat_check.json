@@ -184,6 +184,7 @@
   "qh8gv_v1",
   "qhjgs_v2",
   "qjh7m_v1",
+  "qkfrb_v1",
   "qtvnx_v2",
   "r4b7h_v1",
   "r8x43_v2",
@@ -273,6 +274,35 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "qkfrb_v1",
+   "title": "Cognitive Processes Underlying the Math Skills between Parents’ and Their Children",
+   "url": "https://osf.io/preprints/edarxiv/qkfrb_v1/",
+   "published": "2026-12-31T23:17:23.759728",
+   "report_page": true,
+   "findings": [
+    {
+     "test": "t(292) = -6.38, p = .001",
+     "sentence": "KTLT-A, M = 26.76, SD = 6.50, M = 31.38, SD = 5.72, t(292) = -6.38, p = .001, d = -.75",
+     "reported_p": 0.001,
+     "p_comp": "=",
+     "computed_p": 6.92489510216924e-10,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": null
+    },
+    {
+     "test": "t(293) = -5.82, p = .001",
+     "sentence": "Arithmetic, M = 14.93, SD = 3.75, M = 17.55, SD = 3.93, t(293) = -5.82, p = .001, d = -.68",
+     "reported_p": 0.001,
+     "p_comp": "=",
+     "computed_p": 1.54232327478061e-08,
+     "decision_error": false,
+     "one_tailed_in_text": false,
+     "section": null
+    }
+   ]
+  },
   {
    "id": "bu4m6_v1",
    "title": "Des effets d’un enseignement de stratégies d’autorégulation de l’apprentissage en rédaction en anglais langue étrangère",

@@ -184,6 +184,7 @@
   "qh8gv_v1",
   "qhjgs_v2",
   "qjh7m_v1",
+  "qkfrb_v1",
   "qtvnx_v2",
   "r4b7h_v1",
   "r8x43_v2",
@@ -273,6 +274,23 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "qkfrb_v1",
+   "title": "Cognitive Processes Underlying the Math Skills between Parents’ and Their Children",
+   "url": "https://osf.io/preprints/edarxiv/qkfrb_v1/",
+   "published": "2026-12-31T23:17:23.759728",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 2 effects with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "For Path D, running from parents' number comparison to children's number comparison, non-significant associations were found, although mothers' number comparison nearly significantly predicted children's number comparison (p = .064)."
+    },
+    {
+     "sentence": ", we did not identify direct association between parents' and children's non-symbolic magnitude comparison (Path D) nor indirect effects through this pathway. Methodological differences may explain these discrepancies.Bernabini et al. (2021) examined similarly aged children but used a computerized dot-comparison task with larger numerosities, analyzing the accuracy and reaction time separately, whereas we used a paper-and-pencil fluency measure with small numerosities and a combined speed-accuracy score. Braham and Libertus (2017) included younger children (N = 54, Mage = 7.6 years) and assessed ANS acuity using accuracy via a computerized Panamath task. However, we did identify an indirect association from mothers' non-symbolic magnitude comparison to children's arithmetic fluency via mothers' math skills suggesting that among mothers, non-symbolic magnitude comparison was a significant underlying factor for their math skills, which then predicted better arithmetic skills of their children. The effect was, however, very small. Symbolic magnitude processing showed little stronger evidence of intergenerational transmission. In contrast to Bernabini et al. (2021), we did not observe any direct association between mothers' or fathers' and their children's symbolic magnitude comparison although the estimate was close to significant for mothers. Three indirect effects did emerge, however, two from mothers' and fathers' symbolic magnitude comparison to children's arithmetic fluency via parents' math skills (Path D x B) and the third from mothers' symbolic magnitude comparison to children's arithmetic fluency via children's symbolic magnitude comparison (Path D x C). These pathways provided some support for symbolic comparison being a possible cognitive mechanism underlying intergenerational transmission of math skills. To the best of our knowledge, previous studies have not examined such indirect parent-child pathways. Overall, our findings do not provide very strong support for non-symbolic and symbolic magnitude comparison being key mechanisms underlying intergenerational transmission of math skills.Our results were somewhat stronger for RAN being an underlying cognitive skill explaining intergenerational transmission of math than for magnitude and number comparisons. Among the most consistent findings were the significant direct and indirect positive associations between fathers' and children's RAN. While the earlier evidence remains limited,Torppa et al. (2011) reported correlations between parents' and children's RAN in families with dyslexia, whereasLosh et al. (2010) found father-child correlations in families with autism. Moreover,Hart et al. (2009) demonstrated a genetic overlap between RAN and math fluency, leading to the suggestion that RAN may be an important mechanism whereby intergenerational similarities in math skills emerge. To the best of our knowledge, this study is the first to report such an association in a general sample.Zhang et al. (2025) examined whether parental math skills predict children's arithmetic fluency via children's RAN, although parental RAN was not included in their model and no indirect effect was observed. As the association in our study was most evident among fathersand Zhang et al.'s (2025) sample mainly consisted of mothers, population differences may partly account for the discrepant findings."
+    }
+   ]
+  },
   {
    "id": "5gwbh_v1",
    "title": "From Academic Risk Identification to Intervention: A Systematic Review of Institutional Responses in Higher Education",

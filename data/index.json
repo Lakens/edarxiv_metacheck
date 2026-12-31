@@ -1,6 +1,43 @@
 {
  "papers": [
   {
+   "id": "qkfrb_v1",
+   "base_id": "qkfrb",
+   "version": 1,
+   "title": "Cognitive Processes Underlying the Math Skills between Parents’ and Their Children",
+   "authors": [
+    "Lotta Sieppi",
+    "Eija Räikkönen",
+    "Kaisa Lohvansuu",
+    "Jenni Salminen",
+    "Tuire Koponen",
+    "Minna Torppa"
+   ],
+   "published": "2026-12-31T23:17:23.759728",
+   "url": "https://osf.io/preprints/edarxiv/qkfrb_v1/",
+   "checked": "2026-12-31T23:20:34+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "red",
+    "stat_check": "red",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "red",
+    "stat_effect_size": "green",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
+  },
+  {
    "id": "tqsd6_v1",
    "base_id": "tqsd6",
    "version": 1,
