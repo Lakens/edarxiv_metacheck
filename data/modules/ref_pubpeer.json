@@ -138,6 +138,7 @@
   "hpfj8_v1",
   "hu49z_v1",
   "hzbxr_v1",
+  "hzbxr_v2",
   "j65zy_v1",
   "jekhu_v1",
   "jm6bv_v1",
@@ -268,6 +269,27 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "hzbxr_v2",
+   "title": "Disappearing Pressure, Enduring Purpose: Personal Purpose, Open AI Use, and Human Engagement in Education and Work",
+   "url": "https://osf.io/preprints/edarxiv/hzbxr_v2/",
+   "published": "2026-12-31T22:07:46.790348",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakçı, Ö., & Mariman, R. (2025). Gen- erative AI without guardrails can harm learning: Evidence from high school mathe- matics. Proceedings of the National Academy of Sciences, 122 (26), e2422633122. https://doi.org/10.1073/pnas.2422633122",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    },
+    {
+     "reference": "Newman, R. S. (1990). Children's help-seeking in the classroom: The role of motivational factors and attitudes. Journal of Educational Psychology, 82 (1), 71-80.",
+     "link": "https://pubpeer.com/publications/3D7212418529E6FFDA6E3DC563EF87",
+     "note": "1 comment on PubPeer"
+    }
+   ]
+  },
   {
    "id": "n3za8_v1",
    "title": "TWIN-TEACH AI: A Proposed Teacher-Mediated Educational Digital Twin Architecture and Retrospective Evaluation Using OULAD",
