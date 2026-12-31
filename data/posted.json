@@ -1235,6 +1235,58 @@
     "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n5yitybbwp2i",
     "at": "2026-12-31T20:16:46+00:00"
    }
+  },
+  "mp58h_v1": {
+   "mastodon": {
+    "id": "117883360273094988",
+    "url": "https://mastodon.social/@metacheck/117883360273094988",
+    "at": "2026-12-31T22:48:48+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n5yre3ceba2t",
+    "cid": "bafyreicro7hbyr64uyryn5guzh4jdzhorssv4fi5kika6da3sbzeifcyua",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n5yre3ceba2t",
+    "at": "2026-12-31T22:48:56+00:00"
+   }
+  },
+  "2afet_v1": {
+   "mastodon": {
+    "id": "117883360401094214",
+    "url": "https://mastodon.social/@metacheck/117883360401094214",
+    "at": "2026-12-31T22:48:50+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n5yre4xg7n2m",
+    "cid": "bafyreidk2z2ejp6hvigol6yfklydceefwajqs3qd5oo5tdmjdiqta7epdu",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n5yre4xg7n2m",
+    "at": "2026-12-31T22:48:58+00:00"
+   }
+  },
+  "tqsd6_v1": {
+   "mastodon": {
+    "id": "117883360513807347",
+    "url": "https://mastodon.social/@metacheck/117883360513807347",
+    "at": "2026-12-31T22:48:52+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n5yre6hm652i",
+    "cid": "bafyreihnt77ygw3zszmtuunuy6krruqfaly2yh5d37vkxnq2x4nyamxyha",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n5yre6hm652i",
+    "at": "2026-12-31T22:48:59+00:00"
+   }
+  },
+  "nrbfp_v1": {
+   "mastodon": {
+    "id": "117883360624216431",
+    "url": "https://mastodon.social/@metacheck/117883360624216431",
+    "at": "2026-12-31T22:48:54+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n5yre7y25g2n",
+    "cid": "bafyreicyt6yek3wfxv5vuw4n7kgn6ohfs5crv7txagve374hyjjdu5o4hm",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n5yre7y25g2n",
+    "at": "2026-12-31T22:49:01+00:00"
+   }
   }
  },
  "mastodon_problem": null,
