@@ -205,6 +205,7 @@
   "tem75_v1",
   "tga4f_v1",
   "tmqdx_v1",
+  "tqsd6_v1",
   "tr9fy_v1",
   "trm7f_v2",
   "u284d_v2",
@@ -271,6 +272,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "tqsd6_v1",
+   "title": "Convergent Adoption, Divergent Decoupling: A Comparative Policy Analysis of Generative AI Governance in Chinese and New Zealand Universities",
+   "url": "https://osf.io/preprints/edarxiv/tqsd6_v1/",
+   "published": "2026-12-31T22:23:02.376608",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), e2422633122. https://doi.org/10.1073/pnas.2422633122",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    }
+   ]
+  },
   {
    "id": "hzbxr_v2",
    "title": "Disappearing Pressure, Enduring Purpose: Personal Purpose, Open AI Use, and Human Engagement in Education and Work",
