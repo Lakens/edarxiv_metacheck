@@ -159,6 +159,7 @@
   "mj4bu_v2",
   "mp58h_v1",
   "mqknj_v1",
+  "n2pbh_v1",
   "n3za8_v1",
   "ngrh5_v1",
   "nj7qw_v1",
@@ -275,6 +276,170 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "n2pbh_v1",
+   "title": "Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/n2pbh_v1/",
+   "published": "2026-12-31T23:27:44.671425",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01_prepare_data.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "02_variance_and_slopes.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "03_computer_based_test.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "04_mplus_inputs.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "06_mplus_results.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": "queue.csv"
+    },
+    {
+     "file": "07_between_school_effect.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "08_simulation1_number_of_strata.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "09_simulation2_calibration.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "10_simulation2_inputs.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "11_simulation2_results.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": "queue.csv"
+    },
+    {
+     "file": "12_tables.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "13_figures.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "14_figure_anatomy.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "config.example.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "b_04_models_more.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "b_05_wemix_crosscheck.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "b_06_report3.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "b_prereg_paste.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": null
+    },
+    {
+     "file": "x_g04_design.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": "b_res_cc.csv"
+    },
+    {
+     "file": "x_s3_bridge_explore.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `read_sav()`: ! 'data/raw/pisa2012/user_sav/US_PISA_2012_STSCH.sav' does not exist.",
+     "missing_files": "b_res_fiml.csv"
+    },
+    {
+     "file": "x_s3_mlC.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": "b_res_cc.csv"
+    },
+    {
+     "file": "x_s3_pls_bridgeB.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_71d565876b47'",
+     "missing_files": "b_res_cc.csv"
+    }
+   ],
+   "scripts": 41
+  },
   {
    "id": "v5en7_v1",
    "title": "Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools",

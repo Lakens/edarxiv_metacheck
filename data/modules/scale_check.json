@@ -159,6 +159,7 @@
   "mj4bu_v2",
   "mp58h_v1",
   "mqknj_v1",
+  "n2pbh_v1",
   "n3za8_v1",
   "ngrh5_v1",
   "nj7qw_v1",
@@ -275,6 +276,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "n2pbh_v1",
+   "title": "Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/n2pbh_v1/",
+   "published": "2026-12-31T23:27:44.671425",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
+   "findings": []
+  },
   {
    "id": "wd8nt_v1",
    "title": "Adaptive routing reduces rapid guessing most where performance is lowest: a randomised comparison across 75 PISA 2022 systems",

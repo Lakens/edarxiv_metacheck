@@ -159,6 +159,7 @@
   "mj4bu_v2",
   "mp58h_v1",
   "mqknj_v1",
+  "n2pbh_v1",
   "n3za8_v1",
   "ngrh5_v1",
   "nj7qw_v1",
@@ -275,6 +276,23 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "n2pbh_v1",
+   "title": "Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012",
+   "url": "https://osf.io/preprints/edarxiv/n2pbh_v1/",
+   "published": "2026-12-31T23:27:44.671425",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 1181 files: 74 data, 539 code, 51 documentation, 26 materials, 481 output, 10 unknown.\n-  We found 73 tabular data files and extracted 467 columns from 62 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 11 collection-level files (README/ro-crate metadata).\n-  11 files read as a table but are not a usable rectangular dataset (results/tables/table4_total_slopes.csv: 80% of columns are free text, not variables; results/tables/table5_mathematics_paths.csv: 100% of columns are free text, not variables; results/tables/table6_school_level.csv: 75% of columns are free text, not variables; results/tables/table7_stratum_level.csv: 80% of columns are free text, not variables; results/tables/tableS5_stratum_variance.csv: 71% of columns are free text, not variables; wangqiu-syr/ses-otl-achievement-school-strata-PISA2012-V1.0.0.zip/wangqiu-syr-ses-otl-achievement-school-strata-PISA2012-b3a228a/results/tables/table4_total_slopes.csv: 80% of columns are free text, not variables; wangqiu-syr/ses-otl-achievement-school-strata-PISA2012-V1.0.0.zip/wangqiu-syr-ses-otl-achievement-school-strata-PISA2012-b3a228a/results/tables/table5_mathematics_paths.csv: 100% of columns are free text, not variables; wangqiu-syr/ses-otl-achievement-school-strata-PISA2012-V1.0.0.zip/wangqiu-syr-ses-otl-achievement-school-strata-PISA2012-b3a228a/results/tables/table6_school_level.csv: 75% of columns are free text, not variables; wangqiu-syr/ses-otl-achievement-school-strata-PISA2012-V1.0.0.zip/wangqiu-syr-ses-otl-achievement-school-strata-PISA2012-b3a228a/results/tables/table7_stratum_level.csv: 80% of columns are free text, not variables; wangqiu-syr/ses-otl-achievement-school-strata-PISA2012-V1.0.0.zip/wangqiu-syr-ses-otl-achievement-school-strata-PISA2012-b3a228a/results/tables/tableS5_stratum_variance.csv: 71% of columns are free text, not variables; data_manifest.csv: 80% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: results/tables/table4_total_slopes.csv, results/tables/table5_mathematics_paths.csv, results/tables/table6_school_level.csv, results/tables/table7_stratum_level.csv, results/tables/tableS5_stratum_variance.csv, wangqiu-syr/ses-otl-achievement-school-strata-PISA2012-V1.0.0.zip/wangqiu-syr-ses-otl-achievement-school-strata-PISA2012-b3a228a/results/tables/table4_total_slopes.csv, wangqiu-syr/ses-otl-achievement-school-strata-PISA2012-V1.0.0.zip/wangqiu-syr-ses-otl-achievement-school-strata-PISA2012-b3a228a/results/tables/table5_mathematics_paths.csv, wangqiu-syr/ses-otl-achievement-school-strata-PISA2012-V1.0.0.zip/wangqiu-syr-ses-otl-achievement-school-strata-PISA2012-b3a228a/results/tables/table6_school_level.csv, wangqiu-syr/ses-otl-achievement-school-strata-PISA2012-V1.0.0.zip/wangqiu-syr-ses-otl-achievement-school-strata-PISA2012-b3a228a/results/tables/table7_stratum_level.csv, wangqiu-syr/ses-otl-achievement-school-strata-PISA2012-V1.0.0.zip/wangqiu-syr-ses-otl-achievement-school-strata-PISA2012-b3a228a/results/tables/tableS5_stratum_variance.csv, data_manifest.csv. We ran automated data-quality checks on 467 columns; 1 column has at least one potential issue (1 column with numeric values stored as text). We detected demographic column for Race.",
+   "findings": [
+    {
+     "file": "b_01_variables.csv",
+     "column": "level",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"id\""
+    }
+   ]
+  },
   {
    "id": "v5en7_v1",
    "title": "Local/Non-Local Matching with Clustered Data: Extending the Stuart–Rubin Design to Schools",
