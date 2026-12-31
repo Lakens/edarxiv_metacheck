@@ -33,6 +33,39 @@
    }
   },
   {
+   "id": "mp58h_v1",
+   "base_id": "mp58h",
+   "version": 1,
+   "title": "Stay or Switch? U.S. Higher Education Institution Perceptions and Decisions to Retain or Change Institutional Accreditors",
+   "authors": [
+    "Cecilia Bibbò",
+    "Susan D. Phillips"
+   ],
+   "published": "2026-12-31T22:04:38.903755",
+   "url": "https://osf.io/preprints/edarxiv/mp58h_v1/",
+   "checked": "2026-12-31T22:11:07+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "du4c7_v1",
    "base_id": "du4c7",
    "version": 1,
