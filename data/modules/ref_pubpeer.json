@@ -5,6 +5,7 @@
   "23vje_v1",
   "25e9m_v1",
   "2aduq_v1",
+  "2afet_v1",
   "2arhg_v1",
   "2bjwe_v1",
   "2jaqy_v6",
@@ -287,6 +288,27 @@
     {
      "reference": "Newman, R. S. (1990). Children's help-seeking in the classroom: The role of motivational factors and attitudes. Journal of Educational Psychology, 82 (1), 71-80.",
      "link": "https://pubpeer.com/publications/3D7212418529E6FFDA6E3DC563EF87",
+     "note": "1 comment on PubPeer"
+    }
+   ]
+  },
+  {
+   "id": "2afet_v1",
+   "title": "Frictionless Until It Fails: How Automation and LLMs Erode Our Ability to Think Causally",
+   "url": "https://osf.io/preprints/edarxiv/2afet_v1/",
+   "published": "2026-12-31T21:59:02.963291",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122 (26), e2422633122. https://doi.org/10.1073/pnas.2422633122",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    },
+    {
+     "reference": "Casner, S. M., Geven, R. W., Recker, M. P., & Schooler, J. W. (2014). The retention of manual flying skills in the automated cockpit. Human Factors, 56 (8), 1506-1516. https://doi.org /10.1177/0018720814535628",
+     "link": "https://pubpeer.com/publications/D365832F687576B64E483C9BED9EC3",
      "note": "1 comment on PubPeer"
     }
    ]
