@@ -18,6 +18,7 @@
   "3dx84_v1",
   "3e95a_v1",
   "3jtwc_v1",
+  "3tzrw_v1",
   "3utak_v1",
   "3wkmz_v1",
   "472dj_v1",
@@ -289,6 +290,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "3tzrw_v1",
+   "title": "Published Tuition at U.S. Private Schools, 2026–27: Levels, Selection and the Independent–Catholic Price Gap",
+   "url": "https://osf.io/preprints/edarxiv/3tzrw_v1/",
+   "published": "2027-01-01T04:47:43.676919",
+   "report_page": true,
+   "light": "red",
+   "summary": "We checked 2 sentences with a nonsignificant p value. We flagged 2 that might misinterpret it.",
+   "findings": []
+  },
   {
    "id": "mvzd9_v1",
    "title": "Embedding and Assessing Practical AI Literacy Across Online and In-Person Sections",

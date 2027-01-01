@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "3tzrw_v1",
+   "base_id": "3tzrw",
+   "version": 1,
+   "title": "Published Tuition at U.S. Private Schools, 2026–27: Levels, Selection and the Independent–Catholic Price Gap",
+   "authors": [
+    "Dan Anderson"
+   ],
+   "published": "2027-01-01T04:47:43.676919",
+   "url": "https://osf.io/preprints/edarxiv/3tzrw_v1/",
+   "checked": "2027-01-01T04:53:25+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "red",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "gb6fe_v1",
    "base_id": "gb6fe",
    "version": 1,
