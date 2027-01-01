@@ -158,6 +158,7 @@
   "m2czv_v1",
   "m84c5_v1",
   "mbr67_v1",
+  "mgwu4_v1",
   "mj4bu_v2",
   "mp58h_v1",
   "mqknj_v1",
@@ -279,6 +280,100 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "mgwu4_v1",
+   "title": "Kelley scores in the Stuart–Rubin local/non-local matching design: A pilot study under equal reliability",
+   "url": "https://osf.io/preprints/edarxiv/mgwu4_v1/",
+   "published": "2027-01-01T02:46:57.204357",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "analyze_full_v1.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "meta.rds"
+    },
+    {
+     "file": "analyze_sens_v1.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "meta.rds"
+    },
+    {
+     "file": "figure15_range.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in fread(file.path(\"analysis\", \"tables\", \"paired_by_setting.csv.gz\")) : File 'analysis/tables/paired_by_setting.csv.gz' does not exist or is non-readable. getwd()=='/sandbox/wangqiu-syr/wangqiu-syr-sr08-kelley-method-b16d6d2/analysis'",
+     "missing_files": null
+    },
+    {
+     "file": "figure_anatomy.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "meta_model_anova.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "method_by_factor.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "P0_tests_v6.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in gzfile(file, \"rb\") : cannot open the connection",
+     "missing_files": "meta.rds"
+    },
+    {
+     "file": "full_v1.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "full_v1_corr.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": "meta.rds"
+    },
+    {
+     "file": "sens_v1.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "sens_v1_g2_1.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "sens_v1_known.R",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": "meta.rds"
+    }
+   ],
+   "scripts": 23
+  },
   {
    "id": "n2pbh_v1",
    "title": "Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012",
