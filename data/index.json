@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "sjkx6_v1",
+   "base_id": "sjkx6",
+   "version": 1,
+   "title": "Heat-Safety Policy and Practice for Outdoor Physical Education in Indian Schools: A Scoping Review",
+   "authors": [
+    "Nikhil Sharma"
+   ],
+   "published": "2027-01-01T04:56:09.588210",
+   "url": "https://osf.io/preprints/edarxiv/sjkx6_v1/",
+   "checked": "2027-01-01T05:03:29+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "3tzrw_v1",
    "base_id": "3tzrw",
    "version": 1,
