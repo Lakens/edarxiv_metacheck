@@ -277,12 +277,30 @@
   "z7acf_v1",
   "zafhe_v1",
   "zamb3_v1",
+  "zg7un_v1",
   "zguke_v2",
   "zrc8w_v1",
   "ztdj6_v1",
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "zg7un_v1",
+   "title": "Time management practices of students at a medical training college in coastal Kenya: levels, sex differences and the performance of the Time Management Questionnaire",
+   "url": "https://osf.io/preprints/edarxiv/zg7un_v1/",
+   "published": "2027-01-01T03:25:16.899567",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 2 effects with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "Males also had nearly 3 times the odds of still working on their major assignment the night before it was due (item 14; OR 2.73, 95%CI 1.32–5.63), however, this was borderline and not significant after adjusting for multiple comparisons (adj. p=0.059)."
+    },
+    {
+     "sentence": "The males were found to have 3 times the odds of having a clear idea of what they wanted to do in the coming week and nearly 3 times the odds of still working on an assignment the night before it was due, although this narrowly missed significance after correction."
+    }
+   ]
+  },
   {
    "id": "qkfrb_v1",
    "title": "Cognitive Processes Underlying the Math Skills between Parents’ and Their Children",

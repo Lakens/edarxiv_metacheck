@@ -277,12 +277,39 @@
   "z7acf_v1",
   "zafhe_v1",
   "zamb3_v1",
+  "zg7un_v1",
   "zguke_v2",
   "zrc8w_v1",
   "ztdj6_v1",
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "zg7un_v1",
+   "title": "Time management practices of students at a medical training college in coastal Kenya: levels, sex differences and the performance of the Time Management Questionnaire",
+   "url": "https://osf.io/preprints/edarxiv/zg7un_v1/",
+   "published": "2027-01-01T03:25:16.899567",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 11 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "There were no other differences between the sexes (adj. p≥0.62; Figure 2).",
+     "mark": "p≥0.62",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Filled markers have a Benjamini-Hochberg adjusted p<0.05.",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "There were no differences in scores between levels of education or programmes (all adjusted p≥0.60).",
+     "mark": "p≥0.60",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "qkfrb_v1",
    "title": "Cognitive Processes Underlying the Math Skills between Parents’ and Their Children",
