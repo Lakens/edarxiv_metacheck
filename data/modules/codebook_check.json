@@ -182,6 +182,7 @@
   "pj3sy_v1",
   "pmbwu_v1",
   "pqng9_v1",
+  "prgy2_v1",
   "pvs3q_v1",
   "q2egm_v1",
   "q9gry_v1",
@@ -289,6 +290,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 15 variable definitions from codebook/README files.\n-  0 of 238 data columns (0%) are documented in a codebook; 238 are not.\n-  A codebook was found and parsed (15 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents ``item_id` / `id``, ``strand``, ``strand_name`` while the data has `code`, `name`, `students_flagged`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
+   "findings": []
+  },
+  {
+   "id": "prgy2_v1",
+   "title": "AlgebraDx: Survey-Aware Diagnostic Classification Models in Python, with a Twelve-Skill Q-Matrix for Algebra Readiness",
+   "url": "https://osf.io/preprints/edarxiv/prgy2_v1/",
+   "published": "2027-01-01T03:10:20.670080",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 16 variable definitions from codebook/README files.\n-  2 of 340 data columns (1%) are documented in a codebook; 338 are not.\n-  A codebook was found and parsed (16 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 1% of columns matched). For example, the codebook documents ``code``, ``name``, ``definition`` while the data has `item`, `A01`, `A02`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
    "findings": []
   },
   {

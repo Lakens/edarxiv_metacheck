@@ -182,6 +182,7 @@
   "pj3sy_v1",
   "pmbwu_v1",
   "pqng9_v1",
+  "prgy2_v1",
   "pvs3q_v1",
   "q2egm_v1",
   "q9gry_v1",
@@ -289,6 +290,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
+   "findings": []
+  },
+  {
+   "id": "prgy2_v1",
+   "title": "AlgebraDx: Survey-Aware Diagnostic Classification Models in Python, with a Twelve-Skill Q-Matrix for Algebra Readiness",
+   "url": "https://osf.io/preprints/edarxiv/prgy2_v1/",
+   "published": "2027-01-01T03:10:20.670080",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 2 sets of columns that we could not name.",
    "findings": []
   },
   {

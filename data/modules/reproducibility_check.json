@@ -182,6 +182,7 @@
   "pj3sy_v1",
   "pmbwu_v1",
   "pqng9_v1",
+  "prgy2_v1",
   "pvs3q_v1",
   "q2egm_v1",
   "q9gry_v1",
@@ -304,6 +305,37 @@
     }
    ],
    "scripts": 7
+  },
+  {
+   "id": "prgy2_v1",
+   "title": "AlgebraDx: Survey-Aware Diagnostic Classification Models in Python, with a Twelve-Skill Q-Matrix for Algebra Readiness",
+   "url": "https://osf.io/preprints/edarxiv/prgy2_v1/",
+   "published": "2027-01-01T03:10:20.670080",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "02_extract_us.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/raw/T23_Data_SPSS_G8.zip'",
+     "missing_files": null
+    },
+    {
+     "file": "04_fit.py",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    },
+    {
+     "file": "05_recovery_study.py",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
+     "missing_files": null
+    }
+   ],
+   "scripts": 29
   },
   {
    "id": "mgwu4_v1",
