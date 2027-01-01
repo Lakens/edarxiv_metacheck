@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "mvzd9_v1",
+   "base_id": "mvzd9",
+   "version": 1,
+   "title": "Embedding and Assessing Practical AI Literacy Across Online and In-Person Sections",
+   "authors": [
+    "Margarita Zabelina"
+   ],
+   "published": "2027-01-01T03:39:04.088887",
+   "url": "https://osf.io/preprints/edarxiv/mvzd9_v1/",
+   "checked": "2027-01-01T03:40:38+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "red",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "8rhzf_v1",
    "base_id": "8rhzf",
    "version": 1,

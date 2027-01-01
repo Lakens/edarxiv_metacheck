@@ -164,6 +164,7 @@
   "mj4bu_v2",
   "mp58h_v1",
   "mqknj_v1",
+  "mvzd9_v1",
   "n2pbh_v1",
   "n3za8_v1",
   "ngrh5_v1",
@@ -284,6 +285,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "mvzd9_v1",
+   "title": "Embedding and Assessing Practical AI Literacy Across Online and In-Person Sections",
+   "url": "https://osf.io/preprints/edarxiv/mvzd9_v1/",
+   "published": "2027-01-01T03:39:04.088887",
+   "report_page": true,
+   "light": "red",
+   "summary": "We checked 1 sentence with a nonsignificant p value. We flagged 1 that might misinterpret it.",
+   "findings": []
+  },
   {
    "id": "zg7un_v1",
    "title": "Time management practices of students at a medical training college in coastal Kenya: levels, sex differences and the performance of the Time Management Questionnaire",
