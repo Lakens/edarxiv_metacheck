@@ -64,6 +64,7 @@
   "8vdme_v2",
   "8xatr_v1",
   "8xjhk_v1",
+  "95s4y_v1",
   "9cx8n_v1",
   "9j586_v1",
   "9j586_v3",
@@ -304,6 +305,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 23 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  setwd() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "95s4y_v1",
+   "title": "Early Warning from Public Data: An Interpretable, Calibrated School-Level Model of First-Year College Outcomes in Indiana",
+   "url": "https://osf.io/preprints/edarxiv/95s4y_v1/",
+   "published": "2027-01-01T02:46:11.598675",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 20 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in 02_build.py, 04_figures.py, 02_build.py, 04_figures.py.\n-  A list of Python packages was found (requirements.txt, requirements.txt).",
    "findings": []
   },
   {

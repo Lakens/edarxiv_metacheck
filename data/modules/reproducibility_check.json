@@ -64,6 +64,7 @@
   "8vdme_v2",
   "8xatr_v1",
   "8xjhk_v1",
+  "95s4y_v1",
   "9cx8n_v1",
   "9j586_v1",
   "9j586_v3",
@@ -434,6 +435,37 @@
     }
    ],
    "scripts": 23
+  },
+  {
+   "id": "95s4y_v1",
+   "title": "Early Warning from Public Data: An Interpretable, Calibrated School-Level Model of First-Year College Outcomes in Indiana",
+   "url": "https://osf.io/preprints/edarxiv/95s4y_v1/",
+   "published": "2027-01-01T02:46:11.598675",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01b_fetch_urban.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": null
+    },
+    {
+     "file": "provenance.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "provenance.py: error: the following arguments are required: file, source_url",
+     "missing_files": null
+    },
+    {
+     "file": "publish_gate.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "publish_gate.py: error: the following arguments are required: project_dir",
+     "missing_files": null
+    }
+   ],
+   "scripts": 10
   },
   {
    "id": "n2pbh_v1",

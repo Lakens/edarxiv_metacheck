@@ -64,6 +64,7 @@
   "8vdme_v2",
   "8xatr_v1",
   "8xjhk_v1",
+  "95s4y_v1",
   "9cx8n_v1",
   "9j586_v1",
   "9j586_v3",
@@ -304,6 +305,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 2 sets of columns that we could not name.",
+   "findings": []
+  },
+  {
+   "id": "95s4y_v1",
+   "title": "Early Warning from Public Data: An Interpretable, Calibrated School-Level Model of First-Year College Outcomes in Indiana",
+   "url": "https://osf.io/preprints/edarxiv/95s4y_v1/",
+   "published": "2027-01-01T02:46:11.598675",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
    "findings": []
   },
   {
