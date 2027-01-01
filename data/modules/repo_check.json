@@ -128,6 +128,7 @@
   "g87bx_v1",
   "gaw74_v1",
   "gkqt4_v1",
+  "gp8ny_v1",
   "gt3sw_v1",
   "gva2t_v1",
   "gxsku_v1",
@@ -285,6 +286,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "gp8ny_v1",
+   "title": "From Qualitative Enquiry to Quantitative Modelling: Teaching Hydrostatic Pressure through a Deep-Sea Treasure Hunt",
+   "url": "https://osf.io/preprints/edarxiv/gp8ny_v1/",
+   "published": "2027-01-01T03:24:04.435865",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 34 files in 1 repository.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 4 file naming problems to fix.",
+   "findings": []
+  },
   {
    "id": "c853r_v1",
    "title": "Ephemeral Pyrotechnics: System Dynamics of Educational Gimmicks via the Flipped Classroom",
