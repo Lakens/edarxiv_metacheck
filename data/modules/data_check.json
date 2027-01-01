@@ -86,6 +86,7 @@
   "bzmsf_v1",
   "c5spr_v1",
   "c6n2z_v1",
+  "c853r_v1",
   "cgyf6_v1",
   "chx5r_v1",
   "cm438_v1",
@@ -278,6 +279,41 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "c853r_v1",
+   "title": "Ephemeral Pyrotechnics: System Dynamics of Educational Gimmicks via the Flipped Classroom",
+   "url": "https://osf.io/preprints/edarxiv/c853r_v1/",
+   "published": "2027-01-01T02:37:22.246913",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 7 files: 4 data, 3 documentation.\n-  We found 4 tabular data files and extracted 59 columns from 4 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 59 columns; 3 columns have at least one potential issue (2 columns with values in a legacy (non-UTF-8) encoding; 1 column with inconsistent category casing). 1 of 2 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Base de datos Flipped y Autorregulación.xlsx",
+     "column": "Grado del que procede",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Geografía e historia/Geografía e Historia; Ciencias de la Actividad Física y Del Deporte/Ciencias de la actividad física y del deporte/Ciencias de la ACtividad Física y del Deporte/Ciencias de la Actividad Física y del Deporte/CIENCIAS DE LA ACTIVIDAD FÍSICA Y DEL…"
+    },
+    {
+     "file": "01_learning.txt",
+     "column": "citation",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "02_pass_rates.txt",
+     "column": "citation",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "10072023_Edpuzzle_RGG.V1.xlsx",
+     "column": null,
+     "label": "Edpuzzle",
+     "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
   {
    "id": "n2pbh_v1",
    "title": "Schools and Demographic Strata in the Association of Socioeconomic Status, Opportunity to Learn, and Achievement: A Cross-Classified Analysis of US PISA 2012",

@@ -86,6 +86,7 @@
   "bzmsf_v1",
   "c5spr_v1",
   "c6n2z_v1",
+  "c853r_v1",
   "cgyf6_v1",
   "chx5r_v1",
   "cm438_v1",
@@ -278,6 +279,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "c853r_v1",
+   "title": "Ephemeral Pyrotechnics: System Dynamics of Educational Gimmicks via the Flipped Classroom",
+   "url": "https://osf.io/preprints/edarxiv/c853r_v1/",
+   "published": "2027-01-01T02:37:22.246913",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "( model/Ephemeral_Pyrotechnics_Core_CLD.mdl, model/Ephemeral_Pyrotechnics_Full_CLD.mdl, and model/Ephemeral_Pyrotechnics_SFD.mdl) are archived in Supplementary_Replication_Package.zip (archived with this preprint on OSF). Raw trainingsession titles from www1.inservice.edu.tw are withheld because some contain individual teachers' names. Third-party microdata remain governed by their original licences: Låg and Sæ le (2019), DataverseNO https://doi.org/10.18710/QA8WBZ (CC0); Edpuzzle log dataset, Zenodo https://doi.org/10.5281/zenodo.8132674; and flipped-learning SRL dataset, Zenodo https://doi.org/10.5281/zenodo.16356708. Exogenous Shock Pulses sCovid(t) = ECov • exp(-((t -2021.1) / 1.05)²) sAI(t) = 0 for t < 2022.6, else EAI • [1 -exp(-((t -2022.6) / 1.25)²)] Adoption Flow Components ign(t) = Aign • exp(-((t -tign) / wign)²) mand(t) = Pmand • (κ / max(0.05, κ0)) for tign -0.5 ≤ t ≤ tign + 6.0 (else 0) grant(t) = 0.007 • γgrant • (1 -0.60 • sCovid) radopt = ign + mand + grant + β • A • max(0, 1 -0.72 • F) + 0.04 • [L / (22 + L)] • (1 -0.85 • F) Premise Compliance and Accountability Patching dilute = clip(A / 0.24, 0, 1) craw = clip(celite -(celite -cmass) • dilute -0.10 • μexam • dilute • (1 -is_niche), 0.08, 0.95) ctarget = clip(craw + (0.14 • q + 0.06 • Epatch • sAI) • (1 -craw) -0.20 • sCovid • σfail • (1 -0.65 • cmass), 0.08, 0.95) qtarget = clip(1.55 • σfail • max(0, c* -c) + 0.30 • sAI • σfail • max(0, c* -cmass), 0, 1) Adjustment rates: τc⁻¹ = 2.0 yr⁻¹, τq⁻¹ = 1.8 yr⁻¹ Teacher Workload, Voter Retrenchment, and Abandonment Btarget = clip(A / 0.04, 0, 1) • [λmc • maintfrac • laborrel + (0.90 + 0.85 • μexam) • σfail • max(0, c* -c) + 0.50 • q] Adjustment rate: τB⁻¹ = 2.2 yr⁻¹ voter_pain = σfail • μexam • max(0, c* -c), kbacklash = 0.65 yr⁻¹, θvoter = 0.20 stress = clip((B -0.55) / 0.95, 0, 2.8) + 2.25 • μexam • σfail • max(0, c* -c) + 1.10 • sCovid • σfail • (1 -κ) rabandon = (href / sref) • (1 -κ) • niche • (0.28 + stress) Literature Delay and Diagnostic Indices Adel = A(t -3.0) in RK4 (discrete historical lag) and SMOOTH3(A, 3.0) in Vensim PLE 10.4 (third-order exponential delay; both produce identical strict six-regime ordering) Covid_relabel = 18 • sCovid • elig • (0.45 + 0.55 • max(A, Adel)) AI_relabel = 11.5 • sAI • elig • (0.4 + 0.6 • σfail) Late_Lit.(2028) = [L(2028) -L(min(2028, thalf_down))] / L(2028) Surface_Compliance = clip(c + 0.35 • q • (1 -c) + 0.12 • sAI • q, 0, 1) Effective_Learning_Net = A • (0.35 • c -0.14 • q -0.14 • sCovid • σfail)",
+     "mark": "t < 2022.6",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
   {
    "id": "bu4m6_v1",
    "title": "Des effets d’un enseignement de stratégies d’autorégulation de l’apprentissage en rédaction en anglais langue étrangère",

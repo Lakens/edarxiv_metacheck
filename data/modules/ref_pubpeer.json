@@ -86,6 +86,7 @@
   "bzmsf_v1",
   "c5spr_v1",
   "c6n2z_v1",
+  "c853r_v1",
   "cgyf6_v1",
   "chx5r_v1",
   "cm438_v1",
@@ -278,6 +279,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "c853r_v1",
+   "title": "Ephemeral Pyrotechnics: System Dynamics of Educational Gimmicks via the Flipped Classroom",
+   "url": "https://osf.io/preprints/edarxiv/c853r_v1/",
+   "published": "2027-01-01T02:37:22.246913",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Khanna, S., Ball, J., Alperin, J. P., & Willinsky, J. (2022). Recalibrating the Scope of Scholarly Publishing: A Modest Step in a Vast Decolonization Process. Quantitative Science Studies, 3(4), 912-930. https://doi.org/10.1162/qss_a_00228.",
+     "link": "https://pubpeer.com/publications/3F6D90BE9A678C01FB700E084E8B7F",
+     "note": "2 comments on PubPeer (by Corylopsis omeiensis, John Willinsky)"
+    }
+   ]
+  },
   {
    "id": "9yz5j_v1",
    "title": "The Incubation Hypothesis: A Pedagogical and Assessment Ecosystem for the Mathematics Major",

@@ -1,6 +1,39 @@
 {
  "papers": [
   {
+   "id": "c853r_v1",
+   "base_id": "c853r",
+   "version": 1,
+   "title": "Ephemeral Pyrotechnics: System Dynamics of Educational Gimmicks via the Flipped Classroom",
+   "authors": [
+    "Liang-Cheng Chang",
+    "Hsiu Hsing Chiu"
+   ],
+   "published": "2027-01-01T02:37:22.246913",
+   "url": "https://osf.io/preprints/edarxiv/c853r_v1/",
+   "checked": "2027-01-01T02:38:52+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "red",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "yellow",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "y76vx_v1",
    "base_id": "y76vx",
    "version": 1,
