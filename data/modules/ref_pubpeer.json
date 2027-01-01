@@ -68,6 +68,7 @@
   "9j586_v3",
   "9pwfv_v1",
   "9rtwc_v1",
+  "9yz5j_v1",
   "9zn3v_v1",
   "ad39y_v1",
   "afecy_v1",
@@ -276,6 +277,22 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "9yz5j_v1",
+   "title": "The Incubation Hypothesis: A Pedagogical and Assessment Ecosystem for the Mathematics Major",
+   "url": "https://osf.io/preprints/edarxiv/9yz5j_v1/",
+   "published": "2026-12-31T23:25:42.895081",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Hamsa Bastani, Osbert Bastani, Alp Sungu, Haosen Ge, Özge Kabakcı, and Rei Mariman, Generative AI without guardrails can harm learning: Evidence from high school mathematics, Proceedings of the National Academy of Sciences 122 (2025), no. 26, e2422633122.",
+     "link": "https://pubpeer.com/publications/94B7CE37A75111D3021F9024C89173",
+     "note": "1 comment on PubPeer (by Brownea leucantha)"
+    }
+   ]
+  },
   {
    "id": "tqsd6_v1",
    "title": "Convergent Adoption, Divergent Decoupling: A Comparative Policy Analysis of Generative AI Governance in Chinese and New Zealand Universities",
