@@ -1,6 +1,40 @@
 {
  "papers": [
   {
+   "id": "gb6fe_v1",
+   "base_id": "gb6fe",
+   "version": 1,
+   "title": "Integrating an Online Research Platform Into a Higher Education Financial Literacy Seminar: A Pilot Research–Practice Partnership Feasibility Study",
+   "authors": [
+    "Brittany C. Bradford",
+    "Robert Jozkowski",
+    "Debshila Basu Mallick"
+   ],
+   "published": "2027-01-01T04:41:14.412345",
+   "url": "https://osf.io/preprints/edarxiv/gb6fe_v1/",
+   "checked": "2027-01-01T04:42:45+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "green",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "mvzd9_v1",
    "base_id": "mvzd9",
    "version": 1,
