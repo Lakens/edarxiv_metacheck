@@ -129,6 +129,7 @@
   "gkqt4_v1",
   "gt3sw_v1",
   "gva2t_v1",
+  "gxsku_v1",
   "gz7th_v1",
   "h24ne_v1",
   "h7dyf_v1",
@@ -280,6 +281,16 @@
   "zubx7_v1"
  ],
  "papers": [
+  {
+   "id": "gxsku_v1",
+   "title": "An Open Diagnostic Item Bank for Algebra Readiness: Design, Verification and Simulated Recovery of Misconception Flags",
+   "url": "https://osf.io/preprints/edarxiv/gxsku_v1/",
+   "published": "2027-01-01T03:12:43.192509",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
+   "findings": []
+  },
   {
    "id": "c853r_v1",
    "title": "Ephemeral Pyrotechnics: System Dynamics of Educational Gimmicks via the Flipped Classroom",
