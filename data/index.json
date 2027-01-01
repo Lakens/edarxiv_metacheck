@@ -1,6 +1,38 @@
 {
  "papers": [
   {
+   "id": "8rhzf_v1",
+   "base_id": "8rhzf",
+   "version": 1,
+   "title": "From Diagram Interpretation to Misconception Diagnosis: Evaluating Multimodal Generative AI Feedback in Solid Mechanics",
+   "authors": [
+    "Siheng Su"
+   ],
+   "published": "2027-01-01T03:32:45.502688",
+   "url": "https://osf.io/preprints/edarxiv/8rhzf_v1/",
+   "checked": "2027-01-01T03:37:00+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "gxsku_v1",
    "base_id": "gxsku",
    "version": 1,
